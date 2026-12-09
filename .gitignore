@@ -1,0 +1,16 @@
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.hyperframes/
+Export/*.mp4
+Export/*.webm
+*.ggml
+*.bin
+
+video-engine/node_modules/
+video-engine/out/
+projects/*/render*
+exports/*.mp4
+assets/models/piper/*.onnx
+assets/models/piper/*.onnx.json
