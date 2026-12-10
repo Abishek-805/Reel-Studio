@@ -1,13 +1,9 @@
-# Project Brief — `<NNN>-<slug>`
+# Project Brief — `003-pistol-shrimp-plasma-bubble`
 
-- **Project ID:** `<NNN>`
-- **Slug:** `<slug>`
-- **Topic:** `<topic>`
-- **Status:** `Idea` *(Idea | Research | Scripting | Animation | Rendering | Quality review | Awaiting approval | Approved | Published | Archived)*
-- **Revision:** `v1`
-- **Target Duration:** `38–42s` (`30–45s` window)
-- **Format:** `1080x1920` (9:16), `30 FPS`, H.264 MP4, AAC stereo
-- **Narrator:** Kokoro-82M `am_fenrir` (`narration-direction`)
-- **Primary Visual Style:** Moderately detailed, polished stylized 2D & 2.5D organic SVG + atmospheric ComfyUI backgrounds + unboxed shaded scientific cutaways
-- **Composition ID (Remotion):** `<PascalCaseCompositionId>` (`video-engine/src/projects/<NNN>-<slug>/`)
-- **Public Media Dir:** `video-engine/public/<slug>/`
+- **Project ID:** `003`
+- **Channel:** UnknownEnergy
+- **Composition ID:** `PistolShrimpPlasmaBubble`
+- **Topic:** The Pistol Shrimp That Fires a Bubble (`Alpheus` snapping claw & cavitation bubble)
+- **Target Duration:** `30–35 seconds` (`1080x1920`, `30 FPS`, H.264 MP4, AAC audio)
+- **Voice:** Kokoro-82M `am_fenrir` (`170–190 WPM` measured, coherent multi-sentence blocks)
+- **Creative Goal:** Fast-paced, action-driven underwater physics & biology Short featuring an articulated pistol shrimp claw cutaway (`plunger` + `socket`), supersonic-style water jet streamlines, Bernoulli pressure drop forming a hollow cavitation bubble, violent collapse shockwave rings + brief `>= 5,000 K` sonoluminescence flash, and clean seafloor ambush payoff.

@@ -1,13 +1,9 @@
-# Project Brief — `<NNN>-<slug>`
+# Project Brief — `004-wood-frog-freeze-survival`
 
-- **Project ID:** `<NNN>`
-- **Slug:** `<slug>`
-- **Topic:** `<topic>`
-- **Status:** `Idea` *(Idea | Research | Scripting | Animation | Rendering | Quality review | Awaiting approval | Approved | Published | Archived)*
-- **Revision:** `v1`
-- **Target Duration:** `38–42s` (`30–45s` window)
-- **Format:** `1080x1920` (9:16), `30 FPS`, H.264 MP4, AAC stereo
-- **Narrator:** Kokoro-82M `am_fenrir` (`narration-direction`)
-- **Primary Visual Style:** Moderately detailed, polished stylized 2D & 2.5D organic SVG + atmospheric ComfyUI backgrounds + unboxed shaded scientific cutaways
-- **Composition ID (Remotion):** `<PascalCaseCompositionId>` (`video-engine/src/projects/<NNN>-<slug>/`)
-- **Public Media Dir:** `video-engine/public/<slug>/`
+- **Project ID:** `004`
+- **Channel:** UnknownEnergy
+- **Composition ID:** `WoodFrogFreezeSurvival`
+- **Topic:** The Frog That Survives Freezing (`Rana sylvatica` winter freeze tolerance & spring thaw)
+- **Target Duration:** `32–38 seconds` (`1080x1920`, `30 FPS`, H.264 MP4, AAC audio)
+- **Voice:** Kokoro-82M `am_fenrir` (`170–190 WPM` measured, coherent multi-sentence blocks)
+- **Creative Goal:** Atmospheric winter forest floor to vivid spring melt transition featuring an articulated wood frog (*Rana sylvatica* with its signature dark facial bandit mask), creeping frost nucleation, an internal-body + cellular cutaway showing **extracellular ice** outside cells vs. **glucose + urea cryoprotectants** keeping living cells syrupy and unfrozen (never implying every cell freezes solid or that all frogs survive freezing), stopped heartbeat resuming smoothly in spring.

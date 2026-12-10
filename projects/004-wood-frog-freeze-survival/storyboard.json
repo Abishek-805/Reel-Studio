@@ -1,23 +1,66 @@
 {
-  "project": "<NNN>-<slug>",
-  "title": "<Title>",
-  "resolution": "1080x1920",
+  "projectId": "004",
+  "slug": "wood-frog-freeze-survival",
+  "durationSec": 34.0,
   "fps": 30,
+  "totalFrames": 1020,
+  "measuredWPM": 175.1,
   "scenes": [
     {
-      "sceneId": "scene-1-hook",
+      "id": "scene1-hook",
+      "component": "Scene1Hook",
       "startSec": 0.0,
-      "endSec": 3.5,
-      "narration": "",
-      "visualConcept": "",
-      "animationType": "hybrid-comfyui-svg-parallax",
-      "objectMovement": "",
-      "cameraMovement": "",
-      "captionText": "",
-      "transition": "",
-      "soundEffects": ["whoosh"],
-      "assetRequirements": [],
-      "scientificAccuracyNotes": ""
+      "endSec": 6.4,
+      "frames": 192,
+      "beats": [
+        "0.00–1.90s: Articulated wood frog on frosted leaves; beating heart stops cold as frost sweeps across skin.",
+        "1.90–4.00s: Brief warm amber glint foreshadows spring revival ('STOPPED IN WINTER -> BEATING IN SPRING').",
+        "4.00–6.40s: Camera pushes inward toward translucent ribcage ('How can any animal freeze without dying?')."
+      ]
+    },
+    {
+      "id": "scene2-winter-freeze",
+      "component": "Scene2WinterFreeze",
+      "startSec": 6.4,
+      "endSec": 15.5,
+      "frames": 273,
+      "beats": [
+        "6.40–12.70s: Cyan extracellular frost crystals spread through spaces around vessels (up to two-thirds body water).",
+        "12.70–15.50s: Heart pulse and gular throat breathing halt completely ('BREATHING & FLOW: HALTED')."
+      ]
+    },
+    {
+      "id": "scene3-cell-shield",
+      "component": "Scene3CellShield",
+      "startSec": 15.5,
+      "endSec": 21.4,
+      "frames": 177,
+      "beats": [
+        "15.50–19.30s: Macro cellular zoom shows jagged ice strictly OUTSIDE cell membranes ('ICE OUTSIDE CELLS').",
+        "19.30–21.40s: Amber wave surges inward from liver glycogen reserves ('GLUCOSE + UREA RELEASE')."
+      ]
+    },
+    {
+      "id": "scene4-syrup-protection",
+      "component": "Scene4SyrupProtection",
+      "startSec": 21.4,
+      "endSec": 27.4,
+      "frames": 180,
+      "beats": [
+        "21.40–25.50s: Glucose & urea particles pack into living cell interior, forming rich amber unfrozen syrup.",
+        "25.50–27.40s: Flexible cell membrane cushions surrounding exterior ice spikes ('MEMBRANES STAY INTACT')."
+      ]
+    },
+    {
+      "id": "scene5-spring-thaw",
+      "component": "Scene5SpringThaw",
+      "startSec": 27.4,
+      "endSec": 34.0,
+      "frames": 198,
+      "beats": [
+        "27.40–30.50s: Winter forest frost dissolves into warm sunlit spring moss & meltwater pools.",
+        "30.50–34.00s: Wood frog thaws to warm cinnamon-tan, throat breathes again, and heart kicks back on."
+      ]
     }
   ]
 }

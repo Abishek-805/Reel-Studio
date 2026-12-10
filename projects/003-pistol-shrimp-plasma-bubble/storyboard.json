@@ -1,23 +1,67 @@
 {
-  "project": "<NNN>-<slug>",
-  "title": "<Title>",
-  "resolution": "1080x1920",
+  "projectId": "003",
+  "slug": "pistol-shrimp-plasma-bubble",
+  "durationSec": 31.5,
   "fps": 30,
+  "totalFrames": 945,
+  "measuredWPM": 176.9,
   "scenes": [
     {
-      "sceneId": "scene-1-hook",
+      "id": "scene1-hook",
+      "component": "Scene1Hook",
       "startSec": 0.0,
-      "endSec": 3.5,
-      "narration": "",
-      "visualConcept": "",
-      "animationType": "hybrid-comfyui-svg-parallax",
-      "objectMovement": "",
-      "cameraMovement": "",
-      "captionText": "",
-      "transition": "",
-      "soundEffects": ["whoosh"],
-      "assetRequirements": [],
-      "scientificAccuracyNotes": ""
+      "endSec": 8.9,
+      "frames": 267,
+      "beats": [
+        "0.00–1.50s: Close-up articulated pistol shrimp cocks oversized claw open against sunlit reef floor.",
+        "1.50–3.60s: Claw slams shut, firing cyan jet + cavitation bubble that stuns darting reef fish.",
+        "3.60–6.20s: 'NOT CLAWS HITTING' visual split — shockwave originates from bubble ahead of claw, not shell impact.",
+        "6.20–8.90s: Camera pushes tightly into enlarged snapper claw ('HOW DOES IT HAPPEN?')."
+      ]
+    },
+    {
+      "id": "scene2-plunger-jet",
+      "component": "Scene2PlungerJet",
+      "startSec": 8.9,
+      "endSec": 14.4,
+      "frames": 165,
+      "beats": [
+        "8.90–11.60s: Slow-motion translucent claw shell reveals tooth-like PLUNGER poised above SOCKET.",
+        "11.60–14.40s: Plunger compresses rapidly into socket groove, shooting focused cyan water jet."
+      ]
+    },
+    {
+      "id": "scene3-cavitation-bubble",
+      "component": "Scene3CavitationBubble",
+      "startSec": 14.4,
+      "endSec": 19.0,
+      "frames": 138,
+      "beats": [
+        "14.40–16.70s: Bernoulli pressure streamlines dip sharply inside jet core (qualitative HIGH -> EXTREME LOW meter).",
+        "16.70–19.00s: Liquid water shears open into an expanding hollow vapor cavitation bubble."
+      ]
+    },
+    {
+      "id": "scene4-collapse-flash",
+      "component": "Scene4CollapseFlash",
+      "startSec": 19.0,
+      "endSec": 25.8,
+      "frames": 204,
+      "beats": [
+        "19.00–21.50s: Ambient ocean pressure arrows crush vapor bubble inward to microscopic pinpoint.",
+        "21.50–25.80s: Violent implosion emits bright white-amber light flash ('SHRIMPOLUMINESCENCE') + shockwave rings."
+      ]
+    },
+    {
+      "id": "scene5-payoff",
+      "component": "Scene5Payoff",
+      "startSec": 25.8,
+      "endSec": 31.5,
+      "frames": 171,
+      "beats": [
+        "25.80–28.60s: Core flash callout highlights '> 5,000 K INSIDE BUBBLE CORE' alongside collapsing ring glow.",
+        "28.60–31.50s: Pullback to reef burrow as shrimp claims stunned fish ('Physics Over Brute Force')."
+      ]
     }
   ]
 }

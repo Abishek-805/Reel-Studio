@@ -218,5 +218,93 @@
       "target_height": 1920,
       "remove_bg": false
     }
+  },
+  "04c2a8b0be898f94": {
+    "path": "video-engine/public/pistol-shrimp-plasma-bubble/reef_floor_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of sunlit shallow coral reef sandy seafloor at morning, warm cyan water shafts filtering down, rocky coral reef burrow silhouette, deep teal and cobalt palette, no animals, no shrimp, no fish, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 71201,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.65,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
+  },
+  "73a44db7c6dbfcf1": {
+    "path": "video-engine/public/pistol-shrimp-plasma-bubble/hydro_abyss_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of deep hydrodynamic dark teal ocean water macro chamber with faint microscopic plankton light particles, crisp dark indigo gradient edges, no animals, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 71202,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.65,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
+  },
+  "bdcc27f94acd9ce2": {
+    "path": "video-engine/public/wood-frog-freeze-survival/winter_forest_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of subzero winter boreal forest floor with frost-covered autumn leaves and falling snow under pale ice-blue moonlight, deep indigo and slate blue palette, no animals, no frog, no people, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 81201,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.65,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
+  },
+  "8040b75dbc0cb77f": {
+    "path": "video-engine/public/wood-frog-freeze-survival/spring_forest_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of sunlit spring woodland forest floor with warm golden sunbeams piercing emerald moss, damp forest leaves, and meltwater pond reflections, vibrant spring teal and warm amber palette, no animals, no frog, no people, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 81202,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.65,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
   }
 }

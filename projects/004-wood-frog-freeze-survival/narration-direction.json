@@ -1,29 +1,30 @@
 {
   "voice": "am_fenrir",
+  "note": "Coherent 3-block energetic UnknownEnergy narration targeting 172-186 WPM measured (32-36s).",
   "cues": [
     {
-      "beat": "hook",
-      "text": "Opening hook line.",
-      "speed": 1.03,
-      "pause_after": 0.30
+      "beat": "hook-and-question",
+      "text": "This frog's heart can stop in winter — and start beating again in spring. How can any animal freeze without dying?",
+      "speed": 1.15,
+      "pause_after": 0.12,
+      "sentence_pause": 0.11,
+      "clause_pause": 0.05
     },
     {
-      "beat": "reveal-1",
-      "text": "First conversational explanation.",
-      "speed": 1.00,
-      "pause_after": 0.26
+      "beat": "extracellular-ice",
+      "text": "When subzero cold hits a wood frog, ice spreads across its body, turning up to two-thirds of its water solid. Breathing and blood flow halt completely. But here's the secret: the ice stays strictly outside its living cells.",
+      "speed": 1.14,
+      "pause_after": 0.12,
+      "sentence_pause": 0.11,
+      "clause_pause": 0.05
     },
     {
-      "beat": "reveal-2",
-      "text": "Surprising scientific detail.",
-      "speed": 0.96,
-      "pause_after": 0.30
-    },
-    {
-      "beat": "payoff",
-      "text": "Confident closing takeaway.",
-      "speed": 0.98,
-      "pause_after": 0.0
+      "beat": "cryoprotectant-spring-thaw",
+      "text": "Its liver floods the bloodstream with glucose and urea, turning cell interiors into thick unfrozen syrup so membranes never rupture. When spring warmth returns, the ice melts away and the frog's heartbeat kicks right back on.",
+      "speed": 1.13,
+      "pause_after": 0.0,
+      "sentence_pause": 0.11,
+      "clause_pause": 0.05
     }
   ]
 }

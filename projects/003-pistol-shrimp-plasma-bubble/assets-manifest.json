@@ -1,22 +1,38 @@
 {
-  "project": "<NNN>-<slug>",
-  "commercialUseCompliant": true,
+  "projectId": "003",
+  "slug": "pistol-shrimp-plasma-bubble",
   "assets": [
     {
-      "id": "narration-kokoro-am-fenrir",
-      "type": "voiceover",
-      "path": "video-engine/public/<slug>/narration.wav",
-      "source": "Local Kokoro-82M CPU (kokoro-onnx MIT wrapper, voice am_fenrir, kokoro-v1.0.onnx + voices-v1.0.bin)",
-      "license": "Apache-2.0",
-      "commercialUse": true
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/reef_floor_bg.png",
+      "type": "image",
+      "generator": "ComfyUI SD 1.5 DreamShaper_8_pruned.safetensors + StoryBookRedmond15 KidsRedmAF LoRA + RealESRGAN_x4plus_anime_6B.pth",
+      "license": "CreativeML Open RAIL-M / BSD-3-Clause (Generated locally)",
+      "cacheHash": "04c2a8b0be898f94"
     },
     {
-      "id": "master-audio-procedural",
-      "type": "mixed-audio",
-      "path": "video-engine/public/<slug>/master_audio.wav",
-      "source": "Original procedural ambient pad, environmental ambience, and SFX via scripts/sound_design.py + FFmpeg",
-      "license": "Original work (channel-owned)",
-      "commercialUse": true
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/hydro_abyss_bg.png",
+      "type": "image",
+      "generator": "ComfyUI SD 1.5 DreamShaper_8_pruned.safetensors + StoryBookRedmond15 KidsRedmAF LoRA + RealESRGAN_x4plus_anime_6B.pth",
+      "license": "CreativeML Open RAIL-M / BSD-3-Clause (Generated locally)",
+      "cacheHash": "73a44db7c6dbfcf1"
+    },
+    {
+      "path": "video-engine/src/components/ArticulatedPistolShrimp.tsx",
+      "type": "vector_rig",
+      "generator": "Original SVG artwork authored for UnknownEnergy",
+      "license": "Original project asset"
+    },
+    {
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/narration.wav",
+      "type": "audio_voice",
+      "generator": "Kokoro-82M am_fenrir (kokoro-onnx)",
+      "license": "Apache-2.0 (model weights) / MIT (kokoro-onnx)"
+    },
+    {
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/master_audio.wav",
+      "type": "audio_mix",
+      "generator": "Procedural FFmpeg ambience + BGM + SFX via scripts/sound_design.py",
+      "license": "Original procedural synthesis (zero external copyrighted audio)"
     }
   ]
 }

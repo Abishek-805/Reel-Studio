@@ -1,7 +1,12 @@
-# Animation Composition Reference — `<NNN>-<slug>`
+# Composition Reference — `004-wood-frog-freeze-survival`
 
-- **Remotion Composition ID:** `<PascalCaseCompositionId>`
-- **Remotion Source Folder:** `video-engine/src/projects/<NNN>-<slug>/`
-- **Public Media Folder:** `video-engine/public/<slug>/`
-- **Render Preview Command:** `cd video-engine; npx remotion still <Id> ..\projects\<NNN>-<slug>\renders\frame-0000.png --frame=0`
-- **Render Review MP4 Command:** `cd video-engine; npx remotion render <Id> ..\projects\<NNN>-<slug>\renders\review.mp4 --concurrency=2`
+- **Engine:** Remotion (`video-engine/`)
+- **Composition ID:** `WoodFrogFreezeSurvival`
+- **Source Entry:** `video-engine/src/projects/004-wood-frog-freeze-survival/WoodFrogFreezeSurvival.tsx`
+- **Duration:** `1020` frames (`34.00s` @ `30 FPS`, `1080x1920`)
+- **Shared Rig Added:** `video-engine/src/components/ArticulatedWoodFrog.tsx`
+- **Render Command:**
+  ```powershell
+  cd video-engine
+  npx remotion render WoodFrogFreezeSurvival ..\projects\004-wood-frog-freeze-survival\renders\review.mp4 --concurrency=2
+  ```

@@ -1,3 +1,13 @@
 [
-  {"time_s": 3.5, "type": "whoosh", "volume": 0.28}
+  {"time_s": 1.62, "type": "valve_pop", "volume": 0.30},
+  {"time_s": 3.34, "type": "tooth_chime", "volume": 0.28},
+  {"time_s": 6.40, "type": "whoosh", "volume": 0.28},
+  {"time_s": 11.30, "type": "ripple_ping", "volume": 0.28},
+  {"time_s": 14.60, "type": "valve_pop", "volume": 0.28},
+  {"time_s": 15.50, "type": "whoosh", "volume": 0.28},
+  {"time_s": 19.76, "type": "tooth_chime", "volume": 0.30},
+  {"time_s": 21.40, "type": "whoosh", "volume": 0.26},
+  {"time_s": 25.12, "type": "ripple_ping", "volume": 0.28},
+  {"time_s": 27.40, "type": "whoosh", "volume": 0.30},
+  {"time_s": 30.86, "type": "tooth_chime", "volume": 0.34}
 ]

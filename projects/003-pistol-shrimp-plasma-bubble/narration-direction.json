@@ -1,29 +1,30 @@
 {
   "voice": "am_fenrir",
+  "note": "Coherent 3-block energetic UnknownEnergy narration targeting 172-186 WPM measured (31-34s).",
   "cues": [
     {
-      "beat": "hook",
-      "text": "Opening hook line.",
-      "speed": 1.03,
-      "pause_after": 0.30
+      "beat": "hook-and-question",
+      "text": "This tiny shrimp fires a bubble powerful enough to stun its prey. And that snap isn't its claws hitting. It's an underwater shockwave. So how does it happen?",
+      "speed": 1.15,
+      "pause_after": 0.12,
+      "sentence_pause": 0.11,
+      "clause_pause": 0.05
     },
     {
-      "beat": "reveal-1",
-      "text": "First conversational explanation.",
-      "speed": 1.00,
-      "pause_after": 0.26
+      "beat": "plunger-and-cavitation",
+      "text": "Inside its huge claw, a plunger slams into a socket, shooting out a fast water jet. Pressure drops so low inside that jet that water rips into a hollow bubble.",
+      "speed": 1.13,
+      "pause_after": 0.12,
+      "sentence_pause": 0.11,
+      "clause_pause": 0.05
     },
     {
-      "beat": "reveal-2",
-      "text": "Surprising scientific detail.",
-      "speed": 0.96,
-      "pause_after": 0.30
-    },
-    {
-      "beat": "payoff",
-      "text": "Confident closing takeaway.",
-      "speed": 0.98,
-      "pause_after": 0.0
+      "beat": "collapse-flash-payoff",
+      "text": "Milliseconds later, the ocean crushes it flat. That violent collapse blasts out a shockwave, a tiny flash of light, and core temperatures over five thousand Kelvin before touching its prey.",
+      "speed": 1.12,
+      "pause_after": 0.0,
+      "sentence_pause": 0.11,
+      "clause_pause": 0.05
     }
   ]
 }

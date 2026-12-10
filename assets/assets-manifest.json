@@ -168,6 +168,46 @@
       "commercialUse": true,
       "seed": 61202,
       "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of deep pelagic twilight ocean abyss, bioluminescent plankton dust in deep indigo water, dark navy and cyan underwater atmosphere, no animals, no octopus, no fish, no text"
+    },
+    {
+      "id": "comfy-reef_floor_bg-04c2a8b0",
+      "type": "illustration",
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/reef_floor_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 71201,
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of sunlit shallow coral reef sandy seafloor at morning, warm cyan water shafts filtering down, rocky coral reef burrow silhouette, deep teal and cobalt palette, no animals, no shrimp, no fish, no text"
+    },
+    {
+      "id": "comfy-hydro_abyss_bg-73a44db7",
+      "type": "illustration",
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/hydro_abyss_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 71202,
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of deep hydrodynamic dark teal ocean water macro chamber with faint microscopic plankton light particles, crisp dark indigo gradient edges, no animals, no text"
+    },
+    {
+      "id": "comfy-winter_forest_bg-bdcc27f9",
+      "type": "illustration",
+      "path": "video-engine/public/wood-frog-freeze-survival/winter_forest_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 81201,
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of subzero winter boreal forest floor with frost-covered autumn leaves and falling snow under pale ice-blue moonlight, deep indigo and slate blue palette, no animals, no frog, no people, no text"
+    },
+    {
+      "id": "comfy-spring_forest_bg-8040b75d",
+      "type": "illustration",
+      "path": "video-engine/public/wood-frog-freeze-survival/spring_forest_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 81202,
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of sunlit spring woodland forest floor with warm golden sunbeams piercing emerald moss, damp forest leaves, and meltwater pond reflections, vibrant spring teal and warm amber palette, no animals, no frog, no people, no text"
     }
   ]
 }
