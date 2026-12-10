@@ -11,7 +11,8 @@
   - Organic articulated SVG characters & anatomy (contoured limbs, natural proportions, subtle scales/shading, teal/moonlight rim highlights)
   - ComfyUI SD 1.5 + StoryBookRedmond atmospheric backgrounds with 2.5D parallax where beneficial
   - Unboxed shaded scientific cutaways over soft radial vignette backdrops (zero boxy dashboard frames)
-  - Clean readable scientific callouts inside platform safe zones (`x: 70..900`, `y: 220..1500`)
+  - Clean, mobile-legible scientific callouts (`>= 22–24px` inside platform safe zones `x: 70..900`, `y: 220..1500`)
+  - Minimal dashboard-like boxes — prefer explaining biological/physical mechanisms directly through visual animation and qualitative indicators (**never invent percentages, counters, or unverified metrics**)
   - Word-synchronised kinetic captions (`KineticCaptions.tsx`) with generous flex gap spacing
   - Synchronized original procedural ambient pads, environmental audio, and SFX (`sound_design.py`)
 - **Avoid:** Hyper-detailed photorealism, stiff slideshows, cluttered text, boxed PowerPoint-style diagrams, or static backgrounds where only captions move.

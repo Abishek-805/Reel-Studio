@@ -9,31 +9,31 @@
           "word": "One",
           "start": 0.0,
           "end": 0.22,
-          "probability": 0.6557
+          "probability": 0.6238
         },
         {
           "word": "heart",
           "start": 0.22,
           "end": 0.46,
-          "probability": 0.9958
+          "probability": 0.9954
         },
         {
           "word": "isn't",
           "start": 0.46,
           "end": 0.78,
-          "probability": 0.9833
+          "probability": 0.9856
         },
         {
           "word": "enough",
           "start": 0.78,
           "end": 1.04,
-          "probability": 0.9987
+          "probability": 0.9988
         },
         {
           "word": "for",
           "start": 1.04,
           "end": 1.24,
-          "probability": 0.9982
+          "probability": 0.9983
         }
       ]
     },
@@ -46,82 +46,82 @@
           "word": "an",
           "start": 1.24,
           "end": 1.36,
-          "probability": 0.9912
+          "probability": 0.9908
         },
         {
           "word": "octopus.",
           "start": 1.36,
           "end": 1.82,
-          "probability": 0.9863
+          "probability": 0.9881
         },
         {
           "word": "It",
           "start": 2.26,
           "end": 2.36,
-          "probability": 0.9809
+          "probability": 0.9797
         },
         {
           "word": "needs",
           "start": 2.36,
-          "end": 2.62,
-          "probability": 0.994
+          "end": 2.6,
+          "probability": 0.9928
         },
         {
           "word": "three.",
-          "start": 2.62,
+          "start": 2.6,
           "end": 3.0,
-          "probability": 0.9244
+          "probability": 0.9203
         }
       ]
     },
     {
-      "start": 3.6,
+      "start": 3.62,
       "end": 6.04,
       "text": "Unlike our iron-red blood, octopuses",
       "words": [
         {
           "word": "Unlike",
-          "start": 3.6,
+          "start": 3.62,
           "end": 3.94,
-          "probability": 0.9929
+          "probability": 0.9933
         },
         {
           "word": "our",
           "start": 3.94,
           "end": 4.16,
-          "probability": 0.989
+          "probability": 0.9861
         },
         {
           "word": "iron-red",
           "start": 4.16,
-          "end": 4.7,
+          "end": 4.72,
           "probability": 1.0,
           "reconciled": true
         },
         {
           "word": "blood,",
-          "start": 4.7,
+          "start": 4.72,
           "end": 5.14,
-          "probability": 0.9988
+          "probability": 0.9989
         },
         {
           "word": "octopuses",
-          "start": 5.56,
+          "start": 5.54,
           "end": 6.04,
-          "probability": 0.9931
+          "probability": 0.9935
         }
       ]
     },
     {
       "start": 6.04,
-      "end": 8.72,
+      "end": 8.74,
       "text": "rely on copper-based hemocyanin, turning",
       "words": [
         {
           "word": "rely",
           "start": 6.04,
           "end": 6.54,
-          "probability": 0.9959
+          "probability": 0.9968
         },
         {
           "word": "on",
@@ -139,27 +139,27 @@
         {
           "word": "hemocyanin,",
           "start": 7.52,
-          "end": 8.32,
-          "probability": 0.7098
+          "end": 8.3,
+          "probability": 0.7034
         },
         {
           "word": "turning",
           "start": 8.52,
-          "end": 8.72,
-          "probability": 0.9958
+          "end": 8.74,
+          "probability": 0.9965
         }
       ]
     },
     {
-      "start": 8.72,
-      "end": 10.52,
+      "start": 8.74,
+      "end": 10.54,
       "text": "their blood bright blue. It",
       "words": [
         {
           "word": "their",
-          "start": 8.72,
+          "start": 8.74,
           "end": 8.98,
-          "probability": 0.9966
+          "probability": 0.9961
         },
         {
           "word": "blood",
@@ -171,559 +171,576 @@
           "word": "bright",
           "start": 9.26,
           "end": 9.58,
-          "probability": 0.9798
+          "probability": 0.9831
         },
         {
           "word": "blue.",
           "start": 9.58,
           "end": 9.94,
-          "probability": 0.9789
+          "probability": 0.981
         },
         {
           "word": "It",
           "start": 10.4,
-          "end": 10.52,
-          "probability": 0.9934
+          "end": 10.54,
+          "probability": 0.9927
         }
       ]
     },
     {
-      "start": 10.52,
-      "end": 13.2,
-      "text": "handles icy, low-oxygen depths, yet",
+      "start": 10.54,
+      "end": 12.16,
+      "text": "works well in icy water,",
       "words": [
         {
-          "word": "handles",
-          "start": 10.52,
-          "end": 10.94,
+          "word": "works",
+          "start": 10.54,
+          "end": 10.8,
+          "probability": 0.999
+        },
+        {
+          "word": "well",
+          "start": 10.8,
+          "end": 11.12,
+          "probability": 0.9976
+        },
+        {
+          "word": "in",
+          "start": 11.12,
+          "end": 11.36,
+          "probability": 0.9984
+        },
+        {
+          "word": "icy",
+          "start": 11.36,
+          "end": 11.7,
+          "probability": 0.9885
+        },
+        {
+          "word": "water,",
+          "start": 11.7,
+          "end": 12.16,
+          "probability": 0.9988
+        }
+      ]
+    },
+    {
+      "start": 12.16,
+      "end": 14.04,
+      "text": "yet holds less oxygen per",
+      "words": [
+        {
+          "word": "yet",
+          "start": 12.16,
+          "end": 12.48,
+          "probability": 0.5744
+        },
+        {
+          "word": "holds",
+          "start": 12.48,
+          "end": 12.9,
+          "probability": 0.9955
+        },
+        {
+          "word": "less",
+          "start": 12.9,
+          "end": 13.18,
+          "probability": 0.9992
+        },
+        {
+          "word": "oxygen",
+          "start": 13.18,
+          "end": 13.7,
+          "probability": 0.9992
+        },
+        {
+          "word": "per",
+          "start": 13.7,
+          "end": 14.04,
+          "probability": 0.9949
+        }
+      ]
+    },
+    {
+      "start": 14.04,
+      "end": 16.1,
+      "text": "drop, while fine gill vessels",
+      "words": [
+        {
+          "word": "drop,",
+          "start": 14.04,
+          "end": 14.48,
+          "probability": 0.9989
+        },
+        {
+          "word": "while",
+          "start": 14.72,
+          "end": 14.9,
+          "probability": 0.9974
+        },
+        {
+          "word": "fine",
+          "start": 14.9,
+          "end": 15.44,
+          "probability": 0.9964
+        },
+        {
+          "word": "gill",
+          "start": 15.44,
+          "end": 15.68,
+          "probability": 0.9816
+        },
+        {
+          "word": "vessels",
+          "start": 15.68,
+          "end": 16.1,
+          "probability": 0.9951
+        }
+      ]
+    },
+    {
+      "start": 16.1,
+      "end": 18.52,
+      "text": "drop blood pressure. Two branchial",
+      "words": [
+        {
+          "word": "drop",
+          "start": 16.1,
+          "end": 16.46,
+          "probability": 0.9977
+        },
+        {
+          "word": "blood",
+          "start": 16.46,
+          "end": 16.82,
+          "probability": 0.9995
+        },
+        {
+          "word": "pressure.",
+          "start": 16.82,
+          "end": 17.26,
+          "probability": 0.9986
+        },
+        {
+          "word": "Two",
+          "start": 17.68,
+          "end": 18.02,
+          "probability": 0.9944
+        },
+        {
+          "word": "branchial",
+          "start": 18.02,
+          "end": 18.52,
+          "probability": 1.0,
+          "reconciled": true
+        }
+      ]
+    },
+    {
+      "start": 18.52,
+      "end": 20.0,
+      "text": "hearts push blood through the",
+      "words": [
+        {
+          "word": "hearts",
+          "start": 18.52,
+          "end": 18.82,
+          "probability": 0.9834
+        },
+        {
+          "word": "push",
+          "start": 18.82,
+          "end": 19.16,
+          "probability": 0.9986
+        },
+        {
+          "word": "blood",
+          "start": 19.16,
+          "end": 19.5,
+          "probability": 0.9989
+        },
+        {
+          "word": "through",
+          "start": 19.5,
+          "end": 19.8,
+          "probability": 0.9971
+        },
+        {
+          "word": "the",
+          "start": 19.8,
+          "end": 20.0,
+          "probability": 0.991
+        }
+      ]
+    },
+    {
+      "start": 20.0,
+      "end": 21.88,
+      "text": "gills, then one central heart",
+      "words": [
+        {
+          "word": "gills,",
+          "start": 20.0,
+          "end": 20.4,
+          "probability": 0.9975
+        },
+        {
+          "word": "then",
+          "start": 20.64,
+          "end": 20.82,
+          "probability": 0.9962
+        },
+        {
+          "word": "one",
+          "start": 20.82,
+          "end": 21.12,
+          "probability": 0.9947
+        },
+        {
+          "word": "central",
+          "start": 21.12,
+          "end": 21.58,
+          "probability": 0.9984
+        },
+        {
+          "word": "heart",
+          "start": 21.58,
+          "end": 21.88,
+          "probability": 0.9979
+        }
+      ]
+    },
+    {
+      "start": 21.88,
+      "end": 23.26,
+      "text": "boosts pressure to feed the",
+      "words": [
+        {
+          "word": "boosts",
+          "start": 21.88,
+          "end": 22.22,
+          "probability": 0.9978
+        },
+        {
+          "word": "pressure",
+          "start": 22.22,
+          "end": 22.66,
+          "probability": 0.9961
+        },
+        {
+          "word": "to",
+          "start": 22.66,
+          "end": 22.88,
+          "probability": 0.9985
+        },
+        {
+          "word": "feed",
+          "start": 22.88,
+          "end": 23.1,
+          "probability": 0.9993
+        },
+        {
+          "word": "the",
+          "start": 23.1,
+          "end": 23.26,
+          "probability": 0.9991
+        }
+      ]
+    },
+    {
+      "start": 23.26,
+      "end": 25.2,
+      "text": "brain and arms. But here's",
+      "words": [
+        {
+          "word": "brain",
+          "start": 23.26,
+          "end": 23.58,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 23.58,
+          "end": 23.8,
           "probability": 0.9983
         },
         {
-          "word": "icy,",
-          "start": 10.94,
-          "end": 11.42,
-          "probability": 0.9901
+          "word": "arms.",
+          "start": 23.8,
+          "end": 24.22,
+          "probability": 0.988
         },
         {
-          "word": "low-oxygen",
-          "start": 11.64,
-          "end": 12.28,
+          "word": "But",
+          "start": 24.84,
+          "end": 24.94,
+          "probability": 0.9871
+        },
+        {
+          "word": "here's",
+          "start": 24.94,
+          "end": 25.2,
+          "probability": 0.9873
+        }
+      ]
+    },
+    {
+      "start": 25.2,
+      "end": 27.42,
+      "text": "the catch. During high-speed jet",
+      "words": [
+        {
+          "word": "the",
+          "start": 25.2,
+          "end": 25.3,
+          "probability": 0.9989
+        },
+        {
+          "word": "catch.",
+          "start": 25.3,
+          "end": 25.56,
+          "probability": 0.9993
+        },
+        {
+          "word": "During",
+          "start": 25.56,
+          "end": 26.3,
+          "probability": 0.2727
+        },
+        {
+          "word": "high-speed",
+          "start": 26.3,
+          "end": 27.04,
           "probability": 1.0,
           "reconciled": true
         },
         {
-          "word": "depths,",
-          "start": 12.28,
-          "end": 12.86,
-          "probability": 0.9627
+          "word": "jet",
+          "start": 27.04,
+          "end": 27.42,
+          "probability": 0.9879
+        }
+      ]
+    },
+    {
+      "start": 27.42,
+      "end": 29.66,
+      "text": "swimming, mantle pressure squeezes the",
+      "words": [
+        {
+          "word": "swimming,",
+          "start": 27.42,
+          "end": 27.9,
+          "probability": 0.7456
         },
         {
-          "word": "yet",
-          "start": 13.06,
-          "end": 13.2,
+          "word": "mantle",
+          "start": 28.26,
+          "end": 28.44,
+          "probability": 0.9852
+        },
+        {
+          "word": "pressure",
+          "start": 28.44,
+          "end": 28.88,
+          "probability": 0.9953
+        },
+        {
+          "word": "squeezes",
+          "start": 28.88,
+          "end": 29.5,
+          "probability": 0.9972
+        },
+        {
+          "word": "the",
+          "start": 29.5,
+          "end": 29.66,
+          "probability": 0.9993
+        }
+      ]
+    },
+    {
+      "start": 29.66,
+      "end": 31.1,
+      "text": "main heart until it pauses,",
+      "words": [
+        {
+          "word": "main",
+          "start": 29.66,
+          "end": 29.9,
+          "probability": 0.9879
+        },
+        {
+          "word": "heart",
+          "start": 29.9,
+          "end": 30.24,
+          "probability": 0.9916
+        },
+        {
+          "word": "until",
+          "start": 30.24,
+          "end": 30.58,
+          "probability": 0.997
+        },
+        {
+          "word": "it",
+          "start": 30.58,
+          "end": 30.74,
+          "probability": 0.999
+        },
+        {
+          "word": "pauses,",
+          "start": 30.74,
+          "end": 31.1,
+          "probability": 0.9992
+        }
+      ]
+    },
+    {
+      "start": 31.52,
+      "end": 33.84,
+      "text": "draining energy fast. That's why",
+      "words": [
+        {
+          "word": "draining",
+          "start": 31.52,
+          "end": 31.86,
+          "probability": 0.9995
+        },
+        {
+          "word": "energy",
+          "start": 31.86,
+          "end": 32.34,
+          "probability": 0.9992
+        },
+        {
+          "word": "fast.",
+          "start": 32.34,
+          "end": 32.78,
+          "probability": 0.9981
+        },
+        {
+          "word": "That's",
+          "start": 33.4,
+          "end": 33.62,
+          "probability": 0.991
+        },
+        {
+          "word": "why",
+          "start": 33.62,
+          "end": 33.84,
           "probability": 0.9987
         }
       ]
     },
     {
-      "start": 13.2,
-      "end": 15.58,
-      "text": "carries less oxygen, demanding higher",
-      "words": [
-        {
-          "word": "carries",
-          "start": 13.2,
-          "end": 13.6,
-          "probability": 0.9898
-        },
-        {
-          "word": "less",
-          "start": 13.6,
-          "end": 13.88,
-          "probability": 0.9994
-        },
-        {
-          "word": "oxygen,",
-          "start": 13.88,
-          "end": 14.56,
-          "probability": 0.9997
-        },
-        {
-          "word": "demanding",
-          "start": 14.76,
-          "end": 15.14,
-          "probability": 0.9993
-        },
-        {
-          "word": "higher",
-          "start": 15.14,
-          "end": 15.58,
-          "probability": 0.9977
-        }
-      ]
-    },
-    {
-      "start": 15.58,
-      "end": 17.48,
-      "text": "blood pressure. So three hearts",
-      "words": [
-        {
-          "word": "blood",
-          "start": 15.58,
-          "end": 15.9,
-          "probability": 0.9996
-        },
-        {
-          "word": "pressure.",
-          "start": 15.9,
-          "end": 16.32,
-          "probability": 0.9995
-        },
-        {
-          "word": "So",
-          "start": 16.84,
-          "end": 16.98,
-          "probability": 0.9849
-        },
-        {
-          "word": "three",
-          "start": 16.98,
-          "end": 17.22,
-          "probability": 0.7747
-        },
-        {
-          "word": "hearts",
-          "start": 17.22,
-          "end": 17.48,
-          "probability": 0.9855
-        }
-      ]
-    },
-    {
-      "start": 17.48,
-      "end": 19.3,
-      "text": "share the job. Two branchial",
-      "words": [
-        {
-          "word": "share",
-          "start": 17.48,
-          "end": 17.7,
-          "probability": 0.9986
-        },
-        {
-          "word": "the",
-          "start": 17.7,
-          "end": 17.86,
-          "probability": 0.9992
-        },
-        {
-          "word": "job.",
-          "start": 17.86,
-          "end": 18.18,
-          "probability": 0.9993
-        },
-        {
-          "word": "Two",
-          "start": 18.64,
-          "end": 18.84,
-          "probability": 0.9953
-        },
-        {
-          "word": "branchial",
-          "start": 18.84,
-          "end": 19.3,
-          "probability": 1.0,
-          "reconciled": true
-        }
-      ]
-    },
-    {
-      "start": 19.3,
-      "end": 21.06,
-      "text": "hearts pump blood across each",
-      "words": [
-        {
-          "word": "hearts",
-          "start": 19.3,
-          "end": 19.7,
-          "probability": 0.9879
-        },
-        {
-          "word": "pump",
-          "start": 19.7,
-          "end": 19.98,
-          "probability": 0.9959
-        },
-        {
-          "word": "blood",
-          "start": 19.98,
-          "end": 20.34,
-          "probability": 0.9994
-        },
-        {
-          "word": "across",
-          "start": 20.34,
-          "end": 20.7,
-          "probability": 0.9986
-        },
-        {
-          "word": "each",
-          "start": 20.7,
-          "end": 21.06,
-          "probability": 0.9993
-        }
-      ]
-    },
-    {
-      "start": 21.06,
-      "end": 22.8,
-      "text": "gill, while one central heart",
-      "words": [
-        {
-          "word": "gill,",
-          "start": 21.06,
-          "end": 21.38,
-          "probability": 0.9753
-        },
-        {
-          "word": "while",
-          "start": 21.62,
-          "end": 21.74,
-          "probability": 0.9965
-        },
-        {
-          "word": "one",
-          "start": 21.74,
-          "end": 22.06,
-          "probability": 0.9986
-        },
-        {
-          "word": "central",
-          "start": 22.06,
-          "end": 22.48,
-          "probability": 0.9984
-        },
-        {
-          "word": "heart",
-          "start": 22.48,
-          "end": 22.8,
-          "probability": 0.9993
-        }
-      ]
-    },
-    {
-      "start": 22.8,
-      "end": 23.8,
-      "text": "drives it out to the",
-      "words": [
-        {
-          "word": "drives",
-          "start": 22.8,
-          "end": 23.2,
-          "probability": 0.9957
-        },
-        {
-          "word": "it",
-          "start": 23.2,
-          "end": 23.36,
-          "probability": 0.9984
-        },
-        {
-          "word": "out",
-          "start": 23.36,
-          "end": 23.54,
-          "probability": 0.9974
-        },
-        {
-          "word": "to",
-          "start": 23.54,
-          "end": 23.68,
-          "probability": 0.9956
-        },
-        {
-          "word": "the",
-          "start": 23.68,
-          "end": 23.8,
-          "probability": 0.9992
-        }
-      ]
-    },
-    {
-      "start": 23.8,
-      "end": 25.72,
-      "text": "brain and arms. But here's",
-      "words": [
-        {
-          "word": "brain",
-          "start": 23.8,
-          "end": 24.1,
-          "probability": 0.9986
-        },
-        {
-          "word": "and",
-          "start": 24.1,
-          "end": 24.32,
-          "probability": 0.9959
-        },
-        {
-          "word": "arms.",
-          "start": 24.32,
-          "end": 24.7,
-          "probability": 0.9925
-        },
-        {
-          "word": "But",
-          "start": 25.36,
-          "end": 25.46,
-          "probability": 0.9898
-        },
-        {
-          "word": "here's",
-          "start": 25.46,
-          "end": 25.72,
-          "probability": 0.9904
-        }
-      ]
-    },
-    {
-      "start": 25.72,
-      "end": 27.92,
-      "text": "the catch. During high-speed jet",
-      "words": [
-        {
-          "word": "the",
-          "start": 25.72,
-          "end": 25.82,
-          "probability": 0.9993
-        },
-        {
-          "word": "catch.",
-          "start": 25.82,
-          "end": 26.06,
-          "probability": 0.9994
-        },
-        {
-          "word": "During",
-          "start": 26.06,
-          "end": 26.86,
-          "probability": 0.1802
-        },
-        {
-          "word": "high-speed",
-          "start": 26.86,
-          "end": 27.52,
-          "probability": 1.0,
-          "reconciled": true
-        },
-        {
-          "word": "jet",
-          "start": 27.52,
-          "end": 27.92,
-          "probability": 0.9887
-        }
-      ]
-    },
-    {
-      "start": 27.92,
-      "end": 30.14,
-      "text": "swimming, mantle pressure squeezes the",
-      "words": [
-        {
-          "word": "swimming,",
-          "start": 27.92,
-          "end": 28.4,
-          "probability": 0.7704
-        },
-        {
-          "word": "mantle",
-          "start": 28.74,
-          "end": 28.94,
-          "probability": 0.9848
-        },
-        {
-          "word": "pressure",
-          "start": 28.94,
-          "end": 29.38,
-          "probability": 0.9973
-        },
-        {
-          "word": "squeezes",
-          "start": 29.38,
-          "end": 29.98,
-          "probability": 0.9976
-        },
-        {
-          "word": "the",
-          "start": 29.98,
-          "end": 30.14,
-          "probability": 0.9994
-        }
-      ]
-    },
-    {
-      "start": 30.14,
-      "end": 31.54,
-      "text": "main heart until it pauses,",
-      "words": [
-        {
-          "word": "main",
-          "start": 30.14,
-          "end": 30.38,
-          "probability": 0.9873
-        },
-        {
-          "word": "heart",
-          "start": 30.38,
-          "end": 30.72,
-          "probability": 0.9925
-        },
-        {
-          "word": "until",
-          "start": 30.72,
-          "end": 31.06,
-          "probability": 0.997
-        },
-        {
-          "word": "it",
-          "start": 31.06,
-          "end": 31.22,
-          "probability": 0.999
-        },
-        {
-          "word": "pauses,",
-          "start": 31.22,
-          "end": 31.54,
-          "probability": 0.9993
-        }
-      ]
-    },
-    {
-      "start": 32.0,
-      "end": 34.44,
-      "text": "draining stamina fast. That's why",
-      "words": [
-        {
-          "word": "draining",
-          "start": 32.0,
-          "end": 32.38,
-          "probability": 0.9992
-        },
-        {
-          "word": "stamina",
-          "start": 32.38,
-          "end": 32.9,
-          "probability": 0.992
-        },
-        {
-          "word": "fast.",
-          "start": 32.9,
-          "end": 33.3,
-          "probability": 0.9954
-        },
-        {
-          "word": "That's",
-          "start": 33.94,
-          "end": 34.2,
-          "probability": 0.991
-        },
-        {
-          "word": "why",
-          "start": 34.2,
-          "end": 34.44,
-          "probability": 0.999
-        }
-      ]
-    },
-    {
-      "start": 34.44,
-      "end": 36.7,
-      "text": "octopuses mostly crawl across the",
+      "start": 33.84,
+      "end": 35.62,
+      "text": "octopuses crawl most of the",
       "words": [
         {
           "word": "octopuses",
-          "start": 34.44,
-          "end": 35.08,
-          "probability": 0.9848
-        },
-        {
-          "word": "mostly",
-          "start": 35.08,
-          "end": 35.6,
-          "probability": 0.9968
+          "start": 33.84,
+          "end": 34.48,
+          "probability": 0.9788
         },
         {
           "word": "crawl",
-          "start": 35.6,
-          "end": 36.02,
-          "probability": 0.9994
+          "start": 34.48,
+          "end": 34.94,
+          "probability": 0.9969
         },
         {
-          "word": "across",
-          "start": 36.02,
-          "end": 36.44,
+          "word": "most",
+          "start": 34.94,
+          "end": 35.34,
+          "probability": 0.9981
+        },
+        {
+          "word": "of",
+          "start": 35.34,
+          "end": 35.52,
           "probability": 0.9988
         },
         {
           "word": "the",
-          "start": 36.44,
-          "end": 36.7,
-          "probability": 0.9997
+          "start": 35.52,
+          "end": 35.62,
+          "probability": 0.9984
         }
       ]
     },
     {
-      "start": 36.7,
-      "end": 39.12,
-      "text": "seafloor, saving jet propulsion strictly",
+      "start": 35.62,
+      "end": 37.56,
+      "text": "time, saving jet bursts for",
       "words": [
         {
-          "word": "seafloor,",
-          "start": 36.7,
-          "end": 37.24,
-          "probability": 0.9402
+          "word": "time,",
+          "start": 35.62,
+          "end": 35.98,
+          "probability": 0.9996
         },
         {
           "word": "saving",
-          "start": 37.38,
-          "end": 37.74,
-          "probability": 0.9979
+          "start": 36.18,
+          "end": 36.56,
+          "probability": 0.9982
         },
         {
           "word": "jet",
-          "start": 37.74,
-          "end": 38.12,
-          "probability": 0.9991
+          "start": 36.56,
+          "end": 36.92,
+          "probability": 0.997
         },
         {
-          "word": "propulsion",
-          "start": 38.12,
-          "end": 38.58,
-          "probability": 0.9981
+          "word": "bursts",
+          "start": 36.92,
+          "end": 37.28,
+          "probability": 0.9713
         },
         {
-          "word": "strictly",
-          "start": 38.58,
-          "end": 39.12,
-          "probability": 0.9985
+          "word": "for",
+          "start": 37.28,
+          "end": 37.56,
+          "probability": 0.9994
         }
       ]
     },
     {
-      "start": 39.12,
-      "end": 39.98,
-      "text": "for emergencies.",
+      "start": 37.56,
+      "end": 39.26,
+      "text": "quick escapes and short chases.",
       "words": [
         {
-          "word": "for",
-          "start": 39.12,
-          "end": 39.46,
-          "probability": 0.9993
+          "word": "quick",
+          "start": 37.56,
+          "end": 37.76,
+          "probability": 0.9964
         },
         {
-          "word": "emergencies.",
-          "start": 39.46,
-          "end": 39.98,
-          "probability": 0.9973
+          "word": "escapes",
+          "start": 37.76,
+          "end": 38.2,
+          "probability": 0.9838
+        },
+        {
+          "word": "and",
+          "start": 38.2,
+          "end": 38.5,
+          "probability": 0.9644
+        },
+        {
+          "word": "short",
+          "start": 38.5,
+          "end": 38.76,
+          "probability": 0.9994
+        },
+        {
+          "word": "chases.",
+          "start": 38.76,
+          "end": 39.26,
+          "probability": 0.9979
         }
       ]
     }
@@ -733,98 +750,98 @@
       "word": "One",
       "start": 0.0,
       "end": 0.22,
-      "probability": 0.6557
+      "probability": 0.6238
     },
     {
       "word": "heart",
       "start": 0.22,
       "end": 0.46,
-      "probability": 0.9958
+      "probability": 0.9954
     },
     {
       "word": "isn't",
       "start": 0.46,
       "end": 0.78,
-      "probability": 0.9833
+      "probability": 0.9856
     },
     {
       "word": "enough",
       "start": 0.78,
       "end": 1.04,
-      "probability": 0.9987
+      "probability": 0.9988
     },
     {
       "word": "for",
       "start": 1.04,
       "end": 1.24,
-      "probability": 0.9982
+      "probability": 0.9983
     },
     {
       "word": "an",
       "start": 1.24,
       "end": 1.36,
-      "probability": 0.9912
+      "probability": 0.9908
     },
     {
       "word": "octopus.",
       "start": 1.36,
       "end": 1.82,
-      "probability": 0.9863
+      "probability": 0.9881
     },
     {
       "word": "It",
       "start": 2.26,
       "end": 2.36,
-      "probability": 0.9809
+      "probability": 0.9797
     },
     {
       "word": "needs",
       "start": 2.36,
-      "end": 2.62,
-      "probability": 0.994
+      "end": 2.6,
+      "probability": 0.9928
     },
     {
       "word": "three.",
-      "start": 2.62,
+      "start": 2.6,
       "end": 3.0,
-      "probability": 0.9244
+      "probability": 0.9203
     },
     {
       "word": "Unlike",
-      "start": 3.6,
+      "start": 3.62,
       "end": 3.94,
-      "probability": 0.9929
+      "probability": 0.9933
     },
     {
       "word": "our",
       "start": 3.94,
       "end": 4.16,
-      "probability": 0.989
+      "probability": 0.9861
     },
     {
       "word": "iron-red",
       "start": 4.16,
-      "end": 4.7,
+      "end": 4.72,
       "probability": 1.0,
       "reconciled": true
     },
     {
       "word": "blood,",
-      "start": 4.7,
+      "start": 4.72,
       "end": 5.14,
-      "probability": 0.9988
+      "probability": 0.9989
     },
     {
       "word": "octopuses",
-      "start": 5.56,
+      "start": 5.54,
       "end": 6.04,
-      "probability": 0.9931
+      "probability": 0.9935
     },
     {
       "word": "rely",
       "start": 6.04,
       "end": 6.54,
-      "probability": 0.9959
+      "probability": 0.9968
     },
     {
       "word": "on",
@@ -842,20 +859,20 @@
     {
       "word": "hemocyanin,",
       "start": 7.52,
-      "end": 8.32,
-      "probability": 0.7098
+      "end": 8.3,
+      "probability": 0.7034
     },
     {
       "word": "turning",
       "start": 8.52,
-      "end": 8.72,
-      "probability": 0.9958
+      "end": 8.74,
+      "probability": 0.9965
     },
     {
       "word": "their",
-      "start": 8.72,
+      "start": 8.74,
       "end": 8.98,
-      "probability": 0.9966
+      "probability": 0.9961
     },
     {
       "word": "blood",
@@ -867,454 +884,471 @@
       "word": "bright",
       "start": 9.26,
       "end": 9.58,
-      "probability": 0.9798
+      "probability": 0.9831
     },
     {
       "word": "blue.",
       "start": 9.58,
       "end": 9.94,
-      "probability": 0.9789
+      "probability": 0.981
     },
     {
       "word": "It",
       "start": 10.4,
-      "end": 10.52,
-      "probability": 0.9934
+      "end": 10.54,
+      "probability": 0.9927
     },
     {
-      "word": "handles",
-      "start": 10.52,
-      "end": 10.94,
-      "probability": 0.9983
+      "word": "works",
+      "start": 10.54,
+      "end": 10.8,
+      "probability": 0.999
     },
     {
-      "word": "icy,",
-      "start": 10.94,
-      "end": 11.42,
-      "probability": 0.9901
+      "word": "well",
+      "start": 10.8,
+      "end": 11.12,
+      "probability": 0.9976
     },
     {
-      "word": "low-oxygen",
-      "start": 11.64,
-      "end": 12.28,
-      "probability": 1.0,
-      "reconciled": true
+      "word": "in",
+      "start": 11.12,
+      "end": 11.36,
+      "probability": 0.9984
     },
     {
-      "word": "depths,",
-      "start": 12.28,
-      "end": 12.86,
-      "probability": 0.9627
+      "word": "icy",
+      "start": 11.36,
+      "end": 11.7,
+      "probability": 0.9885
+    },
+    {
+      "word": "water,",
+      "start": 11.7,
+      "end": 12.16,
+      "probability": 0.9988
     },
     {
       "word": "yet",
-      "start": 13.06,
-      "end": 13.2,
-      "probability": 0.9987
+      "start": 12.16,
+      "end": 12.48,
+      "probability": 0.5744
     },
     {
-      "word": "carries",
-      "start": 13.2,
-      "end": 13.6,
-      "probability": 0.9898
+      "word": "holds",
+      "start": 12.48,
+      "end": 12.9,
+      "probability": 0.9955
     },
     {
       "word": "less",
-      "start": 13.6,
-      "end": 13.88,
-      "probability": 0.9994
+      "start": 12.9,
+      "end": 13.18,
+      "probability": 0.9992
     },
     {
-      "word": "oxygen,",
-      "start": 13.88,
-      "end": 14.56,
-      "probability": 0.9997
+      "word": "oxygen",
+      "start": 13.18,
+      "end": 13.7,
+      "probability": 0.9992
     },
     {
-      "word": "demanding",
-      "start": 14.76,
-      "end": 15.14,
-      "probability": 0.9993
+      "word": "per",
+      "start": 13.7,
+      "end": 14.04,
+      "probability": 0.9949
     },
     {
-      "word": "higher",
-      "start": 15.14,
-      "end": 15.58,
+      "word": "drop,",
+      "start": 14.04,
+      "end": 14.48,
+      "probability": 0.9989
+    },
+    {
+      "word": "while",
+      "start": 14.72,
+      "end": 14.9,
+      "probability": 0.9974
+    },
+    {
+      "word": "fine",
+      "start": 14.9,
+      "end": 15.44,
+      "probability": 0.9964
+    },
+    {
+      "word": "gill",
+      "start": 15.44,
+      "end": 15.68,
+      "probability": 0.9816
+    },
+    {
+      "word": "vessels",
+      "start": 15.68,
+      "end": 16.1,
+      "probability": 0.9951
+    },
+    {
+      "word": "drop",
+      "start": 16.1,
+      "end": 16.46,
       "probability": 0.9977
     },
     {
       "word": "blood",
-      "start": 15.58,
-      "end": 15.9,
-      "probability": 0.9996
-    },
-    {
-      "word": "pressure.",
-      "start": 15.9,
-      "end": 16.32,
+      "start": 16.46,
+      "end": 16.82,
       "probability": 0.9995
     },
     {
-      "word": "So",
-      "start": 16.84,
-      "end": 16.98,
-      "probability": 0.9849
-    },
-    {
-      "word": "three",
-      "start": 16.98,
-      "end": 17.22,
-      "probability": 0.7747
-    },
-    {
-      "word": "hearts",
-      "start": 17.22,
-      "end": 17.48,
-      "probability": 0.9855
-    },
-    {
-      "word": "share",
-      "start": 17.48,
-      "end": 17.7,
+      "word": "pressure.",
+      "start": 16.82,
+      "end": 17.26,
       "probability": 0.9986
     },
     {
-      "word": "the",
-      "start": 17.7,
-      "end": 17.86,
-      "probability": 0.9992
-    },
-    {
-      "word": "job.",
-      "start": 17.86,
-      "end": 18.18,
-      "probability": 0.9993
-    },
-    {
       "word": "Two",
-      "start": 18.64,
-      "end": 18.84,
-      "probability": 0.9953
+      "start": 17.68,
+      "end": 18.02,
+      "probability": 0.9944
     },
     {
       "word": "branchial",
-      "start": 18.84,
-      "end": 19.3,
+      "start": 18.02,
+      "end": 18.52,
       "probability": 1.0,
       "reconciled": true
     },
     {
       "word": "hearts",
-      "start": 19.3,
-      "end": 19.7,
-      "probability": 0.9879
+      "start": 18.52,
+      "end": 18.82,
+      "probability": 0.9834
     },
     {
-      "word": "pump",
-      "start": 19.7,
-      "end": 19.98,
-      "probability": 0.9959
+      "word": "push",
+      "start": 18.82,
+      "end": 19.16,
+      "probability": 0.9986
     },
     {
       "word": "blood",
-      "start": 19.98,
-      "end": 20.34,
-      "probability": 0.9994
+      "start": 19.16,
+      "end": 19.5,
+      "probability": 0.9989
     },
     {
-      "word": "across",
-      "start": 20.34,
-      "end": 20.7,
-      "probability": 0.9986
+      "word": "through",
+      "start": 19.5,
+      "end": 19.8,
+      "probability": 0.9971
     },
     {
-      "word": "each",
-      "start": 20.7,
-      "end": 21.06,
-      "probability": 0.9993
+      "word": "the",
+      "start": 19.8,
+      "end": 20.0,
+      "probability": 0.991
     },
     {
-      "word": "gill,",
-      "start": 21.06,
-      "end": 21.38,
-      "probability": 0.9753
+      "word": "gills,",
+      "start": 20.0,
+      "end": 20.4,
+      "probability": 0.9975
     },
     {
-      "word": "while",
-      "start": 21.62,
-      "end": 21.74,
-      "probability": 0.9965
+      "word": "then",
+      "start": 20.64,
+      "end": 20.82,
+      "probability": 0.9962
     },
     {
       "word": "one",
-      "start": 21.74,
-      "end": 22.06,
-      "probability": 0.9986
+      "start": 20.82,
+      "end": 21.12,
+      "probability": 0.9947
     },
     {
       "word": "central",
-      "start": 22.06,
-      "end": 22.48,
+      "start": 21.12,
+      "end": 21.58,
       "probability": 0.9984
     },
     {
       "word": "heart",
-      "start": 22.48,
-      "end": 22.8,
-      "probability": 0.9993
+      "start": 21.58,
+      "end": 21.88,
+      "probability": 0.9979
     },
     {
-      "word": "drives",
-      "start": 22.8,
-      "end": 23.2,
-      "probability": 0.9957
+      "word": "boosts",
+      "start": 21.88,
+      "end": 22.22,
+      "probability": 0.9978
     },
     {
-      "word": "it",
-      "start": 23.2,
-      "end": 23.36,
-      "probability": 0.9984
-    },
-    {
-      "word": "out",
-      "start": 23.36,
-      "end": 23.54,
-      "probability": 0.9974
+      "word": "pressure",
+      "start": 22.22,
+      "end": 22.66,
+      "probability": 0.9961
     },
     {
       "word": "to",
-      "start": 23.54,
-      "end": 23.68,
-      "probability": 0.9956
+      "start": 22.66,
+      "end": 22.88,
+      "probability": 0.9985
     },
     {
-      "word": "the",
-      "start": 23.68,
-      "end": 23.8,
-      "probability": 0.9992
-    },
-    {
-      "word": "brain",
-      "start": 23.8,
-      "end": 24.1,
-      "probability": 0.9986
-    },
-    {
-      "word": "and",
-      "start": 24.1,
-      "end": 24.32,
-      "probability": 0.9959
-    },
-    {
-      "word": "arms.",
-      "start": 24.32,
-      "end": 24.7,
-      "probability": 0.9925
-    },
-    {
-      "word": "But",
-      "start": 25.36,
-      "end": 25.46,
-      "probability": 0.9898
-    },
-    {
-      "word": "here's",
-      "start": 25.46,
-      "end": 25.72,
-      "probability": 0.9904
-    },
-    {
-      "word": "the",
-      "start": 25.72,
-      "end": 25.82,
+      "word": "feed",
+      "start": 22.88,
+      "end": 23.1,
       "probability": 0.9993
     },
     {
+      "word": "the",
+      "start": 23.1,
+      "end": 23.26,
+      "probability": 0.9991
+    },
+    {
+      "word": "brain",
+      "start": 23.26,
+      "end": 23.58,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 23.58,
+      "end": 23.8,
+      "probability": 0.9983
+    },
+    {
+      "word": "arms.",
+      "start": 23.8,
+      "end": 24.22,
+      "probability": 0.988
+    },
+    {
+      "word": "But",
+      "start": 24.84,
+      "end": 24.94,
+      "probability": 0.9871
+    },
+    {
+      "word": "here's",
+      "start": 24.94,
+      "end": 25.2,
+      "probability": 0.9873
+    },
+    {
+      "word": "the",
+      "start": 25.2,
+      "end": 25.3,
+      "probability": 0.9989
+    },
+    {
       "word": "catch.",
-      "start": 25.82,
-      "end": 26.06,
-      "probability": 0.9994
+      "start": 25.3,
+      "end": 25.56,
+      "probability": 0.9993
     },
     {
       "word": "During",
-      "start": 26.06,
-      "end": 26.86,
-      "probability": 0.1802
+      "start": 25.56,
+      "end": 26.3,
+      "probability": 0.2727
     },
     {
       "word": "high-speed",
-      "start": 26.86,
-      "end": 27.52,
+      "start": 26.3,
+      "end": 27.04,
       "probability": 1.0,
       "reconciled": true
     },
     {
       "word": "jet",
-      "start": 27.52,
-      "end": 27.92,
-      "probability": 0.9887
+      "start": 27.04,
+      "end": 27.42,
+      "probability": 0.9879
     },
     {
       "word": "swimming,",
-      "start": 27.92,
-      "end": 28.4,
-      "probability": 0.7704
+      "start": 27.42,
+      "end": 27.9,
+      "probability": 0.7456
     },
     {
       "word": "mantle",
-      "start": 28.74,
-      "end": 28.94,
-      "probability": 0.9848
+      "start": 28.26,
+      "end": 28.44,
+      "probability": 0.9852
     },
     {
       "word": "pressure",
-      "start": 28.94,
-      "end": 29.38,
-      "probability": 0.9973
+      "start": 28.44,
+      "end": 28.88,
+      "probability": 0.9953
     },
     {
       "word": "squeezes",
-      "start": 29.38,
-      "end": 29.98,
-      "probability": 0.9976
+      "start": 28.88,
+      "end": 29.5,
+      "probability": 0.9972
     },
     {
       "word": "the",
-      "start": 29.98,
-      "end": 30.14,
-      "probability": 0.9994
+      "start": 29.5,
+      "end": 29.66,
+      "probability": 0.9993
     },
     {
       "word": "main",
-      "start": 30.14,
-      "end": 30.38,
-      "probability": 0.9873
+      "start": 29.66,
+      "end": 29.9,
+      "probability": 0.9879
     },
     {
       "word": "heart",
-      "start": 30.38,
-      "end": 30.72,
-      "probability": 0.9925
+      "start": 29.9,
+      "end": 30.24,
+      "probability": 0.9916
     },
     {
       "word": "until",
-      "start": 30.72,
-      "end": 31.06,
+      "start": 30.24,
+      "end": 30.58,
       "probability": 0.997
     },
     {
       "word": "it",
-      "start": 31.06,
-      "end": 31.22,
+      "start": 30.58,
+      "end": 30.74,
       "probability": 0.999
     },
     {
       "word": "pauses,",
-      "start": 31.22,
-      "end": 31.54,
-      "probability": 0.9993
-    },
-    {
-      "word": "draining",
-      "start": 32.0,
-      "end": 32.38,
+      "start": 30.74,
+      "end": 31.1,
       "probability": 0.9992
     },
     {
-      "word": "stamina",
-      "start": 32.38,
-      "end": 32.9,
-      "probability": 0.992
+      "word": "draining",
+      "start": 31.52,
+      "end": 31.86,
+      "probability": 0.9995
+    },
+    {
+      "word": "energy",
+      "start": 31.86,
+      "end": 32.34,
+      "probability": 0.9992
     },
     {
       "word": "fast.",
-      "start": 32.9,
-      "end": 33.3,
-      "probability": 0.9954
+      "start": 32.34,
+      "end": 32.78,
+      "probability": 0.9981
     },
     {
       "word": "That's",
-      "start": 33.94,
-      "end": 34.2,
+      "start": 33.4,
+      "end": 33.62,
       "probability": 0.991
     },
     {
       "word": "why",
-      "start": 34.2,
-      "end": 34.44,
-      "probability": 0.999
+      "start": 33.62,
+      "end": 33.84,
+      "probability": 0.9987
     },
     {
       "word": "octopuses",
-      "start": 34.44,
-      "end": 35.08,
-      "probability": 0.9848
-    },
-    {
-      "word": "mostly",
-      "start": 35.08,
-      "end": 35.6,
-      "probability": 0.9968
+      "start": 33.84,
+      "end": 34.48,
+      "probability": 0.9788
     },
     {
       "word": "crawl",
-      "start": 35.6,
-      "end": 36.02,
-      "probability": 0.9994
+      "start": 34.48,
+      "end": 34.94,
+      "probability": 0.9969
     },
     {
-      "word": "across",
-      "start": 36.02,
-      "end": 36.44,
+      "word": "most",
+      "start": 34.94,
+      "end": 35.34,
+      "probability": 0.9981
+    },
+    {
+      "word": "of",
+      "start": 35.34,
+      "end": 35.52,
       "probability": 0.9988
     },
     {
       "word": "the",
-      "start": 36.44,
-      "end": 36.7,
-      "probability": 0.9997
+      "start": 35.52,
+      "end": 35.62,
+      "probability": 0.9984
     },
     {
-      "word": "seafloor,",
-      "start": 36.7,
-      "end": 37.24,
-      "probability": 0.9402
+      "word": "time,",
+      "start": 35.62,
+      "end": 35.98,
+      "probability": 0.9996
     },
     {
       "word": "saving",
-      "start": 37.38,
-      "end": 37.74,
-      "probability": 0.9979
+      "start": 36.18,
+      "end": 36.56,
+      "probability": 0.9982
     },
     {
       "word": "jet",
-      "start": 37.74,
-      "end": 38.12,
-      "probability": 0.9991
+      "start": 36.56,
+      "end": 36.92,
+      "probability": 0.997
     },
     {
-      "word": "propulsion",
-      "start": 38.12,
-      "end": 38.58,
-      "probability": 0.9981
-    },
-    {
-      "word": "strictly",
-      "start": 38.58,
-      "end": 39.12,
-      "probability": 0.9985
+      "word": "bursts",
+      "start": 36.92,
+      "end": 37.28,
+      "probability": 0.9713
     },
     {
       "word": "for",
-      "start": 39.12,
-      "end": 39.46,
-      "probability": 0.9993
+      "start": 37.28,
+      "end": 37.56,
+      "probability": 0.9994
     },
     {
-      "word": "emergencies.",
-      "start": 39.46,
-      "end": 39.98,
-      "probability": 0.9973
+      "word": "quick",
+      "start": 37.56,
+      "end": 37.76,
+      "probability": 0.9964
+    },
+    {
+      "word": "escapes",
+      "start": 37.76,
+      "end": 38.2,
+      "probability": 0.9838
+    },
+    {
+      "word": "and",
+      "start": 38.2,
+      "end": 38.5,
+      "probability": 0.9644
+    },
+    {
+      "word": "short",
+      "start": 38.5,
+      "end": 38.76,
+      "probability": 0.9994
+    },
+    {
+      "word": "chases.",
+      "start": 38.76,
+      "end": 39.26,
+      "probability": 0.9979
     }
   ]
 }

@@ -21,6 +21,6 @@ Document:
 - **Uncertainty & Nuance Notes:** Any species variation, approximations, or caveats so the script never overstates science.
 
 ## Hard Rules
-- Never invent citations, statistics, percentages, or studies.
-- Do not cite search snippets without verifying the underlying claim.
+- Never invent citations, statistics, percentages, animated counter numbers, or studies (use qualitative bars/labels if quantitative values aren't verified).
+- Do not cite search snippets without verifying the underlying claim, and avoid over-absolute claims (e.g., "exclusively", "always", "never" unless biologically invariant).
 - Flag any unverified claim to the scriptwriter before animation begins.

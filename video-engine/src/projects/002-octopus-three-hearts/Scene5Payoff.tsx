@@ -18,7 +18,7 @@ import { ArticulatedOctopus } from "../../components/ArticulatedOctopus";
 const PILLS = [
   { label: "01 · 2 Gill + 1 Systemic Heart", color: "#38bdf8", start: 10 },
   { label: "02 · Copper-Blue Hemocyanin", color: "#67e8f9", start: 46 },
-  { label: "03 · Crawls to Save Stamina", color: "#facc15", start: 84 },
+  { label: "03 · Crawls to Save Energy", color: "#facc15", start: 84 },
 ];
 
 export const Scene5Payoff: React.FC = () => {

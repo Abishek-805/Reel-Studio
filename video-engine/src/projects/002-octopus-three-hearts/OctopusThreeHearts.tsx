@@ -31,16 +31,16 @@ export const OctopusThreeHearts: React.FC = () => {
         <Series.Sequence durationInFrames={99}>
           <Scene1Hook />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={399}>
+        <Series.Sequence durationInFrames={425}>
           <Scene2CopperBlood />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={252}>
+        <Series.Sequence durationInFrames={212}>
           <Scene3ThreeHearts />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={258}>
+        <Series.Sequence durationInFrames={257}>
           <Scene4JetPause />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={237}>
+        <Series.Sequence durationInFrames={222}>
           <Scene5Payoff />
         </Series.Sequence>
       </Series>

@@ -101,7 +101,7 @@ export const AnatomicalCallout: React.FC<AnatomicalCalloutProps> = ({
           backgroundColor: "rgba(7, 19, 28, 0.9)",
           border: `2px solid ${accentColor}`,
           borderRadius: 14,
-          padding: "12px 16px",
+          padding: "13px 18px",
           boxShadow: "0 12px 30px rgba(0, 0, 0, 0.55)",
           scale: 0.9 + 0.1 * pop,
         }}
@@ -109,9 +109,9 @@ export const AnatomicalCallout: React.FC<AnatomicalCalloutProps> = ({
         <div
           style={{
             fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
-            fontSize: 21,
+            fontSize: 24,
             fontWeight: 800,
-            letterSpacing: "0.06em",
+            letterSpacing: "0.05em",
             color: accentColor,
             textTransform: "uppercase",
           }}
@@ -120,9 +120,9 @@ export const AnatomicalCallout: React.FC<AnatomicalCalloutProps> = ({
         </div>
         <div
           style={{
-            marginTop: 4,
+            marginTop: 5,
             fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
-            fontSize: 20,
+            fontSize: 22,
             fontWeight: 500,
             color: "#e2e8f0",
             lineHeight: 1.25,

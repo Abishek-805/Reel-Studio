@@ -158,9 +158,9 @@ export const Scene2CopperBlood: React.FC = () => {
         <div
           style={{
             position: "absolute",
-            left: 125,
-            top: 530,
-            width: 345,
+            left: 100,
+            top: 525,
+            width: 380,
             textAlign: "center",
             backgroundColor: "rgba(6, 15, 28, 0.88)",
             border: "2px solid #fb7185",
@@ -168,10 +168,10 @@ export const Scene2CopperBlood: React.FC = () => {
             padding: "14px 18px",
           }}
         >
-          <div style={{ fontSize: 28, fontWeight: 900, color: "#fb7185", fontFamily: "system-ui, sans-serif" }}>
+          <div style={{ fontSize: 30, fontWeight: 900, color: "#fb7185", fontFamily: "system-ui, sans-serif" }}>
             HUMAN · IRON
           </div>
-          <div style={{ fontSize: 21, fontWeight: 600, color: "#e2e8f0", fontFamily: "system-ui, sans-serif" }}>
+          <div style={{ fontSize: 23, fontWeight: 600, color: "#e2e8f0", fontFamily: "system-ui, sans-serif", marginTop: 2 }}>
             Hemoglobin turns blood red
           </div>
         </div>
@@ -179,9 +179,9 @@ export const Scene2CopperBlood: React.FC = () => {
         <div
           style={{
             position: "absolute",
-            left: 540,
-            top: 530,
-            width: 355,
+            left: 508,
+            top: 525,
+            width: 382,
             textAlign: "center",
             backgroundColor: "rgba(6, 15, 28, 0.88)",
             border: "2px solid #38bdf8",
@@ -189,16 +189,16 @@ export const Scene2CopperBlood: React.FC = () => {
             padding: "14px 18px",
           }}
         >
-          <div style={{ fontSize: 28, fontWeight: 900, color: "#38bdf8", fontFamily: "system-ui, sans-serif" }}>
+          <div style={{ fontSize: 30, fontWeight: 900, color: "#38bdf8", fontFamily: "system-ui, sans-serif" }}>
             OCTOPUS · COPPER
           </div>
-          <div style={{ fontSize: 21, fontWeight: 600, color: "#e2e8f0", fontFamily: "system-ui, sans-serif" }}>
+          <div style={{ fontSize: 23, fontWeight: 600, color: "#e2e8f0", fontFamily: "system-ui, sans-serif", marginTop: 2 }}>
             Hemocyanin turns blood blue
           </div>
         </div>
       </AbsoluteFill>
 
-      {/* BEAT B: Cold-Water Advantage vs Lower O2 Capacity -> Higher Pressure Demand */}
+      {/* BEAT B: Cold-Water Advantage vs Lower O2 Capacity -> Gill Pressure Drop */}
       <AbsoluteFill style={{ opacity: beatTransition }}>
         <svg width={1080} height={1920} viewBox="0 0 1080 1920">
           <defs>
@@ -212,19 +212,19 @@ export const Scene2CopperBlood: React.FC = () => {
           <ellipse cx={500} cy={920} rx={440} ry={340} fill="url(#s2BgGlow)" />
 
           {/* Left Section: O2 Capacity Bar Comparison */}
-          <text x={135} y={615} fill="#cbd5e1" fontSize={26} fontWeight={800} fontFamily="system-ui, sans-serif">
-            OXYGEN CAPACITY PER LITER
+          <text x={115} y={585} fill="#e2e8f0" fontSize={28} fontWeight={800} fontFamily="system-ui, sans-serif">
+            OXYGEN CARRIED PER DROP
           </text>
-          <rect x={135} y={645} width={450} height={38} rx={12} fill="#1e293b" />
-          <rect x={135} y={645} width={420} height={38} rx={12} fill="#fb7185" />
-          <text x={152} y={672} fill="#ffffff" fontSize={20} fontWeight={800} fontFamily="system-ui, sans-serif">
-            Human Hemoglobin (High)
+          <rect x={115} y={615} width={495} height={46} rx={14} fill="#1e293b" />
+          <rect x={115} y={615} width={460} height={46} rx={14} fill="#fb7185" />
+          <text x={135} y={646} fill="#ffffff" fontSize={23} fontWeight={800} fontFamily="system-ui, sans-serif">
+            Iron Hemoglobin (High O2)
           </text>
 
-          <rect x={135} y={705} width={450} height={38} rx={12} fill="#1e293b" />
-          <rect x={135} y={705} width={175} height={38} rx={12} fill="#38bdf8" />
-          <text x={325} y={732} fill="#bae6fd" fontSize={20} fontWeight={800} fontFamily="system-ui, sans-serif">
-            Hemocyanin (Lower O2, Cold-Stable)
+          <rect x={115} y={682} width={495} height={46} rx={14} fill="#1e293b" />
+          <rect x={115} y={682} width={185} height={46} rx={14} fill="#38bdf8" />
+          <text x={315} y={713} fill="#bae6fd" fontSize={23} fontWeight={800} fontFamily="system-ui, sans-serif">
+            Copper Hemocyanin (Lower)
           </text>
 
           {/* Animated Circulating Vessel Loop */}
@@ -244,33 +244,33 @@ export const Scene2CopperBlood: React.FC = () => {
             strokeLinecap="round"
           />
 
-          {/* Three Synchronized Pump Icons Driving Flow */}
+          {/* Three Synchronized Pump Icons Overcoming Gill Pressure Drop */}
           {[250, 360, 470].map((px, i) => {
             const pScale = 1 + 0.16 * Math.max(0, Math.sin(frame * 0.25 - i * 0.7));
             return (
               <g key={i} transform={`translate(${px}, 1055) scale(${pScale})`}>
-                <ellipse cx={0} cy={0} rx={28} ry={34} fill="#0ea5e9" stroke="#e0f2fe" strokeWidth={2.5} />
-                <text x={0} y={7} textAnchor="middle" fill="#ffffff" fontSize={20} fontWeight={900} fontFamily="system-ui, sans-serif">
+                <ellipse cx={0} cy={0} rx={30} ry={36} fill="#0ea5e9" stroke="#e0f2fe" strokeWidth={2.5} />
+                <text x={0} y={8} textAnchor="middle" fill="#ffffff" fontSize={24} fontWeight={900} fontFamily="system-ui, sans-serif">
                   {i + 1}
                 </text>
               </g>
             );
           })}
-          <text x={360} y={1135} textAnchor="middle" fill="#67e8f9" fontSize={26} fontWeight={800} fontFamily="system-ui, sans-serif">
-            EXTRA PUMPING POWER NEEDED
+          <text x={360} y={1142} textAnchor="middle" fill="#67e8f9" fontSize={25} fontWeight={800} fontFamily="system-ui, sans-serif">
+            GILL VESSELS NEED 3-HEART PRESSURE
           </text>
 
           {/* Right Side Rising Blood Pressure Gauge */}
-          <rect x={715} y={620} width={86} height={470} rx={43} fill="#0f172a" stroke="#38bdf8" strokeWidth={3} />
+          <rect x={720} y={620} width={88} height={470} rx={44} fill="#0f172a" stroke="#38bdf8" strokeWidth={3} />
           <rect
-            x={728}
+            x={734}
             y={1075 - pressureRise * 440}
             width={60}
             height={pressureRise * 440}
             rx={30}
             fill="url(#pressureFill)"
           />
-          <text x={758} y={592} textAnchor="middle" fill="#facc15" fontSize={26} fontWeight={900} fontFamily="system-ui, sans-serif">
+          <text x={764} y={590} textAnchor="middle" fill="#facc15" fontSize={27} fontWeight={900} fontFamily="system-ui, sans-serif">
             PRESSURE
           </text>
         </svg>

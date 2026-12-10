@@ -21,19 +21,13 @@
     },
     {
       "beat": "blood-pressure",
-      "text": "It handles icy, low-oxygen depths, yet carries less oxygen, demanding higher blood pressure.",
-      "speed": 0.98,
+      "text": "It works well in icy water, yet holds less oxygen per drop, while fine gill vessels drop blood pressure.",
+      "speed": 0.99,
       "pause_after": 0.32
     },
     {
-      "beat": "hearts-bridge",
-      "text": "So three hearts share the job.",
-      "speed": 1.01,
-      "pause_after": 0.22
-    },
-    {
       "beat": "hearts-mechanics",
-      "text": "Two branchial hearts pump blood across each gill, while one central heart drives it out to the brain and arms.",
+      "text": "Two branchial hearts push blood through the gills, then one central heart boosts pressure to feed the brain and arms.",
       "speed": 0.98,
       "pause_after": 0.34
     },
@@ -45,13 +39,13 @@
     },
     {
       "beat": "swim-mechanism",
-      "text": "During high-speed jet swimming, mantle pressure squeezes the main heart until it pauses, draining stamina fast.",
+      "text": "During high-speed jet swimming, mantle pressure squeezes the main heart until it pauses, draining energy fast.",
       "speed": 0.96,
       "pause_after": 0.32
     },
     {
       "beat": "payoff",
-      "text": "That's why octopuses mostly crawl across the seafloor, saving jet propulsion strictly for emergencies.",
+      "text": "That's why octopuses crawl most of the time, saving jet bursts for quick escapes and short chases.",
       "speed": 0.99,
       "pause_after": 0.0
     }

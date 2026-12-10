@@ -19,7 +19,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="OctopusThreeHearts"
         component={OctopusThreeHearts}
-        durationInFrames={1245}
+        durationInFrames={1215}
         fps={30}
         width={1080}
         height={1920}

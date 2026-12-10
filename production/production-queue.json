@@ -32,9 +32,9 @@
       "compositionId": "OctopusThreeHearts",
       "title": "Why Octopuses Have Three Hearts (and Copper Blue Blood)",
       "status": "Awaiting approval",
-      "currentVersion": "v1",
+      "currentVersion": "v2",
       "exportPath": null,
-      "notes": "Rendered review.mp4 (41.5s, 1080x1920, 30fps) with Kokoro am_fenrir narration direction, articulated 3-heart cutaway, and FFprobe/visual QC."
+      "notes": "V2 corrections rendered in review-v2.mp4 (40.51s, 1080x1920, 30fps): qualitative energy indicator, non-absolute jet-swimming phrasing, hemocyanin + gill pressure explanation, and larger mobile labels."
     },
     {
       "projectId": "003",

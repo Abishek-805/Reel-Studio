@@ -10,7 +10,8 @@ Use this skill during Stage 3 (Script) and Stage 4 (Storyboard), paired with `na
 ## Script Guidelines
 - **Write for the Ear (`narration-direction`):** Conversational English, short impactful statements, rhetorical questions where helpful, and natural spoken transitions (never stiff textbook prose).
 - **Length:** ~75–105 spoken words for a 30–45s Short (measured against actual Kokoro `am_fenrir` audio duration via `ffprobe`).
-- **Hook Evaluation:** Generate 3+ accurate opening hooks internally, select the strongest curiosity gap for `0–2s`, and log alternatives in `hooks.md` / `script.md`. No "Hey guys", no clickbait exaggeration.
+- **Hook Evaluation:** Generate 3+ strong, punchy opening hooks internally (`0–2s`), select the strongest accurate curiosity gap, and log alternatives in `hooks.md` / `script.md`. No "Hey guys", no clickbait exaggeration.
+- **Fact Discipline:** Never invent percentages, counters, or over-absolute claims ("always", "exclusively", "strictly"); keep animated readouts qualitative unless a cited study gives exact numbers.
 - **Visual Binding:** Every sentence must map directly to an animated visual demonstration (`visualConcept`).
 - **Payoff:** End with a memorable scientific insight or natural loop back to the opening frame.
 

@@ -4,112 +4,112 @@
     "startMs": 0,
     "endMs": 220,
     "timestampMs": 110,
-    "confidence": 0.6557
+    "confidence": 0.6238
   },
   {
     "text": " heart",
     "startMs": 220,
     "endMs": 460,
     "timestampMs": 340,
-    "confidence": 0.9958
+    "confidence": 0.9954
   },
   {
     "text": " isn't",
     "startMs": 460,
     "endMs": 780,
     "timestampMs": 620,
-    "confidence": 0.9833
+    "confidence": 0.9856
   },
   {
     "text": " enough",
     "startMs": 780,
     "endMs": 1040,
     "timestampMs": 910,
-    "confidence": 0.9987
+    "confidence": 0.9988
   },
   {
     "text": " for",
     "startMs": 1040,
     "endMs": 1240,
     "timestampMs": 1140,
-    "confidence": 0.9982
+    "confidence": 0.9983
   },
   {
     "text": " an",
     "startMs": 1240,
     "endMs": 1360,
     "timestampMs": 1300,
-    "confidence": 0.9912
+    "confidence": 0.9908
   },
   {
     "text": " octopus.",
     "startMs": 1360,
     "endMs": 1820,
     "timestampMs": 1590,
-    "confidence": 0.9863
+    "confidence": 0.9881
   },
   {
     "text": " It",
     "startMs": 2260,
     "endMs": 2360,
     "timestampMs": 2310,
-    "confidence": 0.9809
+    "confidence": 0.9797
   },
   {
     "text": " needs",
     "startMs": 2360,
-    "endMs": 2620,
-    "timestampMs": 2490,
-    "confidence": 0.994
+    "endMs": 2600,
+    "timestampMs": 2480,
+    "confidence": 0.9928
   },
   {
     "text": " three.",
-    "startMs": 2620,
+    "startMs": 2600,
     "endMs": 3000,
-    "timestampMs": 2810,
-    "confidence": 0.9244
+    "timestampMs": 2800,
+    "confidence": 0.9203
   },
   {
     "text": " Unlike",
-    "startMs": 3600,
+    "startMs": 3620,
     "endMs": 3940,
-    "timestampMs": 3770,
-    "confidence": 0.9929
+    "timestampMs": 3780,
+    "confidence": 0.9933
   },
   {
     "text": " our",
     "startMs": 3940,
     "endMs": 4160,
     "timestampMs": 4050,
-    "confidence": 0.989
+    "confidence": 0.9861
   },
   {
     "text": " iron-red",
     "startMs": 4160,
-    "endMs": 4700,
-    "timestampMs": 4430,
+    "endMs": 4720,
+    "timestampMs": 4440,
     "confidence": 1.0
   },
   {
     "text": " blood,",
-    "startMs": 4700,
+    "startMs": 4720,
     "endMs": 5140,
-    "timestampMs": 4920,
-    "confidence": 0.9988
+    "timestampMs": 4930,
+    "confidence": 0.9989
   },
   {
     "text": " octopuses",
-    "startMs": 5560,
+    "startMs": 5540,
     "endMs": 6040,
-    "timestampMs": 5800,
-    "confidence": 0.9931
+    "timestampMs": 5790,
+    "confidence": 0.9935
   },
   {
     "text": " rely",
     "startMs": 6040,
     "endMs": 6540,
     "timestampMs": 6290,
-    "confidence": 0.9959
+    "confidence": 0.9968
   },
   {
     "text": " on",
@@ -128,23 +128,23 @@
   {
     "text": " hemocyanin,",
     "startMs": 7520,
-    "endMs": 8320,
-    "timestampMs": 7920,
-    "confidence": 0.7098
+    "endMs": 8300,
+    "timestampMs": 7910,
+    "confidence": 0.7034
   },
   {
     "text": " turning",
     "startMs": 8520,
-    "endMs": 8720,
-    "timestampMs": 8620,
-    "confidence": 0.9958
+    "endMs": 8740,
+    "timestampMs": 8630,
+    "confidence": 0.9965
   },
   {
     "text": " their",
-    "startMs": 8720,
+    "startMs": 8740,
     "endMs": 8980,
-    "timestampMs": 8850,
-    "confidence": 0.9966
+    "timestampMs": 8860,
+    "confidence": 0.9961
   },
   {
     "text": " blood",
@@ -158,524 +158,545 @@
     "startMs": 9260,
     "endMs": 9580,
     "timestampMs": 9420,
-    "confidence": 0.9798
+    "confidence": 0.9831
   },
   {
     "text": " blue.",
     "startMs": 9580,
     "endMs": 9940,
     "timestampMs": 9760,
-    "confidence": 0.9789
+    "confidence": 0.981
   },
   {
     "text": " It",
     "startMs": 10400,
-    "endMs": 10520,
-    "timestampMs": 10460,
-    "confidence": 0.9934
+    "endMs": 10540,
+    "timestampMs": 10470,
+    "confidence": 0.9927
   },
   {
-    "text": " handles",
-    "startMs": 10520,
-    "endMs": 10940,
-    "timestampMs": 10730,
-    "confidence": 0.9983
+    "text": " works",
+    "startMs": 10540,
+    "endMs": 10800,
+    "timestampMs": 10670,
+    "confidence": 0.999
   },
   {
-    "text": " icy,",
-    "startMs": 10940,
-    "endMs": 11420,
-    "timestampMs": 11180,
-    "confidence": 0.9901
+    "text": " well",
+    "startMs": 10800,
+    "endMs": 11120,
+    "timestampMs": 10960,
+    "confidence": 0.9976
   },
   {
-    "text": " low-oxygen",
-    "startMs": 11640,
-    "endMs": 12280,
-    "timestampMs": 11960,
-    "confidence": 1.0
+    "text": " in",
+    "startMs": 11120,
+    "endMs": 11360,
+    "timestampMs": 11240,
+    "confidence": 0.9984
   },
   {
-    "text": " depths,",
-    "startMs": 12280,
-    "endMs": 12860,
-    "timestampMs": 12570,
-    "confidence": 0.9627
+    "text": " icy",
+    "startMs": 11360,
+    "endMs": 11700,
+    "timestampMs": 11530,
+    "confidence": 0.9885
+  },
+  {
+    "text": " water,",
+    "startMs": 11700,
+    "endMs": 12160,
+    "timestampMs": 11930,
+    "confidence": 0.9988
   },
   {
     "text": " yet",
-    "startMs": 13060,
-    "endMs": 13200,
-    "timestampMs": 13130,
-    "confidence": 0.9987
+    "startMs": 12160,
+    "endMs": 12480,
+    "timestampMs": 12320,
+    "confidence": 0.5744
   },
   {
-    "text": " carries",
-    "startMs": 13200,
-    "endMs": 13600,
-    "timestampMs": 13400,
-    "confidence": 0.9898
+    "text": " holds",
+    "startMs": 12480,
+    "endMs": 12900,
+    "timestampMs": 12690,
+    "confidence": 0.9955
   },
   {
     "text": " less",
-    "startMs": 13600,
-    "endMs": 13880,
-    "timestampMs": 13740,
-    "confidence": 0.9994
+    "startMs": 12900,
+    "endMs": 13180,
+    "timestampMs": 13040,
+    "confidence": 0.9992
   },
   {
-    "text": " oxygen,",
-    "startMs": 13880,
-    "endMs": 14560,
-    "timestampMs": 14220,
-    "confidence": 0.9997
+    "text": " oxygen",
+    "startMs": 13180,
+    "endMs": 13700,
+    "timestampMs": 13440,
+    "confidence": 0.9992
   },
   {
-    "text": " demanding",
-    "startMs": 14760,
-    "endMs": 15140,
-    "timestampMs": 14950,
-    "confidence": 0.9993
+    "text": " per",
+    "startMs": 13700,
+    "endMs": 14040,
+    "timestampMs": 13870,
+    "confidence": 0.9949
   },
   {
-    "text": " higher",
-    "startMs": 15140,
-    "endMs": 15580,
-    "timestampMs": 15360,
+    "text": " drop,",
+    "startMs": 14040,
+    "endMs": 14480,
+    "timestampMs": 14260,
+    "confidence": 0.9989
+  },
+  {
+    "text": " while",
+    "startMs": 14720,
+    "endMs": 14900,
+    "timestampMs": 14810,
+    "confidence": 0.9974
+  },
+  {
+    "text": " fine",
+    "startMs": 14900,
+    "endMs": 15440,
+    "timestampMs": 15170,
+    "confidence": 0.9964
+  },
+  {
+    "text": " gill",
+    "startMs": 15440,
+    "endMs": 15680,
+    "timestampMs": 15560,
+    "confidence": 0.9816
+  },
+  {
+    "text": " vessels",
+    "startMs": 15680,
+    "endMs": 16100,
+    "timestampMs": 15890,
+    "confidence": 0.9951
+  },
+  {
+    "text": " drop",
+    "startMs": 16100,
+    "endMs": 16460,
+    "timestampMs": 16280,
     "confidence": 0.9977
   },
   {
     "text": " blood",
-    "startMs": 15580,
-    "endMs": 15900,
-    "timestampMs": 15740,
-    "confidence": 0.9996
-  },
-  {
-    "text": " pressure.",
-    "startMs": 15900,
-    "endMs": 16320,
-    "timestampMs": 16110,
+    "startMs": 16460,
+    "endMs": 16820,
+    "timestampMs": 16640,
     "confidence": 0.9995
   },
   {
-    "text": " So",
-    "startMs": 16840,
-    "endMs": 16980,
-    "timestampMs": 16910,
-    "confidence": 0.9849
-  },
-  {
-    "text": " three",
-    "startMs": 16980,
-    "endMs": 17220,
-    "timestampMs": 17100,
-    "confidence": 0.7747
-  },
-  {
-    "text": " hearts",
-    "startMs": 17220,
-    "endMs": 17480,
-    "timestampMs": 17350,
-    "confidence": 0.9855
-  },
-  {
-    "text": " share",
-    "startMs": 17480,
-    "endMs": 17700,
-    "timestampMs": 17590,
+    "text": " pressure.",
+    "startMs": 16820,
+    "endMs": 17260,
+    "timestampMs": 17040,
     "confidence": 0.9986
   },
   {
-    "text": " the",
-    "startMs": 17700,
-    "endMs": 17860,
-    "timestampMs": 17780,
-    "confidence": 0.9992
-  },
-  {
-    "text": " job.",
-    "startMs": 17860,
-    "endMs": 18180,
-    "timestampMs": 18020,
-    "confidence": 0.9993
-  },
-  {
     "text": " Two",
-    "startMs": 18640,
-    "endMs": 18840,
-    "timestampMs": 18740,
-    "confidence": 0.9953
+    "startMs": 17680,
+    "endMs": 18020,
+    "timestampMs": 17850,
+    "confidence": 0.9944
   },
   {
     "text": " branchial",
-    "startMs": 18840,
-    "endMs": 19300,
-    "timestampMs": 19070,
+    "startMs": 18020,
+    "endMs": 18520,
+    "timestampMs": 18270,
     "confidence": 1.0
   },
   {
     "text": " hearts",
-    "startMs": 19300,
-    "endMs": 19700,
-    "timestampMs": 19500,
-    "confidence": 0.9879
+    "startMs": 18520,
+    "endMs": 18820,
+    "timestampMs": 18670,
+    "confidence": 0.9834
   },
   {
-    "text": " pump",
-    "startMs": 19700,
-    "endMs": 19980,
-    "timestampMs": 19840,
-    "confidence": 0.9959
+    "text": " push",
+    "startMs": 18820,
+    "endMs": 19160,
+    "timestampMs": 18990,
+    "confidence": 0.9986
   },
   {
     "text": " blood",
-    "startMs": 19980,
-    "endMs": 20340,
-    "timestampMs": 20160,
-    "confidence": 0.9994
+    "startMs": 19160,
+    "endMs": 19500,
+    "timestampMs": 19330,
+    "confidence": 0.9989
   },
   {
-    "text": " across",
-    "startMs": 20340,
-    "endMs": 20700,
-    "timestampMs": 20520,
-    "confidence": 0.9986
+    "text": " through",
+    "startMs": 19500,
+    "endMs": 19800,
+    "timestampMs": 19650,
+    "confidence": 0.9971
   },
   {
-    "text": " each",
-    "startMs": 20700,
-    "endMs": 21060,
-    "timestampMs": 20880,
-    "confidence": 0.9993
+    "text": " the",
+    "startMs": 19800,
+    "endMs": 20000,
+    "timestampMs": 19900,
+    "confidence": 0.991
   },
   {
-    "text": " gill,",
-    "startMs": 21060,
-    "endMs": 21380,
-    "timestampMs": 21220,
-    "confidence": 0.9753
+    "text": " gills,",
+    "startMs": 20000,
+    "endMs": 20400,
+    "timestampMs": 20200,
+    "confidence": 0.9975
   },
   {
-    "text": " while",
-    "startMs": 21620,
-    "endMs": 21740,
-    "timestampMs": 21680,
-    "confidence": 0.9965
+    "text": " then",
+    "startMs": 20640,
+    "endMs": 20820,
+    "timestampMs": 20730,
+    "confidence": 0.9962
   },
   {
     "text": " one",
-    "startMs": 21740,
-    "endMs": 22060,
-    "timestampMs": 21900,
-    "confidence": 0.9986
+    "startMs": 20820,
+    "endMs": 21120,
+    "timestampMs": 20970,
+    "confidence": 0.9947
   },
   {
     "text": " central",
-    "startMs": 22060,
-    "endMs": 22480,
-    "timestampMs": 22270,
+    "startMs": 21120,
+    "endMs": 21580,
+    "timestampMs": 21350,
     "confidence": 0.9984
   },
   {
     "text": " heart",
-    "startMs": 22480,
-    "endMs": 22800,
-    "timestampMs": 22640,
-    "confidence": 0.9993
+    "startMs": 21580,
+    "endMs": 21880,
+    "timestampMs": 21730,
+    "confidence": 0.9979
   },
   {
-    "text": " drives",
-    "startMs": 22800,
-    "endMs": 23200,
-    "timestampMs": 23000,
-    "confidence": 0.9957
+    "text": " boosts",
+    "startMs": 21880,
+    "endMs": 22220,
+    "timestampMs": 22050,
+    "confidence": 0.9978
   },
   {
-    "text": " it",
-    "startMs": 23200,
-    "endMs": 23360,
-    "timestampMs": 23280,
-    "confidence": 0.9984
-  },
-  {
-    "text": " out",
-    "startMs": 23360,
-    "endMs": 23540,
-    "timestampMs": 23450,
-    "confidence": 0.9974
+    "text": " pressure",
+    "startMs": 22220,
+    "endMs": 22660,
+    "timestampMs": 22440,
+    "confidence": 0.9961
   },
   {
     "text": " to",
-    "startMs": 23540,
-    "endMs": 23680,
-    "timestampMs": 23610,
-    "confidence": 0.9956
+    "startMs": 22660,
+    "endMs": 22880,
+    "timestampMs": 22770,
+    "confidence": 0.9985
   },
   {
-    "text": " the",
-    "startMs": 23680,
-    "endMs": 23800,
-    "timestampMs": 23740,
-    "confidence": 0.9992
-  },
-  {
-    "text": " brain",
-    "startMs": 23800,
-    "endMs": 24100,
-    "timestampMs": 23950,
-    "confidence": 0.9986
-  },
-  {
-    "text": " and",
-    "startMs": 24100,
-    "endMs": 24320,
-    "timestampMs": 24210,
-    "confidence": 0.9959
-  },
-  {
-    "text": " arms.",
-    "startMs": 24320,
-    "endMs": 24700,
-    "timestampMs": 24510,
-    "confidence": 0.9925
-  },
-  {
-    "text": " But",
-    "startMs": 25360,
-    "endMs": 25460,
-    "timestampMs": 25410,
-    "confidence": 0.9898
-  },
-  {
-    "text": " here's",
-    "startMs": 25460,
-    "endMs": 25720,
-    "timestampMs": 25590,
-    "confidence": 0.9904
-  },
-  {
-    "text": " the",
-    "startMs": 25720,
-    "endMs": 25820,
-    "timestampMs": 25770,
+    "text": " feed",
+    "startMs": 22880,
+    "endMs": 23100,
+    "timestampMs": 22990,
     "confidence": 0.9993
   },
   {
+    "text": " the",
+    "startMs": 23100,
+    "endMs": 23260,
+    "timestampMs": 23180,
+    "confidence": 0.9991
+  },
+  {
+    "text": " brain",
+    "startMs": 23260,
+    "endMs": 23580,
+    "timestampMs": 23420,
+    "confidence": 0.998
+  },
+  {
+    "text": " and",
+    "startMs": 23580,
+    "endMs": 23800,
+    "timestampMs": 23690,
+    "confidence": 0.9983
+  },
+  {
+    "text": " arms.",
+    "startMs": 23800,
+    "endMs": 24220,
+    "timestampMs": 24010,
+    "confidence": 0.988
+  },
+  {
+    "text": " But",
+    "startMs": 24840,
+    "endMs": 24940,
+    "timestampMs": 24890,
+    "confidence": 0.9871
+  },
+  {
+    "text": " here's",
+    "startMs": 24940,
+    "endMs": 25200,
+    "timestampMs": 25070,
+    "confidence": 0.9873
+  },
+  {
+    "text": " the",
+    "startMs": 25200,
+    "endMs": 25300,
+    "timestampMs": 25250,
+    "confidence": 0.9989
+  },
+  {
     "text": " catch.",
-    "startMs": 25820,
-    "endMs": 26060,
-    "timestampMs": 25940,
-    "confidence": 0.9994
+    "startMs": 25300,
+    "endMs": 25560,
+    "timestampMs": 25430,
+    "confidence": 0.9993
   },
   {
     "text": " During",
-    "startMs": 26060,
-    "endMs": 26860,
-    "timestampMs": 26460,
-    "confidence": 0.1802
+    "startMs": 25560,
+    "endMs": 26300,
+    "timestampMs": 25930,
+    "confidence": 0.2727
   },
   {
     "text": " high-speed",
-    "startMs": 26860,
-    "endMs": 27520,
-    "timestampMs": 27190,
+    "startMs": 26300,
+    "endMs": 27040,
+    "timestampMs": 26670,
     "confidence": 1.0
   },
   {
     "text": " jet",
-    "startMs": 27520,
-    "endMs": 27920,
-    "timestampMs": 27720,
-    "confidence": 0.9887
+    "startMs": 27040,
+    "endMs": 27420,
+    "timestampMs": 27230,
+    "confidence": 0.9879
   },
   {
     "text": " swimming,",
-    "startMs": 27920,
-    "endMs": 28400,
-    "timestampMs": 28160,
-    "confidence": 0.7704
+    "startMs": 27420,
+    "endMs": 27900,
+    "timestampMs": 27660,
+    "confidence": 0.7456
   },
   {
     "text": " mantle",
-    "startMs": 28740,
-    "endMs": 28940,
-    "timestampMs": 28840,
-    "confidence": 0.9848
+    "startMs": 28260,
+    "endMs": 28440,
+    "timestampMs": 28350,
+    "confidence": 0.9852
   },
   {
     "text": " pressure",
-    "startMs": 28940,
-    "endMs": 29380,
-    "timestampMs": 29160,
-    "confidence": 0.9973
+    "startMs": 28440,
+    "endMs": 28880,
+    "timestampMs": 28660,
+    "confidence": 0.9953
   },
   {
     "text": " squeezes",
-    "startMs": 29380,
-    "endMs": 29980,
-    "timestampMs": 29680,
-    "confidence": 0.9976
+    "startMs": 28880,
+    "endMs": 29500,
+    "timestampMs": 29190,
+    "confidence": 0.9972
   },
   {
     "text": " the",
-    "startMs": 29980,
-    "endMs": 30140,
-    "timestampMs": 30060,
-    "confidence": 0.9994
+    "startMs": 29500,
+    "endMs": 29660,
+    "timestampMs": 29580,
+    "confidence": 0.9993
   },
   {
     "text": " main",
-    "startMs": 30140,
-    "endMs": 30380,
-    "timestampMs": 30260,
-    "confidence": 0.9873
+    "startMs": 29660,
+    "endMs": 29900,
+    "timestampMs": 29780,
+    "confidence": 0.9879
   },
   {
     "text": " heart",
-    "startMs": 30380,
-    "endMs": 30720,
-    "timestampMs": 30550,
-    "confidence": 0.9925
+    "startMs": 29900,
+    "endMs": 30240,
+    "timestampMs": 30070,
+    "confidence": 0.9916
   },
   {
     "text": " until",
-    "startMs": 30720,
-    "endMs": 31060,
-    "timestampMs": 30890,
+    "startMs": 30240,
+    "endMs": 30580,
+    "timestampMs": 30410,
     "confidence": 0.997
   },
   {
     "text": " it",
-    "startMs": 31060,
-    "endMs": 31220,
-    "timestampMs": 31140,
+    "startMs": 30580,
+    "endMs": 30740,
+    "timestampMs": 30660,
     "confidence": 0.999
   },
   {
     "text": " pauses,",
-    "startMs": 31220,
-    "endMs": 31540,
-    "timestampMs": 31380,
-    "confidence": 0.9993
-  },
-  {
-    "text": " draining",
-    "startMs": 32000,
-    "endMs": 32380,
-    "timestampMs": 32190,
+    "startMs": 30740,
+    "endMs": 31100,
+    "timestampMs": 30920,
     "confidence": 0.9992
   },
   {
-    "text": " stamina",
-    "startMs": 32380,
-    "endMs": 32900,
-    "timestampMs": 32640,
-    "confidence": 0.992
+    "text": " draining",
+    "startMs": 31520,
+    "endMs": 31860,
+    "timestampMs": 31690,
+    "confidence": 0.9995
+  },
+  {
+    "text": " energy",
+    "startMs": 31860,
+    "endMs": 32340,
+    "timestampMs": 32100,
+    "confidence": 0.9992
   },
   {
     "text": " fast.",
-    "startMs": 32900,
-    "endMs": 33300,
-    "timestampMs": 33100,
-    "confidence": 0.9954
+    "startMs": 32340,
+    "endMs": 32780,
+    "timestampMs": 32560,
+    "confidence": 0.9981
   },
   {
     "text": " That's",
-    "startMs": 33940,
-    "endMs": 34200,
-    "timestampMs": 34070,
+    "startMs": 33400,
+    "endMs": 33620,
+    "timestampMs": 33510,
     "confidence": 0.991
   },
   {
     "text": " why",
-    "startMs": 34200,
-    "endMs": 34440,
-    "timestampMs": 34320,
-    "confidence": 0.999
+    "startMs": 33620,
+    "endMs": 33840,
+    "timestampMs": 33730,
+    "confidence": 0.9987
   },
   {
     "text": " octopuses",
-    "startMs": 34440,
-    "endMs": 35080,
-    "timestampMs": 34760,
-    "confidence": 0.9848
-  },
-  {
-    "text": " mostly",
-    "startMs": 35080,
-    "endMs": 35600,
-    "timestampMs": 35340,
-    "confidence": 0.9968
+    "startMs": 33840,
+    "endMs": 34480,
+    "timestampMs": 34160,
+    "confidence": 0.9788
   },
   {
     "text": " crawl",
-    "startMs": 35600,
-    "endMs": 36020,
-    "timestampMs": 35810,
-    "confidence": 0.9994
+    "startMs": 34480,
+    "endMs": 34940,
+    "timestampMs": 34710,
+    "confidence": 0.9969
   },
   {
-    "text": " across",
-    "startMs": 36020,
-    "endMs": 36440,
-    "timestampMs": 36230,
+    "text": " most",
+    "startMs": 34940,
+    "endMs": 35340,
+    "timestampMs": 35140,
+    "confidence": 0.9981
+  },
+  {
+    "text": " of",
+    "startMs": 35340,
+    "endMs": 35520,
+    "timestampMs": 35430,
     "confidence": 0.9988
   },
   {
     "text": " the",
-    "startMs": 36440,
-    "endMs": 36700,
-    "timestampMs": 36570,
-    "confidence": 0.9997
+    "startMs": 35520,
+    "endMs": 35620,
+    "timestampMs": 35570,
+    "confidence": 0.9984
   },
   {
-    "text": " seafloor,",
-    "startMs": 36700,
-    "endMs": 37240,
-    "timestampMs": 36970,
-    "confidence": 0.9402
+    "text": " time,",
+    "startMs": 35620,
+    "endMs": 35980,
+    "timestampMs": 35800,
+    "confidence": 0.9996
   },
   {
     "text": " saving",
-    "startMs": 37380,
-    "endMs": 37740,
-    "timestampMs": 37560,
-    "confidence": 0.9979
+    "startMs": 36180,
+    "endMs": 36560,
+    "timestampMs": 36370,
+    "confidence": 0.9982
   },
   {
     "text": " jet",
-    "startMs": 37740,
-    "endMs": 38120,
-    "timestampMs": 37930,
-    "confidence": 0.9991
+    "startMs": 36560,
+    "endMs": 36920,
+    "timestampMs": 36740,
+    "confidence": 0.997
   },
   {
-    "text": " propulsion",
-    "startMs": 38120,
-    "endMs": 38580,
-    "timestampMs": 38350,
-    "confidence": 0.9981
-  },
-  {
-    "text": " strictly",
-    "startMs": 38580,
-    "endMs": 39120,
-    "timestampMs": 38850,
-    "confidence": 0.9985
+    "text": " bursts",
+    "startMs": 36920,
+    "endMs": 37280,
+    "timestampMs": 37100,
+    "confidence": 0.9713
   },
   {
     "text": " for",
-    "startMs": 39120,
-    "endMs": 39460,
-    "timestampMs": 39290,
-    "confidence": 0.9993
+    "startMs": 37280,
+    "endMs": 37560,
+    "timestampMs": 37420,
+    "confidence": 0.9994
   },
   {
-    "text": " emergencies.",
-    "startMs": 39460,
-    "endMs": 39980,
-    "timestampMs": 39720,
-    "confidence": 0.9973
+    "text": " quick",
+    "startMs": 37560,
+    "endMs": 37760,
+    "timestampMs": 37660,
+    "confidence": 0.9964
+  },
+  {
+    "text": " escapes",
+    "startMs": 37760,
+    "endMs": 38200,
+    "timestampMs": 37980,
+    "confidence": 0.9838
+  },
+  {
+    "text": " and",
+    "startMs": 38200,
+    "endMs": 38500,
+    "timestampMs": 38350,
+    "confidence": 0.9644
+  },
+  {
+    "text": " short",
+    "startMs": 38500,
+    "endMs": 38760,
+    "timestampMs": 38630,
+    "confidence": 0.9994
+  },
+  {
+    "text": " chases.",
+    "startMs": 38760,
+    "endMs": 39260,
+    "timestampMs": 39010,
+    "confidence": 0.9979
   }
 ]

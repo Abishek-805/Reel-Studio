@@ -19,7 +19,7 @@ export const Scene4JetPause: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // Morph into horizontal jet propulsion swim (frames 20..70)
+  // Morph into horizontal jet propulsion swim (frames 16..68)
   const swimPose = interpolate(frame, [16, 68], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
@@ -38,13 +38,19 @@ export const Scene4JetPause: React.FC = () => {
   const systemicBeat = isSystemicPaused ? 0 : Math.max(0, Math.sin(frame * 0.28 - 1.0));
   const jetBlast = frame >= 45 && frame <= 195 ? 0.65 + 0.35 * Math.sin(frame * 0.35) : 0;
 
-  const staminaPct = Math.round(
-    interpolate(frame, [65, 220], [92, 24], {
-      extrapolateLeft: "clamp",
-      extrapolateRight: "clamp",
-      easing: easeInOutCubic,
-    })
+  // Qualitative energy segments (1..5, never an invented percentage)
+  const energySegments = Math.max(
+    1,
+    Math.round(
+      interpolate(frame, [55, 215], [5, 1], {
+        extrapolateLeft: "clamp",
+        extrapolateRight: "clamp",
+        easing: easeInOutCubic,
+      })
+    )
   );
+  const energyLabel = energySegments >= 4 ? "HIGH" : energySegments >= 3 ? "DROPPING" : "LOW";
+  const energyColor = energySegments >= 4 ? "#a3e635" : energySegments === 3 ? "#facc15" : "#fb7185";
   const badgePop = springProgress(frame, fps, 0, 18, 160);
 
   return (
@@ -67,7 +73,7 @@ export const Scene4JetPause: React.FC = () => {
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
         {/* Speed Motion Streaks during Jetting */}
         {[790, 880, 990, 1110, 1185].map((sy, i) => {
-          const offsetX = ((frame * 24 + i * 190) % 1200);
+          const offsetX = (frame * 24 + i * 190) % 1200;
           return (
             <line
               key={i}
@@ -107,11 +113,11 @@ export const Scene4JetPause: React.FC = () => {
         )}
       </svg>
 
-      {/* Top Uncluttered Status Panels: Main Heart Status + Stamina */}
+      {/* Clean Qualitative Physiological State Row (No Invented Percentages) */}
       <div
         style={{
           position: "absolute",
-          top: 390,
+          top: 385,
           left: 72,
           right: 170,
           display: "flex",
@@ -129,25 +135,25 @@ export const Scene4JetPause: React.FC = () => {
         >
           <div
             style={{
-              fontSize: 20,
+              fontSize: 22,
               fontWeight: 800,
-              color: "#94a3b8",
+              color: "#cbd5e1",
               fontFamily: "system-ui, sans-serif",
               textTransform: "uppercase",
             }}
           >
-            Central Systemic Heart
+            Main Systemic Heart
           </div>
           <div
             style={{
-              fontSize: 34,
+              fontSize: 31,
               fontWeight: 900,
               color: isSystemicPaused ? "#f97316" : "#38bdf8",
               fontFamily: "system-ui, sans-serif",
-              marginTop: 4,
+              marginTop: 6,
             }}
           >
-            {isSystemicPaused ? "PAUSED (SQUEEZED)" : "BEATING"}
+            {isSystemicPaused ? "PAUSED (SQUEEZED)" : "BEATING STEADY"}
           </div>
         </div>
 
@@ -155,32 +161,45 @@ export const Scene4JetPause: React.FC = () => {
           style={{
             flex: 0.95,
             backgroundColor: "rgba(6, 15, 28, 0.9)",
-            border: `2px solid ${staminaPct < 45 ? "#fb7185" : "#a3e635"}`,
+            border: `2px solid ${energyColor}`,
             borderRadius: 18,
             padding: "16px 20px",
           }}
         >
           <div
             style={{
-              fontSize: 20,
+              fontSize: 22,
               fontWeight: 800,
-              color: "#94a3b8",
+              color: "#cbd5e1",
               fontFamily: "system-ui, sans-serif",
               textTransform: "uppercase",
             }}
           >
-            Stamina
+            Swim Energy
+          </div>
+          <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 10 }}>
+            {[1, 2, 3, 4, 5].map((seg) => (
+              <div
+                key={seg}
+                style={{
+                  flex: 1,
+                  height: 16,
+                  borderRadius: 5,
+                  backgroundColor: seg <= energySegments ? energyColor : "rgba(148, 163, 184, 0.25)",
+                }}
+              />
+            ))}
           </div>
           <div
             style={{
-              fontSize: 34,
+              fontSize: 24,
               fontWeight: 900,
-              color: staminaPct < 45 ? "#fb7185" : "#a3e635",
+              color: energyColor,
               fontFamily: "system-ui, sans-serif",
-              marginTop: 4,
+              marginTop: 6,
             }}
           >
-            {staminaPct}%
+            {energyLabel}
           </div>
         </div>
       </div>

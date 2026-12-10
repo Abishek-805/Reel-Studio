@@ -92,36 +92,36 @@ export const Scene3ThreeHearts: React.FC = () => {
         anchorX={482}
         anchorY={947}
         cardX={72}
-        cardY={425}
-        cardWidth={370}
+        cardY={415}
+        cardWidth={385}
         title="2 Branchial Hearts"
-        subtitle="Pump dark blood through both gills"
-        startFrame={26}
-        endFrame={248}
+        subtitle="Push blood through dense gills"
+        startFrame={18}
+        endFrame={208}
         accentColor="#38bdf8"
       />
       <AnatomicalCallout
         anchorX={630}
         anchorY={891}
-        cardX={515}
-        cardY={425}
-        cardWidth={375}
+        cardX={500}
+        cardY={415}
+        cardWidth={385}
         title="Feathered Gills"
-        subtitle="Absorb oxygen into copper hemocyanin"
-        startFrame={58}
-        endFrame={248}
+        subtitle="Load O2 into copper hemocyanin"
+        startFrame={42}
+        endFrame={208}
         accentColor="#67e8f9"
       />
       <AnatomicalCallout
         anchorX={542}
         anchorY={850}
-        cardX={530}
+        cardX={495}
         cardY={1225}
-        cardWidth={365}
+        cardWidth={390}
         title="1 Systemic Heart"
-        subtitle="Drives O2-rich blood to brain & arms"
-        startFrame={136}
-        endFrame={248}
+        subtitle="Re-pressurizes blood for the body"
+        startFrame={102}
+        endFrame={208}
         accentColor="#facc15"
       />
 
