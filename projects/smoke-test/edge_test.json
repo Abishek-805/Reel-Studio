@@ -1,0 +1,157 @@
+{
+  "segments": [
+    {
+      "start": 0.1,
+      "end": 1.438,
+      "text": "That floating log isn't wood",
+      "words": [
+        {
+          "word": "That",
+          "start": 0.1,
+          "end": 0.312
+        },
+        {
+          "word": "floating",
+          "start": 0.325,
+          "end": 0.675
+        },
+        {
+          "word": "log",
+          "start": 0.688,
+          "end": 0.975
+        },
+        {
+          "word": "isn't",
+          "start": 0.988,
+          "end": 1.188
+        },
+        {
+          "word": "wood",
+          "start": 1.2,
+          "end": 1.438
+        }
+      ]
+    },
+    {
+      "start": 1.8,
+      "end": 3.188,
+      "text": "High eyes and nostrils let",
+      "words": [
+        {
+          "word": "High",
+          "start": 1.8,
+          "end": 2.075
+        },
+        {
+          "word": "eyes",
+          "start": 2.087,
+          "end": 2.4
+        },
+        {
+          "word": "and",
+          "start": 2.413,
+          "end": 2.488
+        },
+        {
+          "word": "nostrils",
+          "start": 2.5,
+          "end": 3.038
+        },
+        {
+          "word": "let",
+          "start": 3.05,
+          "end": 3.188
+        }
+      ]
+    },
+    {
+      "start": 3.2,
+      "end": 4.525,
+      "text": "crocodiles hunt unseen",
+      "words": [
+        {
+          "word": "crocodiles",
+          "start": 3.2,
+          "end": 3.85
+        },
+        {
+          "word": "hunt",
+          "start": 3.862,
+          "end": 4.075
+        },
+        {
+          "word": "unseen",
+          "start": 4.088,
+          "end": 4.525
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "That",
+      "start": 0.1,
+      "end": 0.312
+    },
+    {
+      "word": "floating",
+      "start": 0.325,
+      "end": 0.675
+    },
+    {
+      "word": "log",
+      "start": 0.688,
+      "end": 0.975
+    },
+    {
+      "word": "isn't",
+      "start": 0.988,
+      "end": 1.188
+    },
+    {
+      "word": "wood",
+      "start": 1.2,
+      "end": 1.438
+    },
+    {
+      "word": "High",
+      "start": 1.8,
+      "end": 2.075
+    },
+    {
+      "word": "eyes",
+      "start": 2.087,
+      "end": 2.4
+    },
+    {
+      "word": "and",
+      "start": 2.413,
+      "end": 2.488
+    },
+    {
+      "word": "nostrils",
+      "start": 2.5,
+      "end": 3.038
+    },
+    {
+      "word": "let",
+      "start": 3.05,
+      "end": 3.188
+    },
+    {
+      "word": "crocodiles",
+      "start": 3.2,
+      "end": 3.85
+    },
+    {
+      "word": "hunt",
+      "start": 3.862,
+      "end": 4.075
+    },
+    {
+      "word": "unseen",
+      "start": 4.088,
+      "end": 4.525
+    }
+  ]
+}

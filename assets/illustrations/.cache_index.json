@@ -1,0 +1,134 @@
+{
+  "ed6089ae403b84e0": {
+    "path": "video-engine/public/hybrid-crocodile/bg_layer.png",
+    "params": {
+      "prompt": "KidsRedmAF, cinematic 2.5D animated science documentary background of misty twilight cypress swamp river at dusk, deep teal and navy atmosphere, no animals, no characters, rich atmospheric depth, stylized vector illustration",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 42101,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
+  },
+  "48828e9750ed9bee": {
+    "path": "video-engine/public/hybrid-crocodile/mg_layer.png",
+    "params": {
+      "prompt": "KidsRedmAF, isolated midground cypress reeds and weathered riverbank silhouette for misty twilight swamp, clean solid black background, stylized storybook scientific illustration, no animals",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 544,
+      "seed": 42102,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1080,
+      "remove_bg": true
+    }
+  },
+  "a9a8bcaa59d17dec": {
+    "path": "video-engine/public/hybrid-crocodile/fg_subject.png",
+    "params": {
+      "prompt": "KidsRedmAF, detailed illustrated Nile crocodile emerging at water level, green armored scales, bright golden eyes, side profile scientific wildlife illustration, isolated on solid flat plain light gray background, centered full head and upper body, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 640,
+      "height": 512,
+      "seed": 42103,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1280,
+      "target_height": 1024,
+      "remove_bg": true
+    }
+  },
+  "6a33e9a2e274aae5": {
+    "path": "assets/illustrations/crocodile_sheet.png",
+    "params": {
+      "prompt": "KidsRedmAF, character design reference sheet, three views side profile front view close up of armored green Nile crocodile scientific wildlife character, clean storybook scientific vector illustration, consistent colors, crisp dark outlines, plain neutral background",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 768,
+      "height": 512,
+      "seed": 42105,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "e92c735b55c8b702": {
+    "path": "assets/illustrations/crocodile_controlnet_test.png",
+    "params": {
+      "prompt": "KidsRedmAF, detailed painterly storybook scientific illustration of a crocodile emerging from twilight swamp water, crisp ink lines, rich teal lighting",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 42109,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": "control_v11p_sd15_canny_fp16.safetensors",
+      "control_hash": "83e4fb72fdc8",
+      "control_strength": 0.65,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "3f607dc6429237b7": {
+    "path": "video-engine/public/hybrid-crocodile/mg_layer.png",
+    "params": {
+      "prompt": "KidsRedmAF, two dark teal swamp cypress tree branches and tall cattail reeds framing the bottom corners, crisp storybook vector illustration, isolated on solid pure white background, no animals, no water",
+      "negative": "blurry, gray background, text, animals, crocodile, watermark, gradients",
+      "width": 544,
+      "height": 544,
+      "seed": 42112,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1080,
+      "remove_bg": true
+    }
+  }
+}

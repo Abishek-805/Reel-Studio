@@ -1,0 +1,93 @@
+[
+  {
+    "text": "That",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": 160,
+    "confidence": 0.5585
+  },
+  {
+    "text": " floating",
+    "startMs": 320,
+    "endMs": 560,
+    "timestampMs": 440,
+    "confidence": 0.9916
+  },
+  {
+    "text": " log",
+    "startMs": 560,
+    "endMs": 740,
+    "timestampMs": 650,
+    "confidence": 0.6552
+  },
+  {
+    "text": " isn't",
+    "startMs": 740,
+    "endMs": 1000,
+    "timestampMs": 870,
+    "confidence": 1.0
+  },
+  {
+    "text": " wood.",
+    "startMs": 1000,
+    "endMs": 1340,
+    "timestampMs": 1170,
+    "confidence": 0.994
+  },
+  {
+    "text": " High",
+    "startMs": 1720,
+    "endMs": 1760,
+    "timestampMs": 1730,
+    "confidence": 0.9483
+  },
+  {
+    "text": " eyes",
+    "startMs": 1740,
+    "endMs": 2080,
+    "timestampMs": 1910,
+    "confidence": 0.6349
+  },
+  {
+    "text": " and",
+    "startMs": 2080,
+    "endMs": 2260,
+    "timestampMs": 2170,
+    "confidence": 0.8238
+  },
+  {
+    "text": " nostrils",
+    "startMs": 2260,
+    "endMs": 2600,
+    "timestampMs": 2430,
+    "confidence": 0.9977
+  },
+  {
+    "text": " let",
+    "startMs": 2600,
+    "endMs": 2880,
+    "timestampMs": 2740,
+    "confidence": 1.0
+  },
+  {
+    "text": " crocodiles",
+    "startMs": 2880,
+    "endMs": 3340,
+    "timestampMs": 3110,
+    "confidence": 0.9334
+  },
+  {
+    "text": " hunt",
+    "startMs": 3340,
+    "endMs": 3540,
+    "timestampMs": 3440,
+    "confidence": 0.8852
+  },
+  {
+    "text": " unseen.",
+    "startMs": 3540,
+    "endMs": 3920,
+    "timestampMs": 3730,
+    "confidence": 1.0
+  }
+]

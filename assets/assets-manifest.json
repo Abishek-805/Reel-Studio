@@ -1,0 +1,124 @@
+{
+  "version": "1.0",
+  "policy": {
+    "commercialUseRequired": true,
+    "copyrightedMusicWithoutPermission": false,
+    "notes": "Record source URL, author/creator, license type, and attribution requirements for every external asset."
+  },
+  "assets": [
+    {
+      "id": "piper-en_US-libritts_r-medium",
+      "type": "voice-model",
+      "path": "assets/models/piper/en_US-libritts_r-medium.onnx",
+      "source": "https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium",
+      "license": "CC BY 4.0 (OpenSLR 141 LibriTTS-R)",
+      "commercialUse": true,
+      "notes": "Local offline multi-speaker English neural narration model for Piper TTS."
+    },
+    {
+      "id": "smoke-test-crocodile-svg",
+      "type": "illustration",
+      "path": "video-engine/src/components/CrocodileScene.tsx",
+      "source": "Original programmatic SVG created in workspace",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true,
+      "notes": "Multi-layer articulated SVG crocodile with water ripples and anatomical callouts."
+    },
+    {
+      "id": "sd15-dreamshaper-8-pruned",
+      "type": "checkpoint",
+      "path": "assets/models/checkpoints/DreamShaper_8_pruned.safetensors",
+      "source": "https://huggingface.co/Lykon/DreamShaper",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true,
+      "notes": "FP16 pruned SD 1.5 illustration/storybook checkpoint for 4 GB VRAM."
+    },
+    {
+      "id": "lora-storybookredmond-15",
+      "type": "lora",
+      "path": "assets/models/loras/StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "source": "https://huggingface.co/artificialguybr/storybookredmond-1-5-version-storybook-kids-lora-style-for-sd-1-5",
+      "license": "Bespoke LoRA Trained License (verify creator terms for scale commercial deployment)",
+      "commercialUse": true,
+      "notes": "Trigger word KidsRedmAF for consistent storybook vector illustration style."
+    },
+    {
+      "id": "controlnet-sd15-canny-fp16",
+      "type": "controlnet",
+      "path": "assets/models/controlnet/control_v11p_sd15_canny_fp16.safetensors",
+      "source": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true,
+      "notes": "FP16 Canny ControlNet (~722 MB) for pose/composition guidance in 4 GB VRAM."
+    },
+    {
+      "id": "upscaler-realesrgan-x4plus-anime-6b",
+      "type": "upscaler",
+      "path": "assets/models/upscale_models/RealESRGAN_x4plus_anime_6B.pth",
+      "source": "https://github.com/xinntao/Real-ESRGAN/releases/tag/v0.2.2.4",
+      "license": "BSD-3-Clause",
+      "commercialUse": true,
+      "notes": "Compact (~17 MB) 4x illustration/anime upscaler."
+    },
+    {
+      "id": "comfy-bg_layer-ed6089ae",
+      "type": "illustration",
+      "path": "video-engine/public/hybrid-crocodile/bg_layer.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 42101,
+      "prompt": "KidsRedmAF, cinematic 2.5D animated science documentary background of misty twilight cypress swamp river at dusk, deep teal and navy atmosphere, no animals, no characters, rich atmospheric depth, stylized vector illustration"
+    },
+    {
+      "id": "comfy-mg_layer-48828e97",
+      "type": "illustration",
+      "path": "video-engine/public/hybrid-crocodile/mg_layer.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth + rembg)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 42102,
+      "prompt": "KidsRedmAF, isolated midground cypress reeds and weathered riverbank silhouette for misty twilight swamp, clean solid black background, stylized storybook scientific illustration, no animals"
+    },
+    {
+      "id": "comfy-fg_subject-a9a8bcaa",
+      "type": "illustration",
+      "path": "video-engine/public/hybrid-crocodile/fg_subject.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth + rembg)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 42103,
+      "prompt": "KidsRedmAF, detailed illustrated Nile crocodile emerging at water level, green armored scales, bright golden eyes, side profile scientific wildlife illustration, isolated on solid flat plain light gray background, centered full head and upper body, no text"
+    },
+    {
+      "id": "comfy-crocodile_sheet-6a33e9a2",
+      "type": "illustration",
+      "path": "assets/illustrations/crocodile_sheet.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 42105,
+      "prompt": "KidsRedmAF, character design reference sheet, three views side profile front view close up of armored green Nile crocodile scientific wildlife character, clean storybook scientific vector illustration, consistent colors, crisp dark outlines, plain neutral background"
+    },
+    {
+      "id": "comfy-crocodile_controlnet_test-e92c735b",
+      "type": "illustration",
+      "path": "assets/illustrations/crocodile_controlnet_test.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + control_v11p_sd15_canny_fp16.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 42109,
+      "prompt": "KidsRedmAF, detailed painterly storybook scientific illustration of a crocodile emerging from twilight swamp water, crisp ink lines, rich teal lighting"
+    },
+    {
+      "id": "comfy-mg_layer-3f607dc6",
+      "type": "illustration",
+      "path": "video-engine/public/hybrid-crocodile/mg_layer.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth + rembg)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 42112,
+      "prompt": "KidsRedmAF, two dark teal swamp cypress tree branches and tall cattail reeds framing the bottom corners, crisp storybook vector illustration, isolated on solid pure white background, no animals, no water"
+    }
+  ]
+}

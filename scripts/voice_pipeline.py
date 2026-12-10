@@ -1,18 +1,22 @@
-"""Voiceover, transcription, and audio-prep pipeline for Viral Reel Studio.
+"""Voiceover, transcription, caption reconciliation, and audio-prep pipeline.
 
-Integrates Edge TTS, faster-whisper, and FFmpeg to generate voiceovers,
-word-level timestamps (JSON/SRT/VTT), and loudness-normalized audio ready
-for HyperFrames compositions.
+Integrates local Piper TTS (primary offline narration), Edge TTS (fallback),
+faster-whisper (word-level transcription), and FFmpeg (audio normalization &
+decoding). Outputs Remotion `@remotion/captions` JSON, SRT, VTT, and standard
+segment JSON for both Remotion and HyperFrames.
 """
 
 from __future__ import annotations
 
 import argparse
 import asyncio
+import difflib
 import json
 import os
+import re
 import subprocess
 import sys
+import wave
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +28,9 @@ os.environ.setdefault("HF_HUB_DOWNLOAD_TIMEOUT", "120")
 import edge_tts
 import numpy as np
 from faster_whisper import WhisperModel
+from piper_tts import PiperVoice, SynthesisConfig
+
+DEFAULT_PIPER_MODEL = Path("assets/models/piper/en_US-libritts_r-medium.onnx")
 
 
 def format_timestamp_srt(seconds: float) -> str:
@@ -40,17 +47,107 @@ def format_timestamp_vtt(seconds: float) -> str:
     return format_timestamp_srt(seconds).replace(",", ".")
 
 
+def normalize_token(word: str) -> str:
+    """Normalize a token for fuzzy script-to-transcript alignment."""
+    return re.sub(r"[^a-z0-9]", "", word.lower())
+
+
+def reconcile_words_with_script(
+    whisper_words: list[dict[str, Any]],
+    script_text: str,
+) -> list[dict[str, Any]]:
+    """Align Whisper word timestamps back to exact script word spellings."""
+    script_tokens = [tok for tok in script_text.strip().split() if tok]
+    if not script_tokens or not whisper_words:
+        return whisper_words
+
+    w_norm = [normalize_token(w["word"]) for w in whisper_words]
+    s_norm = [normalize_token(t) for t in script_tokens]
+
+    matcher = difflib.SequenceMatcher(None, w_norm, s_norm, autojunk=False)
+    reconciled: list[dict[str, Any]] = []
+
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "equal":
+            for wi, sj in zip(range(i1, i2), range(j1, j2)):
+                entry = dict(whisper_words[wi])
+                entry["word"] = script_tokens[sj]
+                reconciled.append(entry)
+        elif tag == "replace":
+            span_start = float(whisper_words[i1]["start"])
+            span_end = float(whisper_words[i2 - 1]["end"])
+            count = max(1, j2 - j1)
+            step = max(0.05, (span_end - span_start) / count)
+            for idx, sj in enumerate(range(j1, j2)):
+                t0 = round(span_start + idx * step, 3)
+                t1 = round(min(span_end, span_start + (idx + 1) * step), 3)
+                reconciled.append(
+                    {
+                        "word": script_tokens[sj],
+                        "start": t0,
+                        "end": max(t0 + 0.04, t1),
+                        "probability": 1.0,
+                        "reconciled": True,
+                    }
+                )
+        elif tag == "insert":
+            anchor = reconciled[-1]["end"] if reconciled else 0.0
+            for idx, sj in enumerate(range(j1, j2)):
+                t0 = round(anchor + idx * 0.12, 3)
+                t1 = round(t0 + 0.12, 3)
+                reconciled.append(
+                    {
+                        "word": script_tokens[sj],
+                        "start": t0,
+                        "end": t1,
+                        "probability": 1.0,
+                        "reconciled": True,
+                    }
+                )
+        # tag == "delete": drop spurious hallucinated/duplicate Whisper tokens
+
+    return reconciled
+
+
+def to_remotion_captions(words: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Convert word timings to @remotion/captions Caption[] format."""
+    captions: list[dict[str, Any]] = []
+    for idx, w in enumerate(words):
+        start_ms = int(round(float(w["start"]) * 1000))
+        end_ms = int(round(float(w["end"]) * 1000))
+        text = w["word"].strip()
+        if not text:
+            continue
+        prefixed = text if idx == 0 else f" {text}"
+        captions.append(
+            {
+                "text": prefixed,
+                "startMs": start_ms,
+                "endMs": max(start_ms + 40, end_ms),
+                "timestampMs": int(round((start_ms + end_ms) / 2)),
+                "confidence": w.get("probability"),
+            }
+        )
+    return captions
+
+
 def write_caption_files(
     segments: list[dict[str, Any]],
+    words: list[dict[str, Any]],
     stem_path: Path,
 ) -> dict[str, Path]:
-    """Write .json, .srt, and .vtt caption files from normalized segment dicts."""
+    """Write .json, .captions.json (Remotion), .srt, and .vtt files."""
     json_path = stem_path.with_suffix(".json")
+    remotion_path = stem_path.with_name(f"{stem_path.name}.captions.json")
     srt_path = stem_path.with_suffix(".srt")
     vtt_path = stem_path.with_suffix(".vtt")
 
     json_path.write_text(
-        json.dumps({"segments": segments}, indent=2, ensure_ascii=False),
+        json.dumps({"segments": segments, "words": words}, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
+    remotion_path.write_text(
+        json.dumps(to_remotion_captions(words), indent=2, ensure_ascii=False),
         encoding="utf-8",
     )
 
@@ -80,11 +177,22 @@ def write_caption_files(
 
     srt_path.write_text("\n".join(srt_lines), encoding="utf-8")
     vtt_path.write_text("\n".join(vtt_lines), encoding="utf-8")
-    return {"json": json_path, "srt": srt_path, "vtt": vtt_path}
+    return {
+        "json": json_path,
+        "remotion": remotion_path,
+        "srt": srt_path,
+        "vtt": vtt_path,
+    }
 
 
 def normalize_audio_ffmpeg(src: Path, dst: Path) -> None:
     """Normalize audio loudness to -16 LUFS using FFmpeg."""
+    suffix = dst.suffix.lower()
+    codec_args = (
+        ["-c:a", "pcm_s16le", "-ar", "48000"]
+        if suffix == ".wav"
+        else ["-c:a", "libmp3lame", "-q:a", "2", "-ar", "48000"]
+    )
     cmd = [
         "ffmpeg",
         "-y",
@@ -92,15 +200,50 @@ def normalize_audio_ffmpeg(src: Path, dst: Path) -> None:
         str(src),
         "-af",
         "loudnorm=I=-16:TP=-1.5:LRA=11",
-        "-ar",
-        "48000",
-        "-c:a",
-        "libmp3lame",
-        "-q:a",
-        "2",
+        *codec_args,
         str(dst),
     ]
     subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+
+
+def probe_duration(media_path: Path) -> float:
+    """Probe media duration in seconds using ffprobe."""
+    cmd = [
+        "ffprobe",
+        "-v",
+        "error",
+        "-show_entries",
+        "format=duration",
+        "-of",
+        "default=noprint_wrappers=1:nokey=1",
+        str(media_path),
+    ]
+    out = subprocess.check_output(cmd, text=True).strip()
+    return round(float(out), 3)
+
+
+def generate_piper_tts(
+    text: str,
+    model_path: Path,
+    wav_path: Path,
+    speed: float = 1.0,
+    sentence_silence: float = 0.25,
+    speaker_id: int | None = 0,
+) -> Path:
+    """Synthesize local offline WAV narration via OHF-Voice Piper."""
+    if not model_path.exists():
+        raise SystemExit(f"Error: Piper voice model not found: {model_path}")
+    wav_path.parent.mkdir(parents=True, exist_ok=True)
+    voice = PiperVoice.load(str(model_path))
+    resolved_speaker = speaker_id if voice.config.num_speakers > 1 else None
+    syn_config = SynthesisConfig(
+        speaker_id=resolved_speaker,
+        length_scale=round(1.0 / max(0.5, min(2.0, speed)), 3),
+        sentence_silence=max(0.0, sentence_silence),
+    )
+    with wave.open(str(wav_path), "wb") as wav_file:
+        voice.synthesize_wav(text, wav_file, syn_config=syn_config)
+    return wav_path
 
 
 async def generate_edge_tts(
@@ -167,8 +310,9 @@ def transcribe_with_whisper(
     language: str | None = "en",
     device: str = "auto",
     compute_type: str = "int8",
+    script_text: str | None = None,
 ) -> dict[str, Any]:
-    """Transcribe audio/video using faster-whisper with word-level timestamps."""
+    """Transcribe audio/video using faster-whisper with optional script reconciliation."""
     resolved_device = "cpu" if device == "auto" else device
     audio = decode_audio_ffmpeg(media_path)
     model = WhisperModel(model_name, device=resolved_device, compute_type=compute_type)
@@ -180,6 +324,7 @@ def transcribe_with_whisper(
     )
 
     segments: list[dict[str, Any]] = []
+    all_words: list[dict[str, Any]] = []
     for seg in raw_segments:
         words = [
             {
@@ -189,7 +334,9 @@ def transcribe_with_whisper(
                 "probability": round(float(w.probability), 4),
             }
             for w in (seg.words or [])
+            if w.word.strip()
         ]
+        all_words.extend(words)
         segments.append(
             {
                 "start": round(float(seg.start), 3),
@@ -199,19 +346,85 @@ def transcribe_with_whisper(
             }
         )
 
+    if script_text and script_text.strip():
+        all_words = reconcile_words_with_script(all_words, script_text)
+        segments = group_words_into_segments(all_words, max_words=5)
+
     return {
         "language": info.language,
         "duration": round(float(info.duration), 3),
         "segments": segments,
+        "words": all_words,
     }
 
 
-def cmd_tts(args: argparse.Namespace) -> None:
-    """Handle the `tts` subcommand."""
-    text = Path(args.file).read_text(encoding="utf-8") if args.file else args.text
-    if not text or not text.strip():
-        raise SystemExit("Error: provide non-empty text or --file.")
+def group_words_into_segments(
+    words: list[dict[str, Any]],
+    max_words: int = 5,
+) -> list[dict[str, Any]]:
+    """Group word timings into readable 3-5 word caption phrases."""
+    segments: list[dict[str, Any]] = []
+    for i in range(0, len(words), max_words):
+        chunk = words[i : i + max_words]
+        if not chunk:
+            continue
+        segments.append(
+            {
+                "start": chunk[0]["start"],
+                "end": chunk[-1]["end"],
+                "text": " ".join(w["word"] for w in chunk),
+                "words": chunk,
+            }
+        )
+    return segments
 
+
+def read_text_arg(text: str, file_arg: str | None) -> str:
+    """Resolve inline text or UTF-8 file text."""
+    resolved = Path(file_arg).read_text(encoding="utf-8") if file_arg else text
+    if not resolved or not resolved.strip():
+        raise SystemExit("Error: provide non-empty text or --file.")
+    return resolved.strip()
+
+
+def cmd_piper(args: argparse.Namespace) -> None:
+    """Generate local Piper WAV narration and optional Whisper captions."""
+    text = read_text_arg(args.text, args.file)
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    raw_wav = out_dir / f"{args.name}.raw.wav" if args.normalize else out_dir / f"{args.name}.wav"
+    final_wav = out_dir / f"{args.name}.wav"
+
+    generate_piper_tts(
+        text=text,
+        model_path=Path(args.voice_model),
+        wav_path=raw_wav,
+        speed=args.speed,
+        sentence_silence=args.sentence_silence,
+        speaker_id=args.speaker_id,
+    )
+
+    if args.normalize:
+        normalize_audio_ffmpeg(raw_wav, final_wav)
+        raw_wav.unlink(missing_ok=True)
+
+    duration = probe_duration(final_wav)
+    print(f"Piper WAV: {final_wav} ({duration}s)")
+
+    if args.captions:
+        result = transcribe_with_whisper(
+            final_wav,
+            model_name=args.whisper_model,
+            language=args.language,
+            script_text=text,
+        )
+        paths = write_caption_files(result["segments"], result["words"], out_dir / args.name)
+        print(f"Captions:  {paths['remotion']}, {paths['srt']}, {paths['vtt']}")
+
+
+def cmd_tts(args: argparse.Namespace) -> None:
+    """Generate Edge TTS fallback audio + word timings."""
+    text = read_text_arg(args.text, args.file)
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     raw_audio = out_dir / f"{args.name}.raw.mp3" if args.normalize else out_dir / f"{args.name}.mp3"
@@ -219,7 +432,7 @@ def cmd_tts(args: argparse.Namespace) -> None:
 
     words = asyncio.run(
         generate_edge_tts(
-            text=text.strip(),
+            text=text,
             voice=args.voice,
             rate=args.rate,
             pitch=args.pitch,
@@ -231,23 +444,15 @@ def cmd_tts(args: argparse.Namespace) -> None:
         normalize_audio_ffmpeg(raw_audio, final_audio)
         raw_audio.unlink(missing_ok=True)
 
-    timings_path = out_dir / f"{args.name}.edge_words.json"
-    timings_path.write_text(
-        json.dumps({"voice": args.voice, "words": words}, indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
-
-    segments = [
-        {"start": w["start"], "end": w["end"], "text": w["word"], "words": [w]}
-        for w in words
-    ]
-    caption_paths = write_caption_files(segments, out_dir / args.name)
+    segments = group_words_into_segments(words, max_words=5)
+    paths = write_caption_files(segments, words, out_dir / args.name)
 
     if args.whisper:
         whisper_result = transcribe_with_whisper(
             final_audio,
             model_name=args.model,
             language=args.language,
+            script_text=text,
         )
         whisper_json = out_dir / f"{args.name}.whisper.json"
         whisper_json.write_text(
@@ -256,13 +461,12 @@ def cmd_tts(args: argparse.Namespace) -> None:
         )
         print(f"Whisper JSON: {whisper_json}")
 
-    print(f"Audio:        {final_audio}")
-    print(f"Word timings: {timings_path}")
-    print(f"Captions:     {caption_paths['srt']}, {caption_paths['vtt']}, {caption_paths['json']}")
+    print(f"Audio:    {final_audio} ({probe_duration(final_audio)}s)")
+    print(f"Captions: {paths['remotion']}, {paths['srt']}, {paths['vtt']}, {paths['json']}")
 
 
 def cmd_transcribe(args: argparse.Namespace) -> None:
-    """Handle the `transcribe` subcommand."""
+    """Transcribe media with faster-whisper and optional script reconciliation."""
     media_path = Path(args.input)
     if not media_path.exists():
         raise SystemExit(f"Error: file not found: {media_path}")
@@ -270,15 +474,18 @@ def cmd_transcribe(args: argparse.Namespace) -> None:
     out_stem = Path(args.out_dir) / media_path.stem if args.out_dir else media_path.with_suffix("")
     out_stem.parent.mkdir(parents=True, exist_ok=True)
 
+    script_text = Path(args.script_file).read_text(encoding="utf-8") if args.script_file else args.script
     result = transcribe_with_whisper(
         media_path,
         model_name=args.model,
         language=args.language,
         device=args.device,
         compute_type=args.compute_type,
+        script_text=script_text,
     )
-    paths = write_caption_files(result["segments"], out_stem)
+    paths = write_caption_files(result["segments"], result["words"], out_stem)
     print(f"Language: {result['language']} ({result['duration']}s)")
+    print(f"Remotion: {paths['remotion']}")
     print(f"JSON:     {paths['json']}")
     print(f"SRT:      {paths['srt']}")
     print(f"VTT:      {paths['vtt']}")
@@ -289,7 +496,22 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Viral Reel Studio voice & caption pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    tts = sub.add_parser("tts", help="Generate Edge TTS voiceover + word timings")
+    piper_cmd = sub.add_parser("piper", help="Generate offline Piper TTS WAV + optional captions")
+    piper_cmd.add_argument("text", nargs="?", default="", help="Script text to synthesize")
+    piper_cmd.add_argument("--file", help="Path to UTF-8 text file instead of inline text")
+    piper_cmd.add_argument("--voice-model", default=str(DEFAULT_PIPER_MODEL), help="Path to .onnx Piper model")
+    piper_cmd.add_argument("--speaker-id", type=int, default=0, help="Speaker index for multi-speaker models")
+    piper_cmd.add_argument("--speed", type=float, default=1.05, help="Speech speed multiplier (0.5 to 2.0)")
+    piper_cmd.add_argument("--sentence-silence", type=float, default=0.22, help="Pause between sentences (s)")
+    piper_cmd.add_argument("--name", default="narration", help="Output filename stem")
+    piper_cmd.add_argument("--out-dir", default="assets/audio", help="Output directory")
+    piper_cmd.add_argument("--normalize", action="store_true", help="Normalize to -16 LUFS via FFmpeg")
+    piper_cmd.add_argument("--captions", action="store_true", help="Run Whisper + script alignment for captions")
+    piper_cmd.add_argument("--whisper-model", default="tiny.en", help="Whisper model for --captions")
+    piper_cmd.add_argument("--language", default="en", help="Language code for Whisper")
+    piper_cmd.set_defaults(func=cmd_piper)
+
+    tts = sub.add_parser("tts", help="Generate Edge TTS fallback voiceover + word timings")
     tts.add_argument("text", nargs="?", default="", help="Script text to synthesize")
     tts.add_argument("--file", help="Path to UTF-8 text file instead of inline text")
     tts.add_argument("--voice", default="en-US-AndrewNeural", help="Edge TTS voice name")
@@ -309,6 +531,8 @@ def build_parser() -> argparse.ArgumentParser:
     tr.add_argument("--language", default=None, help="Language code (auto-detect if omitted)")
     tr.add_argument("--device", default="auto", choices=["auto", "cpu", "cuda"], help="Inference device")
     tr.add_argument("--compute-type", default="int8", help="CTranslate2 compute type (int8, float16, float32)")
+    tr.add_argument("--script", default=None, help="Original script text for word reconciliation")
+    tr.add_argument("--script-file", default=None, help="Path to UTF-8 script file for word reconciliation")
     tr.add_argument("--out-dir", default=None, help="Output directory (defaults next to input)")
     tr.set_defaults(func=cmd_transcribe)
 

@@ -1,46 +1,56 @@
-# Viral Reel Studio — Video Engine
+# Viral Reel Studio — Antigravity Animated Shorts Production Agent
 
-This workspace is configured with four core tools for programmatic short-form (9:16) and widescreen video production:
+## Identity & Purpose
+Antigravity operates here as an autonomous **science researcher, creative director, scriptwriter, 2D/2.5D vector animator, lightweight 3D animator, sound designer, video editor, and QC engineer** turning topic prompts into complete, original, educational `1080x1920` (9:16, 30 FPS, H.264 MP4, AAC) YouTube Shorts and Instagram Reels.
 
-1. **HyperFrames (`hyperframes@0.10.28`)** — HTML/CSS/GSAP deterministic video composition and headless Chromium renderer
-2. **FFmpeg (`ffmpeg` / `ffprobe`)** — Media transcoding, audio mixing, loudness normalization, and encoding (`libx264`, `h264_nvenc`, `aac`)
-3. **Whisper (`whisper-cli` + `faster-whisper`)** — Word-level speech-to-text transcription and caption generation (`.json`, `.srt`, `.vtt`)
-4. **Edge TTS (`edge-tts`)** — Neural text-to-speech voiceover generation with subtitle/word timings
+- **No separate dashboard/app:** Antigravity + Remotion Studio (`npm run dev` inside `video-engine/`) are the production interface.
+- **Primary Visual Style:** Premium cinematic **2D and 2.5D vector animation** — articulated multi-layer SVG illustrations, scientific cutaways (`<clipPath>` / `<mask>`), layered parallax backgrounds, dynamic lighting/caustics, kinetic typography, and word-synchronised captions.
+- **Primary Engine:** **Remotion (`video-engine/`)** (`4.0.549`) + optional lightweight Three.js (`@remotion/three`).
+- **Alternative Engine:** **HyperFrames (`0.10.28`)** at workspace root (`index.html`, `compositions/`), retained and functional.
 
 ## Directory Layout
 
-- `index.html` — Root HyperFrames composition (`1080x1920` portrait by default)
-- `compositions/` — Reusable sub-compositions (`data-composition-src`)
-- `assets/` — Prepared audio, video, and image assets used by compositions
-- `Raw Footage/` — Source clips and recordings
-- `Style Reference/` — Visual/motion references
-- `Export/` — Rendered `.mp4` / `.webm` outputs
-- `scripts/voice_pipeline.py` — End-to-end Edge TTS + Whisper + FFmpeg helper script
+- `.agents/skills/` — Official Remotion skills + modular channel production skills (`/create-short`, `comfyui-art`, `viral-research`, `science-fact-check`, `scriptwriter`, `visual-director`, `animation-2d`, `animation-3d`, `voice-production`, `captions`, `sound-design`, `video-quality-check`)
+- `video-engine/` — Primary TypeScript Remotion project (`src/animations/`, `src/components/`, `public/`)
+- `tools/ComfyUI/` — Local ComfyUI server (`--lowvram`, Python 3.12 + PyTorch CUDA `cu128`) reading models from `assets/models/`
+- `scripts/comfy_pipeline.py` — Automated ComfyUI API client (SD 1.5, LoRA, ControlNet Canny, RealESRGAN upscaling, CPU `rembg` transparent foreground extraction, SHA-256 caching, manifest logging)
+- `scripts/voice_pipeline.py` — Unified Piper TTS (local offline primary), Edge TTS (fallback), faster-whisper + script reconciliation, and FFmpeg loudness normalization
+- `assets/` — Organized media library (`models/piper/`, `illustrations/`, `fonts/`, `music/`, `sound-effects/`, `footage/`, `audio/`, `video/`) + `assets/assets-manifest.json`
+- `references/` — Channel visual research & retention guidelines (`references/visual-research.md`)
+- `projects/<slug>/` — Per-Short resumable production folders (`research.md`, `script.md`, `storyboard.json`, `captions.srt`, `review.mp4`, `quality-report.md`, metadata)
+- `exports/` & `Export/` — Approved final videos (never overwrite approved videos without permission; never auto-publish)
+- `compositions/`, `index.html`, `hyperframes.json` — HyperFrames alternative composition workspace
+- `Raw Footage/`, `Style Reference/` — User source clips and style references
 
-## Quick Commands
+## Hardware & License Guardrails
+- **Hardware:** Windows 11 · Intel i5-13450HX · NVIDIA RTX 3050 4 GB VRAM · 16 GB RAM. Keep Remotion render concurrency at `2` (`video-engine/remotion.config.ts`) and keep Three.js scenes low-poly without heavy shaders.
+- **Commercial Licensing:** Default Piper voice `en_US-libritts_r-medium` uses **CC BY 4.0** (commercial use permitted). Never use non-commercial voice models (`lessac`, `ryan`) or unlicensed music/SFX. Track all external assets in `assets/assets-manifest.json`.
+- **Never claim visual verification** without actually rendering and inspecting representative frames (`read_file` on PNG stills) plus `ffprobe`.
 
-### HyperFrames (Node.js)
+## Core Commands
+
+### Remotion (`video-engine/`)
 ```powershell
-npm run dev                  # Start Studio preview in browser
-npm run check                # Validate lint, runtime, layout, motion, and contrast
-npm run render               # Render index.html -> Export/output.mp4
-npm run doctor               # Check system dependencies
-npx hyperframes snapshot --at 0,2,4
-npx hyperframes transcribe assets/audio/voice.mp3 --to srt
+cd video-engine
+npm run lint                                       # ESLint + TypeScript check
+npm run dev                                        # Launch Remotion Studio preview
+npx remotion compositions                          # List available compositions
+npx remotion render CrocodileSmoke ..\projects\smoke-test\review.mp4 --concurrency=2
 ```
 
-### Edge TTS & Whisper (Python `.venv`)
+### Voice & Captions (`.venv`)
 ```powershell
-# Generate voiceover + Whisper word-level transcript (JSON/SRT/VTT)
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py tts "Your hook text here" --voice en-US-AndrewNeural --name hook
+# Local offline Piper WAV + Whisper captions aligned to script
+.\.venv\Scripts\python.exe scripts\voice_pipeline.py piper "Your narration" --name narration --out-dir video-engine\public\my-short --normalize --captions
 
-# Transcribe existing footage or audio with word-level timestamps
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py transcribe "Raw Footage\clip.mp4" --model small.en
+# Edge TTS fallback
+.\.venv\Scripts\python.exe scripts\voice_pipeline.py tts "Your narration" --voice en-US-AndrewNeural --name narration --out-dir video-engine\public\my-short --normalize
 ```
 
-## HyperFrames Composition Rules
-
-1. Every timed element needs `data-start` and `data-duration` (seconds) and `class="clip"`.
-2. Register one paused root timeline per composition on `window.__timelines["<id>"] = gsap.timeline({ paused: true })`.
-3. Only deterministic logic in compositions — no `Date.now()`, `Math.random()`, or live network fetches during render.
-4. Always run `npm run check` and inspect `npx hyperframes snapshot` frames before final `npm run render`.
+### HyperFrames (Alternative Engine, workspace root)
+```powershell
+npm run dev       # HyperFrames Studio preview
+npm run check     # Lint + runtime + layout + contrast check
+npm run render    # Render index.html -> Export/output.mp4
+npm run doctor    # System dependency check
+```

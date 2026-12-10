@@ -14,3 +14,12 @@ projects/*/render*
 exports/*.mp4
 assets/models/piper/*.onnx
 assets/models/piper/*.onnx.json
+
+tools/ComfyUI/
+assets/models/
+video-engine/.agents/
+.cache/
+projects/**/*.mp4
+projects/**/*.wav
+projects/**/*.mp3
+video-engine/public/smoke/*.wav
