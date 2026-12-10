@@ -13,11 +13,12 @@ import {
   springProgress,
   waveCycle,
 } from "../animations/primitives";
+import { ArticulatedCrocodile } from "../components/ArticulatedCrocodile";
 
 const PILLS = [
-  { label: "01 · Watertight Palatal Valve", color: "#38bdf8", start: 12 },
-  { label: "02 · 4,000 Replacement Teeth", color: "#a3e635", start: 34 },
-  { label: "03 · Fingertip-Sensitive Sensors", color: "#facc15", start: 56 },
+  { label: "01 · Watertight Palatal Valve", color: "#38bdf8", start: 9 },
+  { label: "02 · 4,000 Replacement Teeth", color: "#a3e635", start: 40 },
+  { label: "03 · Fingertip-Sensitive Sensors", color: "#facc15", start: 67 },
 ];
 
 export const Scene5Payoff: React.FC = () => {
@@ -62,51 +63,12 @@ export const Scene5Payoff: React.FC = () => {
             </linearGradient>
           </defs>
 
-          <g transform={`translate(${crocGlideX}, ${crocGlideY})`}>
-            <path
-              d={`M 180 1205 Q 85 ${1225 + tailSweep} 12 1185 Q 82 ${1265 + tailSweep} 215 1258 Z`}
-              fill="#112217"
-            />
-            <path
-              d="M 165 1225 Q 320 1055 565 1048 Q 765 1048 860 1125 Q 885 1190 775 1242 Q 520 1280 245 1265 Z"
-              fill="#172e1e"
-            />
-            {[255, 310, 365, 420, 475].map((px, i) => (
-              <path
-                key={i}
-                d={`M ${px} 1070 L ${px + 18} 1038 L ${px + 42} 1068 Z`}
-                fill="#2e4e35"
-                stroke="#112217"
-                strokeWidth={2}
-              />
-            ))}
-            <path
-              d="M 525 1070 Q 705 1075 885 1046 Q 910 1046 902 1068 Q 745 1104 540 1100 Z"
-              fill="#203827"
-              stroke="#0d1b12"
-              strokeWidth={3}
-            />
-            {[630, 674, 718, 762, 806, 848, 880].map((tx, idx) => (
-              <polygon
-                key={idx}
-                points={`${tx},1054 ${tx + 7},1034 ${tx + 14},1056`}
-                fill="#f1f5f9"
-              />
-            ))}
-            <path
-              d="M 450 1055 Q 475 985 522 970 Q 558 928 595 946 Q 638 965 692 982 Q 815 998 894 992 Q 924 992 926 1018 Q 926 1044 892 1048 Q 725 1068 530 1065 Z"
-              fill="#2f4f36"
-              stroke="#102115"
-              strokeWidth={3.5}
-            />
-            <ellipse cx={890} cy={995} rx={19} ry={11} fill="#2e4d34" stroke="#132619" strokeWidth={2.5} />
-            <ellipse cx={893} cy={994} rx={7} ry={4} fill="#07110a" />
-            <ellipse cx={590} cy={944} rx={22} ry={17} fill="#233b28" stroke="#0f1e13" strokeWidth={2.5} />
-            <ellipse cx={593} cy={945} rx={12} ry={11} fill="#eab308" />
-            <ellipse cx={594} cy={945} rx={2.4} ry={9} fill="#050806" />
-            <ellipse cx={547} cy={957} rx={17} ry={14} fill="#eab308" stroke="#102115" strokeWidth={2.5} />
-            <ellipse cx={548} cy={957} rx={3.2} ry={12} fill="#040806" />
-          </g>
+          <ArticulatedCrocodile
+            translateX={crocGlideX}
+            translateY={crocGlideY}
+            tailSwing={tailSweep}
+            showLimbs
+          />
 
           <rect x={0} y={1045} width={1080} height={875} fill="url(#s5Water)" />
           <path

@@ -7,6 +7,15 @@
   },
   "assets": [
     {
+      "id": "kokoro-v1-0-onnx",
+      "type": "voice-model",
+      "path": "assets/models/kokoro/kokoro-v1.0.onnx",
+      "source": "https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0",
+      "license": "Apache-2.0 (Kokoro-82M weights & voices-v1.0.bin; MIT wrapper)",
+      "commercialUse": true,
+      "notes": "Primary offline CPU neural narration engine (am_michael, am_fenrir, bm_george, am_onyx, af_heart)."
+    },
+    {
       "id": "piper-en_US-libritts_r-medium",
       "type": "voice-model",
       "path": "assets/models/piper/en_US-libritts_r-medium.onnx",

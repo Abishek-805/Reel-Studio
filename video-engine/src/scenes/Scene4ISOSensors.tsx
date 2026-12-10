@@ -66,8 +66,18 @@ export const Scene4ISOSensors: React.FC = () => {
         <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
           <defs>
             <linearGradient id="s4Snout" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#263f2c" />
-              <stop offset="100%" stopColor="#0f1d14" />
+              <stop offset="0%" stopColor="#3c6244" />
+              <stop offset="48%" stopColor="#243c29" />
+              <stop offset="100%" stopColor="#0d1a11" />
+            </linearGradient>
+            <radialGradient id="s4Iris" cx="45%" cy="40%" r="55%">
+              <stop offset="0%" stopColor="#fef08a" />
+              <stop offset="55%" stopColor="#eab308" />
+              <stop offset="100%" stopColor="#854d0e" />
+            </radialGradient>
+            <linearGradient id="s4Tooth" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#ffffff" />
+              <stop offset="100%" stopColor="#cbd5e1" />
             </linearGradient>
           </defs>
 
@@ -99,30 +109,62 @@ export const Scene4ISOSensors: React.FC = () => {
 
           {/* Armored Close-Up Crocodile Head & Jawline */}
           <path
-            d="M -20 1120 L -20 960 Q 120 905 210 895 Q 275 860 325 892 Q 420 935 675 965 Q 725 975 725 1020 Q 725 1068 665 1075 Q 420 1105 200 1100 L -20 1120 Z"
+            d="M -20 1126 L -20 950 C 58 924, 146 898, 206 888 C 252 848, 306 858, 340 896 C 430 936, 560 956, 682 966 C 728 970, 740 1018, 708 1048 C 672 1074, 430 1106, 195 1098 L -20 1126 Z"
             fill="url(#s4Snout)"
-            stroke="#334155"
-            strokeWidth={3}
+            stroke="#0e1e13"
+            strokeWidth={3.2}
           />
-          {/* Dorsal scute ridges & nostril */}
-          <path d="M 340 930 Q 505 960 660 982" fill="none" stroke="#4d7553" strokeWidth={4} strokeLinecap="round" opacity={0.7} />
-          <path d="M 360 956 Q 520 982 670 1002" fill="none" stroke="#102115" strokeWidth={3} strokeLinecap="round" opacity={0.75} />
-          <ellipse cx={680} cy={975} rx={16} ry={9} fill="#08120c" stroke="#4d7553" strokeWidth={2} />
-
-          {/* Lower Jaw + Teeth */}
+          {/* Moonlit Rim Highlight & Dermal Scale Contours */}
           <path
-            d="M 190 1095 Q 440 1112 685 1074 Q 710 1082 695 1108 Q 480 1148 180 1138 Z"
-            fill="#14261a"
-            stroke="#1e293b"
+            d="M 218 892 C 254 854, 304 862, 338 898 C 432 938, 564 958, 694 970"
+            fill="none"
+            stroke="#5eead4"
+            strokeOpacity={0.35}
+            strokeWidth={4}
+            strokeLinecap="round"
+          />
+          <path d="M 340 930 Q 505 960 660 982" fill="none" stroke="#53815b" strokeWidth={3.5} strokeLinecap="round" opacity={0.72} />
+          <path d="M 360 958 Q 520 984 670 1004" fill="none" stroke="#102115" strokeWidth={2.8} strokeLinecap="round" opacity={0.78} />
+          {/* Cheek Scale Polygons */}
+          <path
+            d="M 110 988 L 154 974 L 176 1004 L 130 1020 Z M 164 1002 L 208 990 L 228 1020 L 182 1034 Z"
+            fill="#1f3825"
+            fillOpacity={0.55}
+            stroke="#0f1f14"
+            strokeWidth={1.6}
+          />
+          {/* Sculpted Dorsal Nostril Boss */}
+          <ellipse cx={682} cy={974} rx={19} ry={11} fill="#2c4d33" stroke="#0e1d12" strokeWidth={2.4} />
+          <ellipse cx={685} cy={973} rx={7} ry={4} fill="#060e08" />
+
+          {/* Lower Jaw + Curved Conical Interlocking Teeth */}
+          <path
+            d="M -20 1102 Q 190 1096 440 1112 Q 580 1102 686 1072 C 714 1074, 718 1098, 694 1112 C 482 1152, 220 1148, -20 1142 Z"
+            fill="#14281b"
+            stroke="#0e1c13"
             strokeWidth={3}
           />
-          {[330, 395, 460, 525, 590, 650].map((tx, i) => (
-            <polygon key={i} points={`${tx},1084 ${tx + 9},1058 ${tx + 18},1086`} fill="#e2e8f0" />
+          {[330, 392, 456, 518, 582, 644].map((tx, i) => (
+            <path
+              key={i}
+              d={`M ${tx} 1086 Q ${tx + 8} ${1054 + (i % 2) * 5} ${tx + 17} 1086 Z`}
+              fill="url(#s4Tooth)"
+              stroke="#64748b"
+              strokeWidth={1}
+            />
           ))}
 
-          {/* Glowing Golden Predator Eye */}
-          <ellipse cx={255} cy={908} rx={28} ry={22} fill="#eab308" stroke="#060c08" strokeWidth={3} />
-          <ellipse cx={257} cy={908} rx={4.5} ry={17} fill="#040806" />
+          {/* Armored Brow Crest + Glowing Golden Predator Eye */}
+          <path
+            d="M 205 928 Q 240 854 298 878 Q 318 906 292 940 Q 242 952 205 928 Z"
+            fill="#34563b"
+            stroke="#0d1b12"
+            strokeWidth={3}
+          />
+          <ellipse cx={255} cy={908} rx={26} ry={21} fill="#08120b" />
+          <ellipse cx={256} cy={908} rx={22} ry={18} fill="url(#s4Iris)" />
+          <ellipse cx={257} cy={908} rx={4.2} ry={15} fill="#040806" />
+          <circle cx={249} cy={900} r={4} fill="#ffffff" opacity={0.9} />
 
           {/* Trigeminal Neural Pathway Firing to Brain */}
           <path
@@ -176,19 +218,19 @@ export const Scene4ISOSensors: React.FC = () => {
         title="Dome Pressure Sensors"
         subtitle="More sensitive than human fingertips"
         startFrame={24}
-        endFrame={196}
+        endFrame={226}
         accentColor="#a3e635"
       />
       <AnatomicalCallout
         anchorX={245}
         anchorY={985}
-        cardX={485}
-        cardY={640}
-        cardWidth={375}
+        cardX={545}
+        cardY={635}
+        cardWidth={365}
         title="Trigeminal Nerve"
         subtitle="Maps prey location in pitch darkness"
         startFrame={68}
-        endFrame={196}
+        endFrame={226}
         accentColor="#38bdf8"
       />
 

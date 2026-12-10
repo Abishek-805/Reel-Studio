@@ -31,6 +31,8 @@ from faster_whisper import WhisperModel
 from piper_tts import PiperVoice, SynthesisConfig
 
 DEFAULT_PIPER_MODEL = Path("assets/models/piper/en_US-libritts_r-medium.onnx")
+KOKORO_PYTHON = Path(".venv-kokoro/Scripts/python.exe")
+KOKORO_SCRIPT = Path("scripts/kokoro_tts.py")
 
 
 def format_timestamp_srt(seconds: float) -> str:
@@ -387,6 +389,52 @@ def read_text_arg(text: str, file_arg: str | None) -> str:
     return resolved.strip()
 
 
+def cmd_kokoro(args: argparse.Namespace) -> None:
+    """Generate local Kokoro-82M CPU WAV narration and optional Whisper captions."""
+    text = read_text_arg(args.text, args.file)
+    if not KOKORO_PYTHON.exists():
+        raise SystemExit(f"Error: Kokoro venv python not found: {KOKORO_PYTHON}")
+
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    raw_wav = out_dir / f"{args.name}.raw.wav" if args.normalize else out_dir / f"{args.name}.wav"
+    final_wav = out_dir / f"{args.name}.wav"
+
+    cmd = [
+        str(KOKORO_PYTHON),
+        str(KOKORO_SCRIPT),
+        text,
+        "--voice",
+        args.voice,
+        "--speed",
+        str(args.speed),
+        "--sentence-pause",
+        str(args.sentence_pause),
+        "--clause-pause",
+        str(args.clause_pause),
+        "--out",
+        str(raw_wav),
+    ]
+    subprocess.run(cmd, check=True)
+
+    if args.normalize:
+        normalize_audio_ffmpeg(raw_wav, final_wav)
+        raw_wav.unlink(missing_ok=True)
+
+    duration = probe_duration(final_wav)
+    print(f"Kokoro WAV: {final_wav} ({duration}s, voice={args.voice})")
+
+    if args.captions:
+        result = transcribe_with_whisper(
+            final_wav,
+            model_name=args.whisper_model,
+            language=args.language,
+            script_text=text,
+        )
+        paths = write_caption_files(result["segments"], result["words"], out_dir / args.name)
+        print(f"Captions:   {paths['remotion']}, {paths['srt']}, {paths['vtt']}")
+
+
 def cmd_piper(args: argparse.Namespace) -> None:
     """Generate local Piper WAV narration and optional Whisper captions."""
     text = read_text_arg(args.text, args.file)
@@ -495,6 +543,21 @@ def build_parser() -> argparse.ArgumentParser:
     """Build CLI argument parser."""
     parser = argparse.ArgumentParser(description="Viral Reel Studio voice & caption pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
+
+    kokoro_cmd = sub.add_parser("kokoro", help="Generate offline Kokoro-82M CPU WAV + optional captions")
+    kokoro_cmd.add_argument("text", nargs="?", default="", help="Script text to synthesize")
+    kokoro_cmd.add_argument("--file", help="Path to UTF-8 text file instead of inline text")
+    kokoro_cmd.add_argument("--voice", default="am_michael", help="Kokoro voice (am_michael, am_fenrir, bm_george, am_onyx, af_heart)")
+    kokoro_cmd.add_argument("--speed", type=float, default=0.96, help="Speech speed multiplier")
+    kokoro_cmd.add_argument("--sentence-pause", type=float, default=0.36, help="Pause between sentences (s)")
+    kokoro_cmd.add_argument("--clause-pause", type=float, default=0.14, help="Pause at clauses (s)")
+    kokoro_cmd.add_argument("--name", default="narration", help="Output filename stem")
+    kokoro_cmd.add_argument("--out-dir", default="assets/audio", help="Output directory")
+    kokoro_cmd.add_argument("--normalize", action="store_true", help="Normalize to -16 LUFS via FFmpeg")
+    kokoro_cmd.add_argument("--captions", action="store_true", help="Run Whisper + script alignment for captions")
+    kokoro_cmd.add_argument("--whisper-model", default="small.en", help="Whisper model for --captions")
+    kokoro_cmd.add_argument("--language", default="en", help="Language code for Whisper")
+    kokoro_cmd.set_defaults(func=cmd_kokoro)
 
     piper_cmd = sub.add_parser("piper", help="Generate offline Piper TTS WAV + optional captions")
     piper_cmd.add_argument("text", nargs="?", default="", help="Script text to synthesize")

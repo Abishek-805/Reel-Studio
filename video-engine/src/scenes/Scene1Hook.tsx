@@ -14,6 +14,7 @@ import {
   springProgress,
   waveCycle,
 } from "../animations/primitives";
+import { ArticulatedCrocodile } from "../components/ArticulatedCrocodile";
 
 const WATERLINE_Y = 1045;
 
@@ -96,16 +97,6 @@ export const Scene1Hook: React.FC = () => {
         {/* Articulated Emerging Crocodile Rig + Water Cutaway */}
         <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
           <defs>
-            <linearGradient id="s1Skin" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#3f6445" />
-              <stop offset="55%" stopColor="#26402c" />
-              <stop offset="100%" stopColor="#122217" />
-            </linearGradient>
-            <radialGradient id="s1Iris" cx="45%" cy="40%" r="55%">
-              <stop offset="0%" stopColor="#fef08a" />
-              <stop offset="55%" stopColor="#eab308" />
-              <stop offset="100%" stopColor="#854d0e" />
-            </radialGradient>
             <linearGradient id="s1Water" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stopColor="#14b8a6" stopOpacity="0.26" />
               <stop offset="35%" stopColor="#083842" stopOpacity="0.52" />
@@ -113,83 +104,15 @@ export const Scene1Hook: React.FC = () => {
             </linearGradient>
           </defs>
 
-          <g transform={`translate(0, ${crocY}) rotate(${headPitch}, 540, 1020)`}>
-            {/* Submerged body & undulating tail */}
-            <path
-              d={`M 180 1205 Q 85 ${1225 + tailSwing} 12 1185 Q 82 ${1265 + tailSwing} 215 1258 Z`}
-              fill="#112217"
-            />
-            <path
-              d="M 165 1225 Q 320 1055 565 1048 Q 765 1048 860 1125 Q 885 1190 775 1242 Q 520 1280 245 1265 Z"
-              fill="#172e1e"
-            />
-            {[255, 310, 365, 420, 475].map((px, i) => (
-              <path
-                key={i}
-                d={`M ${px} 1070 L ${px + 18} 1038 L ${px + 42} 1068 Z`}
-                fill="#2e4e35"
-                stroke="#112217"
-                strokeWidth={2}
-              />
-            ))}
-
-            {/* Articulated Lower Jaw */}
-            <g transform={`rotate(${jawBreath}, 555, 1060)`}>
-              <path
-                d="M 525 1070 Q 705 1075 885 1046 Q 910 1046 902 1068 Q 745 1104 540 1100 Z"
-                fill="#203827"
-                stroke="#0d1b12"
-                strokeWidth={3}
-              />
-              {[630, 674, 718, 762, 806, 848, 880].map((tx, idx) => (
-                <polygon
-                  key={idx}
-                  points={`${tx},1054 ${tx + 7},1034 ${tx + 14},1056`}
-                  fill="#f1f5f9"
-                />
-              ))}
-            </g>
-
-            {/* Armored Upper Skull & Snout */}
-            <path
-              d="M 450 1055 Q 475 985 522 970 Q 558 928 595 946 Q 638 965 692 982 Q 815 998 894 992 Q 924 992 926 1018 Q 926 1044 892 1048 Q 725 1068 530 1065 Z"
-              fill="url(#s1Skin)"
-              stroke="#102115"
-              strokeWidth={3.5}
-            />
-            {[620, 656, 694, 732, 770, 808, 844, 878].map((rx, idx) => (
-              <circle
-                key={idx}
-                cx={rx}
-                cy={1038 + (idx % 2) * 5}
-                r={3.4}
-                fill="#09140d"
-                stroke="#86efac"
-                strokeOpacity={0.45}
-                strokeWidth={1.2}
-              />
-            ))}
-
-            {/* Nostril Boss */}
-            <ellipse cx={890} cy={995} rx={19} ry={11} fill="#2e4d34" stroke="#132619" strokeWidth={2.5} />
-            <ellipse cx={893} cy={994} rx={7} ry={4} fill="#07110a" />
-
-            {/* Far & Near Golden Eyes */}
-            <ellipse cx={590} cy={944} rx={22} ry={17} fill="#233b28" stroke="#0f1e13" strokeWidth={2.5} />
-            <ellipse cx={593} cy={945} rx={12} ry={11 * blink} fill="url(#s1Iris)" />
-            <ellipse cx={594} cy={945} rx={2.4} ry={9 * blink} fill="#050806" />
-
-            <path
-              d="M 505 972 Q 535 918 578 935 Q 594 958 575 982 Q 535 992 505 972 Z"
-              fill="#36573b"
-              stroke="#102115"
-              strokeWidth={3}
-            />
-            <ellipse cx={546} cy={957} rx={21} ry={16 * blink} fill="#0b150e" />
-            <ellipse cx={547} cy={957} rx={17} ry={14 * blink} fill="url(#s1Iris)" />
-            <ellipse cx={548} cy={957} rx={3.2} ry={12 * blink} fill="#040806" />
-            <circle cx={542} cy={951} r={3.5} fill="#ffffff" opacity={0.9 * blink} />
-          </g>
+          <ArticulatedCrocodile
+            translateY={crocY}
+            pitchDeg={headPitch}
+            jawOpenDeg={jawBreath}
+            tailSwing={tailSwing}
+            blink={blink}
+            nostrilScale={1 + 0.08 * Math.max(0, waveCycle(frame, 46))}
+            showLimbs
+          />
 
           {/* Waterline & Ripples */}
           <path

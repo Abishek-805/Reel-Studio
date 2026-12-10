@@ -1,5 +1,6 @@
 node_modules/
 .venv/
+.venv-kokoro/
 __pycache__/
 *.pyc
 .hyperframes/
@@ -23,5 +24,13 @@ projects/**/*.mp4
 projects/**/*.wav
 projects/**/*.mp3
 projects/**/frames/
+projects/**/frames-v2/
+projects/**/frames-v2-qc/
+projects/**/frames-qc/
+assets/voice-samples/**/*.wav
+archive/**/*.mp4
+archive/**/*.wav
+archive/**/*.mp3
 video-engine/public/**/*.wav
+video-engine/public/**/*.mp3
 video-engine/public/**/_stems/

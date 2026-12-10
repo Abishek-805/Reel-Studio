@@ -14,14 +14,15 @@ import {
   waveCycle,
 } from "../animations/primitives";
 import { AnatomicalCallout } from "../components/AnatomicalCallout";
+import { ArticulatedCrocodile } from "../components/ArticulatedCrocodile";
 
 export const Scene2PalatalValve: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
-  // Beat A (0..175): 90% submerged + nictitating membrane sweep
-  // Beat B (175..376): Zoom into anatomical cutaway of jaw opening & palatal valve sealing throat
-  const cutawayTransition = interpolate(frame, [155, 195], [0, 1], {
+  // Beat A (0..165): 90% submerged + nictitating membrane sweep
+  // Beat B (165..371): Zoom into anatomical cutaway of jaw opening & palatal valve sealing throat
+  const cutawayTransition = interpolate(frame, [155, 185], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
@@ -34,13 +35,13 @@ export const Scene2PalatalValve: React.FC = () => {
     easing: easeInOutCubic,
   });
 
-  // Jaw opens 0 -> 24 deg underwater in Beat B while palatal valve seals throat
-  const jawOpenAngle = interpolate(frame, [195, 255, 345], [2, 24, 18], {
+  // Jaw opens underwater in Beat B while palatal valve seals throat
+  const jawOpenAngle = interpolate(frame, [185, 250, 355], [2, 24, 18], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
-  const valveSealAngle = interpolate(frame, [195, 240], [-36, 0], {
+  const valveSealAngle = interpolate(frame, [185, 232], [-36, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
@@ -71,58 +72,39 @@ export const Scene2PalatalValve: React.FC = () => {
         <svg width={1080} height={1920} viewBox="0 0 1080 1920">
           <defs>
             <linearGradient id="s2WaterLine" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stopColor="#14b8a6" stopOpacity="0.18" />
-              <stop offset="100%" stopColor="#03121a" stopOpacity="0.72" />
+              <stop offset="0%" stopColor="#14b8a6" stopOpacity="0.22" />
+              <stop offset="45%" stopColor="#072b38" stopOpacity="0.54" />
+              <stop offset="100%" stopColor="#020c12" stopOpacity="0.82" />
             </linearGradient>
           </defs>
 
-          {/* Waterline high in frame to emphasize 90% submerged depth */}
-          <rect x={0} y={810} width={1080} height={1110} fill="url(#s2WaterLine)" />
+          {/* Articulated crocodile: eyes at y~799 and nostril at y~836 breaking 840px waterline */}
+          <ArticulatedCrocodile
+            translateY={-158 + 5 * waveCycle(frame, 55)}
+            nictitatingSweep={nictitatingSweep}
+            showLimbs
+          />
+
+          {/* Semi-transparent underwater tint over submerged 90% body */}
+          <rect x={0} y={840} width={1080} height={1080} fill="url(#s2WaterLine)" />
           <path
-            d={`M -40 810 Q ${270 + 25 * waveCycle(frame, 60)} 796 540 810 T 1120 806`}
+            d={`M -40 840 Q ${270 + 25 * waveCycle(frame, 60)} 826 540 840 T 1120 836`}
             fill="none"
             stroke="#5eead4"
             strokeWidth={4}
+            strokeOpacity={0.85}
           />
-
-          {/* Full submerged body silhouette */}
-          <g transform={`translate(0, ${5 * waveCycle(frame, 55)})`}>
-            <path
-              d="M 110 1090 Q 40 1120 12 1065 Q 60 1155 170 1140 L 290 1125 Q 480 1165 730 1095 Q 810 1055 775 1005 Q 620 960 470 965 Q 290 980 110 1090 Z"
-              fill="#1b3424"
-              stroke="#2dd4bf"
-              strokeOpacity={0.35}
-              strokeWidth={2.5}
-            />
-            {/* Foreleg & Hindleg */}
-            <path d="M 520 1095 Q 490 1185 450 1225 Q 485 1230 520 1190 Z" fill="#172d1f" />
-            <path d="M 285 1105 Q 250 1190 215 1220 Q 250 1225 290 1185 Z" fill="#172d1f" />
-
-            {/* Cranial Table & Snout breaking 810px waterline */}
-            <path
-              d="M 465 980 Q 495 812 545 786 Q 582 770 618 796 Q 680 835 885 820 Q 922 820 924 855 Q 924 888 880 894 Q 705 918 525 975 Z"
-              fill="#2e4f36"
-              stroke="#102115"
-              strokeWidth={3.5}
-            />
-            {/* Nostril above surface */}
-            <ellipse cx={882} cy={824} rx={16} ry={10} fill="#0b170f" stroke="#38bdf8" strokeWidth={2.5} />
-
-            {/* Eye with animated translucent nictitating membrane */}
-            <ellipse cx={565} cy={804} rx={24} ry={19} fill="#facc15" stroke="#0c1910" strokeWidth={3} />
-            <ellipse cx={566} cy={804} rx={4} ry={15} fill="#040806" />
-            {/* Translucent goggle sweep */}
-            <ellipse
-              cx={565 - 18 * (1 - nictitatingSweep)}
-              cy={804}
-              rx={23 * nictitatingSweep}
-              ry={18}
-              fill="#99f6e4"
-              fillOpacity={0.55}
-              stroke="#5eead4"
-              strokeWidth={1.5}
-            />
-          </g>
+          {/* Subtle air-surface ring highlighting dorsal nostril above waterline */}
+          <ellipse
+            cx={894}
+            cy={836 + 5 * waveCycle(frame, 55)}
+            rx={26}
+            ry={14}
+            fill="none"
+            stroke="#38bdf8"
+            strokeOpacity={0.65}
+            strokeWidth={2.5}
+          />
         </svg>
 
         {/* 90% Submerged Stat Badge */}
@@ -146,8 +128,8 @@ export const Scene2PalatalValve: React.FC = () => {
         </div>
 
         <AnatomicalCallout
-          anchorX={565}
-          anchorY={804}
+          anchorX={547}
+          anchorY={799}
           cardX={460}
           cardY={470}
           cardWidth={370}
@@ -163,79 +145,132 @@ export const Scene2PalatalValve: React.FC = () => {
       <AbsoluteFill style={{ opacity: cutawayTransition }}>
         <svg width={1080} height={1920} viewBox="0 0 1080 1920">
           <defs>
+            <radialGradient id="s2RadialBackdrop" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stopColor="#041520" stopOpacity="0.92" />
+              <stop offset="72%" stopColor="#04131c" stopOpacity="0.72" />
+              <stop offset="100%" stopColor="#031018" stopOpacity="0" />
+            </radialGradient>
             <linearGradient id="cutawayBg" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#1c2f24" />
-              <stop offset="100%" stopColor="#0f1f17" />
+              <stop offset="0%" stopColor="#264332" />
+              <stop offset="55%" stopColor="#172c21" />
+              <stop offset="100%" stopColor="#0d1c15" />
             </linearGradient>
-            <linearGradient id="oralCavity" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#082a38" />
-              <stop offset="100%" stopColor="#0c4a5e" />
+            <linearGradient id="s2ValveMuscle" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#fda4af" />
+              <stop offset="45%" stopColor="#fb7185" />
+              <stop offset="100%" stopColor="#be123c" />
             </linearGradient>
+            <linearGradient id="s2Tooth" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stopColor="#ffffff" />
+              <stop offset="100%" stopColor="#cbd5e1" />
+            </linearGradient>
+            <linearGradient id="s2FadeGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="9%" stopColor="black" />
+              <stop offset="25%" stopColor="white" />
+              <stop offset="100%" stopColor="white" />
+            </linearGradient>
+            <mask id="s2LeftFade" maskUnits="userSpaceOnUse" x={0} y={550} width={1080} height={820}>
+              <rect x={0} y={550} width={1080} height={820} fill="url(#s2FadeGrad)" />
+            </mask>
           </defs>
 
-          {/* Cutaway Outer Card Frame */}
-          <rect
-            x={72}
-            y={560}
-            width={850}
-            height={780}
-            rx={34}
-            fill="rgba(5, 16, 24, 0.9)"
-            stroke="#38bdf8"
-            strokeOpacity={0.55}
-            strokeWidth={3}
+          <ellipse cx={500} cy={955} rx={460} ry={365} fill="url(#s2RadialBackdrop)" />
+
+          <g mask="url(#s2LeftFade)">
+            {/* Throat / Trachea Airway (Behind Palatal Valve) */}
+            <path
+              d="M 105 928 C 225 928, 295 948, 324 1004 L 326 1255 L 222 1255 L 218 1044 C 206 1012, 184 1002, 105 1002 Z"
+              fill="#07222e"
+              stroke="#38bdf8"
+              strokeOpacity={0.75}
+              strokeWidth={2.5}
+            />
+
+            {/* Organic Upper Skull & Cranial Cross-Section */}
+            <path
+              d="M 95 768 C 215 708, 342 666, 446 728 C 495 756, 560 778, 672 794 C 756 806, 822 806, 862 808 C 898 812, 912 850, 886 882 C 864 902, 745 906, 424 898 C 368 870, 314 880, 272 912 L 95 908 Z"
+              fill="url(#cutawayBg)"
+              stroke="#5eead4"
+              strokeOpacity={0.8}
+              strokeWidth={2.8}
+            />
+          {/* Subtle upper palatal mucosa / cranial highlight */}
+          <path
+            d="M 432 886 Q 645 894 856 886"
+            fill="none"
+            stroke="#94a3b8"
+            strokeOpacity={0.38}
+            strokeWidth={4}
+            strokeLinecap="round"
           />
 
-          {/* Throat / Trachea Airway (Behind Palatal Valve) */}
-          <path
-            d="M 150 935 Q 250 935 320 985 L 320 1245 L 220 1245 L 220 1030 Q 190 1005 140 1005 Z"
-            fill="#0a2633"
-            stroke="#38bdf8"
-            strokeWidth={2.5}
-          />
-
-          {/* Upper Skull & Dorsal Nasal Airway */}
-          <path
-            d="M 140 760 Q 340 670 460 755 Q 640 795 855 815 Q 890 820 890 858 Q 890 892 840 898 L 415 898 Q 350 865 290 895 L 140 895 Z"
-            fill="url(#cutawayBg)"
-            stroke="#5eead4"
-            strokeWidth={3}
-          />
           {/* Nasal Airway Canal (Nostril -> Behind Valve) */}
           <path
             d="M 852 824 Q 650 842 420 860 Q 310 870 272 955"
             fill="none"
             stroke="#38bdf8"
-            strokeWidth={14}
+            strokeWidth={16}
             strokeLinecap="round"
-            strokeOpacity={0.35}
+            strokeOpacity={0.28}
           />
           {/* Animated Oxygen Flow Pulse */}
           <path
-            d="M 852 824 Q 650 842 420 860 Q 310 870 272 955 L 272 1210"
+            d="M 852 824 Q 650 842 420 860 Q 310 870 272 955 L 272 1225"
             fill="none"
             stroke="#38bdf8"
-            strokeWidth={6}
+            strokeWidth={5.5}
             strokeDasharray="24 22"
             strokeDashoffset={-airPulse * 140}
             strokeLinecap="round"
           />
 
-          {/* Dorsal Nostril & Eye */}
-          <ellipse cx={854} cy={820} rx={16} ry={10} fill="#06120c" stroke="#38bdf8" strokeWidth={2.5} />
-          <ellipse cx={418} cy={748} rx={22} ry={17} fill="#facc15" stroke="#0b170f" strokeWidth={3} />
-          <ellipse cx={419} cy={748} rx={3.5} ry={13} fill="#040806" />
+          {/* Sculpted Dorsal Nostril & Eye with Brow Crest */}
+          <ellipse cx={854} cy={818} rx={17} ry={10} fill="#06120c" stroke="#38bdf8" strokeWidth={2.4} />
+          <path
+            d="M 380 758 Q 412 710 452 732 Q 460 755 436 772 Z"
+            fill="#2c4e38"
+            stroke="#0e1e13"
+            strokeWidth={2.5}
+          />
+          <ellipse cx={418} cy={748} rx={19} ry={15} fill="#facc15" stroke="#0b170f" strokeWidth={2.5} />
+          <ellipse cx={419} cy={748} rx={3.4} ry={12} fill="#040806" />
+          <circle cx={413} cy={743} r={3} fill="#ffffff" opacity={0.85} />
 
-          {/* Lower Jaw Opening Underwater */}
+          {/* Upper Jaw Conical Teeth */}
+          {[492, 558, 622, 688, 752, 810].map((tx, i) => (
+            <path
+              key={i}
+              d={`M ${tx} 898 Q ${tx + 7} ${924 - (i % 2) * 5} ${tx + 14} 898 Z`}
+              fill="url(#s2Tooth)"
+              stroke="#64748b"
+              strokeWidth={1}
+            />
+          ))}
+
+          {/* Lower Jaw Opening Underwater + Soft Tongue Floor */}
           <g transform={`rotate(${jawOpenAngle}, 340, 955)`}>
             <path
-              d="M 145 960 L 340 960 L 845 930 Q 875 935 870 968 Q 710 1020 340 1025 L 145 1025 Z"
-              fill="#223b2a"
+              d="M 95 962 C 195 954, 295 956, 350 960 C 520 966, 710 946, 848 928 C 882 930, 886 962, 858 980 C 715 1022, 490 1034, 338 1028 L 95 1022 Z"
+              fill="#203b2a"
               stroke="#5eead4"
-              strokeWidth={3}
+              strokeOpacity={0.78}
+              strokeWidth={2.8}
             />
-            {[460, 520, 580, 640, 700, 760, 815].map((tx, i) => (
-              <polygon key={i} points={`${tx},942 ${tx + 9},914 ${tx + 18},942`} fill="#f8fafc" />
+            {/* Fleshy Tongue Cushion */}
+            <path
+              d="M 358 962 C 470 942, 660 944, 780 944 C 720 966, 510 976, 358 972 Z"
+              fill="#be123c"
+              fillOpacity={0.55}
+            />
+            {/* Sculpted Conical Lower Teeth */}
+            {[462, 524, 584, 646, 706, 766, 820].map((tx, i) => (
+              <path
+                key={i}
+                d={`M ${tx} 944 Q ${tx + 8} ${914 + (i % 2) * 4} ${tx + 16} 942 Z`}
+                fill="url(#s2Tooth)"
+                stroke="#64748b"
+                strokeWidth={1}
+              />
             ))}
           </g>
 
@@ -249,9 +284,9 @@ export const Scene2PalatalValve: React.FC = () => {
                 key={idx}
                 cx={dx}
                 cy={dy}
-                r={7}
+                r={6.5}
                 fill="#38bdf8"
-                opacity={1 - p * 0.6}
+                opacity={0.9 * (1 - p * 0.6)}
               />
             );
           })}
@@ -259,11 +294,20 @@ export const Scene2PalatalValve: React.FC = () => {
           {/* Muscular Palatal Valve Hinged at Base of Tongue Sealing Throat */}
           <g transform={`rotate(${valveSealAngle}, 355, 975)`}>
             <path
-              d="M 332 982 Q 320 925 348 890 Q 378 885 385 935 L 372 990 Z"
-              fill="#fb7185"
+              d="M 326 986 C 316 932, 336 882, 366 882 C 392 884, 394 928, 376 992 Z"
+              fill="url(#s2ValveMuscle)"
               stroke="#fecdd3"
-              strokeWidth={3}
+              strokeWidth={2.6}
             />
+            <path
+              d="M 346 968 Q 348 920 364 900"
+              fill="none"
+              stroke="#ffe4e6"
+              strokeOpacity={0.65}
+              strokeWidth={3}
+              strokeLinecap="round"
+            />
+          </g>
           </g>
         </svg>
 
@@ -275,8 +319,8 @@ export const Scene2PalatalValve: React.FC = () => {
           cardWidth={365}
           title="Palatal Valve Seal"
           subtitle="Blocks water from throat when jaws open"
-          startFrame={198}
-          endFrame={374}
+          startFrame={188}
+          endFrame={369}
           accentColor="#fb7185"
         />
         <AnatomicalCallout
@@ -287,8 +331,8 @@ export const Scene2PalatalValve: React.FC = () => {
           cardWidth={365}
           title="Bypass Airway"
           subtitle="Dorsal nostrils route air behind the seal"
-          startFrame={225}
-          endFrame={374}
+          startFrame={210}
+          endFrame={369}
           accentColor="#38bdf8"
         />
       </AbsoluteFill>

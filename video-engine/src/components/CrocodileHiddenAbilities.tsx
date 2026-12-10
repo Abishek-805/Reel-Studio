@@ -28,19 +28,19 @@ export const CrocodileHiddenAbilities: React.FC = () => {
       <Audio src={staticFile("crocodile-hidden-abilities/master_audio.wav")} />
 
       <Series>
-        <Series.Sequence durationInFrames={128}>
+        <Series.Sequence durationInFrames={118}>
           <Scene1Hook />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={376}>
+        <Series.Sequence durationInFrames={371}>
           <Scene2PalatalValve />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={286}>
+        <Series.Sequence durationInFrames={289}>
           <Scene3ToothReplacement />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={198}>
+        <Series.Sequence durationInFrames={230}>
           <Scene4ISOSensors />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={212}>
+        <Series.Sequence durationInFrames={192}>
           <Scene5Payoff />
         </Series.Sequence>
       </Series>

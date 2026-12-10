@@ -17,6 +17,7 @@ Verified on **2026-12-10** inside `c:\Users\ashek\Videos\Viral Reel Studio`.
 | **npm** | `11.17.0` | `npm` (system PATH) |
 | **Python (Primary)** | `3.14.7` | `C:\Python314\python.exe` · `.venv\Scripts\python.exe` |
 | **Python (ComfyUI)** | `3.12.16` | `tools\ComfyUI\.venv\Scripts\python.exe` (via `uv`) |
+| **Python (Kokoro TTS)** | `3.12.16` | `.venv-kokoro\Scripts\python.exe` (via `uv`, isolated CPU runtime) |
 | **uv** | `0.13.13` | `uv` (system PATH) |
 | **Git** | `2.55.0.windows.5` | `git` (system PATH) |
 | **FFmpeg** | `9.0.2-full_build-www.gyan.dev` | `C:\Users\ashek\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg.Shared_Microsoft.Winget.Source_8wekyb3d8bbwe\ffmpeg-9.0.2-full_build-shared\bin\ffmpeg.exe` (`libx264`, `h264_nvenc`, `hevc_nvenc`, `aac`) |
@@ -35,8 +36,9 @@ Verified on **2026-12-10** inside `c:\Users\ashek\Videos\Viral Reel Studio`.
 | **SD 1.5 ControlNet** | `control_v11p_sd15_canny_fp16.safetensors` (`689.1 MiB`, CreativeML Open RAIL-M) | `assets/models/controlnet/` |
 | **Upscaler** | `RealESRGAN_x4plus_anime_6B.pth` (`17.1 MiB`, BSD-3-Clause) | `assets/models/upscale_models/` |
 | **Background Removal** | `rembg 2.0.91` (`onnxruntime 1.32.0`, `u2net.onnx`) | `tools/ComfyUI/.venv` · `assets/models/rembg/` |
-| **Piper TTS (Primary Offline)** | `piper-tts 1.9.0` + `en_US-libritts_r-medium` (**CC BY 4.0**) | `.venv` · `assets/models/piper/` |
-| **Edge TTS (Fallback)** | `edge-tts 7.4.2` | `.venv` |
+| **Kokoro-82M TTS (Primary Offline)** | `kokoro-onnx 0.6.1` (`kokoro-v1.0.onnx` + `voices-v1.0.bin`, **Apache-2.0**, CPU `CPUExecutionProvider`) | `.venv-kokoro` · `assets/models/kokoro/` · `scripts/kokoro_tts.py` |
+| **Piper TTS (Offline Fallback)** | `piper-tts 1.9.0` + `en_US-libritts_r-medium` (**CC BY 4.0**) | `.venv` · `assets/models/piper/` |
+| **Edge TTS (Cloud Fallback)** | `edge-tts 7.4.2` | `.venv` |
 | **Whisper (`whisper.cpp`)** | `b5907` (`whisper-cli.exe`) | `C:\Users\ashek\AppData\Local\Programs\whisper-cpp\Release\whisper-cli.exe` & `C:\Users\ashek\.cache\hyperframes\whisper\whisper.cpp\build\bin\Release\whisper-cli.exe` |
 | **Whisper (Python)** | `faster-whisper 1.2.1` | `.venv` (`scripts/voice_pipeline.py`) |
 
