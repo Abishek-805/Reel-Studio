@@ -1,0 +1,22 @@
+[
+  {
+    "file": "edge_andrew_natural.wav",
+    "engine": "Edge TTS (Cloud)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+0%",
+    "duration_s": 14.16,
+    "measured_wpm": 186.4,
+    "gen_time_s": 6.679,
+    "license": "LGPL wrapper / Unofficial consumer endpoint (NO commercial license)"
+  },
+  {
+    "file": "edge_andrew_energetic.wav",
+    "engine": "Edge TTS (Cloud)",
+    "voice": "en-US-AndrewNeural",
+    "rate": "+8%",
+    "duration_s": 13.104,
+    "measured_wpm": 201.5,
+    "gen_time_s": 5.984,
+    "license": "LGPL wrapper / Unofficial consumer endpoint (NO commercial license)"
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "file": "kokoro_am_michael_conv.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "am_michael",
+    "lang": "en-us",
+    "speed_param": 1.0,
+    "duration_s": 15.936,
+    "measured_wpm": 165.7,
+    "gen_time_s": 5.243,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_am_michael_energetic.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "am_michael",
+    "lang": "en-us",
+    "speed_param": 1.06,
+    "duration_s": 15.232,
+    "measured_wpm": 173.3,
+    "gen_time_s": 4.561,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_am_onyx_conv.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "am_onyx",
+    "lang": "en-us",
+    "speed_param": 1.0,
+    "duration_s": 12.779,
+    "measured_wpm": 206.6,
+    "gen_time_s": 3.741,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_am_onyx_energetic.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "am_onyx",
+    "lang": "en-us",
+    "speed_param": 1.06,
+    "duration_s": 12.203,
+    "measured_wpm": 216.3,
+    "gen_time_s": 3.538,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_bm_george_conv.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "bm_george",
+    "lang": "en-gb",
+    "speed_param": 1.0,
+    "duration_s": 15.104,
+    "measured_wpm": 174.8,
+    "gen_time_s": 4.653,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_bm_george_energetic.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "bm_george",
+    "lang": "en-gb",
+    "speed_param": 1.06,
+    "duration_s": 14.72,
+    "measured_wpm": 179.3,
+    "gen_time_s": 4.227,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_bm_daniel_conv.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "bm_daniel",
+    "lang": "en-gb",
+    "speed_param": 1.0,
+    "duration_s": 12.288,
+    "measured_wpm": 214.8,
+    "gen_time_s": 3.57,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  },
+  {
+    "file": "kokoro_bm_daniel_energetic.wav",
+    "engine": "Kokoro-82M (CPU ONNX)",
+    "voice": "bm_daniel",
+    "lang": "en-gb",
+    "speed_param": 1.06,
+    "duration_s": 11.883,
+    "measured_wpm": 222.2,
+    "gen_time_s": 3.437,
+    "license": "Apache-2.0 weights / MIT kokoro-onnx"
+  }
+]

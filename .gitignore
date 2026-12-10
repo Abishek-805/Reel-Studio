@@ -1,6 +1,7 @@
 node_modules/
 .venv/
 .venv-kokoro/
+.venv-chatterbox/
 __pycache__/
 *.pyc
 .hyperframes/
@@ -29,6 +30,7 @@ projects/**/frames-v2-qc/
 projects/**/frames-qc/
 projects/**/renders/
 assets/voice-samples/**/*.wav
+assets/voice-samples/**/*.mp4
 archive/**/*.mp4
 archive/**/*.wav
 archive/**/*.mp3

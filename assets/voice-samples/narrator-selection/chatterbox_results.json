@@ -1,0 +1,29 @@
+[
+  {
+    "file": "chatterbox_q8_michael_ref.wav",
+    "engine": "Chatterbox-Turbo-ONNX (q8, CPU)",
+    "voice": "Turbo zero-shot <- Kokoro am_michael (Apache-2.0)",
+    "duration_s": 17.16,
+    "measured_wpm": 153.8,
+    "gen_time_s": 266.855,
+    "license": "MIT (ResembleAI/chatterbox-turbo-ONNX) + Apache-2.0 ref prompt"
+  },
+  {
+    "file": "chatterbox_q8_onyx_ref.wav",
+    "engine": "Chatterbox-Turbo-ONNX (q8, CPU)",
+    "voice": "Turbo zero-shot <- Kokoro am_onyx (Apache-2.0)",
+    "duration_s": 12.44,
+    "measured_wpm": 212.2,
+    "gen_time_s": 180.836,
+    "license": "MIT (ResembleAI/chatterbox-turbo-ONNX) + Apache-2.0 ref prompt"
+  },
+  {
+    "file": "chatterbox_q8_george_ref.wav",
+    "engine": "Chatterbox-Turbo-ONNX (q8, CPU)",
+    "voice": "Turbo zero-shot <- Kokoro bm_george (Apache-2.0)",
+    "duration_s": 17.8,
+    "measured_wpm": 148.3,
+    "gen_time_s": 266.14,
+    "license": "MIT (ResembleAI/chatterbox-turbo-ONNX) + Apache-2.0 ref prompt"
+  }
+]
