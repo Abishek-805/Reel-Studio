@@ -31,25 +31,44 @@ export const Scene1Hook: React.FC = () => {
   const progress = interpolate(frame, [0, durationInFrames], [0, 1], {
     easing: easeInOutCubic,
   });
-  const cameraScale = interpolate(progress, [0, 1], [1.0, 1.12]);
-  const bgShiftX = parallaxShift(progress, 0.4, 52);
 
-  const rise = interpolate(frame, [0, 48], [0, 1], {
+  // Dynamic camera push -> jet burst pullback -> chest zoom on question
+  const cameraScale = interpolate(frame, [0, 58, 120, 190, 236], [1.02, 1.12, 1.05, 1.08, 1.24], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: easeInOutCubic,
+  });
+  const bgShiftX = parallaxShift(progress, 0.45, 65);
+
+  // Beat 1 (0..55): 3 hearts glowing on seabed -> Beat 2 (55..115): Sudden siphon jet burst!
+  const swimPose = interpolate(frame, [52, 96, 190, 230], [0, 1, 0.85, 0], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: easeInOutCubic,
+  });
+  const jetBlast = frame >= 60 && frame <= 165 ? 0.65 + 0.35 * Math.sin(frame * 0.38) : 0;
+  const jetSurgeX = interpolate(frame, [56, 150, 230], [0, 85, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const octoY = interpolate(rise, [0, 1], [38, -14]) + 8 * waveCycle(frame, 52);
-  const octoX = interpolate(progress, [0, 1], [-26, 18]);
+  const octoY = interpolate(frame, [0, 48, 120, 230], [20, -18, -75, -24], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  }) + 6 * waveCycle(frame, 50);
 
-  const bBeat = Math.max(0, Math.sin(frame * 0.22));
-  const sBeat = Math.max(0, Math.sin(frame * 0.22 - 0.7));
-  const cutawayHint = 0.25 + 0.14 * Math.sin(frame * 0.12);
-  const badgePop = springProgress(frame, fps, 0, 18, 160);
+  // Beat 3 (108..195): Main heart pauses during jet swim ("its main heart can actually stop beating")
+  const mainHeartPaused = frame >= 108 && frame <= 198;
+  const bBeat = Math.max(0, Math.sin(frame * 0.3));
+  const sBeat = mainHeartPaused ? 0 : Math.max(0, Math.sin(frame * 0.3 - 0.8));
+
+  const badgePop = springProgress(frame, fps, 0, 14, 175);
+  const pausePop = springProgress(frame, fps, 108, 14, 180);
+  const questionPhase = frame >= 194;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#020c18", overflow: "hidden" }}>
-      <AbsoluteFill style={{ scale: cameraScale, transformOrigin: "540px 1040px" }}>
+      <AbsoluteFill style={{ scale: cameraScale, transformOrigin: "540px 980px" }}>
         <AbsoluteFill style={{ translate: `${bgShiftX}px 0px`, scale: 1.08 }}>
           <Img
             src={staticFile("octopus-three-hearts/ocean_seabed_bg.png")}
@@ -60,7 +79,7 @@ export const Scene1Hook: React.FC = () => {
               position: "absolute",
               inset: 0,
               background:
-                "linear-gradient(180deg, rgba(2,12,24,0.46) 0%, rgba(4,24,42,0.18) 48%, rgba(2,10,18,0.78) 100%)",
+                "linear-gradient(180deg, rgba(2,12,24,0.44) 0%, rgba(4,24,42,0.18) 48%, rgba(2,10,18,0.8) 100%)",
             }}
           />
         </AbsoluteFill>
@@ -74,17 +93,9 @@ export const Scene1Hook: React.FC = () => {
             strokeOpacity={0.5}
             strokeWidth={3}
           />
-          <path
-            d="M 110 1338 Q 220 1280 350 1326 M 720 1344 Q 845 1278 985 1318"
-            fill="none"
-            stroke="#0f2d44"
-            strokeWidth={18}
-            strokeLinecap="round"
-          />
 
-          {/* Subtle Rising Ocean Bubbles */}
           {BUBBLES.map((b, idx) => {
-            const floatY = ((frame * 2.4 + b.phase * 18) % 380);
+            const floatY = (frame * 3.0 + b.phase * 18) % 380;
             return (
               <circle
                 key={idx}
@@ -92,23 +103,27 @@ export const Scene1Hook: React.FC = () => {
                 cy={b.y - floatY}
                 r={b.r}
                 fill="#67e8f9"
-                fillOpacity={0.35 * (1 - floatY / 380)}
+                fillOpacity={0.38 * (1 - floatY / 380)}
               />
             );
           })}
 
           <ArticulatedOctopus
-            translateX={octoX}
+            translateX={jetSurgeX}
             translateY={octoY}
-            crawlPhase={frame * 0.14}
-            cutawayAlpha={cutawayHint}
+            scale={1.06}
+            crawlPhase={frame * 0.18}
+            swimPose={swimPose}
+            cutawayAlpha={0.88}
             branchialBeat={bBeat}
             systemicBeat={sBeat}
+            systemicPaused={mainHeartPaused}
+            jetBlast={jetBlast}
           />
         </svg>
       </AbsoluteFill>
 
-      {/* Immediate Atmospheric Hook Title */}
+      {/* Immediate Hook Title */}
       <div
         style={{
           position: "absolute",
@@ -122,32 +137,52 @@ export const Scene1Hook: React.FC = () => {
           style={{
             display: "inline-block",
             backgroundColor: "rgba(4, 16, 28, 0.88)",
-            border: "2px solid rgba(56, 189, 248, 0.58)",
+            border: `2px solid ${mainHeartPaused ? "#f97316" : "rgba(56, 189, 248, 0.58)"}`,
             borderRadius: 999,
             padding: "10px 22px",
             fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
             fontSize: 22,
             fontWeight: 800,
             letterSpacing: "0.08em",
-            color: "#38bdf8",
+            color: mainHeartPaused ? "#fb923c" : "#38bdf8",
             textTransform: "uppercase",
             marginBottom: 14,
           }}
         >
-          Deep-Sea Physiology
+          {questionPhase ? "Why Three Hearts?" : mainHeartPaused ? "Main Heart Pauses Mid-Swim" : "3 Hearts · 1 Stops"}
         </div>
         <div
           style={{
             fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
-            fontSize: 64,
+            fontSize: 62,
             fontWeight: 900,
             lineHeight: 1.08,
             color: "#f8fafc",
             textShadow: "0 8px 28px rgba(0, 0, 0, 0.72)",
           }}
         >
-          One Heart Isn&apos;t Enough.
+          {questionPhase ? "Why Does It Need Three?" : "3 Hearts. 1 Can Stop."}
         </div>
+
+        {mainHeartPaused && (
+          <div
+            style={{
+              marginTop: 18,
+              display: "inline-block",
+              backgroundColor: "rgba(124, 45, 18, 0.9)",
+              border: "2px solid #f97316",
+              borderRadius: 14,
+              padding: "10px 20px",
+              fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
+              fontSize: 25,
+              fontWeight: 800,
+              color: "#fed7aa",
+              scale: 0.9 + 0.1 * pausePop,
+            }}
+          >
+            SYSTEMIC HEART: PAUSED
+          </div>
+        )}
       </div>
     </AbsoluteFill>
   );

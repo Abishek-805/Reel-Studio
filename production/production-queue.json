@@ -30,11 +30,11 @@
       "slug": "octopus-three-hearts",
       "folder": "projects/002-octopus-three-hearts",
       "compositionId": "OctopusThreeHearts",
-      "title": "Why Octopuses Have Three Hearts (and Copper Blue Blood)",
+      "title": "This Animal Has Three Hearts—and One Stops When It Swims",
       "status": "Awaiting approval",
-      "currentVersion": "v2",
+      "currentVersion": "v3",
       "exportPath": null,
-      "notes": "V2 corrections rendered in review-v2.mp4 (40.51s, 1080x1920, 30fps): qualitative energy indicator, non-absolute jet-swimming phrasing, hemocyanin + gill pressure explanation, and larger mobile labels."
+      "notes": "V3 voice, hook & visual-pacing upgrade rendered in review-v3.mp4 (40.00s, 1200f, 1080x1920, 30fps; 171.6 WPM measured Kokoro am_fenrir; -18.9 dB mean / -3.8 dB max). Preview preview-v3-opening.mp4 (14.02s) & v1/v2 renders preserved."
     },
     {
       "projectId": "003",

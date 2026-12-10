@@ -1,702 +1,807 @@
 [
   {
-    "text": "One",
+    "text": "An",
     "startMs": 0,
-    "endMs": 220,
-    "timestampMs": 110,
-    "confidence": 0.6238
+    "endMs": 140,
+    "timestampMs": 70,
+    "confidence": 0.2471
   },
   {
-    "text": " heart",
-    "startMs": 220,
-    "endMs": 460,
-    "timestampMs": 340,
-    "confidence": 0.9954
+    "text": " octopus",
+    "startMs": 140,
+    "endMs": 680,
+    "timestampMs": 410,
+    "confidence": 0.9404
   },
   {
-    "text": " isn't",
-    "startMs": 460,
-    "endMs": 780,
-    "timestampMs": 620,
-    "confidence": 0.9856
+    "text": " has",
+    "startMs": 680,
+    "endMs": 900,
+    "timestampMs": 790,
+    "confidence": 0.9938
   },
   {
-    "text": " enough",
-    "startMs": 780,
-    "endMs": 1040,
-    "timestampMs": 910,
+    "text": " three",
+    "startMs": 900,
+    "endMs": 1220,
+    "timestampMs": 1060,
+    "confidence": 0.8596
+  },
+  {
+    "text": " hearts.",
+    "startMs": 1220,
+    "endMs": 1640,
+    "timestampMs": 1430,
+    "confidence": 0.9875
+  },
+  {
+    "text": " But",
+    "startMs": 2020,
+    "endMs": 2100,
+    "timestampMs": 2060,
+    "confidence": 0.9754
+  },
+  {
+    "text": " here's",
+    "startMs": 2100,
+    "endMs": 2400,
+    "timestampMs": 2250,
+    "confidence": 0.9862
+  },
+  {
+    "text": " the",
+    "startMs": 2400,
+    "endMs": 2560,
+    "timestampMs": 2480,
+    "confidence": 0.9978
+  },
+  {
+    "text": " weird",
+    "startMs": 2560,
+    "endMs": 2820,
+    "timestampMs": 2690,
+    "confidence": 0.9925
+  },
+  {
+    "text": " part",
+    "startMs": 2820,
+    "endMs": 3200,
+    "timestampMs": 3010,
     "confidence": 0.9988
   },
   {
-    "text": " for",
-    "startMs": 1040,
-    "endMs": 1240,
-    "timestampMs": 1140,
-    "confidence": 0.9983
+    "text": " —",
+    "startMs": 3200,
+    "endMs": 3320,
+    "timestampMs": 3260,
+    "confidence": 1.0
   },
   {
-    "text": " an",
-    "startMs": 1240,
-    "endMs": 1360,
-    "timestampMs": 1300,
+    "text": " its",
+    "startMs": 3440,
+    "endMs": 3580,
+    "timestampMs": 3510,
+    "confidence": 0.8269
+  },
+  {
+    "text": " main",
+    "startMs": 3580,
+    "endMs": 3860,
+    "timestampMs": 3720,
+    "confidence": 0.9766
+  },
+  {
+    "text": " heart",
+    "startMs": 3860,
+    "endMs": 4140,
+    "timestampMs": 4000,
+    "confidence": 0.9965
+  },
+  {
+    "text": " can",
+    "startMs": 4140,
+    "endMs": 4340,
+    "timestampMs": 4240,
+    "confidence": 0.9937
+  },
+  {
+    "text": " actually",
+    "startMs": 4340,
+    "endMs": 4800,
+    "timestampMs": 4570,
     "confidence": 0.9908
   },
   {
-    "text": " octopus.",
-    "startMs": 1360,
-    "endMs": 1820,
-    "timestampMs": 1590,
-    "confidence": 0.9881
+    "text": " stop",
+    "startMs": 4800,
+    "endMs": 5140,
+    "timestampMs": 4970,
+    "confidence": 0.9965
   },
   {
-    "text": " It",
-    "startMs": 2260,
-    "endMs": 2360,
-    "timestampMs": 2310,
-    "confidence": 0.9797
+    "text": " beating",
+    "startMs": 5140,
+    "endMs": 5500,
+    "timestampMs": 5320,
+    "confidence": 0.9981
   },
   {
-    "text": " needs",
-    "startMs": 2360,
-    "endMs": 2600,
-    "timestampMs": 2480,
-    "confidence": 0.9928
+    "text": " when",
+    "startMs": 5500,
+    "endMs": 5740,
+    "timestampMs": 5620,
+    "confidence": 0.9954
   },
   {
-    "text": " three.",
-    "startMs": 2600,
-    "endMs": 3000,
-    "timestampMs": 2800,
-    "confidence": 0.9203
+    "text": " it",
+    "startMs": 5740,
+    "endMs": 5900,
+    "timestampMs": 5820,
+    "confidence": 0.9981
   },
   {
-    "text": " Unlike",
-    "startMs": 3620,
-    "endMs": 3940,
-    "timestampMs": 3780,
+    "text": " swims!",
+    "startMs": 5900,
+    "endMs": 6480,
+    "timestampMs": 6190,
+    "confidence": 0.9916
+  },
+  {
+    "text": " So",
+    "startMs": 6600,
+    "endMs": 6680,
+    "timestampMs": 6640,
+    "confidence": 0.9907
+  },
+  {
+    "text": " why",
+    "startMs": 6680,
+    "endMs": 6900,
+    "timestampMs": 6790,
+    "confidence": 0.9966
+  },
+  {
+    "text": " does",
+    "startMs": 6900,
+    "endMs": 7080,
+    "timestampMs": 6990,
+    "confidence": 0.9953
+  },
+  {
+    "text": " it",
+    "startMs": 7080,
+    "endMs": 7180,
+    "timestampMs": 7130,
+    "confidence": 0.998
+  },
+  {
+    "text": " need",
+    "startMs": 7180,
+    "endMs": 7360,
+    "timestampMs": 7270,
+    "confidence": 0.9979
+  },
+  {
+    "text": " three?",
+    "startMs": 7360,
+    "endMs": 7700,
+    "timestampMs": 7530,
+    "confidence": 0.9491
+  },
+  {
+    "text": " Two",
+    "startMs": 8020,
+    "endMs": 8240,
+    "timestampMs": 8130,
+    "confidence": 0.9781
+  },
+  {
+    "text": " outer",
+    "startMs": 8240,
+    "endMs": 8540,
+    "timestampMs": 8390,
+    "confidence": 0.9965
+  },
+  {
+    "text": " hearts",
+    "startMs": 8540,
+    "endMs": 8860,
+    "timestampMs": 8700,
+    "confidence": 0.9966
+  },
+  {
+    "text": " push",
+    "startMs": 8860,
+    "endMs": 9120,
+    "timestampMs": 8990,
+    "confidence": 0.9957
+  },
+  {
+    "text": " blood",
+    "startMs": 9120,
+    "endMs": 9440,
+    "timestampMs": 9280,
+    "confidence": 0.9991
+  },
+  {
+    "text": " across",
+    "startMs": 9440,
+    "endMs": 9740,
+    "timestampMs": 9590,
+    "confidence": 0.9978
+  },
+  {
+    "text": " both",
+    "startMs": 9740,
+    "endMs": 10100,
+    "timestampMs": 9920,
+    "confidence": 0.9977
+  },
+  {
+    "text": " gills",
+    "startMs": 10100,
+    "endMs": 10420,
+    "timestampMs": 10260,
+    "confidence": 0.9939
+  },
+  {
+    "text": " to",
+    "startMs": 10420,
+    "endMs": 10660,
+    "timestampMs": 10540,
+    "confidence": 0.9959
+  },
+  {
+    "text": " absorb",
+    "startMs": 10660,
+    "endMs": 11060,
+    "timestampMs": 10860,
+    "confidence": 0.9983
+  },
+  {
+    "text": " fresh",
+    "startMs": 11060,
+    "endMs": 11440,
+    "timestampMs": 11250,
+    "confidence": 0.9958
+  },
+  {
+    "text": " oxygen.",
+    "startMs": 11440,
+    "endMs": 12060,
+    "timestampMs": 11750,
+    "confidence": 0.9953
+  },
+  {
+    "text": " Then",
+    "startMs": 12500,
+    "endMs": 12660,
+    "timestampMs": 12580,
+    "confidence": 0.9837
+  },
+  {
+    "text": " one",
+    "startMs": 12660,
+    "endMs": 12920,
+    "timestampMs": 12790,
+    "confidence": 0.9172
+  },
+  {
+    "text": " central",
+    "startMs": 12920,
+    "endMs": 13380,
+    "timestampMs": 13150,
+    "confidence": 0.9986
+  },
+  {
+    "text": " heart",
+    "startMs": 13380,
+    "endMs": 13700,
+    "timestampMs": 13540,
+    "confidence": 0.9988
+  },
+  {
+    "text": " pumps",
+    "startMs": 13700,
+    "endMs": 14040,
+    "timestampMs": 13870,
+    "confidence": 0.9993
+  },
+  {
+    "text": " it",
+    "startMs": 14040,
+    "endMs": 14220,
+    "timestampMs": 14130,
+    "confidence": 0.9977
+  },
+  {
+    "text": " out",
+    "startMs": 14220,
+    "endMs": 14420,
+    "timestampMs": 14320,
+    "confidence": 0.9972
+  },
+  {
+    "text": " to",
+    "startMs": 14420,
+    "endMs": 14580,
+    "timestampMs": 14500,
+    "confidence": 0.9887
+  },
+  {
+    "text": " the",
+    "startMs": 14580,
+    "endMs": 14680,
+    "timestampMs": 14630,
+    "confidence": 0.9986
+  },
+  {
+    "text": " brain",
+    "startMs": 14680,
+    "endMs": 14960,
+    "timestampMs": 14820,
+    "confidence": 0.9981
+  },
+  {
+    "text": " and",
+    "startMs": 14960,
+    "endMs": 15160,
+    "timestampMs": 15060,
+    "confidence": 0.9819
+  },
+  {
+    "text": " arms.",
+    "startMs": 15160,
+    "endMs": 15600,
+    "timestampMs": 15380,
     "confidence": 0.9933
   },
   {
+    "text": " And",
+    "startMs": 16060,
+    "endMs": 16120,
+    "timestampMs": 16090,
+    "confidence": 0.9751
+  },
+  {
+    "text": " unlike",
+    "startMs": 16120,
+    "endMs": 16420,
+    "timestampMs": 16270,
+    "confidence": 0.9805
+  },
+  {
     "text": " our",
-    "startMs": 3940,
-    "endMs": 4160,
-    "timestampMs": 4050,
-    "confidence": 0.9861
+    "startMs": 16420,
+    "endMs": 16640,
+    "timestampMs": 16530,
+    "confidence": 0.9959
   },
   {
     "text": " iron-red",
-    "startMs": 4160,
-    "endMs": 4720,
-    "timestampMs": 4440,
+    "startMs": 16640,
+    "endMs": 17180,
+    "timestampMs": 16910,
     "confidence": 1.0
   },
   {
     "text": " blood,",
-    "startMs": 4720,
-    "endMs": 5140,
-    "timestampMs": 4930,
-    "confidence": 0.9989
-  },
-  {
-    "text": " octopuses",
-    "startMs": 5540,
-    "endMs": 6040,
-    "timestampMs": 5790,
-    "confidence": 0.9935
-  },
-  {
-    "text": " rely",
-    "startMs": 6040,
-    "endMs": 6540,
-    "timestampMs": 6290,
-    "confidence": 0.9968
-  },
-  {
-    "text": " on",
-    "startMs": 6540,
-    "endMs": 6860,
-    "timestampMs": 6700,
-    "confidence": 0.998
-  },
-  {
-    "text": " copper-based",
-    "startMs": 6860,
-    "endMs": 7520,
-    "timestampMs": 7190,
-    "confidence": 1.0
-  },
-  {
-    "text": " hemocyanin,",
-    "startMs": 7520,
-    "endMs": 8300,
-    "timestampMs": 7910,
-    "confidence": 0.7034
-  },
-  {
-    "text": " turning",
-    "startMs": 8520,
-    "endMs": 8740,
-    "timestampMs": 8630,
-    "confidence": 0.9965
-  },
-  {
-    "text": " their",
-    "startMs": 8740,
-    "endMs": 8980,
-    "timestampMs": 8860,
-    "confidence": 0.9961
-  },
-  {
-    "text": " blood",
-    "startMs": 8980,
-    "endMs": 9260,
-    "timestampMs": 9120,
-    "confidence": 0.9994
-  },
-  {
-    "text": " bright",
-    "startMs": 9260,
-    "endMs": 9580,
-    "timestampMs": 9420,
-    "confidence": 0.9831
-  },
-  {
-    "text": " blue.",
-    "startMs": 9580,
-    "endMs": 9940,
-    "timestampMs": 9760,
-    "confidence": 0.981
-  },
-  {
-    "text": " It",
-    "startMs": 10400,
-    "endMs": 10540,
-    "timestampMs": 10470,
-    "confidence": 0.9927
-  },
-  {
-    "text": " works",
-    "startMs": 10540,
-    "endMs": 10800,
-    "timestampMs": 10670,
-    "confidence": 0.999
-  },
-  {
-    "text": " well",
-    "startMs": 10800,
-    "endMs": 11120,
-    "timestampMs": 10960,
-    "confidence": 0.9976
-  },
-  {
-    "text": " in",
-    "startMs": 11120,
-    "endMs": 11360,
-    "timestampMs": 11240,
-    "confidence": 0.9984
-  },
-  {
-    "text": " icy",
-    "startMs": 11360,
-    "endMs": 11700,
-    "timestampMs": 11530,
-    "confidence": 0.9885
-  },
-  {
-    "text": " water,",
-    "startMs": 11700,
-    "endMs": 12160,
-    "timestampMs": 11930,
-    "confidence": 0.9988
-  },
-  {
-    "text": " yet",
-    "startMs": 12160,
-    "endMs": 12480,
-    "timestampMs": 12320,
-    "confidence": 0.5744
-  },
-  {
-    "text": " holds",
-    "startMs": 12480,
-    "endMs": 12900,
-    "timestampMs": 12690,
-    "confidence": 0.9955
-  },
-  {
-    "text": " less",
-    "startMs": 12900,
-    "endMs": 13180,
-    "timestampMs": 13040,
-    "confidence": 0.9992
-  },
-  {
-    "text": " oxygen",
-    "startMs": 13180,
-    "endMs": 13700,
-    "timestampMs": 13440,
-    "confidence": 0.9992
-  },
-  {
-    "text": " per",
-    "startMs": 13700,
-    "endMs": 14040,
-    "timestampMs": 13870,
-    "confidence": 0.9949
-  },
-  {
-    "text": " drop,",
-    "startMs": 14040,
-    "endMs": 14480,
-    "timestampMs": 14260,
-    "confidence": 0.9989
-  },
-  {
-    "text": " while",
-    "startMs": 14720,
-    "endMs": 14900,
-    "timestampMs": 14810,
-    "confidence": 0.9974
-  },
-  {
-    "text": " fine",
-    "startMs": 14900,
-    "endMs": 15440,
-    "timestampMs": 15170,
-    "confidence": 0.9964
-  },
-  {
-    "text": " gill",
-    "startMs": 15440,
-    "endMs": 15680,
-    "timestampMs": 15560,
-    "confidence": 0.9816
-  },
-  {
-    "text": " vessels",
-    "startMs": 15680,
-    "endMs": 16100,
-    "timestampMs": 15890,
-    "confidence": 0.9951
-  },
-  {
-    "text": " drop",
-    "startMs": 16100,
-    "endMs": 16460,
-    "timestampMs": 16280,
-    "confidence": 0.9977
-  },
-  {
-    "text": " blood",
-    "startMs": 16460,
-    "endMs": 16820,
-    "timestampMs": 16640,
-    "confidence": 0.9995
-  },
-  {
-    "text": " pressure.",
-    "startMs": 16820,
-    "endMs": 17260,
-    "timestampMs": 17040,
-    "confidence": 0.9986
-  },
-  {
-    "text": " Two",
-    "startMs": 17680,
-    "endMs": 18020,
-    "timestampMs": 17850,
-    "confidence": 0.9944
-  },
-  {
-    "text": " branchial",
-    "startMs": 18020,
-    "endMs": 18520,
-    "timestampMs": 18270,
-    "confidence": 1.0
-  },
-  {
-    "text": " hearts",
-    "startMs": 18520,
-    "endMs": 18820,
-    "timestampMs": 18670,
-    "confidence": 0.9834
-  },
-  {
-    "text": " push",
-    "startMs": 18820,
-    "endMs": 19160,
-    "timestampMs": 18990,
-    "confidence": 0.9986
-  },
-  {
-    "text": " blood",
-    "startMs": 19160,
-    "endMs": 19500,
-    "timestampMs": 19330,
-    "confidence": 0.9989
-  },
-  {
-    "text": " through",
-    "startMs": 19500,
-    "endMs": 19800,
-    "timestampMs": 19650,
-    "confidence": 0.9971
-  },
-  {
-    "text": " the",
-    "startMs": 19800,
-    "endMs": 20000,
-    "timestampMs": 19900,
-    "confidence": 0.991
-  },
-  {
-    "text": " gills,",
-    "startMs": 20000,
-    "endMs": 20400,
-    "timestampMs": 20200,
-    "confidence": 0.9975
-  },
-  {
-    "text": " then",
-    "startMs": 20640,
-    "endMs": 20820,
-    "timestampMs": 20730,
-    "confidence": 0.9962
-  },
-  {
-    "text": " one",
-    "startMs": 20820,
-    "endMs": 21120,
-    "timestampMs": 20970,
-    "confidence": 0.9947
-  },
-  {
-    "text": " central",
-    "startMs": 21120,
-    "endMs": 21580,
-    "timestampMs": 21350,
-    "confidence": 0.9984
-  },
-  {
-    "text": " heart",
-    "startMs": 21580,
-    "endMs": 21880,
-    "timestampMs": 21730,
-    "confidence": 0.9979
-  },
-  {
-    "text": " boosts",
-    "startMs": 21880,
-    "endMs": 22220,
-    "timestampMs": 22050,
-    "confidence": 0.9978
-  },
-  {
-    "text": " pressure",
-    "startMs": 22220,
-    "endMs": 22660,
-    "timestampMs": 22440,
-    "confidence": 0.9961
-  },
-  {
-    "text": " to",
-    "startMs": 22660,
-    "endMs": 22880,
-    "timestampMs": 22770,
-    "confidence": 0.9985
-  },
-  {
-    "text": " feed",
-    "startMs": 22880,
-    "endMs": 23100,
-    "timestampMs": 22990,
-    "confidence": 0.9993
-  },
-  {
-    "text": " the",
-    "startMs": 23100,
-    "endMs": 23260,
-    "timestampMs": 23180,
+    "startMs": 17180,
+    "endMs": 17560,
+    "timestampMs": 17370,
     "confidence": 0.9991
   },
   {
-    "text": " brain",
-    "startMs": 23260,
-    "endMs": 23580,
-    "timestampMs": 23420,
-    "confidence": 0.998
+    "text": " octopus",
+    "startMs": 17900,
+    "endMs": 18280,
+    "timestampMs": 18090,
+    "confidence": 0.9414
   },
   {
-    "text": " and",
-    "startMs": 23580,
-    "endMs": 23800,
-    "timestampMs": 23690,
-    "confidence": 0.9983
+    "text": " blood",
+    "startMs": 18280,
+    "endMs": 18620,
+    "timestampMs": 18450,
+    "confidence": 0.9937
   },
   {
-    "text": " arms.",
-    "startMs": 23800,
-    "endMs": 24220,
-    "timestampMs": 24010,
-    "confidence": 0.988
-  },
-  {
-    "text": " But",
-    "startMs": 24840,
-    "endMs": 24940,
-    "timestampMs": 24890,
-    "confidence": 0.9871
-  },
-  {
-    "text": " here's",
-    "startMs": 24940,
-    "endMs": 25200,
-    "timestampMs": 25070,
-    "confidence": 0.9873
-  },
-  {
-    "text": " the",
-    "startMs": 25200,
-    "endMs": 25300,
-    "timestampMs": 25250,
-    "confidence": 0.9989
-  },
-  {
-    "text": " catch.",
-    "startMs": 25300,
-    "endMs": 25560,
-    "timestampMs": 25430,
-    "confidence": 0.9993
-  },
-  {
-    "text": " During",
-    "startMs": 25560,
-    "endMs": 26300,
-    "timestampMs": 25930,
-    "confidence": 0.2727
-  },
-  {
-    "text": " high-speed",
-    "startMs": 26300,
-    "endMs": 27040,
-    "timestampMs": 26670,
-    "confidence": 1.0
-  },
-  {
-    "text": " jet",
-    "startMs": 27040,
-    "endMs": 27420,
-    "timestampMs": 27230,
-    "confidence": 0.9879
-  },
-  {
-    "text": " swimming,",
-    "startMs": 27420,
-    "endMs": 27900,
-    "timestampMs": 27660,
-    "confidence": 0.7456
-  },
-  {
-    "text": " mantle",
-    "startMs": 28260,
-    "endMs": 28440,
-    "timestampMs": 28350,
-    "confidence": 0.9852
-  },
-  {
-    "text": " pressure",
-    "startMs": 28440,
-    "endMs": 28880,
-    "timestampMs": 28660,
-    "confidence": 0.9953
-  },
-  {
-    "text": " squeezes",
-    "startMs": 28880,
-    "endMs": 29500,
-    "timestampMs": 29190,
-    "confidence": 0.9972
-  },
-  {
-    "text": " the",
-    "startMs": 29500,
-    "endMs": 29660,
-    "timestampMs": 29580,
-    "confidence": 0.9993
-  },
-  {
-    "text": " main",
-    "startMs": 29660,
-    "endMs": 29900,
-    "timestampMs": 29780,
-    "confidence": 0.9879
-  },
-  {
-    "text": " heart",
-    "startMs": 29900,
-    "endMs": 30240,
-    "timestampMs": 30070,
-    "confidence": 0.9916
-  },
-  {
-    "text": " until",
-    "startMs": 30240,
-    "endMs": 30580,
-    "timestampMs": 30410,
-    "confidence": 0.997
-  },
-  {
-    "text": " it",
-    "startMs": 30580,
-    "endMs": 30740,
-    "timestampMs": 30660,
-    "confidence": 0.999
-  },
-  {
-    "text": " pauses,",
-    "startMs": 30740,
-    "endMs": 31100,
-    "timestampMs": 30920,
-    "confidence": 0.9992
-  },
-  {
-    "text": " draining",
-    "startMs": 31520,
-    "endMs": 31860,
-    "timestampMs": 31690,
-    "confidence": 0.9995
-  },
-  {
-    "text": " energy",
-    "startMs": 31860,
-    "endMs": 32340,
-    "timestampMs": 32100,
-    "confidence": 0.9992
-  },
-  {
-    "text": " fast.",
-    "startMs": 32340,
-    "endMs": 32780,
-    "timestampMs": 32560,
-    "confidence": 0.9981
-  },
-  {
-    "text": " That's",
-    "startMs": 33400,
-    "endMs": 33620,
-    "timestampMs": 33510,
-    "confidence": 0.991
-  },
-  {
-    "text": " why",
-    "startMs": 33620,
-    "endMs": 33840,
-    "timestampMs": 33730,
-    "confidence": 0.9987
-  },
-  {
-    "text": " octopuses",
-    "startMs": 33840,
-    "endMs": 34480,
-    "timestampMs": 34160,
-    "confidence": 0.9788
-  },
-  {
-    "text": " crawl",
-    "startMs": 34480,
-    "endMs": 34940,
-    "timestampMs": 34710,
-    "confidence": 0.9969
-  },
-  {
-    "text": " most",
-    "startMs": 34940,
-    "endMs": 35340,
-    "timestampMs": 35140,
-    "confidence": 0.9981
-  },
-  {
-    "text": " of",
-    "startMs": 35340,
-    "endMs": 35520,
-    "timestampMs": 35430,
-    "confidence": 0.9988
-  },
-  {
-    "text": " the",
-    "startMs": 35520,
-    "endMs": 35620,
-    "timestampMs": 35570,
+    "text": " flows",
+    "startMs": 18620,
+    "endMs": 19020,
+    "timestampMs": 18820,
     "confidence": 0.9984
   },
   {
-    "text": " time,",
-    "startMs": 35620,
-    "endMs": 35980,
-    "timestampMs": 35800,
-    "confidence": 0.9996
+    "text": " bright",
+    "startMs": 19020,
+    "endMs": 19360,
+    "timestampMs": 19190,
+    "confidence": 0.9957
   },
   {
-    "text": " saving",
-    "startMs": 36180,
-    "endMs": 36560,
-    "timestampMs": 36370,
-    "confidence": 0.9982
+    "text": " electric",
+    "startMs": 19360,
+    "endMs": 19880,
+    "timestampMs": 19620,
+    "confidence": 0.9416
   },
   {
-    "text": " jet",
-    "startMs": 36560,
-    "endMs": 36920,
-    "timestampMs": 36740,
+    "text": " blue",
+    "startMs": 19880,
+    "endMs": 20260,
+    "timestampMs": 20070,
+    "confidence": 0.9457
+  },
+  {
+    "text": " —",
+    "startMs": 20260,
+    "endMs": 20380,
+    "timestampMs": 20320,
+    "confidence": 1.0
+  },
+  {
+    "text": " thanks",
+    "startMs": 20580,
+    "endMs": 20800,
+    "timestampMs": 20690,
+    "confidence": 0.9934
+  },
+  {
+    "text": " to",
+    "startMs": 20800,
+    "endMs": 21020,
+    "timestampMs": 20910,
+    "confidence": 0.9992
+  },
+  {
+    "text": " a",
+    "startMs": 21020,
+    "endMs": 21140,
+    "timestampMs": 21080,
+    "confidence": 0.9965
+  },
+  {
+    "text": " copper",
+    "startMs": 21140,
+    "endMs": 21400,
+    "timestampMs": 21270,
     "confidence": 0.997
   },
   {
-    "text": " bursts",
-    "startMs": 36920,
-    "endMs": 37280,
-    "timestampMs": 37100,
-    "confidence": 0.9713
+    "text": " protein",
+    "startMs": 21400,
+    "endMs": 21880,
+    "timestampMs": 21640,
+    "confidence": 0.9919
+  },
+  {
+    "text": " made",
+    "startMs": 21880,
+    "endMs": 22120,
+    "timestampMs": 22000,
+    "confidence": 0.9981
   },
   {
     "text": " for",
-    "startMs": 37280,
-    "endMs": 37560,
-    "timestampMs": 37420,
-    "confidence": 0.9994
+    "startMs": 22120,
+    "endMs": 22400,
+    "timestampMs": 22260,
+    "confidence": 0.9961
   },
   {
-    "text": " quick",
-    "startMs": 37560,
-    "endMs": 37760,
-    "timestampMs": 37660,
-    "confidence": 0.9964
+    "text": " freezing",
+    "startMs": 22400,
+    "endMs": 22740,
+    "timestampMs": 22570,
+    "confidence": 0.998
   },
   {
-    "text": " escapes",
-    "startMs": 37760,
-    "endMs": 38200,
-    "timestampMs": 37980,
-    "confidence": 0.9838
+    "text": " deep",
+    "startMs": 22740,
+    "endMs": 23020,
+    "timestampMs": 22880,
+    "confidence": 0.9725
+  },
+  {
+    "text": " water.",
+    "startMs": 23020,
+    "endMs": 23380,
+    "timestampMs": 23200,
+    "confidence": 0.9936
+  },
+  {
+    "text": " But",
+    "startMs": 23660,
+    "endMs": 23800,
+    "timestampMs": 23730,
+    "confidence": 0.9914
+  },
+  {
+    "text": " when",
+    "startMs": 23800,
+    "endMs": 23880,
+    "timestampMs": 23840,
+    "confidence": 0.9796
+  },
+  {
+    "text": " it",
+    "startMs": 23880,
+    "endMs": 24020,
+    "timestampMs": 23950,
+    "confidence": 0.9987
+  },
+  {
+    "text": " blasts",
+    "startMs": 24020,
+    "endMs": 24280,
+    "timestampMs": 24150,
+    "confidence": 0.996
+  },
+  {
+    "text": " away",
+    "startMs": 24280,
+    "endMs": 24640,
+    "timestampMs": 24460,
+    "confidence": 0.9991
+  },
+  {
+    "text": " by",
+    "startMs": 24640,
+    "endMs": 24920,
+    "timestampMs": 24780,
+    "confidence": 0.9974
+  },
+  {
+    "text": " jet",
+    "startMs": 24920,
+    "endMs": 25160,
+    "timestampMs": 25040,
+    "confidence": 0.9959
+  },
+  {
+    "text": " propulsion,",
+    "startMs": 25160,
+    "endMs": 25680,
+    "timestampMs": 25420,
+    "confidence": 0.9887
+  },
+  {
+    "text": " mantle",
+    "startMs": 25980,
+    "endMs": 26160,
+    "timestampMs": 26070,
+    "confidence": 0.9762
+  },
+  {
+    "text": " pressure",
+    "startMs": 26160,
+    "endMs": 26580,
+    "timestampMs": 26370,
+    "confidence": 0.9848
+  },
+  {
+    "text": " squeezes",
+    "startMs": 26580,
+    "endMs": 27180,
+    "timestampMs": 26880,
+    "confidence": 0.9952
+  },
+  {
+    "text": " that",
+    "startMs": 27180,
+    "endMs": 27400,
+    "timestampMs": 27290,
+    "confidence": 0.996
+  },
+  {
+    "text": " main",
+    "startMs": 27400,
+    "endMs": 27680,
+    "timestampMs": 27540,
+    "confidence": 0.996
+  },
+  {
+    "text": " heart",
+    "startMs": 27680,
+    "endMs": 28020,
+    "timestampMs": 27850,
+    "confidence": 0.998
+  },
+  {
+    "text": " until",
+    "startMs": 28020,
+    "endMs": 28340,
+    "timestampMs": 28180,
+    "confidence": 0.9808
+  },
+  {
+    "text": " it",
+    "startMs": 28340,
+    "endMs": 28520,
+    "timestampMs": 28430,
+    "confidence": 0.9985
+  },
+  {
+    "text": " pauses.",
+    "startMs": 28520,
+    "endMs": 28760,
+    "timestampMs": 28640,
+    "confidence": 0.999
+  },
+  {
+    "text": " Rapid",
+    "startMs": 29350,
+    "endMs": 29700,
+    "timestampMs": 29525,
+    "confidence": 0.1164
+  },
+  {
+    "text": " swimming",
+    "startMs": 29700,
+    "endMs": 30160,
+    "timestampMs": 29930,
+    "confidence": 0.9668
+  },
+  {
+    "text": " burns",
+    "startMs": 30160,
+    "endMs": 30620,
+    "timestampMs": 30390,
+    "confidence": 0.9921
+  },
+  {
+    "text": " energy",
+    "startMs": 30620,
+    "endMs": 31040,
+    "timestampMs": 30830,
+    "confidence": 0.9981
+  },
+  {
+    "text": " fast,",
+    "startMs": 31040,
+    "endMs": 31560,
+    "timestampMs": 31300,
+    "confidence": 0.9969
+  },
+  {
+    "text": " so",
+    "startMs": 31560,
+    "endMs": 31920,
+    "timestampMs": 31740,
+    "confidence": 0.7026
+  },
+  {
+    "text": " crawling",
+    "startMs": 31920,
+    "endMs": 32260,
+    "timestampMs": 32090,
+    "confidence": 0.9983
+  },
+  {
+    "text": " across",
+    "startMs": 32260,
+    "endMs": 32580,
+    "timestampMs": 32420,
+    "confidence": 0.9952
+  },
+  {
+    "text": " the",
+    "startMs": 32580,
+    "endMs": 32820,
+    "timestampMs": 32700,
+    "confidence": 0.9991
+  },
+  {
+    "text": " seafloor",
+    "startMs": 32820,
+    "endMs": 33280,
+    "timestampMs": 33050,
+    "confidence": 0.8731
+  },
+  {
+    "text": " works",
+    "startMs": 33280,
+    "endMs": 33560,
+    "timestampMs": 33420,
+    "confidence": 0.9972
+  },
+  {
+    "text": " better.",
+    "startMs": 33560,
+    "endMs": 33920,
+    "timestampMs": 33740,
+    "confidence": 0.9991
+  },
+  {
+    "text": " Three",
+    "startMs": 34260,
+    "endMs": 34440,
+    "timestampMs": 34350,
+    "confidence": 0.6189
+  },
+  {
+    "text": " hearts,",
+    "startMs": 34440,
+    "endMs": 34820,
+    "timestampMs": 34630,
+    "confidence": 0.985
+  },
+  {
+    "text": " blue",
+    "startMs": 34820,
+    "endMs": 35200,
+    "timestampMs": 35010,
+    "confidence": 0.5889
+  },
+  {
+    "text": " blood,",
+    "startMs": 35200,
+    "endMs": 35540,
+    "timestampMs": 35370,
+    "confidence": 0.9553
   },
   {
     "text": " and",
-    "startMs": 38200,
-    "endMs": 38500,
-    "timestampMs": 38350,
-    "confidence": 0.9644
+    "startMs": 35540,
+    "endMs": 35740,
+    "timestampMs": 35640,
+    "confidence": 0.8665
   },
   {
-    "text": " short",
-    "startMs": 38500,
+    "text": " swimming",
+    "startMs": 35740,
+    "endMs": 36040,
+    "timestampMs": 35890,
+    "confidence": 0.9987
+  },
+  {
+    "text": " that",
+    "startMs": 36040,
+    "endMs": 36380,
+    "timestampMs": 36210,
+    "confidence": 0.9958
+  },
+  {
+    "text": " pauses",
+    "startMs": 36380,
+    "endMs": 36700,
+    "timestampMs": 36540,
+    "confidence": 0.9912
+  },
+  {
+    "text": " its",
+    "startMs": 36700,
+    "endMs": 36960,
+    "timestampMs": 36830,
+    "confidence": 0.9546
+  },
+  {
+    "text": " heartbeat.",
+    "startMs": 36960,
+    "endMs": 37380,
+    "timestampMs": 37170,
+    "confidence": 0.9092
+  },
+  {
+    "text": " Nature",
+    "startMs": 37840,
+    "endMs": 38020,
+    "timestampMs": 37930,
+    "confidence": 0.7081
+  },
+  {
+    "text": " is",
+    "startMs": 38020,
+    "endMs": 38360,
+    "timestampMs": 38190,
+    "confidence": 0.9981
+  },
+  {
+    "text": " strange.",
+    "startMs": 38360,
     "endMs": 38760,
-    "timestampMs": 38630,
-    "confidence": 0.9994
-  },
-  {
-    "text": " chases.",
-    "startMs": 38760,
-    "endMs": 39260,
-    "timestampMs": 39010,
-    "confidence": 0.9979
+    "timestampMs": 38560,
+    "confidence": 0.987
   }
 ]

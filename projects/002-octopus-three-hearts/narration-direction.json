@@ -1,53 +1,30 @@
 {
   "voice": "am_fenrir",
+  "note": "Coherent sentence/paragraph blocks tuned to ~174-180 WPM real measured rate.",
   "cues": [
     {
-      "beat": "hook-open",
-      "text": "One heart isn't enough for an octopus.",
-      "speed": 1.03,
-      "pause_after": 0.22
+      "beat": "hook-and-question",
+      "text": "An octopus has three hearts. But here's the weird part — its main heart can actually stop beating when it swims! So why does it need three?",
+      "speed": 1.10,
+      "pause_after": 0.14,
+      "sentence_pause": 0.12,
+      "clause_pause": 0.05
     },
     {
-      "beat": "hook-punch",
-      "text": "It needs three.",
-      "speed": 0.96,
-      "pause_after": 0.34
+      "beat": "three-hearts-and-blue-blood",
+      "text": "Two outer hearts push blood across both gills to absorb fresh oxygen. Then one central heart pumps it out to the brain and arms. And unlike our iron-red blood, octopus blood flows bright electric blue — thanks to a copper protein made for freezing deep water.",
+      "speed": 1.08,
+      "pause_after": 0.14,
+      "sentence_pause": 0.13,
+      "clause_pause": 0.05
     },
     {
-      "beat": "blood-contrast",
-      "text": "Unlike our iron-red blood, octopuses rely on copper-based hemocyanin, turning their blood bright blue.",
-      "speed": 1.00,
-      "pause_after": 0.22
-    },
-    {
-      "beat": "blood-pressure",
-      "text": "It works well in icy water, yet holds less oxygen per drop, while fine gill vessels drop blood pressure.",
-      "speed": 0.99,
-      "pause_after": 0.32
-    },
-    {
-      "beat": "hearts-mechanics",
-      "text": "Two branchial hearts push blood through the gills, then one central heart boosts pressure to feed the brain and arms.",
-      "speed": 0.98,
-      "pause_after": 0.34
-    },
-    {
-      "beat": "swim-turn",
-      "text": "But here's the catch.",
-      "speed": 1.03,
-      "pause_after": 0.20
-    },
-    {
-      "beat": "swim-mechanism",
-      "text": "During high-speed jet swimming, mantle pressure squeezes the main heart until it pauses, draining energy fast.",
-      "speed": 0.96,
-      "pause_after": 0.32
-    },
-    {
-      "beat": "payoff",
-      "text": "That's why octopuses crawl most of the time, saving jet bursts for quick escapes and short chases.",
-      "speed": 0.99,
-      "pause_after": 0.0
+      "beat": "jet-payoff-and-ending",
+      "text": "But when it blasts away by jet propulsion, mantle pressure squeezes that main heart until it pauses. Rapid swimming burns energy fast, so crawling across the seafloor works better. Three hearts, blue blood, and swimming that pauses its heartbeat. Nature is strange.",
+      "speed": 1.06,
+      "pause_after": 0.0,
+      "sentence_pause": 0.13,
+      "clause_pause": 0.05
     }
   ]
 }

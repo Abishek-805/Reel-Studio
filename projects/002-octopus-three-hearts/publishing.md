@@ -1,15 +1,16 @@
 # Publishing Package — `002-octopus-three-hearts`
 
-- **YouTube Title:** Why Octopuses Have Three Hearts (And Copper-Blue Blood)
-- **Thumbnail / Cover-Frame Suggestion:** Frame `0` (`0.00s`) — Coral-crimson articulated octopus crawling across sunlit deep canyon with glowing three-heart hint (`One Heart Isn't Enough.`), or Frame `580` (`19.3s`) showing the glowing three-heart cutaway.
-- **Instagram Reel Caption:** One heart isn't enough for an octopus — it needs three, plus copper-blue hemocyanin blood. Even stranger: rapid jet swimming temporarily squeezes its main central heart until it pauses, which is why octopuses mostly crawl along the seafloor and save jet bursts for quick escapes and short chases. 🐙💙
+- **YouTube Title:** This Animal Has Three Hearts—and One Stops When It Swims
+- **Thumbnail / Cover-Frame Suggestion:** Frame `144` (`4.80s`) — Articulated octopus mid-jet inside sunlit deep canyon with glowing cyan gill hearts, amber paused central heart (`SYSTEMIC HEART: PAUSED`), and bold `3 Hearts. 1 Can Stop.` overlay; or Frame `0` (`0.00s`) instant three-heart cutaway.
+- **Instagram Reel Caption:** An octopus has three hearts — and its main heart can actually stop beating when it swims! Two gill hearts push copper-blue blood through feathered gills, while the central heart supplies the rest of the body… until high-pressure jet swimming squeezes it paused. 🐙💙
 - **YouTube Description:**
-  Why do octopuses need three hearts — and why is their blood bright electric blue?
+  An octopus has three hearts — but one of them can actually pause beating mid-swim!
 
-  Inside an octopus's closed circulatory system:
-  - Copper-based hemocyanin carries oxygen effectively in cold seawater (turning the blood blue instead of red), yet holds less oxygen per drop than mammalian hemoglobin while dense gill vessels drop blood pressure.
-  - Two branchial hearts push oxygen-poor blood through the gills, and one central systemic heart boosts pressure again to nourish the brain and arms.
-  - During rapid jet-propulsion swimming, mantle muscle contractions squeeze vessels and temporarily pause the systemic heart, rapidly draining energy — so octopuses crawl most of the time and save jet bursts for quick escapes and short chases.
+  Here's how an octopus's three-heart circulatory system works:
+  - Two outer branchial hearts push oxygen-poor blood across feathered gills to pick up oxygen from seawater.
+  - One central systemic heart pumps oxygen-rich blood out to the brain and all eight arms.
+  - Copper-based hemocyanin turns octopus blood bright electric blue and helps carry oxygen in freezing deep ocean water.
+  - During fast jet-propulsion swimming, mantle contractions can squeeze and temporarily pause the main heart — making crawling along the seafloor far easier on its circulation.
 
   #octopus #marinebiology #sciencefacts #animals #shorts
 - **Hashtags:** `#shorts #octopus #sciencefacts #marinebiology #animalfacts #ocean`

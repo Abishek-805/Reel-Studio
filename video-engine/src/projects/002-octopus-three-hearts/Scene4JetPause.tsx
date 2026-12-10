@@ -19,39 +19,64 @@ export const Scene4JetPause: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  // Morph into horizontal jet propulsion swim (frames 16..68)
-  const swimPose = interpolate(frame, [16, 68], [0, 1], {
+  // 0..175: Jet propulsion swim across deep water -> 175..317: Settles onto seafloor crawling
+  const swimPose = interpolate(frame, [0, 26, 165, 225], [0.4, 1, 1, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
 
-  // High-speed jet surge across screen
-  const jetForwardX = interpolate(frame, [40, 210], [-95, 135], {
+  const jetForwardX = interpolate(frame, [10, 145, 235], [-105, 130, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
+  const octoY = interpolate(frame, [0, 160, 235], [-55, -55, -14], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+    easing: easeInOutCubic,
+  }) + 8 * waveCycle(frame, 44);
 
-  const isSystemicPaused = frame >= 92;
+  const isSystemicPaused = frame >= 64 && frame <= 188;
+  const isCrawlingPhase = frame >= 188;
   const branchialBeat = Math.max(0, Math.sin(frame * 0.28));
   const systemicBeat = isSystemicPaused ? 0 : Math.max(0, Math.sin(frame * 0.28 - 1.0));
-  const jetBlast = frame >= 45 && frame <= 195 ? 0.65 + 0.35 * Math.sin(frame * 0.35) : 0;
+  const jetBlast = frame >= 15 && frame <= 165 ? 0.65 + 0.35 * Math.sin(frame * 0.36) : 0;
 
-  // Qualitative energy segments (1..5, never an invented percentage)
-  const energySegments = Math.max(
-    1,
-    Math.round(
-      interpolate(frame, [55, 215], [5, 1], {
-        extrapolateLeft: "clamp",
-        extrapolateRight: "clamp",
-        easing: easeInOutCubic,
-      })
-    )
-  );
-  const energyLabel = energySegments >= 4 ? "HIGH" : energySegments >= 3 ? "DROPPING" : "LOW";
-  const energyColor = energySegments >= 4 ? "#a3e635" : energySegments === 3 ? "#facc15" : "#fb7185";
-  const badgePop = springProgress(frame, fps, 0, 18, 160);
+  // Background transitions from pelagic abyss down to coral seabed as octopus crawls
+  const seabedFade = interpolate(frame, [168, 225], [0, 1], {
+    extrapolateLeft: "clamp",
+    extrapolateRight: "clamp",
+  });
+
+  // Qualitative energy indicator (no invented percentages)
+  const energySegments = isCrawlingPhase
+    ? 4
+    : Math.max(
+        1,
+        Math.round(
+          interpolate(frame, [30, 160], [5, 1], {
+            extrapolateLeft: "clamp",
+            extrapolateRight: "clamp",
+            easing: easeInOutCubic,
+          })
+        )
+      );
+  const energyLabel = isCrawlingPhase
+    ? "STEADY CRAWL"
+    : energySegments >= 4
+      ? "HIGH"
+      : energySegments === 3
+        ? "DROPPING"
+        : "LOW";
+  const energyColor = isCrawlingPhase
+    ? "#38bdf8"
+    : energySegments >= 4
+      ? "#a3e635"
+      : energySegments === 3
+        ? "#facc15"
+        : "#fb7185";
+  const badgePop = springProgress(frame, fps, 0, 14, 175);
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#020b16", overflow: "hidden" }}>
@@ -59,6 +84,17 @@ export const Scene4JetPause: React.FC = () => {
         <Img
           src={staticFile("octopus-three-hearts/deep_abyss_bg.png")}
           style={{ width: 1080, height: 1920, objectFit: "cover" }}
+        />
+        <Img
+          src={staticFile("octopus-three-hearts/ocean_seabed_bg.png")}
+          style={{
+            position: "absolute",
+            inset: 0,
+            width: 1080,
+            height: 1920,
+            objectFit: "cover",
+            opacity: seabedFade,
+          }}
         />
         <div
           style={{
@@ -71,9 +107,19 @@ export const Scene4JetPause: React.FC = () => {
       </AbsoluteFill>
 
       <svg width={1080} height={1920} viewBox="0 0 1080 1920" style={{ position: "absolute", inset: 0 }}>
+        {/* Seabed Ridge fading in cleanly for crawling beat */}
+        <path
+          d="M -40 1375 Q 240 1312 520 1338 Q 810 1362 1120 1308 L 1120 1920 L -40 1920 Z"
+          fill="#071928"
+          stroke="#1e3a5f"
+          strokeOpacity={0.5}
+          strokeWidth={3}
+          opacity={seabedFade}
+        />
+
         {/* Speed Motion Streaks during Jetting */}
         {[790, 880, 990, 1110, 1185].map((sy, i) => {
-          const offsetX = (frame * 24 + i * 190) % 1200;
+          const offsetX = (frame * 26 + i * 190) % 1200;
           return (
             <line
               key={i}
@@ -82,7 +128,7 @@ export const Scene4JetPause: React.FC = () => {
               x2={980 - offsetX}
               y2={sy}
               stroke="#38bdf8"
-              strokeOpacity={0.35 * swimPose}
+              strokeOpacity={0.38 * swimPose}
               strokeWidth={3}
               strokeLinecap="round"
             />
@@ -91,9 +137,9 @@ export const Scene4JetPause: React.FC = () => {
 
         <ArticulatedOctopus
           translateX={jetForwardX}
-          translateY={-40 + 10 * waveCycle(frame, 48)}
+          translateY={octoY}
           scale={1.06}
-          crawlPhase={frame * 0.18}
+          crawlPhase={frame * 0.17}
           swimPose={swimPose}
           cutawayAlpha={0.95}
           branchialBeat={branchialBeat}
@@ -104,7 +150,7 @@ export const Scene4JetPause: React.FC = () => {
 
         {/* Inward Compression Arrows when Mantle Squeezes Systemic Heart */}
         {isSystemicPaused && (
-          <g transform={`translate(${jetForwardX}, -40)`} opacity={0.85 + 0.15 * waveCycle(frame, 20)}>
+          <g transform={`translate(${jetForwardX}, -55)`} opacity={0.85 + 0.15 * waveCycle(frame, 20)}>
             <path d="M 332 842 L 382 878" stroke="#f97316" strokeWidth={5} strokeLinecap="round" />
             <polygon points="390,884 372,882 383,867" fill="#f97316" />
             <path d="M 592 775 L 552 824" stroke="#f97316" strokeWidth={5} strokeLinecap="round" />
@@ -113,7 +159,7 @@ export const Scene4JetPause: React.FC = () => {
         )}
       </svg>
 
-      {/* Clean Qualitative Physiological State Row (No Invented Percentages) */}
+      {/* Lightweight Physiological State Row (No Invented Percentages) */}
       <div
         style={{
           position: "absolute",
@@ -126,11 +172,11 @@ export const Scene4JetPause: React.FC = () => {
       >
         <div
           style={{
-            flex: 1.25,
-            backgroundColor: "rgba(6, 15, 28, 0.9)",
+            flex: 1.2,
+            backgroundColor: "rgba(6, 15, 28, 0.85)",
             border: `2px solid ${isSystemicPaused ? "#f97316" : "#38bdf8"}`,
-            borderRadius: 18,
-            padding: "16px 20px",
+            borderRadius: 16,
+            padding: "14px 18px",
           }}
         >
           <div
@@ -142,28 +188,28 @@ export const Scene4JetPause: React.FC = () => {
               textTransform: "uppercase",
             }}
           >
-            Main Systemic Heart
+            Main Heart
           </div>
           <div
             style={{
-              fontSize: 31,
+              fontSize: 30,
               fontWeight: 900,
               color: isSystemicPaused ? "#f97316" : "#38bdf8",
               fontFamily: "system-ui, sans-serif",
               marginTop: 6,
             }}
           >
-            {isSystemicPaused ? "PAUSED (SQUEEZED)" : "BEATING STEADY"}
+            {isSystemicPaused ? "PAUSED" : "BEATING"}
           </div>
         </div>
 
         <div
           style={{
-            flex: 0.95,
-            backgroundColor: "rgba(6, 15, 28, 0.9)",
+            flex: 1.0,
+            backgroundColor: "rgba(6, 15, 28, 0.85)",
             border: `2px solid ${energyColor}`,
-            borderRadius: 18,
-            padding: "16px 20px",
+            borderRadius: 16,
+            padding: "14px 18px",
           }}
         >
           <div
@@ -175,7 +221,7 @@ export const Scene4JetPause: React.FC = () => {
               textTransform: "uppercase",
             }}
           >
-            Swim Energy
+            Energy
           </div>
           <div style={{ display: "flex", alignItems: "center", gap: 8, marginTop: 10 }}>
             {[1, 2, 3, 4, 5].map((seg) => (
@@ -183,7 +229,7 @@ export const Scene4JetPause: React.FC = () => {
                 key={seg}
                 style={{
                   flex: 1,
-                  height: 16,
+                  height: 15,
                   borderRadius: 5,
                   backgroundColor: seg <= energySegments ? energyColor : "rgba(148, 163, 184, 0.25)",
                 }}
@@ -192,7 +238,7 @@ export const Scene4JetPause: React.FC = () => {
           </div>
           <div
             style={{
-              fontSize: 24,
+              fontSize: 23,
               fontWeight: 900,
               color: energyColor,
               fontFamily: "system-ui, sans-serif",
@@ -212,18 +258,18 @@ export const Scene4JetPause: React.FC = () => {
           left: 72,
           scale: 0.92 + 0.08 * badgePop,
           backgroundColor: "rgba(4, 16, 28, 0.88)",
-          border: "2px solid rgba(249, 115, 22, 0.65)",
+          border: `2px solid ${isCrawlingPhase ? "#38bdf8" : "rgba(249, 115, 22, 0.65)"}`,
           borderRadius: 999,
           padding: "11px 24px",
           fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
           fontSize: 23,
           fontWeight: 800,
           letterSpacing: "0.08em",
-          color: "#fb923c",
+          color: isCrawlingPhase ? "#38bdf8" : "#fb923c",
           textTransform: "uppercase",
         }}
       >
-        The Jet-Swimming Catch
+        {isCrawlingPhase ? "Crawling Preserves Circulation" : "Jet Pressure Squeezes Heart"}
       </div>
     </AbsoluteFill>
   );

@@ -16,12 +16,12 @@ Use this skill during Stage 5 (Voice Production) via `.\.venv\Scripts\python.exe
   - `bm_george` — Natural-history documentary cadence (British male, auto-selects `en-gb`)
   - `af_heart` — Clear, conversational explainer tone (American female)
   - `am_onyx` — Deeper punchy delivery (American male)
-- **Pacing & Direction (`narration-direction`):** Kokoro exposes speech `speed` (`0.94..1.05`), punctuation cadence, and inter-phrase pauses rather than emotion tags. Use `narration-direction.json` with `--direction-json` for subtle beat-by-beat pacing, avoiding artificial pitch shifting or pauses longer than `0.45s`.
+- **Pacing & Direction (`narration-direction`):** Kokoro exposes speech `speed`, punctuation cadence, and pauses rather than emotion tags. Synthesize in **coherent multi-sentence blocks** (never choppy 3-word fragments), target **165–185 WPM measured**, keep `--sentence-pause 0.14..0.18`, `--clause-pause 0.06..0.08`, `pause_after 0.16..0.24s`, and always verify actual WPM via `ffprobe` (`words / duration * 60`).
 - **Standard Command:**
   ```powershell
   .\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --normalize --captions
   ```
-  (Or `--file projects\<slug>\script.txt --speed 1.0 --sentence-pause 0.28 --clause-pause 0.11` for plain text.)
+  (Or `--file projects\<slug>\script.txt --speed 1.04 --sentence-pause 0.16 --clause-pause 0.07` for coherent plain-text generation.)
 
 ## Fallback Engine 1: OHF-Voice Piper (Offline)
 - **Default Voice Model:** `assets/models/piper/en_US-libritts_r-medium.onnx` (**CC BY 4.0** — commercial use permitted). Never use non-commercial `lessac` or `ryan`.

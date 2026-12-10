@@ -1,16 +1,16 @@
-# Narration Script — Why Octopuses Have Three Hearts
+# Narration Script (V3 Storytelling Cut) — Why Octopuses Have Three Hearts
 
-**Word Count:** 100 words
-**Voice Engine:** Kokoro-82M (`am_fenrir`, Apache-2.0 weights) via `narration-direction.json`
+**Word Count:** 112 words
+**Voice Engine:** Kokoro-82M (`am_fenrir`, Apache-2.0 weights), coherent paragraph synthesis (target `165–185 WPM`)
 
-## Spoken Lines
-1. **[Hook]**
-   > One heart isn't enough for an octopus. It needs three.
-2. **[Copper Blue Blood & Gill Pressure]**
-   > Unlike our iron-red blood, octopuses rely on copper-based hemocyanin, turning their blood bright blue. It works well in icy water, yet holds less oxygen per drop, while fine gill vessels drop blood pressure.
-3. **[Three-Heart Workload]**
-   > Two branchial hearts push blood through the gills, then one central heart boosts pressure to feed the brain and arms.
-4. **[Jet-Swimming Catch]**
-   > But here's the catch. During high-speed jet swimming, mantle pressure squeezes the main heart until it pauses, draining energy fast.
-5. **[Payoff & Loop]**
-   > That's why octopuses crawl most of the time, saving jet bursts for quick escapes and short chases.
+## Spoken Flow (`~36–38s`)
+1. **[0–5.5s | Shock Hook + Curiosity Question]**
+   > An octopus has three hearts. But here's the weird part — its main heart can actually stop beating when it swims! So why does it need three?
+2. **[5.5–15.0s | Visual 3-Heart Circuit]**
+   > Two outer hearts push blood across both gills to absorb fresh oxygen. Then one central heart pumps it out to the brain and arms.
+3. **[15.0–21.5s | Blue Copper Blood]**
+   > And unlike our iron-red blood, octopus blood flows bright electric blue — thanks to a copper protein made for freezing deep water.
+4. **[21.5–31.5s | Jet-Swimming Payoff]**
+   > But when it blasts away by jet propulsion, mantle pressure squeezes that main heart until it pauses. Rapid swimming burns energy fast, so crawling across the seafloor works better.
+5. **[31.5–37.0s | Memorable Ending]**
+   > Three hearts, blue blood, and swimming that pauses its heartbeat. Nature is strange.

@@ -11,8 +11,8 @@ import {
 import captionsJson from "../../../public/octopus-three-hearts/narration.captions.json";
 import { KineticCaptions } from "../../components/KineticCaptions";
 import { Scene1Hook } from "./Scene1Hook";
-import { Scene2CopperBlood } from "./Scene2CopperBlood";
-import { Scene3ThreeHearts } from "./Scene3ThreeHearts";
+import { Scene3ThreeHearts as Scene2ThreeHeartsFast } from "./Scene3ThreeHearts";
+import { Scene2CopperBlood as Scene3BlueBloodFast } from "./Scene2CopperBlood";
 import { Scene4JetPause } from "./Scene4JetPause";
 import { Scene5Payoff } from "./Scene5Payoff";
 
@@ -28,19 +28,19 @@ export const OctopusThreeHearts: React.FC = () => {
       <Audio src={staticFile("octopus-three-hearts/master_audio.wav")} />
 
       <Series>
-        <Series.Sequence durationInFrames={99}>
+        <Series.Sequence durationInFrames={236}>
           <Scene1Hook />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={425}>
-          <Scene2CopperBlood />
+        <Series.Sequence durationInFrames={239}>
+          <Scene2ThreeHeartsFast />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={212}>
-          <Scene3ThreeHearts />
+        <Series.Sequence durationInFrames={231}>
+          <Scene3BlueBloodFast />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={257}>
+        <Series.Sequence durationInFrames={317}>
           <Scene4JetPause />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={222}>
+        <Series.Sequence durationInFrames={177}>
           <Scene5Payoff />
         </Series.Sequence>
       </Series>

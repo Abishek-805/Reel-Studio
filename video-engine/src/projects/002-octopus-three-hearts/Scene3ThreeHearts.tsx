@@ -18,24 +18,26 @@ export const Scene3ThreeHearts: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
 
-  const zoom = interpolate(frame, [0, durationInFrames], [1.0, 1.12], {
+  // Dynamic zoom progression (every ~2s brings closer focus onto the 3-heart relay)
+  const zoom = interpolate(frame, [0, 125, durationInFrames], [1.02, 1.09, 1.18], {
     easing: easeInOutCubic,
   });
 
-  // Two-beat heart sequence: Branchial hearts fire first -> Systemic heart fires shortly after
-  const branchialBeat = Math.max(0, Math.sin(frame * 0.28));
-  const systemicBeat = Math.max(0, Math.sin(frame * 0.28 - 1.1));
+  // Two-beat heart sequence: Branchial hearts fire first -> Systemic heart fires right after
+  const branchialBeat = Math.max(0, Math.sin(frame * 0.3));
+  const systemicBeat = Math.max(0, Math.sin(frame * 0.3 - 1.0));
 
-  // Highlight shift as narration explains branchial (55..140) then systemic (140..252)
-  const systemicHighlight = interpolate(frame, [130, 165], [0.6, 1], {
+  // Visual shift: 0..130 = Gill Hearts pushing blood across gills -> 130..239 = Central Heart blasting O2 to brain & arms
+  const systemicActive = frame >= 122;
+  const systemicHighlight = interpolate(frame, [118, 150], [0.15, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
-  const badgePop = springProgress(frame, fps, 0, 18, 160);
+  const badgePop = springProgress(frame, fps, 0, 14, 175);
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#020b16", overflow: "hidden" }}>
-      <AbsoluteFill style={{ scale: zoom, transformOrigin: "540px 950px" }}>
+      <AbsoluteFill style={{ scale: zoom, transformOrigin: "540px 900px" }}>
         <AbsoluteFill style={{ opacity: 0.72 }}>
           <Img
             src={staticFile("octopus-three-hearts/deep_abyss_bg.png")}
@@ -66,38 +68,60 @@ export const Scene3ThreeHearts: React.FC = () => {
             translateX={0}
             translateY={-45}
             scale={1.16}
-            crawlPhase={frame * 0.08}
+            crawlPhase={frame * 0.09}
             cutawayAlpha={1}
             branchialBeat={branchialBeat}
             systemicBeat={systemicBeat}
           />
 
-          {/* Animated Oxygenated Pulse Out to Brain & Arms */}
+          {/* Beat A (0..135): Animated Cyan Tracer Pulses Through Both Gills */}
+          <path
+            d="M 482 947 Q 456 912 460 882 Q 488 855 542 850"
+            fill="none"
+            stroke="#67e8f9"
+            strokeWidth={5}
+            strokeDasharray="14 14"
+            strokeDashoffset={-frame * 7}
+            strokeLinecap="round"
+            opacity={0.95}
+          />
+          <path
+            d="M 600 947 Q 626 912 622 882 Q 594 855 542 850"
+            fill="none"
+            stroke="#67e8f9"
+            strokeWidth={5}
+            strokeDasharray="14 14"
+            strokeDashoffset={-frame * 7}
+            strokeLinecap="round"
+            opacity={0.95}
+          />
+
+          {/* Beat B (122..239): Oxygenated Gold-Cyan Pulse Out to Brain & Arms */}
           <g opacity={systemicHighlight}>
             <path
               d="M 542 848 L 542 732 M 542 885 L 486 1045 M 542 885 L 598 1045"
               fill="none"
               stroke="#fde047"
-              strokeWidth={4}
+              strokeWidth={5}
               strokeDasharray="16 14"
-              strokeDashoffset={-frame * 6}
+              strokeDashoffset={-frame * 8}
               strokeLinecap="round"
             />
           </g>
         </svg>
       </AbsoluteFill>
 
-      {/* Clean Staggered Scientific Callouts (Zero Overlapping Leader Lines) */}
+      {/* Phased Callouts: Beat A shows Gill Hearts + Gills -> Beat B spotlights Central Heart */}
       <AnatomicalCallout
         anchorX={482}
         anchorY={947}
         cardX={72}
         cardY={415}
         cardWidth={385}
-        title="2 Branchial Hearts"
-        subtitle="Push blood through dense gills"
-        startFrame={18}
-        endFrame={208}
+        title="2 Outer Gill Hearts"
+        subtitle="Push blood across both gills"
+        startFrame={10}
+        endFrame={138}
         accentColor="#38bdf8"
       />
       <AnatomicalCallout
@@ -107,21 +131,21 @@ export const Scene3ThreeHearts: React.FC = () => {
         cardY={415}
         cardWidth={385}
         title="Feathered Gills"
-        subtitle="Load O2 into copper hemocyanin"
-        startFrame={42}
-        endFrame={208}
+        subtitle="Load fresh oxygen from seawater"
+        startFrame={36}
+        endFrame={138}
         accentColor="#67e8f9"
       />
       <AnatomicalCallout
         anchorX={542}
         anchorY={850}
-        cardX={495}
-        cardY={1225}
-        cardWidth={390}
-        title="1 Systemic Heart"
-        subtitle="Re-pressurizes blood for the body"
-        startFrame={102}
-        endFrame={208}
+        cardX={485}
+        cardY={1220}
+        cardWidth={400}
+        title="1 Central Heart"
+        subtitle="Pumps O2-rich blood to brain & arms"
+        startFrame={124}
+        endFrame={235}
         accentColor="#facc15"
       />
 
@@ -133,18 +157,18 @@ export const Scene3ThreeHearts: React.FC = () => {
           left: 72,
           scale: 0.92 + 0.08 * badgePop,
           backgroundColor: "rgba(4, 16, 28, 0.88)",
-          border: "2px solid rgba(250, 204, 21, 0.58)",
+          border: `2px solid ${systemicActive ? "#facc15" : "rgba(56, 189, 248, 0.6)"}`,
           borderRadius: 999,
           padding: "11px 24px",
           fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
           fontSize: 23,
           fontWeight: 800,
           letterSpacing: "0.08em",
-          color: "#facc15",
+          color: systemicActive ? "#facc15" : "#38bdf8",
           textTransform: "uppercase",
         }}
       >
-        3-Heart Circuit Division
+        {systemicActive ? "Step 2 · Central Body Pump" : "Step 1 · Gill Oxygenation"}
       </div>
     </AbsoluteFill>
   );

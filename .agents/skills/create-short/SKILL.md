@@ -18,10 +18,10 @@ Update `production/production-queue.json` status at each transition (`Research` 
 
 1. **Initialize Project:** Assign next sequential ID (`002`, `003`, ...), scaffold `projects/<NNN>-<slug>/` from `templates/short-project-template/`, and create `video-engine/src/projects/<NNN>-<slug>/` + `video-engine/public/<slug>/`.
 2. **Research (`science-fact-check`):** Gather peer-reviewed, university, museum, or government science sources -> `research.md` & `claim-verification.md`.
-3. **Angle Selection (`viral-research`, `visual-director`):** Choose the single clearest curiosity-driven educational narrative (`38–42s`).
-4. **Hook Evaluation (`scriptwriter`):** Generate 3+ accurate `0–2s` hooks, pick the strongest visual curiosity opener -> `hooks.md`.
-5. **Conversational Script & Voice Direction (`scriptwriter`, `narration-direction`):** Write `75–105` spoken words for the ear (`script.md` + `script.txt`) and author beat-level pace/pause cues (`narration-direction.json`).
-6. **Kokoro Narration (`voice-production`):** Synthesize `am_fenrir` audio via `scripts/voice_pipeline.py kokoro --direction-json ... --normalize --captions`, verify duration with `ffprobe` (`30–45s`), and reconcile script timing if outside target.
+3. **Angle Selection (`viral-research`, `visual-director`):** Lead immediately with the most surprising fact (`0–3s`), then explain why it happens visuals-first (`34–40s`, never pad a tight story).
+4. **Hook Evaluation (`scriptwriter`):** Generate **5+ distinct hooks**, evaluate curiosity/surprise/accuracy/visual action, pick the strongest `0–2s` surprise hook -> `hooks.md`.
+5. **Conversational Script & Voice Direction (`scriptwriter`, `narration-direction`):** Write `95–120` spoken words for the ear (`hook -> question -> visual mechanism -> payoff -> memorable close`, zero textbook repetition) and group into **coherent multi-sentence blocks** (`narration-direction.json`).
+6. **Kokoro Narration (`voice-production`):** Synthesize `am_fenrir` audio via `scripts/voice_pipeline.py kokoro --direction-json ... --normalize --captions`, verify duration & actual **measured WPM (`165–185 WPM`)** with `ffprobe`, adjusting speed/copy before moving to animation.
 7. **Storyboard Sync (`scriptwriter`):** Inspect `narration.captions.json` word timestamps and build exact `storyboard.json` timed to real spoken boundaries.
 8. **Support Backgrounds (`comfyui-art`):** Generate atmospheric SD 1.5 parallax backgrounds/layers (`--lowvram`, cached & logged in `assets-manifest.json`) when beneficial.
 9. **Animate Scenes (`animation-2d`, `animation-3d`, `remotion-markup`):** Build organic articulated SVG rigs, cutaways, parallax motion, and camera framing inside `video-engine/src/projects/<NNN>-<slug>/` and register in `video-engine/src/Root.tsx`. Explain processes visually, avoid unnecessary dashboard-like info boxes, keep labels `>= 22px`, and never invent numerical metrics for counters/bars.

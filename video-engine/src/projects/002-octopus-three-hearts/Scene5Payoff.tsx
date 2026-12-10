@@ -15,12 +15,6 @@ import {
 } from "../../animations/primitives";
 import { ArticulatedOctopus } from "../../components/ArticulatedOctopus";
 
-const PILLS = [
-  { label: "01 · 2 Gill + 1 Systemic Heart", color: "#38bdf8", start: 10 },
-  { label: "02 · Copper-Blue Hemocyanin", color: "#67e8f9", start: 46 },
-  { label: "03 · Crawls to Save Energy", color: "#facc15", start: 84 },
-];
-
 export const Scene5Payoff: React.FC = () => {
   const frame = useCurrentFrame();
   const { fps, durationInFrames } = useVideoConfig();
@@ -29,22 +23,18 @@ export const Scene5Payoff: React.FC = () => {
     easing: easeInOutCubic,
   });
 
-  // Ease back to Scene 1 camera framing for smooth loop
-  const cameraScale = interpolate(progress, [0, 1], [1.11, 1.0]);
+  // Ease smoothly back toward opening ocean framing
+  const cameraScale = interpolate(progress, [0, 1], [1.1, 1.0]);
   const bgShiftX = parallaxShift(progress, 0.4, 52);
 
-  // Settle smoothly from swim posture into steady seafloor crawling
-  const settlePose = interpolate(frame, [0, 48], [0.55, 0], {
-    extrapolateLeft: "clamp",
-    extrapolateRight: "clamp",
-    easing: easeInOutCubic,
-  });
-  const octoX = interpolate(progress, [0, 1], [-55, 0]);
-  const octoY = interpolate(progress, [0, 1], [-36, -14]) + 6 * waveCycle(frame, 52);
+  const octoX = interpolate(progress, [0, 1], [-18, 0]);
+  const octoY = interpolate(progress, [0, 1], [-14, 12]) + 6 * waveCycle(frame, 52);
 
-  const bBeat = Math.max(0, Math.sin(frame * 0.22));
-  const sBeat = Math.max(0, Math.sin(frame * 0.22 - 0.7));
-  const badgePop = springProgress(frame, fps, 0, 18, 160);
+  const bBeat = Math.max(0, Math.sin(frame * 0.25));
+  const sBeat = Math.max(0, Math.sin(frame * 0.25 - 0.7));
+
+  const titlePop = springProgress(frame, fps, 2, 14, 175);
+  const punchPop = springProgress(frame, fps, 102, 14, 175);
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#020c18", overflow: "hidden" }}>
@@ -75,71 +65,71 @@ export const Scene5Payoff: React.FC = () => {
           <ArticulatedOctopus
             translateX={octoX}
             translateY={octoY}
-            crawlPhase={frame * 0.14}
-            swimPose={settlePose}
-            cutawayAlpha={0.58}
+            scale={1.06}
+            crawlPhase={frame * 0.16}
+            cutawayAlpha={0.85}
             branchialBeat={bBeat}
             systemicBeat={sBeat}
           />
         </svg>
       </AbsoluteFill>
 
-      {/* Summary Takeaway Pills */}
+      {/* Crisp Non-Dashboard Memorable Closing Beat */}
       <div
         style={{
           position: "absolute",
-          top: 345,
+          top: 230,
           left: 72,
           right: 170,
-          display: "flex",
-          flexDirection: "column",
-          gap: 18,
+          scale: 0.92 + 0.08 * titlePop,
         }}
       >
-        {PILLS.map((pill, idx) => {
-          const pop = springProgress(frame, fps, pill.start, 16, 160);
-          return (
-            <div
-              key={idx}
-              style={{
-                backgroundColor: "rgba(5, 16, 28, 0.9)",
-                border: `2px solid ${pill.color}`,
-                borderRadius: 18,
-                padding: "18px 26px",
-                fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
-                fontSize: 30,
-                fontWeight: 800,
-                color: pill.color,
-                opacity: pop,
-                scale: 0.92 + 0.08 * pop,
-                boxShadow: "0 12px 28px rgba(0, 0, 0, 0.5)",
-              }}
-            >
-              {pill.label}
-            </div>
-          );
-        })}
-      </div>
+        <div
+          style={{
+            display: "inline-block",
+            backgroundColor: "rgba(4, 16, 28, 0.88)",
+            border: "2px solid rgba(56, 189, 248, 0.58)",
+            borderRadius: 999,
+            padding: "10px 22px",
+            fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
+            fontSize: 23,
+            fontWeight: 800,
+            letterSpacing: "0.08em",
+            color: "#38bdf8",
+            textTransform: "uppercase",
+            marginBottom: 16,
+          }}
+        >
+          Three Hearts · Blue Blood
+        </div>
 
-      <div
-        style={{
-          position: "absolute",
-          top: 220,
-          left: 72,
-          scale: 0.92 + 0.08 * badgePop,
-          backgroundColor: "rgba(4, 16, 28, 0.88)",
-          border: "2px solid rgba(56, 189, 248, 0.58)",
-          borderRadius: 999,
-          padding: "11px 24px",
-          fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
-          fontSize: 23,
-          fontWeight: 800,
-          letterSpacing: "0.08em",
-          color: "#38bdf8",
-          textTransform: "uppercase",
-        }}
-      >
-        Built to Crawl · Engineered for the Deep
+        <div
+          style={{
+            fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
+            fontSize: 58,
+            fontWeight: 900,
+            lineHeight: 1.1,
+            color: "#f8fafc",
+            textShadow: "0 8px 28px rgba(0, 0, 0, 0.72)",
+          }}
+        >
+          {frame >= 102 ? "Nature Is Strange." : "Built For The Deep."}
+        </div>
+
+        {frame >= 102 && (
+          <div
+            style={{
+              marginTop: 12,
+              fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
+              fontSize: 28,
+              fontWeight: 700,
+              color: "#facc15",
+              scale: 0.94 + 0.06 * punchPop,
+            }}
+          >
+            Three hearts — yet crawling wins.
+          </div>
+        )}
       </div>
     </AbsoluteFill>
   );

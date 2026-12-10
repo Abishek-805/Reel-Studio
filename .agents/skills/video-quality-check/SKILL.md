@@ -21,8 +21,8 @@ Never declare a video verified or complete until ALL of the following pass:
    ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 projects\<slug>\review.mp4
    ```
 4. **Visual Frame Inspection:**
-   Extract representative frames (frame 0, 25%, 50%, 75%, end, and key transitions) via `npx remotion render ... --frames=...` or `ffmpeg`, and inspect them with `read_file` to verify:
-   - Frame 0 is visually engaging (not blank)
-   - No clipped/overlapping text or safe-zone collisions
-   - Visuals accurately demonstrate the narration
-5. **Write `projects/<slug>/quality-report.md`** summarizing all checks before asking the user for approval.
+   Extract representative frames (frame 0, every ~2–4s, and key transitions) via `npx remotion render/still` or `ffmpeg`, and inspect them with `read_file` to verify:
+   - **Opening Hook & First Reveal:** Frame 0 launches directly into the surprising visual without intros; first reveal lands inside `0–3s`.
+   - **Visual Pacing & Clarity:** Meaningful visual development every `1.5–3s` (no lingering static diagrams or bloated dashboard cards); labels `>= 22px` inside safe zones with zero collisions.
+   - **Audio & Storytelling:** Actual measured narration WPM within **`165–185 WPM`**, natural cohesive cadence, zero unnecessary repetition, and a crisp memorable ending.
+5. **Write `projects/<NNN>-<slug>/quality-report.md`** summarizing technical, audio WPM/loudness, storytelling, scientific, and license checks before asking the user for approval (note creative standards are refined later via real retention metrics, never framed as viral guarantees).
