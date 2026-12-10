@@ -1,8 +1,9 @@
 import { Composition } from "remotion";
-import { CrocodileHiddenAbilities } from "./components/CrocodileHiddenAbilities";
-import { CrocodileScene } from "./components/CrocodileScene";
-import { HybridCrocodileScene } from "./components/HybridCrocodileScene";
-import { ThreeDemoScene } from "./components/ThreeDemoScene";
+import { CrocodileHiddenAbilities } from "./projects/001-crocodile-hidden-abilities/CrocodileHiddenAbilities";
+import { OctopusThreeHearts } from "./projects/002-octopus-three-hearts/OctopusThreeHearts";
+import { CrocodileScene } from "./archive/CrocodileScene";
+import { HybridCrocodileScene } from "./archive/HybridCrocodileScene";
+import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -11,6 +12,14 @@ export const RemotionRoot: React.FC = () => {
         id="CrocodileHiddenAbilities"
         component={CrocodileHiddenAbilities}
         durationInFrames={1200}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="OctopusThreeHearts"
+        component={OctopusThreeHearts}
+        durationInFrames={1245}
         fps={30}
         width={1080}
         height={1920}

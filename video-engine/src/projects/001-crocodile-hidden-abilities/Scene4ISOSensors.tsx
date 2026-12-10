@@ -12,8 +12,8 @@ import {
   easeInOutCubic,
   springProgress,
   waveCycle,
-} from "../animations/primitives";
-import { AnatomicalCallout } from "../components/AnatomicalCallout";
+} from "../../animations/primitives";
+import { AnatomicalCallout } from "../../components/AnatomicalCallout";
 
 const ISO_DOMES = [
   { x: 665, y: 1030, hitFrame: 52 },

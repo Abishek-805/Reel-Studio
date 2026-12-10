@@ -1,24 +1,21 @@
 ---
 name: scriptwriter
-description: Write tight, curiosity-driven 30-45 second voiceover scripts and structured storyboards for animated educational Shorts.
+description: Write tight, curiosity-driven 30-45 second conversational voiceover scripts, hook options, and structured storyboards for animated educational Shorts.
 ---
 
 # Educational Shorts Scriptwriter & Storyboarder
 
-Use this skill during Stage 3 (Script) and Stage 4 (Storyboard).
+Use this skill during Stage 3 (Script) and Stage 4 (Storyboard), paired with `narration-direction`.
 
 ## Script Guidelines
-- **Length:** ~75–100 spoken words for a 30–45s Short (measured against actual TTS duration at ~140–155 WPM).
-- **Hook (0–2s):** Open immediately with a vivid visual surprise or curiosity gap. No "Hey guys", no channel intros, no clickbait exaggeration.
-- **Clarity:** Accessible, crisp English; every sentence must map directly to an animated visual demonstration.
-- **Payoff:** End with a sharp scientific insight or natural narrative loop.
+- **Write for the Ear (`narration-direction`):** Conversational English, short impactful statements, rhetorical questions where helpful, and natural spoken transitions (never stiff textbook prose).
+- **Length:** ~75–105 spoken words for a 30–45s Short (measured against actual Kokoro `am_fenrir` audio duration via `ffprobe`).
+- **Hook Evaluation:** Generate 3+ accurate opening hooks internally, select the strongest curiosity gap for `0–2s`, and log alternatives in `hooks.md` / `script.md`. No "Hey guys", no clickbait exaggeration.
+- **Visual Binding:** Every sentence must map directly to an animated visual demonstration (`visualConcept`).
+- **Payoff:** End with a memorable scientific insight or natural loop back to the opening frame.
 
-## Deliverables
-1. `projects/<slug>/script.md` — Final narration text + word count + estimated/measured duration.
-2. `projects/<slug>/storyboard.json` — Array of scenes with:
-   - `sceneId`, `startSec`, `endSec`
-   - `narration`
-   - `visualConcept` (must demonstrate the narrated concept, never generic decoration)
-   - `animationType` (`2d-vector`, `2.5d-parallax`, `cutaway`, `kinetic-type`, `lightweight-3d`)
-   - `objectMovement`, `cameraMovement`
-   - `captionText`, `transition`, `soundEffects`, `assetRequirements`, `scientificAccuracyNotes`
+## Deliverables (`projects/<id>-<slug>/`)
+1. `hooks.md` — Hook alternatives & rationale for the chosen opener.
+2. `script.md` & `script.txt` — Final spoken text + word count + measured narration duration.
+3. `narration-direction.json` — Per-phrase speed (`0.94..1.05`) and post-phrase pauses (`pause_after`) for Kokoro `am_fenrir`.
+4. `storyboard.json` — Scene-by-scene spec timed to actual narration timestamps (`sceneId`, `startSec`, `endSec`, `narration`, `visualConcept`, `animationType`, `objectMovement`, `cameraMovement`, `captionText`, `transition`, `soundEffects`, `assetRequirements`, `scientificAccuracyNotes`).

@@ -13,8 +13,8 @@ import {
   parallaxShift,
   springProgress,
   waveCycle,
-} from "../animations/primitives";
-import { ArticulatedCrocodile } from "../components/ArticulatedCrocodile";
+} from "../../animations/primitives";
+import { ArticulatedCrocodile } from "../../components/ArticulatedCrocodile";
 
 const WATERLINE_Y = 1045;
 

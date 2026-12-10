@@ -1,0 +1,30 @@
+{
+  "voice": "am_fenrir",
+  "note": "Directed opening hook test contrasting conversational phrasing, pause cues, and subtle pace changes against the original monotone baseline.",
+  "cues": [
+    {
+      "beat": "hook-open",
+      "text": "That floating log?",
+      "speed": 1.04,
+      "pause_after": 0.28
+    },
+    {
+      "beat": "hook-turn",
+      "text": "It's actually watching you.",
+      "speed": 0.97,
+      "pause_after": 0.34
+    },
+    {
+      "beat": "reveal-1",
+      "text": "High-mounted eyes and nostrils let a crocodile hide ninety percent underwater.",
+      "speed": 1.00,
+      "pause_after": 0.26
+    },
+    {
+      "beat": "reveal-detail",
+      "text": "And losing a tooth? Not even a problem.",
+      "speed": 1.02,
+      "pause_after": 0.0
+    }
+  ]
+}

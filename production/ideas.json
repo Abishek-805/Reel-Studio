@@ -1,0 +1,226 @@
+{
+  "updatedAt": "2026-12-10",
+  "rankingBasis": "Editorial assessment of visual hook strength, 30-45s mechanistic clarity, scientific credibility, and fit with 2D/2.5D vector + ComfyUI + cutaway style (not guaranteed viral predictions).",
+  "ideas": [
+    {
+      "rank": 1,
+      "projectId": "002",
+      "slug": "octopus-three-hearts",
+      "title": "Why Octopuses Have Three Hearts (and Copper Blue Blood)",
+      "category": "Animal Biology",
+      "hook": "One heart isn't enough for this animal. It needs three — and one stops beating when it swims.",
+      "coreScience": "Two branchial hearts pump hemocyanin-rich blue blood through the gills; one systemic heart distributes it to the body, pausing during energy-expensive jet swimming — why octopuses prefer crawling.",
+      "visualPotential": "Articulated crawling/swimming octopus + glowing dual-gill branchial hearts & central systemic heart circulatory cutaway.",
+      "status": "In Queue -> Next Production"
+    },
+    {
+      "rank": 2,
+      "projectId": "003",
+      "slug": "pistol-shrimp-plasma-bubble",
+      "title": "The Shrimp That Snaps Water Hotter Than the Sun",
+      "category": "Physics & Marine Biology",
+      "hook": "This finger-sized shrimp turns an underwater bubble into a miniature star.",
+      "coreScience": "Asymmetric snap-claw fires a ~20 m/s water jet causing Bernoulli cavitation; bubble collapse spikes adiabatically to ~4,000-5,000 K and emits a microsecond sonoluminescence flash + ~218 dB shockwave.",
+      "visualPotential": "Close-up spring claw snap, collapsing cavitation bubble cutaway with temperature gauge & light flash.",
+      "status": "Idea"
+    },
+    {
+      "rank": 3,
+      "projectId": "004",
+      "slug": "wood-frog-freeze-survival",
+      "title": "The Frog That Freezes Solid Every Winter and Wakes Up Alive",
+      "category": "Biology & Cryobiology",
+      "hook": "Every winter, this frog's heart stops beating and two-thirds of its body turns to ice.",
+      "coreScience": "Wood frogs (Rana sylvatica) flood cells with liver-derived glucose and urea cryoprotectants so extracellular water freezes while intracellular organelles remain unfrozen.",
+      "visualPotential": "Frozen forest floor frog with cellular zoom cutaway comparing frozen extracellular ice vs syrupy glucose-protected cells.",
+      "status": "Idea"
+    },
+    {
+      "rank": 4,
+      "projectId": "005",
+      "slug": "axolotl-limb-regeneration",
+      "title": "How Axolotls Regrow Entire Limbs Without Scarring",
+      "category": "Regenerative Biology",
+      "hook": "Imagine losing an arm — and your body rebuilding bone, nerves, and skin from scratch.",
+      "coreScience": "Wound epidermis forms quickly with specialized macrophages; cells dedifferentiate into a blastema that re-runs developmental patterning to regrow functional limbs scar-free.",
+      "visualPotential": "Time-lapse articulated axolotl limb cutaway: wound cap -> glowing blastema bud -> skeletal + muscle regrowth.",
+      "status": "Idea"
+    },
+    {
+      "rank": 5,
+      "projectId": "006",
+      "slug": "tardigrade-glass-survival",
+      "title": "Why Microscopic Water Bears Can Turn Inside Water Into Glass",
+      "category": "Microbiology",
+      "hook": "This microscopic creature survives radiation, boiling heat, and the vacuum of space.",
+      "coreScience": "During cryptobiosis (anhydrobiosis), tardigrades shed >95% of body water and express disordered TDP proteins + trehalose that vitrify into protective biological glass.",
+      "visualPotential": "Microscopic scale zoom into eight-legged tardigrade curling into a tun with crystal-glass molecular shield animation.",
+      "status": "Idea"
+    },
+    {
+      "rank": 6,
+      "projectId": "007",
+      "slug": "hummingbird-fluid-trap-tongue",
+      "title": "Hummingbird Tongues Aren't Straws — They're Spring-Loaded Traps",
+      "category": "Animal Mechanics",
+      "hook": "For decades, scientists got hummingbird tongues completely wrong.",
+      "coreScience": "High-speed macro imaging shows split forked tongue tips unfurl as elastic micropumps on nectar contact and snap shut around fluid as they retract.",
+      "visualPotential": "Hovering hummingbird + ultra-slow-motion transparent flower & elastic bifurcated tongue cutaway.",
+      "status": "Idea"
+    },
+    {
+      "rank": 7,
+      "projectId": "008",
+      "slug": "bombardier-beetle-reactor",
+      "title": "The Beetle With a Boiling 100°C Chemical Engine Inside Its Abdomen",
+      "category": "Biochemistry",
+      "hook": "When attacked, this beetle mixes two harmless liquids into a boiling chemical spray.",
+      "coreScience": "Separately stored hydroquinones and hydrogen peroxide rush into an enzyme-lined combustion chamber (catalase/peroxidase), erupting at ~100°C in ~500 pulses/sec.",
+      "visualPotential": "Articulated beetle abdomen schematic cutaway showing dual storage chambers, valve, exothermic reaction glow, and aimable nozzle.",
+      "status": "Idea"
+    },
+    {
+      "rank": 8,
+      "projectId": "009",
+      "slug": "neutron-star-teaspoon",
+      "title": "Why a Teaspoon of Neutron Star Weighs Six Billion Tons",
+      "category": "Astrophysics",
+      "hook": "One sugar-cube-sized scoop of this dead star outweighs Mount Everest.",
+      "coreScience": "Core-collapse gravity crushes protons and electrons together into neutrons, removing almost all empty atomic space so density hits nuclear levels (~10^17 kg/m^3).",
+      "visualPotential": "Animated atomic zoom showing 99.9999% empty electron-cloud space collapsing into packed neutrons + Everest vs teaspoon scale tilt.",
+      "status": "Idea"
+    },
+    {
+      "rank": 9,
+      "projectId": "010",
+      "slug": "mimic-octopus-impersonation",
+      "title": "The Master Shapeshifter That Disguises Itself as Poisonous Enemies",
+      "category": "Marine Biology",
+      "hook": "Most octopuses hide behind rocks. This one swims in the open by pretending to be deadly neighbors.",
+      "coreScience": "Thaumoctopus mimicus dynamically switches color bands, posture, and swimming motion to impersonate venomous lionfish, banded sea snakes, or toxic flatfish depending on the predator.",
+      "visualPotential": "Seamless articulated SVG morph from swimming octopus -> lionfish fins -> buried-body two-arm sea snake -> flatfish glide.",
+      "status": "Idea"
+    },
+    {
+      "rank": 10,
+      "projectId": "011",
+      "slug": "slime-mold-network-solver",
+      "title": "How a Brainless Yellow Blob Redesigned Tokyo's Rail Map",
+      "category": "Biology & Emergence",
+      "hook": "No eyes, no nerves, no brain — yet it solves complex transit networks in hours.",
+      "coreScience": "Physarum polycephalum oscillates protoplasmic flow through tube networks: high-traffic shortest routes thicken via positive feedback while dead ends retract.",
+      "visualPotential": "Overhead petri dish vector network pulsing bright yellow cytoplasm toward oat nodes, pruning dead routes into optimal web.",
+      "status": "Idea"
+    },
+    {
+      "rank": 11,
+      "projectId": "012",
+      "slug": "venus-day-longer-than-year",
+      "title": "The Planet Where a Single Day Lasts Longer Than an Entire Year",
+      "category": "Space & Planetary Science",
+      "hook": "On Venus, you'd wait two hundred forty-three Earth days just for the Sun to set — and it rises in the west.",
+      "coreScience": "Venus orbits the Sun in ~225 Earth days but spins slowly backward (retrograde) once every ~243 Earth days, likely reshaped by ancient giant impacts and dense atmospheric tides.",
+      "visualPotential": "Clean orbital mechanics diagram comparing Earth vs slow retrograde Venus spin + reverse sunrise arrow.",
+      "status": "Idea"
+    },
+    {
+      "rank": 12,
+      "projectId": "013",
+      "slug": "immortal-jellyfish-reset",
+      "title": "The Tiny Jellyfish That Rewinds Its Age Back to Infancy",
+      "category": "Cell Biology",
+      "hook": "When stressed or injured, this animal doesn't just heal — it resets its life cycle.",
+      "coreScience": "Turritopsis dohrnii undergoes transdifferentiation: mature adult cells reprogram back into polyp cyst cells, cloning a genetically identical juvenile colony.",
+      "visualPotential": "Circular life-cycle clock diagram unwinding in reverse as medusa cells morph cleanly into polyp buds.",
+      "status": "Idea"
+    },
+    {
+      "rank": 13,
+      "projectId": "014",
+      "slug": "trees-fungal-internet",
+      "title": "How Underground Fungi Wire Entire Forests Together",
+      "category": "Ecology",
+      "hook": "Beneath every forest floor lies a living network trading sugar, water, and chemical warnings.",
+      "coreScience": "Mycorrhizal fungal hyphae colonize tree roots symmetrically, swapping soil phosphorus/nitrogen for photosynthetic carbon and transmitting stress chemistry between linked trees.",
+      "visualPotential": "2.5D split forest cross-section: sunlit canopy above vs glowing subterranean root-and-hyphae nutrient highway below.",
+      "status": "Idea"
+    },
+    {
+      "rank": 14,
+      "projectId": "015",
+      "slug": "mantis-shrimp-polarized-vision",
+      "title": "Why Mantis Shrimp Have 16 Color Receptors (And Still Process Color Differently)",
+      "category": "Sensory Biology",
+      "hook": "Humans see color with three cone types. This reef hunter packs sixteen — plus circular polarized vision.",
+      "coreScience": "Stomatopods process spectra through rapid bandpass binning rather than brain color-mixing, detecting UV and circularly polarized signals invisible to other marine life.",
+      "visualPotential": "Close-up rotating trinocular compound eye + spectrum comparison bars (3 human cones vs 16 mantis shrimp bands).",
+      "status": "Idea"
+    },
+    {
+      "rank": 15,
+      "projectId": "016",
+      "slug": "owl-silent-flight-feathers",
+      "title": "Why Owls Fly in Almost Total Silence",
+      "category": "Aerodynamics & Biology",
+      "hook": "In wind-tunnel tests, owls glide across microphones without making a detectable sound.",
+      "coreScience": "Leading-edge serrated combs break turbulent air into micro-vortices, while trailing-edge fringes and velvety down absorb high-frequency wing noise.",
+      "visualPotential": "Barn owl glide + feather micro-structure cutaway showing noisy hawk vortices vs smoothed owl airflow streamlines.",
+      "status": "Idea"
+    },
+    {
+      "rank": 16,
+      "projectId": "017",
+      "slug": "human-stomach-acid-mucus",
+      "title": "Why Your Stomach Acid Can Dissolve Metal — Without Eating Yourself",
+      "category": "Human Biology",
+      "hook": "Right now, your stomach holds acid strong enough to corrode razor blades.",
+      "coreScience": "Parietal cells secrete hydrochloric acid (~pH 1.5-2), while mucous neck cells maintain a bicarbonate-buffered mucus gel barrier and epithelial cells renew every few days.",
+      "visualPotential": "Clean anatomical stomach cutaway zooming down to the gastric lining: bubbling acid droplets deflected by alkaline mucus shield.",
+      "status": "Idea"
+    },
+    {
+      "rank": 17,
+      "projectId": "018",
+      "slug": "gecko-van-der-waals-feet",
+      "title": "How Geckos Run Across Glass Ceilings Using Quantum Attraction",
+      "category": "Physics & Biomechanics",
+      "hook": "Zero glue, zero suction cups — geckos stick to smooth glass using subatomic forces.",
+      "coreScience": "Millions of microscopic keratin setae split into nanoscale spatulae, getting close enough for weak intermolecular van der Waals forces across huge contact area.",
+      "visualPotential": "4-step zoom from gecko toe pad -> hair-like setae -> nanoscale spatulae attracting glass molecules until peel-angle release.",
+      "status": "Idea"
+    },
+    {
+      "rank": 18,
+      "projectId": "019",
+      "slug": "whale-ocean-carbon-pump",
+      "title": "How Whale Poop Helps Feed the Ocean and Capture Carbon",
+      "category": "Earth & Marine Science",
+      "hook": "One of Earth's biggest climate helpers happens every time a whale comes up to breathe.",
+      "coreScience": "Deep-diving whales bring iron and nitrogen to sunlit surface waters via buoyant fecal plumes, fueling phytoplankton blooms that absorb CO2.",
+      "visualPotential": "Vertical ocean column dive cutaway: abyssal dive -> ascending whale pump -> sunlit phytoplankton bloom absorbing CO2 bubbles.",
+      "status": "Idea"
+    },
+    {
+      "rank": 19,
+      "projectId": "020",
+      "slug": "lightning-plasma-temperature",
+      "title": "Why Lightning Is Five Times Hotter Than the Sun's Surface",
+      "category": "Atmospheric Physics",
+      "hook": "For a fraction of a millisecond, a bolt of lightning heats air hotter than the surface of the Sun.",
+      "coreScience": "Stepped leaders meet upward streamers to dump massive current through a narrow plasma channel (~30,000 K), explosively expanding air as a supersonic thunder shockwave.",
+      "visualPotential": "Storm cloud parallax + stepped leader ionization fork meeting ground streamer + thermal shockwave ring expansion.",
+      "status": "Idea"
+    },
+    {
+      "rank": 20,
+      "projectId": "021",
+      "slug": "electric-eel-living-battery",
+      "title": "How an Electric Eel Fires 860 Volts Like a Stack of Living Batteries",
+      "category": "Bioelectricity",
+      "hook": "Eighty percent of an electric eel's body is packed with microscopic living batteries.",
+      "coreScience": "Thousands of modified muscle cells (electrocytes) stacked in series pump Na+/K+ ions simultaneously on nerve trigger, summing tiny ~0.15V potentials up to >600-860V.",
+      "visualPotential": "Side-profile eel body cutaway revealing stacked electrocyte battery columns firing synchronized ion waves into water.",
+      "status": "Idea"
+    }
+  ]
+}

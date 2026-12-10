@@ -1,0 +1,59 @@
+{
+  "voice": "am_fenrir",
+  "cues": [
+    {
+      "beat": "hook-open",
+      "text": "One heart isn't enough for an octopus.",
+      "speed": 1.03,
+      "pause_after": 0.22
+    },
+    {
+      "beat": "hook-punch",
+      "text": "It needs three.",
+      "speed": 0.96,
+      "pause_after": 0.34
+    },
+    {
+      "beat": "blood-contrast",
+      "text": "Unlike our iron-red blood, octopuses rely on copper-based hemocyanin, turning their blood bright blue.",
+      "speed": 1.00,
+      "pause_after": 0.22
+    },
+    {
+      "beat": "blood-pressure",
+      "text": "It handles icy, low-oxygen depths, yet carries less oxygen, demanding higher blood pressure.",
+      "speed": 0.98,
+      "pause_after": 0.32
+    },
+    {
+      "beat": "hearts-bridge",
+      "text": "So three hearts share the job.",
+      "speed": 1.01,
+      "pause_after": 0.22
+    },
+    {
+      "beat": "hearts-mechanics",
+      "text": "Two branchial hearts pump blood across each gill, while one central heart drives it out to the brain and arms.",
+      "speed": 0.98,
+      "pause_after": 0.34
+    },
+    {
+      "beat": "swim-turn",
+      "text": "But here's the catch.",
+      "speed": 1.03,
+      "pause_after": 0.20
+    },
+    {
+      "beat": "swim-mechanism",
+      "text": "During high-speed jet swimming, mantle pressure squeezes the main heart until it pauses, draining stamina fast.",
+      "speed": 0.96,
+      "pause_after": 0.32
+    },
+    {
+      "beat": "payoff",
+      "text": "That's why octopuses mostly crawl across the seafloor, saving jet propulsion strictly for emergencies.",
+      "speed": 0.99,
+      "pause_after": 0.0
+    }
+  ]
+}

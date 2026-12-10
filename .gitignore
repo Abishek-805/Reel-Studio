@@ -27,6 +27,7 @@ projects/**/frames/
 projects/**/frames-v2/
 projects/**/frames-v2-qc/
 projects/**/frames-qc/
+projects/**/renders/
 assets/voice-samples/**/*.wav
 archive/**/*.mp4
 archive/**/*.wav

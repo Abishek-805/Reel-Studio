@@ -1,31 +1,36 @@
 # Viral Reel Studio — Antigravity Animated Shorts Production Agent
 
 ## Identity & Purpose
-Antigravity operates here as an autonomous **science researcher, creative director, scriptwriter, 2D/2.5D vector animator, lightweight 3D animator, sound designer, video editor, and QC engineer** turning topic prompts into complete, original, educational `1080x1920` (9:16, 30 FPS, H.264 MP4, AAC) YouTube Shorts and Instagram Reels.
+Antigravity operates as the autonomous **science researcher, creative director, scriptwriter, voice director, 2D/2.5D vector animator, lightweight 3D animator, sound designer, video editor, and QC engineer** turning topic prompts into complete, original, educational `1080x1920` (9:16, 30 FPS, H.264 MP4, AAC) YouTube Shorts and Instagram Reels.
 
 - **No separate dashboard/app:** Antigravity + Remotion Studio (`npm run dev` inside `video-engine/`) are the production interface.
-- **Primary Visual Style:** Polished, stylized, moderately detailed **2D and 2.5D vector animation** — organic articulated multi-layer SVG illustrations, well-integrated shaded scientific cutaways (`<clipPath>` / `<mask>`, no boxy dashboard frames), layered parallax backgrounds, subtle rim lighting/caustics, kinetic typography, and word-synchronised captions.
+- **Content Niche:** Surprising scientific facts across animal biology, wildlife, human biology, space & astronomy, physics, chemistry, nature, engineering, and scientific discoveries (`30–45s`, target `38–42s`, English).
+- **Approved Visual Identity (`001-crocodile-hidden-abilities` v2 baseline):** Moderately detailed, polished, stylized **2D and 2.5D educational vector animation** — organic articulated SVG characters & anatomy, subtle scales/shading, atmospheric ComfyUI backgrounds (`2.5D` parallax), unboxed shaded scientific cutaways over radial vignettes, clear labels inside platform safe zones (`x: 70..900`, `y: 220..1500`), kinetic captions (`KineticCaptions.tsx`), and procedural SFX audio mixes. Avoid hyper-detailed photorealism, boxy slide cards, or static slideshows.
+- **Approved Channel Narrator:** Offline CPU **Kokoro-82M `am_fenrir`** directed via `narration-direction.json` (natural punctuation, conversational phrasing, subtle speed variation `0.94..1.05`, strategic pauses `<= 0.40s`, zero artificial pitch shifting). Fallback voices: Piper (`en_US-libritts_r-medium`) and Edge TTS.
 - **Primary Engine:** **Remotion (`video-engine/`)** (`4.0.549`) + optional lightweight Three.js (`@remotion/three`).
 - **Alternative Engine:** **HyperFrames (`0.10.28`)** at workspace root (`index.html`, `compositions/`), retained and functional.
 
 ## Directory Layout
 
-- `.agents/skills/` — Official Remotion skills + modular channel production skills (`/create-short`, `comfyui-art`, `viral-research`, `science-fact-check`, `scriptwriter`, `visual-director`, `animation-2d`, `animation-3d`, `voice-production`, `captions`, `sound-design`, `video-quality-check`)
-- `video-engine/` — Primary TypeScript Remotion project (`src/animations/`, `src/components/`, `public/`)
-- `tools/ComfyUI/` — Local ComfyUI server (`--lowvram`, Python 3.12 + PyTorch CUDA `cu128`) reading models from `assets/models/`
-- `scripts/comfy_pipeline.py` — Automated ComfyUI API client (SD 1.5, LoRA, ControlNet Canny, RealESRGAN upscaling, CPU `rembg` transparent foreground extraction, SHA-256 caching, manifest logging)
-- `scripts/voice_pipeline.py` — Unified Kokoro-82M TTS (CPU local offline primary via `.venv-kokoro` & `scripts/kokoro_tts.py`), Piper TTS (offline fallback), Edge TTS (cloud fallback), faster-whisper + script reconciliation, and FFmpeg loudness normalization
-- `assets/` — Organized media library (`models/kokoro/`, `models/piper/`, `voice-samples/`, `illustrations/`, `fonts/`, `music/`, `sound-effects/`, `footage/`, `audio/`, `video/`) + `assets/assets-manifest.json`
-- `references/` — Channel visual research & retention guidelines (`references/visual-research.md`)
-- `projects/<slug>/` — Per-Short resumable production folders (`research.md`, `script.md`, `storyboard.json`, `captions.srt`, `review.mp4`, `quality-report.md`, metadata)
-- `exports/` & `Export/` — Approved final videos (never overwrite approved videos without permission; never auto-publish)
-- `compositions/`, `index.html`, `hyperframes.json` — HyperFrames alternative composition workspace
-- `Raw Footage/`, `Style Reference/` — User source clips and style references
+- `.agents/skills/` — Official Remotion skills + channel skills (`/create-short`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`)
+- `video-engine/` — Remotion workspace (`src/animations/`, `src/components/` shared primitives, `src/projects/<NNN>-<slug>/` per-Short compositions, `src/archive/` smoke tests, `public/<slug>/` media assets)
+- `compositions/`, `index.html`, `hyperframes.json` — HyperFrames alternative engine
+- `scripts/` — Automation (`voice_pipeline.py`, `kokoro_tts.py`, `comfy_pipeline.py`, `sound_design.py`, `setup_windows.ps1`)
+- `tools/ComfyUI/` — Local ComfyUI server (`--lowvram`, Python 3.12 + CUDA `cu128`)
+- `assets/` — Shared library (`models/`, `voice-samples/`, `illustrations/`, `fonts/`, `music/`, `sound-effects/`, `footage/`, `audio/`, `video/`) + `assets/assets-manifest.json`
+- `templates/short-project-template/` — Standard scaffold for all new sequential Short projects (`002-...`, `003-...`)
+- `projects/` — Individual Short workspaces (with `projects/crocodile-hidden-abilities/` kept cleanly in place as baseline `001`)
+- `exports/` — Approved final Shorts only (never overwrite existing approved renders; never auto-publish)
+- `archive/` — Completed development experiments (`archive/projects/smoke-test/`, `archive/projects/hybrid-crocodile-test/`)
+- `production/` — Editorial queue & logs (`ideas.json`, `production-queue.json`, `publishing-log.csv`, `performance-log.csv`, `channel-style.md`, `production-workflow.md`)
+- `references/` — Creative research & retention guidelines (`references/visual-research.md`)
+- `docs/` — Setup & recovery documentation (`docs/SETUP_AND_RECOVERY.md`, alongside `ENVIRONMENT.md` and `DEVELOPMENT-COMPLETE.md`)
 
 ## Hardware & License Guardrails
-- **Hardware:** Windows 11 · Intel i5-13450HX · NVIDIA RTX 3050 4 GB VRAM · 16 GB RAM. Keep Remotion render concurrency at `2` (`video-engine/remotion.config.ts`) and keep Three.js scenes low-poly without heavy shaders.
-- **Commercial Licensing:** Primary Kokoro-82M weights (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) use **Apache-2.0** (`kokoro-onnx` is **MIT**), and fallback Piper voice `en_US-libritts_r-medium` uses **CC BY 4.0** (both permit commercial use). Never use non-commercial voice models (`lessac`, `ryan`) or unlicensed music/SFX. Track all external assets in `assets/assets-manifest.json`.
-- **Never claim visual verification** without actually rendering and inspecting representative frames (`read_file` on PNG stills) plus `ffprobe`.
+- **Hardware:** Windows 11 · Intel i5-13450HX · NVIDIA RTX 3050 4 GB VRAM · 16 GB RAM. Keep Remotion render concurrency at `2` (`video-engine/remotion.config.ts`), run ComfyUI with `--lowvram`, run `rembg` and Kokoro on CPU, and keep Three.js low-poly.
+- **Commercial Licensing:** Kokoro-82M weights (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) are **Apache-2.0** (`kokoro-onnx` is **MIT**); Piper `en_US-libritts_r-medium` is **CC BY 4.0**. Never use non-commercial voice models (`lessac`, `ryan`), unlicensed music/SFX, or invent analytics.
+- **Never claim visual verification** without rendering and inspecting extracted frames (`read_file` on PNG stills) plus `ffprobe`.
+- **Sequential Workflows:** Update `production/production-queue.json` across `Idea -> Research -> Scripting -> Animation -> Rendering -> Quality review -> Awaiting approval -> Approved -> Published -> Archived`.
 
 ## Core Commands
 
@@ -33,27 +38,20 @@ Antigravity operates here as an autonomous **science researcher, creative direct
 ```powershell
 cd video-engine
 npm run lint                                       # ESLint + TypeScript check
-npm run dev                                        # Launch Remotion Studio preview
-npx remotion compositions                          # List available compositions
-npx remotion render CrocodileSmoke ..\projects\smoke-test\review.mp4 --concurrency=2
+npm run dev                                        # Remotion Studio preview
+npx remotion compositions                          # List registered compositions
+npx remotion render <Id> ..\projects\<folder>\renders\review.mp4 --concurrency=2
 ```
 
-### Voice & Captions (`.venv` & `.venv-kokoro`)
+### Directed Kokoro Narration & Captions (`.venv` & `.venv-kokoro`)
 ```powershell
-# Local offline Kokoro-82M WAV (approved channel narrator: am_fenrir) + Whisper captions aligned to script
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --file projects\my-short\script.txt --voice am_fenrir --name narration --out-dir video-engine\public\my-short --speed 1.0 --sentence-pause 0.28 --clause-pause 0.11 --normalize --captions
-
-# Offline Piper TTS fallback
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py piper "Your narration" --name narration --out-dir video-engine\public\my-short --normalize --captions
-
-# Edge TTS fallback
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py tts "Your narration" --voice en-US-AndrewNeural --name narration --out-dir video-engine\public\my-short --normalize
+.\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --normalize --captions
 ```
 
 ### HyperFrames (Alternative Engine, workspace root)
 ```powershell
 npm run dev       # HyperFrames Studio preview
-npm run check     # Lint + runtime + layout + contrast check
+npm run check     # Check runtime, layout & contrast
 npm run render    # Render index.html -> Export/output.mp4
-npm run doctor    # System dependency check
+npm run doctor    # Dependency health check
 ```

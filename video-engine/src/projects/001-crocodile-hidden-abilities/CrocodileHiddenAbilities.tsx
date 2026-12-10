@@ -8,13 +8,13 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import captionsJson from "../../public/crocodile-hidden-abilities/narration.captions.json";
-import { KineticCaptions } from "./KineticCaptions";
-import { Scene1Hook } from "../scenes/Scene1Hook";
-import { Scene2PalatalValve } from "../scenes/Scene2PalatalValve";
-import { Scene3ToothReplacement } from "../scenes/Scene3ToothReplacement";
-import { Scene4ISOSensors } from "../scenes/Scene4ISOSensors";
-import { Scene5Payoff } from "../scenes/Scene5Payoff";
+import captionsJson from "../../../public/crocodile-hidden-abilities/narration.captions.json";
+import { KineticCaptions } from "../../components/KineticCaptions";
+import { Scene1Hook } from "./Scene1Hook";
+import { Scene2PalatalValve } from "./Scene2PalatalValve";
+import { Scene3ToothReplacement } from "./Scene3ToothReplacement";
+import { Scene4ISOSensors } from "./Scene4ISOSensors";
+import { Scene5Payoff } from "./Scene5Payoff";
 
 const CAPTIONS = captionsJson as Caption[];
 

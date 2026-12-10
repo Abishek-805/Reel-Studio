@@ -27,7 +27,7 @@
     {
       "id": "smoke-test-crocodile-svg",
       "type": "illustration",
-      "path": "video-engine/src/components/CrocodileScene.tsx",
+      "path": "video-engine/src/archive/CrocodileScene.tsx",
       "source": "Original programmatic SVG created in workspace",
       "license": "Original work (channel-owned)",
       "commercialUse": true,
@@ -148,6 +148,26 @@
       "commercialUse": true,
       "seed": 51202,
       "prompt": "KidsRedmAF, pitch dark midnight tropical swamp river water surface under faint cold moonlight, dark indigo and obsidian silhouettes of reeds, eerie calm reflective water, stylized scientific documentary illustration, no animals, no text"
+    },
+    {
+      "id": "comfy-ocean_seabed_bg-54be2fe4",
+      "type": "illustration",
+      "path": "video-engine/public/octopus-three-hearts/ocean_seabed_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 61201,
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of twilight ocean floor coral reef canyon, dark volcanic seabed rocks below, faint rays of teal sunlight filtering from ocean surface above, deep navy and teal palette, no animals, no fish, no octopus, no characters, no text"
+    },
+    {
+      "id": "comfy-deep_abyss_bg-2b646214",
+      "type": "illustration",
+      "path": "video-engine/public/octopus-three-hearts/deep_abyss_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 61202,
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of deep pelagic twilight ocean abyss, bioluminescent plankton dust in deep indigo water, dark navy and cyan underwater atmosphere, no animals, no octopus, no fish, no text"
     }
   ]
 }

@@ -1,0 +1,80 @@
+{
+  "updatedAt": "2026-12-10",
+  "allowedStatuses": [
+    "Idea",
+    "Research",
+    "Scripting",
+    "Animation",
+    "Rendering",
+    "Quality review",
+    "Awaiting approval",
+    "Approved",
+    "Published",
+    "Archived"
+  ],
+  "nextProjectId": 3,
+  "projects": [
+    {
+      "projectId": "001",
+      "slug": "crocodile-hidden-abilities",
+      "folder": "projects/crocodile-hidden-abilities",
+      "compositionId": "CrocodileHiddenAbilities",
+      "title": "3 Hidden Abilities That Make Crocodiles Unstoppable",
+      "status": "Approved",
+      "currentVersion": "v2",
+      "exportPath": "exports/001-crocodile-hidden-abilities-v2.mp4",
+      "notes": "Baseline approved v2 with Kokoro am_fenrir narration, unboxed organic cutaways, and ArticulatedCrocodile."
+    },
+    {
+      "projectId": "002",
+      "slug": "octopus-three-hearts",
+      "folder": "projects/002-octopus-three-hearts",
+      "compositionId": "OctopusThreeHearts",
+      "title": "Why Octopuses Have Three Hearts (and Copper Blue Blood)",
+      "status": "Awaiting approval",
+      "currentVersion": "v1",
+      "exportPath": null,
+      "notes": "Rendered review.mp4 (41.5s, 1080x1920, 30fps) with Kokoro am_fenrir narration direction, articulated 3-heart cutaway, and FFprobe/visual QC."
+    },
+    {
+      "projectId": "003",
+      "slug": "pistol-shrimp-plasma-bubble",
+      "folder": "projects/003-pistol-shrimp-plasma-bubble",
+      "compositionId": "PistolShrimpPlasmaBubble",
+      "title": "The Shrimp That Snaps Water Hotter Than the Sun",
+      "status": "Idea",
+      "currentVersion": null,
+      "exportPath": null
+    },
+    {
+      "projectId": "004",
+      "slug": "wood-frog-freeze-survival",
+      "folder": "projects/004-wood-frog-freeze-survival",
+      "compositionId": "WoodFrogFreezeSurvival",
+      "title": "The Frog That Freezes Solid Every Winter and Wakes Up Alive",
+      "status": "Idea",
+      "currentVersion": null,
+      "exportPath": null
+    },
+    {
+      "projectId": "005",
+      "slug": "axolotl-limb-regeneration",
+      "folder": "projects/005-axolotl-limb-regeneration",
+      "compositionId": "AxolotlLimbRegeneration",
+      "title": "How Axolotls Regrow Entire Limbs Without Scarring",
+      "status": "Idea",
+      "currentVersion": null,
+      "exportPath": null
+    },
+    {
+      "projectId": "006",
+      "slug": "tardigrade-glass-survival",
+      "folder": "projects/006-tardigrade-glass-survival",
+      "compositionId": "TardigradeGlassSurvival",
+      "title": "Why Microscopic Water Bears Can Turn Inside Water Into Glass",
+      "status": "Idea",
+      "currentVersion": null,
+      "exportPath": null
+    }
+  ]
+}

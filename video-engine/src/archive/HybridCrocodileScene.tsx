@@ -17,8 +17,8 @@ import {
   springProgress,
   waveCycle,
 } from "../animations/primitives";
-import { AnatomicalCallout } from "./AnatomicalCallout";
-import { KineticCaptions } from "./KineticCaptions";
+import { AnatomicalCallout } from "../components/AnatomicalCallout";
+import { KineticCaptions } from "../components/KineticCaptions";
 
 const SMOKE_CAPTIONS = smokeCaptionsJson as Caption[];
 const WATERLINE_Y = 1055;

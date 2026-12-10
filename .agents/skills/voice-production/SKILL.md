@@ -16,11 +16,12 @@ Use this skill during Stage 5 (Voice Production) via `.\.venv\Scripts\python.exe
   - `bm_george` — Natural-history documentary cadence (British male, auto-selects `en-gb`)
   - `af_heart` — Clear, conversational explainer tone (American female)
   - `am_onyx` — Deeper punchy delivery (American male)
-- **Pacing Guidance:** Use natural punctuation (commas, em-dashes, sentence breaks) with `--speed 0.96..1.02`, `--sentence-pause 0.26..0.34`, and `--clause-pause 0.10..0.14` to avoid rushed or robotic delivery.
-- **Command:**
+- **Pacing & Direction (`narration-direction`):** Kokoro exposes speech `speed` (`0.94..1.05`), punctuation cadence, and inter-phrase pauses rather than emotion tags. Use `narration-direction.json` with `--direction-json` for subtle beat-by-beat pacing, avoiding artificial pitch shifting or pauses longer than `0.45s`.
+- **Standard Command:**
   ```powershell
-  .\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --file projects\<slug>\script.txt --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --speed 1.0 --sentence-pause 0.28 --clause-pause 0.11 --normalize --captions
+  .\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --normalize --captions
   ```
+  (Or `--file projects\<slug>\script.txt --speed 1.0 --sentence-pause 0.28 --clause-pause 0.11` for plain text.)
 
 ## Fallback Engine 1: OHF-Voice Piper (Offline)
 - **Default Voice Model:** `assets/models/piper/en_US-libritts_r-medium.onnx` (**CC BY 4.0** — commercial use permitted). Never use non-commercial `lessac` or `ryan`.

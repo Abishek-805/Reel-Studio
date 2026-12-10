@@ -12,9 +12,9 @@ import {
   easeOutExpo,
   springProgress,
   waveCycle,
-} from "../animations/primitives";
-import { AnatomicalCallout } from "../components/AnatomicalCallout";
-import { ArticulatedCrocodile } from "../components/ArticulatedCrocodile";
+} from "../../animations/primitives";
+import { AnatomicalCallout } from "../../components/AnatomicalCallout";
+import { ArticulatedCrocodile } from "../../components/ArticulatedCrocodile";
 
 export const Scene2PalatalValve: React.FC = () => {
   const frame = useCurrentFrame();

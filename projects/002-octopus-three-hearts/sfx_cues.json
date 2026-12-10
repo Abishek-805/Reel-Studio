@@ -1,0 +1,12 @@
+[
+  {"time_s": 3.30, "type": "whoosh", "volume": 0.28},
+  {"time_s": 8.60, "type": "valve_pop", "volume": 0.26},
+  {"time_s": 16.60, "type": "whoosh", "volume": 0.28},
+  {"time_s": 18.80, "type": "valve_pop", "volume": 0.28},
+  {"time_s": 22.10, "type": "tooth_chime", "volume": 0.28},
+  {"time_s": 25.00, "type": "whoosh", "volume": 0.32},
+  {"time_s": 27.60, "type": "ripple_ping", "volume": 0.30},
+  {"time_s": 30.20, "type": "valve_pop", "volume": 0.28},
+  {"time_s": 33.60, "type": "whoosh", "volume": 0.26},
+  {"time_s": 37.50, "type": "tooth_chime", "volume": 0.24}
+]

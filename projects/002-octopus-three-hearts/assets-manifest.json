@@ -1,0 +1,46 @@
+{
+  "project": "002-octopus-three-hearts",
+  "commercialUseCompliant": true,
+  "assets": [
+    {
+      "id": "narration-kokoro-am-fenrir",
+      "type": "voiceover",
+      "path": "video-engine/public/octopus-three-hearts/narration.wav",
+      "source": "Local Kokoro-82M CPU (kokoro-onnx MIT wrapper, voice am_fenrir, kokoro-v1.0.onnx + voices-v1.0.bin)",
+      "license": "Apache-2.0",
+      "commercialUse": true
+    },
+    {
+      "id": "master-audio-procedural",
+      "type": "mixed-audio",
+      "path": "video-engine/public/octopus-three-hearts/master_audio.wav",
+      "source": "Original procedural ambient pad, ocean water ambience, and SFX via scripts/sound_design.py + FFmpeg",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true
+    },
+    {
+      "id": "bg-ocean-seabed",
+      "type": "illustration",
+      "path": "video-engine/public/octopus-three-hearts/ocean_seabed_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned + StoryBookRedmond15 + RealESRGAN_x4plus_anime_6B, seed 61201)",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true
+    },
+    {
+      "id": "bg-deep-abyss",
+      "type": "illustration",
+      "path": "video-engine/public/octopus-three-hearts/deep_abyss_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned + StoryBookRedmond15 + RealESRGAN_x4plus_anime_6B, seed 61202)",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true
+    },
+    {
+      "id": "svg-octopus-circulatory-rigs",
+      "type": "vector-animation",
+      "path": "video-engine/src/projects/002-octopus-three-hearts/",
+      "source": "Original articulated SVG octopus & circulatory cutaways created in Remotion",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true
+    }
+  ]
+}

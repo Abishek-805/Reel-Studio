@@ -1,0 +1,23 @@
+{
+  "project": "<NNN>-<slug>",
+  "title": "<Title>",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "scenes": [
+    {
+      "sceneId": "scene-1-hook",
+      "startSec": 0.0,
+      "endSec": 3.5,
+      "narration": "",
+      "visualConcept": "",
+      "animationType": "hybrid-comfyui-svg-parallax",
+      "objectMovement": "",
+      "cameraMovement": "",
+      "captionText": "",
+      "transition": "",
+      "soundEffects": ["whoosh"],
+      "assetRequirements": [],
+      "scientificAccuracyNotes": ""
+    }
+  ]
+}

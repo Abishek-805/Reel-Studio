@@ -174,5 +174,49 @@
       "target_height": 1920,
       "remove_bg": false
     }
+  },
+  "54be2fe45012ea28": {
+    "path": "video-engine/public/octopus-three-hearts/ocean_seabed_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of twilight ocean floor coral reef canyon, dark volcanic seabed rocks below, faint rays of teal sunlight filtering from ocean surface above, deep navy and teal palette, no animals, no fish, no octopus, no characters, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 61201,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.65,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
+  },
+  "2b6462143fca44cd": {
+    "path": "video-engine/public/octopus-three-hearts/deep_abyss_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of deep pelagic twilight ocean abyss, bioluminescent plankton dust in deep indigo water, dark navy and cyan underwater atmosphere, no animals, no octopus, no fish, no text",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 544,
+      "height": 960,
+      "seed": 61202,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.65,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
   }
 }

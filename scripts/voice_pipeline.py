@@ -390,10 +390,17 @@ def read_text_arg(text: str, file_arg: str | None) -> str:
 
 
 def cmd_kokoro(args: argparse.Namespace) -> None:
-    """Generate local Kokoro-82M CPU WAV narration and optional Whisper captions."""
-    text = read_text_arg(args.text, args.file)
+    """Generate local Kokoro-82M CPU WAV narration (text or directed JSON) and optional captions."""
     if not KOKORO_PYTHON.exists():
         raise SystemExit(f"Error: Kokoro venv python not found: {KOKORO_PYTHON}")
+
+    direction_json_path: Path | None = Path(args.direction_json) if args.direction_json else None
+    if direction_json_path:
+        raw = json.loads(direction_json_path.read_text(encoding="utf-8"))
+        cues = raw.get("cues", raw) if isinstance(raw, dict) else raw
+        text = " ".join(str(c.get("text", "")).strip() for c in cues if str(c.get("text", "")).strip())
+    else:
+        text = read_text_arg(args.text, args.file)
 
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -403,7 +410,6 @@ def cmd_kokoro(args: argparse.Namespace) -> None:
     cmd = [
         str(KOKORO_PYTHON),
         str(KOKORO_SCRIPT),
-        text,
         "--voice",
         args.voice,
         "--speed",
@@ -415,6 +421,10 @@ def cmd_kokoro(args: argparse.Namespace) -> None:
         "--out",
         str(raw_wav),
     ]
+    if direction_json_path:
+        cmd.extend(["--direction-json", str(direction_json_path)])
+    else:
+        cmd.append(text)
     subprocess.run(cmd, check=True)
 
     if args.normalize:
@@ -547,10 +557,11 @@ def build_parser() -> argparse.ArgumentParser:
     kokoro_cmd = sub.add_parser("kokoro", help="Generate offline Kokoro-82M CPU WAV + optional captions")
     kokoro_cmd.add_argument("text", nargs="?", default="", help="Script text to synthesize")
     kokoro_cmd.add_argument("--file", help="Path to UTF-8 text file instead of inline text")
-    kokoro_cmd.add_argument("--voice", default="am_michael", help="Kokoro voice (am_michael, am_fenrir, bm_george, am_onyx, af_heart)")
-    kokoro_cmd.add_argument("--speed", type=float, default=0.96, help="Speech speed multiplier")
-    kokoro_cmd.add_argument("--sentence-pause", type=float, default=0.36, help="Pause between sentences (s)")
-    kokoro_cmd.add_argument("--clause-pause", type=float, default=0.14, help="Pause at clauses (s)")
+    kokoro_cmd.add_argument("--direction-json", help="Path to directed phrase cues JSON")
+    kokoro_cmd.add_argument("--voice", default="am_fenrir", help="Kokoro voice (default: am_fenrir)")
+    kokoro_cmd.add_argument("--speed", type=float, default=1.0, help="Speech speed multiplier")
+    kokoro_cmd.add_argument("--sentence-pause", type=float, default=0.28, help="Pause between sentences (s)")
+    kokoro_cmd.add_argument("--clause-pause", type=float, default=0.11, help="Pause at clauses (s)")
     kokoro_cmd.add_argument("--name", default="narration", help="Output filename stem")
     kokoro_cmd.add_argument("--out-dir", default="assets/audio", help="Output directory")
     kokoro_cmd.add_argument("--normalize", action="store_true", help="Normalize to -16 LUFS via FFmpeg")

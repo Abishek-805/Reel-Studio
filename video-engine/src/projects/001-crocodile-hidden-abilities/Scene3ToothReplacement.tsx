@@ -13,8 +13,8 @@ import {
   easeOutExpo,
   springProgress,
   waveCycle,
-} from "../animations/primitives";
-import { AnatomicalCallout } from "../components/AnatomicalCallout";
+} from "../../animations/primitives";
+import { AnatomicalCallout } from "../../components/AnatomicalCallout";
 
 export const Scene3ToothReplacement: React.FC = () => {
   const frame = useCurrentFrame();

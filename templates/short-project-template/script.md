@@ -1,0 +1,16 @@
+# Narration Script — `<topic>`
+
+**Word Count:** `~85–105` spoken words
+**Measured Kokoro Duration:** `<TBD>s` (`am_fenrir` via `narration-direction.json`)
+
+## Spoken Delivery Lines
+1. **[0.0–3.5s | Hook]**
+   > ...
+2. **[3.5–15.0s | Beat 1]**
+   > ...
+3. **[15.0–27.0s | Beat 2]**
+   > ...
+4. **[27.0–35.0s | Beat 3]**
+   > ...
+5. **[35.0–40.0s | Payoff]**
+   > ...
