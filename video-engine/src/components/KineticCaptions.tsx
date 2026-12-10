@@ -77,8 +77,8 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
               key={`${token.fromMs}-${idx}`}
               style={{
                 display: "inline-block",
-                marginLeft: 5,
-                marginRight: 11,
+                marginLeft: 7,
+                marginRight: 13,
                 fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
                 fontSize: 48,
                 fontWeight: 800,

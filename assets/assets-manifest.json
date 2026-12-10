@@ -119,6 +119,26 @@
       "commercialUse": true,
       "seed": 42112,
       "prompt": "KidsRedmAF, two dark teal swamp cypress tree branches and tall cattail reeds framing the bottom corners, crisp storybook vector illustration, isolated on solid pure white background, no animals, no water"
+    },
+    {
+      "id": "comfy-underwater_abyss_bg-b3894b08",
+      "type": "illustration",
+      "path": "video-engine/public/crocodile-hidden-abilities/underwater_abyss_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51201,
+      "prompt": "KidsRedmAF, deep underwater river abyss in a cypress swamp, shafts of cyan sunlight piercing murky teal water, submerged tree roots and drifting silt, atmospheric scientific documentary background, stylized storybook vector art, no animals, no text"
+    },
+    {
+      "id": "comfy-swamp_night_bg-39bcedf5",
+      "type": "illustration",
+      "path": "video-engine/public/crocodile-hidden-abilities/swamp_night_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51202,
+      "prompt": "KidsRedmAF, pitch dark midnight tropical swamp river water surface under faint cold moonlight, dark indigo and obsidian silhouettes of reeds, eerie calm reflective water, stylized scientific documentary illustration, no animals, no text"
     }
   ]
 }

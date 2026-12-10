@@ -130,5 +130,49 @@
       "target_height": 1080,
       "remove_bg": true
     }
+  },
+  "b3894b08edd0f674": {
+    "path": "video-engine/public/crocodile-hidden-abilities/underwater_abyss_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, deep underwater river abyss in a cypress swamp, shafts of cyan sunlight piercing murky teal water, submerged tree roots and drifting silt, atmospheric scientific documentary background, stylized storybook vector art, no animals, no text",
+      "negative": "animals, crocodile, fish, blurry, text, watermark, people",
+      "width": 544,
+      "height": 960,
+      "seed": 51201,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
+  },
+  "39bcedf5c3015308": {
+    "path": "video-engine/public/crocodile-hidden-abilities/swamp_night_bg.png",
+    "params": {
+      "prompt": "KidsRedmAF, pitch dark midnight tropical swamp river water surface under faint cold moonlight, dark indigo and obsidian silhouettes of reeds, eerie calm reflective water, stylized scientific documentary illustration, no animals, no text",
+      "negative": "animals, crocodile, bright daylight, text, watermark, people",
+      "width": 544,
+      "height": 960,
+      "seed": 51202,
+      "steps": 24,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": "StoryBookRedmond15-KidsRedmAF-KidsBook.safetensors",
+      "lora_strength": 0.7,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": "RealESRGAN_x4plus_anime_6B.pth",
+      "target_width": 1080,
+      "target_height": 1920,
+      "remove_bg": false
+    }
   }
 }

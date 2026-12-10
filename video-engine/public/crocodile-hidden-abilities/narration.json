@@ -1,0 +1,1523 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.92,
+      "text": "What looks like a drifting",
+      "words": [
+        {
+          "word": "What",
+          "start": 0.0,
+          "end": 0.18,
+          "probability": 0.3968
+        },
+        {
+          "word": "looks",
+          "start": 0.18,
+          "end": 0.34,
+          "probability": 0.9676
+        },
+        {
+          "word": "like",
+          "start": 0.34,
+          "end": 0.56,
+          "probability": 0.9962
+        },
+        {
+          "word": "a",
+          "start": 0.56,
+          "end": 0.66,
+          "probability": 0.9909
+        },
+        {
+          "word": "drifting",
+          "start": 0.66,
+          "end": 0.92,
+          "probability": 0.9843
+        }
+      ]
+    },
+    {
+      "start": 0.92,
+      "end": 2.5,
+      "text": "log is actually an ambush",
+      "words": [
+        {
+          "word": "log",
+          "start": 0.92,
+          "end": 1.18,
+          "probability": 0.9935
+        },
+        {
+          "word": "is",
+          "start": 1.18,
+          "end": 1.36,
+          "probability": 0.9934
+        },
+        {
+          "word": "actually",
+          "start": 1.36,
+          "end": 1.72,
+          "probability": 0.9787
+        },
+        {
+          "word": "an",
+          "start": 1.72,
+          "end": 2.14,
+          "probability": 0.5815
+        },
+        {
+          "word": "ambush",
+          "start": 2.14,
+          "end": 2.5,
+          "probability": 0.944
+        }
+      ]
+    },
+    {
+      "start": 2.5,
+      "end": 4.44,
+      "text": "engine built for water. First,",
+      "words": [
+        {
+          "word": "engine",
+          "start": 2.5,
+          "end": 2.8,
+          "probability": 0.991
+        },
+        {
+          "word": "built",
+          "start": 2.8,
+          "end": 3.0,
+          "probability": 0.9907
+        },
+        {
+          "word": "for",
+          "start": 3.0,
+          "end": 3.2,
+          "probability": 0.9969
+        },
+        {
+          "word": "water.",
+          "start": 3.2,
+          "end": 3.46,
+          "probability": 0.9979
+        },
+        {
+          "word": "First,",
+          "start": 4.2,
+          "end": 4.44,
+          "probability": 0.9752
+        }
+      ]
+    },
+    {
+      "start": 4.58,
+      "end": 6.98,
+      "text": "periscope eyes and top-mounted nostrils",
+      "words": [
+        {
+          "word": "periscope",
+          "start": 4.58,
+          "end": 4.98,
+          "probability": 0.9928
+        },
+        {
+          "word": "eyes",
+          "start": 4.98,
+          "end": 5.22,
+          "probability": 0.9937
+        },
+        {
+          "word": "and",
+          "start": 5.22,
+          "end": 5.44,
+          "probability": 0.9608
+        },
+        {
+          "word": "top-mounted",
+          "start": 5.44,
+          "end": 6.62,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "nostrils",
+          "start": 6.62,
+          "end": 6.98,
+          "probability": 0.9987
+        }
+      ]
+    },
+    {
+      "start": 6.98,
+      "end": 8.18,
+      "text": "let a crocodile hide ninety",
+      "words": [
+        {
+          "word": "let",
+          "start": 6.98,
+          "end": 7.14,
+          "probability": 0.9813
+        },
+        {
+          "word": "a",
+          "start": 7.14,
+          "end": 7.26,
+          "probability": 0.999
+        },
+        {
+          "word": "crocodile",
+          "start": 7.26,
+          "end": 7.64,
+          "probability": 0.998
+        },
+        {
+          "word": "hide",
+          "start": 7.64,
+          "end": 7.86,
+          "probability": 0.9985
+        },
+        {
+          "word": "ninety",
+          "start": 7.86,
+          "end": 8.18,
+          "probability": 1.0,
+          "reconciled": true
+        }
+      ]
+    },
+    {
+      "start": 8.18,
+      "end": 10.4,
+      "text": "percent underwater. Beneath its tongue,",
+      "words": [
+        {
+          "word": "percent",
+          "start": 8.18,
+          "end": 8.5,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "underwater.",
+          "start": 8.5,
+          "end": 8.88,
+          "probability": 0.7012
+        },
+        {
+          "word": "Beneath",
+          "start": 9.68,
+          "end": 9.96,
+          "probability": 0.9764
+        },
+        {
+          "word": "its",
+          "start": 9.96,
+          "end": 10.1,
+          "probability": 0.9689
+        },
+        {
+          "word": "tongue,",
+          "start": 10.1,
+          "end": 10.4,
+          "probability": 0.9959
+        }
+      ]
+    },
+    {
+      "start": 10.8,
+      "end": 12.1,
+      "text": "a watertight palatal valve seals",
+      "words": [
+        {
+          "word": "a",
+          "start": 10.8,
+          "end": 10.9,
+          "probability": 0.9959
+        },
+        {
+          "word": "watertight",
+          "start": 10.9,
+          "end": 11.28,
+          "probability": 0.8325
+        },
+        {
+          "word": "palatal",
+          "start": 11.28,
+          "end": 11.64,
+          "probability": 0.9718
+        },
+        {
+          "word": "valve",
+          "start": 11.64,
+          "end": 11.88,
+          "probability": 0.9995
+        },
+        {
+          "word": "seals",
+          "start": 11.88,
+          "end": 12.1,
+          "probability": 0.9975
+        }
+      ]
+    },
+    {
+      "start": 12.1,
+      "end": 13.5,
+      "text": "its throat, so it can",
+      "words": [
+        {
+          "word": "its",
+          "start": 12.1,
+          "end": 12.36,
+          "probability": 0.9926
+        },
+        {
+          "word": "throat,",
+          "start": 12.36,
+          "end": 12.68,
+          "probability": 0.9993
+        },
+        {
+          "word": "so",
+          "start": 13.1,
+          "end": 13.28,
+          "probability": 0.9944
+        },
+        {
+          "word": "it",
+          "start": 13.28,
+          "end": 13.4,
+          "probability": 0.9957
+        },
+        {
+          "word": "can",
+          "start": 13.4,
+          "end": 13.5,
+          "probability": 0.9984
+        }
+      ]
+    },
+    {
+      "start": 13.5,
+      "end": 14.96,
+      "text": "open its jaws underwater without",
+      "words": [
+        {
+          "word": "open",
+          "start": 13.5,
+          "end": 13.72,
+          "probability": 0.9974
+        },
+        {
+          "word": "its",
+          "start": 13.72,
+          "end": 13.92,
+          "probability": 0.993
+        },
+        {
+          "word": "jaws",
+          "start": 13.92,
+          "end": 14.14,
+          "probability": 0.9987
+        },
+        {
+          "word": "underwater",
+          "start": 14.14,
+          "end": 14.58,
+          "probability": 0.919
+        },
+        {
+          "word": "without",
+          "start": 14.58,
+          "end": 14.96,
+          "probability": 0.9947
+        }
+      ]
+    },
+    {
+      "start": 14.96,
+      "end": 17.2,
+      "text": "drowning. Second, losing a tooth",
+      "words": [
+        {
+          "word": "drowning.",
+          "start": 14.96,
+          "end": 15.3,
+          "probability": 0.9982
+        },
+        {
+          "word": "Second,",
+          "start": 16.06,
+          "end": 16.38,
+          "probability": 0.9895
+        },
+        {
+          "word": "losing",
+          "start": 16.64,
+          "end": 16.78,
+          "probability": 0.9866
+        },
+        {
+          "word": "a",
+          "start": 16.78,
+          "end": 17.0,
+          "probability": 0.9926
+        },
+        {
+          "word": "tooth",
+          "start": 17.0,
+          "end": 17.2,
+          "probability": 0.9987
+        }
+      ]
+    },
+    {
+      "start": 17.2,
+      "end": 19.0,
+      "text": "never slows it down. Hidden",
+      "words": [
+        {
+          "word": "never",
+          "start": 17.2,
+          "end": 17.42,
+          "probability": 0.9967
+        },
+        {
+          "word": "slows",
+          "start": 17.42,
+          "end": 17.68,
+          "probability": 0.9996
+        },
+        {
+          "word": "it",
+          "start": 17.68,
+          "end": 17.86,
+          "probability": 0.9968
+        },
+        {
+          "word": "down.",
+          "start": 17.86,
+          "end": 18.12,
+          "probability": 0.9993
+        },
+        {
+          "word": "Hidden",
+          "start": 18.88,
+          "end": 19.0,
+          "probability": 0.9785
+        }
+      ]
+    },
+    {
+      "start": 19.0,
+      "end": 20.96,
+      "text": "inside every socket, stem cells",
+      "words": [
+        {
+          "word": "inside",
+          "start": 19.0,
+          "end": 19.4,
+          "probability": 0.9967
+        },
+        {
+          "word": "every",
+          "start": 19.4,
+          "end": 19.66,
+          "probability": 0.8125
+        },
+        {
+          "word": "socket,",
+          "start": 19.66,
+          "end": 20.04,
+          "probability": 0.9978
+        },
+        {
+          "word": "stem",
+          "start": 20.62,
+          "end": 20.68,
+          "probability": 0.9925
+        },
+        {
+          "word": "cells",
+          "start": 20.68,
+          "end": 20.96,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 20.96,
+      "end": 22.06,
+      "text": "grow a spare tooth beneath",
+      "words": [
+        {
+          "word": "grow",
+          "start": 20.96,
+          "end": 21.18,
+          "probability": 0.9887
+        },
+        {
+          "word": "a",
+          "start": 21.18,
+          "end": 21.42,
+          "probability": 0.9863
+        },
+        {
+          "word": "spare",
+          "start": 21.42,
+          "end": 21.52,
+          "probability": 0.9916
+        },
+        {
+          "word": "tooth",
+          "start": 21.52,
+          "end": 21.84,
+          "probability": 0.9916
+        },
+        {
+          "word": "beneath",
+          "start": 21.84,
+          "end": 22.06,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 22.06,
+      "end": 23.7,
+      "text": "the active one, replacing up",
+      "words": [
+        {
+          "word": "the",
+          "start": 22.06,
+          "end": 22.26,
+          "probability": 0.9987
+        },
+        {
+          "word": "active",
+          "start": 22.26,
+          "end": 22.44,
+          "probability": 0.9835
+        },
+        {
+          "word": "one,",
+          "start": 22.44,
+          "end": 22.78,
+          "probability": 0.9957
+        },
+        {
+          "word": "replacing",
+          "start": 23.1,
+          "end": 23.48,
+          "probability": 0.9989
+        },
+        {
+          "word": "up",
+          "start": 23.48,
+          "end": 23.7,
+          "probability": 0.9987
+        }
+      ]
+    },
+    {
+      "start": 23.7,
+      "end": 24.72,
+      "text": "to four thousand teeth in",
+      "words": [
+        {
+          "word": "to",
+          "start": 23.7,
+          "end": 23.88,
+          "probability": 0.9991
+        },
+        {
+          "word": "four",
+          "start": 23.88,
+          "end": 24.13,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "thousand",
+          "start": 24.13,
+          "end": 24.38,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "teeth",
+          "start": 24.38,
+          "end": 24.58,
+          "probability": 0.9982
+        },
+        {
+          "word": "in",
+          "start": 24.58,
+          "end": 24.72,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 24.72,
+      "end": 26.54,
+      "text": "a lifetime. Third, those dark",
+      "words": [
+        {
+          "word": "a",
+          "start": 24.72,
+          "end": 24.78,
+          "probability": 0.9973
+        },
+        {
+          "word": "lifetime.",
+          "start": 24.78,
+          "end": 25.12,
+          "probability": 0.9933
+        },
+        {
+          "word": "Third,",
+          "start": 25.82,
+          "end": 26.0,
+          "probability": 0.9798
+        },
+        {
+          "word": "those",
+          "start": 26.18,
+          "end": 26.32,
+          "probability": 0.9944
+        },
+        {
+          "word": "dark",
+          "start": 26.32,
+          "end": 26.54,
+          "probability": 0.9975
+        }
+      ]
+    },
+    {
+      "start": 26.54,
+      "end": 27.68,
+      "text": "dots along its armored jaw",
+      "words": [
+        {
+          "word": "dots",
+          "start": 26.54,
+          "end": 26.76,
+          "probability": 0.996
+        },
+        {
+          "word": "along",
+          "start": 26.76,
+          "end": 27.0,
+          "probability": 0.9974
+        },
+        {
+          "word": "its",
+          "start": 27.0,
+          "end": 27.18,
+          "probability": 0.983
+        },
+        {
+          "word": "armored",
+          "start": 27.18,
+          "end": 27.4,
+          "probability": 0.9855
+        },
+        {
+          "word": "jaw",
+          "start": 27.4,
+          "end": 27.68,
+          "probability": 0.9171
+        }
+      ]
+    },
+    {
+      "start": 27.68,
+      "end": 29.06,
+      "text": "are pressure sensors more sensitive",
+      "words": [
+        {
+          "word": "are",
+          "start": 27.68,
+          "end": 27.8,
+          "probability": 0.9657
+        },
+        {
+          "word": "pressure",
+          "start": 27.8,
+          "end": 28.02,
+          "probability": 0.999
+        },
+        {
+          "word": "sensors",
+          "start": 28.02,
+          "end": 28.4,
+          "probability": 0.9877
+        },
+        {
+          "word": "more",
+          "start": 28.4,
+          "end": 28.66,
+          "probability": 0.9813
+        },
+        {
+          "word": "sensitive",
+          "start": 28.66,
+          "end": 29.06,
+          "probability": 0.9994
+        }
+      ]
+    },
+    {
+      "start": 29.06,
+      "end": 30.98,
+      "text": "than human fingertips, feeling faint",
+      "words": [
+        {
+          "word": "than",
+          "start": 29.06,
+          "end": 29.32,
+          "probability": 0.2011
+        },
+        {
+          "word": "human",
+          "start": 29.32,
+          "end": 29.56,
+          "probability": 0.9973
+        },
+        {
+          "word": "fingertips,",
+          "start": 29.56,
+          "end": 30.06,
+          "probability": 0.9535
+        },
+        {
+          "word": "feeling",
+          "start": 30.56,
+          "end": 30.74,
+          "probability": 0.9781
+        },
+        {
+          "word": "faint",
+          "start": 30.74,
+          "end": 30.98,
+          "probability": 0.9953
+        }
+      ]
+    },
+    {
+      "start": 30.98,
+      "end": 32.36,
+      "text": "water ripples in pitch darkness.",
+      "words": [
+        {
+          "word": "water",
+          "start": 30.98,
+          "end": 31.22,
+          "probability": 0.9986
+        },
+        {
+          "word": "ripples",
+          "start": 31.22,
+          "end": 31.56,
+          "probability": 0.9952
+        },
+        {
+          "word": "in",
+          "start": 31.56,
+          "end": 31.76,
+          "probability": 0.9816
+        },
+        {
+          "word": "pitch",
+          "start": 31.76,
+          "end": 31.96,
+          "probability": 0.9433
+        },
+        {
+          "word": "darkness.",
+          "start": 31.96,
+          "end": 32.36,
+          "probability": 0.9463
+        }
+      ]
+    },
+    {
+      "start": 33.26,
+      "end": 34.92,
+      "text": "Watertight lungs, endless teeth, and",
+      "words": [
+        {
+          "word": "Watertight",
+          "start": 33.26,
+          "end": 33.62,
+          "probability": 0.8545
+        },
+        {
+          "word": "lungs,",
+          "start": 33.62,
+          "end": 33.92,
+          "probability": 0.9961
+        },
+        {
+          "word": "endless",
+          "start": 34.1,
+          "end": 34.28,
+          "probability": 0.9915
+        },
+        {
+          "word": "teeth,",
+          "start": 34.28,
+          "end": 34.64,
+          "probability": 0.9978
+        },
+        {
+          "word": "and",
+          "start": 34.82,
+          "end": 34.92,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "start": 34.92,
+      "end": 37.38,
+      "text": "touch-sensitive armor make crocodiles living",
+      "words": [
+        {
+          "word": "touch-sensitive",
+          "start": 34.92,
+          "end": 36.2,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "armor",
+          "start": 36.2,
+          "end": 36.4,
+          "probability": 0.9137
+        },
+        {
+          "word": "make",
+          "start": 36.4,
+          "end": 36.62,
+          "probability": 0.8068
+        },
+        {
+          "word": "crocodiles",
+          "start": 36.62,
+          "end": 37.1,
+          "probability": 0.9955
+        },
+        {
+          "word": "living",
+          "start": 37.1,
+          "end": 37.38,
+          "probability": 0.6898
+        }
+      ]
+    },
+    {
+      "start": 37.38,
+      "end": 38.1,
+      "text": "stealth machines.",
+      "words": [
+        {
+          "word": "stealth",
+          "start": 37.38,
+          "end": 37.68,
+          "probability": 0.998
+        },
+        {
+          "word": "machines.",
+          "start": 37.68,
+          "end": 38.1,
+          "probability": 0.9948
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "What",
+      "start": 0.0,
+      "end": 0.18,
+      "probability": 0.3968
+    },
+    {
+      "word": "looks",
+      "start": 0.18,
+      "end": 0.34,
+      "probability": 0.9676
+    },
+    {
+      "word": "like",
+      "start": 0.34,
+      "end": 0.56,
+      "probability": 0.9962
+    },
+    {
+      "word": "a",
+      "start": 0.56,
+      "end": 0.66,
+      "probability": 0.9909
+    },
+    {
+      "word": "drifting",
+      "start": 0.66,
+      "end": 0.92,
+      "probability": 0.9843
+    },
+    {
+      "word": "log",
+      "start": 0.92,
+      "end": 1.18,
+      "probability": 0.9935
+    },
+    {
+      "word": "is",
+      "start": 1.18,
+      "end": 1.36,
+      "probability": 0.9934
+    },
+    {
+      "word": "actually",
+      "start": 1.36,
+      "end": 1.72,
+      "probability": 0.9787
+    },
+    {
+      "word": "an",
+      "start": 1.72,
+      "end": 2.14,
+      "probability": 0.5815
+    },
+    {
+      "word": "ambush",
+      "start": 2.14,
+      "end": 2.5,
+      "probability": 0.944
+    },
+    {
+      "word": "engine",
+      "start": 2.5,
+      "end": 2.8,
+      "probability": 0.991
+    },
+    {
+      "word": "built",
+      "start": 2.8,
+      "end": 3.0,
+      "probability": 0.9907
+    },
+    {
+      "word": "for",
+      "start": 3.0,
+      "end": 3.2,
+      "probability": 0.9969
+    },
+    {
+      "word": "water.",
+      "start": 3.2,
+      "end": 3.46,
+      "probability": 0.9979
+    },
+    {
+      "word": "First,",
+      "start": 4.2,
+      "end": 4.44,
+      "probability": 0.9752
+    },
+    {
+      "word": "periscope",
+      "start": 4.58,
+      "end": 4.98,
+      "probability": 0.9928
+    },
+    {
+      "word": "eyes",
+      "start": 4.98,
+      "end": 5.22,
+      "probability": 0.9937
+    },
+    {
+      "word": "and",
+      "start": 5.22,
+      "end": 5.44,
+      "probability": 0.9608
+    },
+    {
+      "word": "top-mounted",
+      "start": 5.44,
+      "end": 6.62,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "nostrils",
+      "start": 6.62,
+      "end": 6.98,
+      "probability": 0.9987
+    },
+    {
+      "word": "let",
+      "start": 6.98,
+      "end": 7.14,
+      "probability": 0.9813
+    },
+    {
+      "word": "a",
+      "start": 7.14,
+      "end": 7.26,
+      "probability": 0.999
+    },
+    {
+      "word": "crocodile",
+      "start": 7.26,
+      "end": 7.64,
+      "probability": 0.998
+    },
+    {
+      "word": "hide",
+      "start": 7.64,
+      "end": 7.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "ninety",
+      "start": 7.86,
+      "end": 8.18,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "percent",
+      "start": 8.18,
+      "end": 8.5,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "underwater.",
+      "start": 8.5,
+      "end": 8.88,
+      "probability": 0.7012
+    },
+    {
+      "word": "Beneath",
+      "start": 9.68,
+      "end": 9.96,
+      "probability": 0.9764
+    },
+    {
+      "word": "its",
+      "start": 9.96,
+      "end": 10.1,
+      "probability": 0.9689
+    },
+    {
+      "word": "tongue,",
+      "start": 10.1,
+      "end": 10.4,
+      "probability": 0.9959
+    },
+    {
+      "word": "a",
+      "start": 10.8,
+      "end": 10.9,
+      "probability": 0.9959
+    },
+    {
+      "word": "watertight",
+      "start": 10.9,
+      "end": 11.28,
+      "probability": 0.8325
+    },
+    {
+      "word": "palatal",
+      "start": 11.28,
+      "end": 11.64,
+      "probability": 0.9718
+    },
+    {
+      "word": "valve",
+      "start": 11.64,
+      "end": 11.88,
+      "probability": 0.9995
+    },
+    {
+      "word": "seals",
+      "start": 11.88,
+      "end": 12.1,
+      "probability": 0.9975
+    },
+    {
+      "word": "its",
+      "start": 12.1,
+      "end": 12.36,
+      "probability": 0.9926
+    },
+    {
+      "word": "throat,",
+      "start": 12.36,
+      "end": 12.68,
+      "probability": 0.9993
+    },
+    {
+      "word": "so",
+      "start": 13.1,
+      "end": 13.28,
+      "probability": 0.9944
+    },
+    {
+      "word": "it",
+      "start": 13.28,
+      "end": 13.4,
+      "probability": 0.9957
+    },
+    {
+      "word": "can",
+      "start": 13.4,
+      "end": 13.5,
+      "probability": 0.9984
+    },
+    {
+      "word": "open",
+      "start": 13.5,
+      "end": 13.72,
+      "probability": 0.9974
+    },
+    {
+      "word": "its",
+      "start": 13.72,
+      "end": 13.92,
+      "probability": 0.993
+    },
+    {
+      "word": "jaws",
+      "start": 13.92,
+      "end": 14.14,
+      "probability": 0.9987
+    },
+    {
+      "word": "underwater",
+      "start": 14.14,
+      "end": 14.58,
+      "probability": 0.919
+    },
+    {
+      "word": "without",
+      "start": 14.58,
+      "end": 14.96,
+      "probability": 0.9947
+    },
+    {
+      "word": "drowning.",
+      "start": 14.96,
+      "end": 15.3,
+      "probability": 0.9982
+    },
+    {
+      "word": "Second,",
+      "start": 16.06,
+      "end": 16.38,
+      "probability": 0.9895
+    },
+    {
+      "word": "losing",
+      "start": 16.64,
+      "end": 16.78,
+      "probability": 0.9866
+    },
+    {
+      "word": "a",
+      "start": 16.78,
+      "end": 17.0,
+      "probability": 0.9926
+    },
+    {
+      "word": "tooth",
+      "start": 17.0,
+      "end": 17.2,
+      "probability": 0.9987
+    },
+    {
+      "word": "never",
+      "start": 17.2,
+      "end": 17.42,
+      "probability": 0.9967
+    },
+    {
+      "word": "slows",
+      "start": 17.42,
+      "end": 17.68,
+      "probability": 0.9996
+    },
+    {
+      "word": "it",
+      "start": 17.68,
+      "end": 17.86,
+      "probability": 0.9968
+    },
+    {
+      "word": "down.",
+      "start": 17.86,
+      "end": 18.12,
+      "probability": 0.9993
+    },
+    {
+      "word": "Hidden",
+      "start": 18.88,
+      "end": 19.0,
+      "probability": 0.9785
+    },
+    {
+      "word": "inside",
+      "start": 19.0,
+      "end": 19.4,
+      "probability": 0.9967
+    },
+    {
+      "word": "every",
+      "start": 19.4,
+      "end": 19.66,
+      "probability": 0.8125
+    },
+    {
+      "word": "socket,",
+      "start": 19.66,
+      "end": 20.04,
+      "probability": 0.9978
+    },
+    {
+      "word": "stem",
+      "start": 20.62,
+      "end": 20.68,
+      "probability": 0.9925
+    },
+    {
+      "word": "cells",
+      "start": 20.68,
+      "end": 20.96,
+      "probability": 0.9966
+    },
+    {
+      "word": "grow",
+      "start": 20.96,
+      "end": 21.18,
+      "probability": 0.9887
+    },
+    {
+      "word": "a",
+      "start": 21.18,
+      "end": 21.42,
+      "probability": 0.9863
+    },
+    {
+      "word": "spare",
+      "start": 21.42,
+      "end": 21.52,
+      "probability": 0.9916
+    },
+    {
+      "word": "tooth",
+      "start": 21.52,
+      "end": 21.84,
+      "probability": 0.9916
+    },
+    {
+      "word": "beneath",
+      "start": 21.84,
+      "end": 22.06,
+      "probability": 0.9985
+    },
+    {
+      "word": "the",
+      "start": 22.06,
+      "end": 22.26,
+      "probability": 0.9987
+    },
+    {
+      "word": "active",
+      "start": 22.26,
+      "end": 22.44,
+      "probability": 0.9835
+    },
+    {
+      "word": "one,",
+      "start": 22.44,
+      "end": 22.78,
+      "probability": 0.9957
+    },
+    {
+      "word": "replacing",
+      "start": 23.1,
+      "end": 23.48,
+      "probability": 0.9989
+    },
+    {
+      "word": "up",
+      "start": 23.48,
+      "end": 23.7,
+      "probability": 0.9987
+    },
+    {
+      "word": "to",
+      "start": 23.7,
+      "end": 23.88,
+      "probability": 0.9991
+    },
+    {
+      "word": "four",
+      "start": 23.88,
+      "end": 24.13,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "thousand",
+      "start": 24.13,
+      "end": 24.38,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "teeth",
+      "start": 24.38,
+      "end": 24.58,
+      "probability": 0.9982
+    },
+    {
+      "word": "in",
+      "start": 24.58,
+      "end": 24.72,
+      "probability": 0.999
+    },
+    {
+      "word": "a",
+      "start": 24.72,
+      "end": 24.78,
+      "probability": 0.9973
+    },
+    {
+      "word": "lifetime.",
+      "start": 24.78,
+      "end": 25.12,
+      "probability": 0.9933
+    },
+    {
+      "word": "Third,",
+      "start": 25.82,
+      "end": 26.0,
+      "probability": 0.9798
+    },
+    {
+      "word": "those",
+      "start": 26.18,
+      "end": 26.32,
+      "probability": 0.9944
+    },
+    {
+      "word": "dark",
+      "start": 26.32,
+      "end": 26.54,
+      "probability": 0.9975
+    },
+    {
+      "word": "dots",
+      "start": 26.54,
+      "end": 26.76,
+      "probability": 0.996
+    },
+    {
+      "word": "along",
+      "start": 26.76,
+      "end": 27.0,
+      "probability": 0.9974
+    },
+    {
+      "word": "its",
+      "start": 27.0,
+      "end": 27.18,
+      "probability": 0.983
+    },
+    {
+      "word": "armored",
+      "start": 27.18,
+      "end": 27.4,
+      "probability": 0.9855
+    },
+    {
+      "word": "jaw",
+      "start": 27.4,
+      "end": 27.68,
+      "probability": 0.9171
+    },
+    {
+      "word": "are",
+      "start": 27.68,
+      "end": 27.8,
+      "probability": 0.9657
+    },
+    {
+      "word": "pressure",
+      "start": 27.8,
+      "end": 28.02,
+      "probability": 0.999
+    },
+    {
+      "word": "sensors",
+      "start": 28.02,
+      "end": 28.4,
+      "probability": 0.9877
+    },
+    {
+      "word": "more",
+      "start": 28.4,
+      "end": 28.66,
+      "probability": 0.9813
+    },
+    {
+      "word": "sensitive",
+      "start": 28.66,
+      "end": 29.06,
+      "probability": 0.9994
+    },
+    {
+      "word": "than",
+      "start": 29.06,
+      "end": 29.32,
+      "probability": 0.2011
+    },
+    {
+      "word": "human",
+      "start": 29.32,
+      "end": 29.56,
+      "probability": 0.9973
+    },
+    {
+      "word": "fingertips,",
+      "start": 29.56,
+      "end": 30.06,
+      "probability": 0.9535
+    },
+    {
+      "word": "feeling",
+      "start": 30.56,
+      "end": 30.74,
+      "probability": 0.9781
+    },
+    {
+      "word": "faint",
+      "start": 30.74,
+      "end": 30.98,
+      "probability": 0.9953
+    },
+    {
+      "word": "water",
+      "start": 30.98,
+      "end": 31.22,
+      "probability": 0.9986
+    },
+    {
+      "word": "ripples",
+      "start": 31.22,
+      "end": 31.56,
+      "probability": 0.9952
+    },
+    {
+      "word": "in",
+      "start": 31.56,
+      "end": 31.76,
+      "probability": 0.9816
+    },
+    {
+      "word": "pitch",
+      "start": 31.76,
+      "end": 31.96,
+      "probability": 0.9433
+    },
+    {
+      "word": "darkness.",
+      "start": 31.96,
+      "end": 32.36,
+      "probability": 0.9463
+    },
+    {
+      "word": "Watertight",
+      "start": 33.26,
+      "end": 33.62,
+      "probability": 0.8545
+    },
+    {
+      "word": "lungs,",
+      "start": 33.62,
+      "end": 33.92,
+      "probability": 0.9961
+    },
+    {
+      "word": "endless",
+      "start": 34.1,
+      "end": 34.28,
+      "probability": 0.9915
+    },
+    {
+      "word": "teeth,",
+      "start": 34.28,
+      "end": 34.64,
+      "probability": 0.9978
+    },
+    {
+      "word": "and",
+      "start": 34.82,
+      "end": 34.92,
+      "probability": 0.993
+    },
+    {
+      "word": "touch-sensitive",
+      "start": 34.92,
+      "end": 36.2,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "armor",
+      "start": 36.2,
+      "end": 36.4,
+      "probability": 0.9137
+    },
+    {
+      "word": "make",
+      "start": 36.4,
+      "end": 36.62,
+      "probability": 0.8068
+    },
+    {
+      "word": "crocodiles",
+      "start": 36.62,
+      "end": 37.1,
+      "probability": 0.9955
+    },
+    {
+      "word": "living",
+      "start": 37.1,
+      "end": 37.38,
+      "probability": 0.6898
+    },
+    {
+      "word": "stealth",
+      "start": 37.38,
+      "end": 37.68,
+      "probability": 0.998
+    },
+    {
+      "word": "machines.",
+      "start": 37.68,
+      "end": 38.1,
+      "probability": 0.9948
+    }
+  ]
+}

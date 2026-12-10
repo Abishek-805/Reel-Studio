@@ -1,0 +1,62 @@
+{
+  "project": "crocodile-hidden-abilities",
+  "commercialUseCompliant": true,
+  "assets": [
+    {
+      "id": "narration-piper-libritts-r",
+      "type": "voiceover",
+      "path": "video-engine/public/crocodile-hidden-abilities/narration.wav",
+      "source": "Local OHF-Voice Piper (en_US-libritts_r-medium, OpenSLR 141)",
+      "license": "CC BY 4.0",
+      "commercialUse": true
+    },
+    {
+      "id": "master-audio-procedural",
+      "type": "mixed-audio",
+      "path": "video-engine/public/crocodile-hidden-abilities/master_audio.wav",
+      "source": "Original procedural ambient pad, swamp water ambience, and SFX via scripts/sound_design.py + FFmpeg",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true
+    },
+    {
+      "id": "bg-swamp-dusk",
+      "type": "illustration",
+      "path": "video-engine/public/crocodile-hidden-abilities/swamp_dusk_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned + StoryBookRedmond15 + RealESRGAN_x4plus_anime_6B, seed 42101)",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true
+    },
+    {
+      "id": "mg-swamp-reeds",
+      "type": "illustration",
+      "path": "video-engine/public/crocodile-hidden-abilities/swamp_reeds_mg.png",
+      "source": "Local ComfyUI + rembg u2net (seed 42112)",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true
+    },
+    {
+      "id": "bg-underwater-abyss",
+      "type": "illustration",
+      "path": "video-engine/public/crocodile-hidden-abilities/underwater_abyss_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned + StoryBookRedmond15 + RealESRGAN_x4plus_anime_6B, seed 51201)",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true
+    },
+    {
+      "id": "bg-swamp-night",
+      "type": "illustration",
+      "path": "video-engine/public/crocodile-hidden-abilities/swamp_night_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned + StoryBookRedmond15 + RealESRGAN_x4plus_anime_6B, seed 51202)",
+      "license": "CreativeML Open RAIL-M",
+      "commercialUse": true
+    },
+    {
+      "id": "svg-anatomical-rigs",
+      "type": "vector-animation",
+      "path": "video-engine/src/scenes/",
+      "source": "Original articulated SVG scenes & cutaways created in Remotion",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true
+    }
+  ]
+}

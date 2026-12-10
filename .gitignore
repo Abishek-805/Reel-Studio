@@ -22,4 +22,6 @@ video-engine/.agents/
 projects/**/*.mp4
 projects/**/*.wav
 projects/**/*.mp3
-video-engine/public/smoke/*.wav
+projects/**/frames/
+video-engine/public/**/*.wav
+video-engine/public/**/_stems/

@@ -1,0 +1,786 @@
+[
+  {
+    "text": "What",
+    "startMs": 0,
+    "endMs": 180,
+    "timestampMs": 90,
+    "confidence": 0.3968
+  },
+  {
+    "text": " looks",
+    "startMs": 180,
+    "endMs": 340,
+    "timestampMs": 260,
+    "confidence": 0.9676
+  },
+  {
+    "text": " like",
+    "startMs": 340,
+    "endMs": 560,
+    "timestampMs": 450,
+    "confidence": 0.9962
+  },
+  {
+    "text": " a",
+    "startMs": 560,
+    "endMs": 660,
+    "timestampMs": 610,
+    "confidence": 0.9909
+  },
+  {
+    "text": " drifting",
+    "startMs": 660,
+    "endMs": 920,
+    "timestampMs": 790,
+    "confidence": 0.9843
+  },
+  {
+    "text": " log",
+    "startMs": 920,
+    "endMs": 1180,
+    "timestampMs": 1050,
+    "confidence": 0.9935
+  },
+  {
+    "text": " is",
+    "startMs": 1180,
+    "endMs": 1360,
+    "timestampMs": 1270,
+    "confidence": 0.9934
+  },
+  {
+    "text": " actually",
+    "startMs": 1360,
+    "endMs": 1720,
+    "timestampMs": 1540,
+    "confidence": 0.9787
+  },
+  {
+    "text": " an",
+    "startMs": 1720,
+    "endMs": 2140,
+    "timestampMs": 1930,
+    "confidence": 0.5815
+  },
+  {
+    "text": " ambush",
+    "startMs": 2140,
+    "endMs": 2500,
+    "timestampMs": 2320,
+    "confidence": 0.944
+  },
+  {
+    "text": " engine",
+    "startMs": 2500,
+    "endMs": 2800,
+    "timestampMs": 2650,
+    "confidence": 0.991
+  },
+  {
+    "text": " built",
+    "startMs": 2800,
+    "endMs": 3000,
+    "timestampMs": 2900,
+    "confidence": 0.9907
+  },
+  {
+    "text": " for",
+    "startMs": 3000,
+    "endMs": 3200,
+    "timestampMs": 3100,
+    "confidence": 0.9969
+  },
+  {
+    "text": " water.",
+    "startMs": 3200,
+    "endMs": 3460,
+    "timestampMs": 3330,
+    "confidence": 0.9979
+  },
+  {
+    "text": " First,",
+    "startMs": 4200,
+    "endMs": 4440,
+    "timestampMs": 4320,
+    "confidence": 0.9752
+  },
+  {
+    "text": " periscope",
+    "startMs": 4580,
+    "endMs": 4980,
+    "timestampMs": 4780,
+    "confidence": 0.9928
+  },
+  {
+    "text": " eyes",
+    "startMs": 4980,
+    "endMs": 5220,
+    "timestampMs": 5100,
+    "confidence": 0.9937
+  },
+  {
+    "text": " and",
+    "startMs": 5220,
+    "endMs": 5440,
+    "timestampMs": 5330,
+    "confidence": 0.9608
+  },
+  {
+    "text": " top-mounted",
+    "startMs": 5440,
+    "endMs": 6620,
+    "timestampMs": 6030,
+    "confidence": 1.0
+  },
+  {
+    "text": " nostrils",
+    "startMs": 6620,
+    "endMs": 6980,
+    "timestampMs": 6800,
+    "confidence": 0.9987
+  },
+  {
+    "text": " let",
+    "startMs": 6980,
+    "endMs": 7140,
+    "timestampMs": 7060,
+    "confidence": 0.9813
+  },
+  {
+    "text": " a",
+    "startMs": 7140,
+    "endMs": 7260,
+    "timestampMs": 7200,
+    "confidence": 0.999
+  },
+  {
+    "text": " crocodile",
+    "startMs": 7260,
+    "endMs": 7640,
+    "timestampMs": 7450,
+    "confidence": 0.998
+  },
+  {
+    "text": " hide",
+    "startMs": 7640,
+    "endMs": 7860,
+    "timestampMs": 7750,
+    "confidence": 0.9985
+  },
+  {
+    "text": " ninety",
+    "startMs": 7860,
+    "endMs": 8180,
+    "timestampMs": 8020,
+    "confidence": 1.0
+  },
+  {
+    "text": " percent",
+    "startMs": 8180,
+    "endMs": 8500,
+    "timestampMs": 8340,
+    "confidence": 1.0
+  },
+  {
+    "text": " underwater.",
+    "startMs": 8500,
+    "endMs": 8880,
+    "timestampMs": 8690,
+    "confidence": 0.7012
+  },
+  {
+    "text": " Beneath",
+    "startMs": 9680,
+    "endMs": 9960,
+    "timestampMs": 9820,
+    "confidence": 0.9764
+  },
+  {
+    "text": " its",
+    "startMs": 9960,
+    "endMs": 10100,
+    "timestampMs": 10030,
+    "confidence": 0.9689
+  },
+  {
+    "text": " tongue,",
+    "startMs": 10100,
+    "endMs": 10400,
+    "timestampMs": 10250,
+    "confidence": 0.9959
+  },
+  {
+    "text": " a",
+    "startMs": 10800,
+    "endMs": 10900,
+    "timestampMs": 10850,
+    "confidence": 0.9959
+  },
+  {
+    "text": " watertight",
+    "startMs": 10900,
+    "endMs": 11280,
+    "timestampMs": 11090,
+    "confidence": 0.8325
+  },
+  {
+    "text": " palatal",
+    "startMs": 11280,
+    "endMs": 11640,
+    "timestampMs": 11460,
+    "confidence": 0.9718
+  },
+  {
+    "text": " valve",
+    "startMs": 11640,
+    "endMs": 11880,
+    "timestampMs": 11760,
+    "confidence": 0.9995
+  },
+  {
+    "text": " seals",
+    "startMs": 11880,
+    "endMs": 12100,
+    "timestampMs": 11990,
+    "confidence": 0.9975
+  },
+  {
+    "text": " its",
+    "startMs": 12100,
+    "endMs": 12360,
+    "timestampMs": 12230,
+    "confidence": 0.9926
+  },
+  {
+    "text": " throat,",
+    "startMs": 12360,
+    "endMs": 12680,
+    "timestampMs": 12520,
+    "confidence": 0.9993
+  },
+  {
+    "text": " so",
+    "startMs": 13100,
+    "endMs": 13280,
+    "timestampMs": 13190,
+    "confidence": 0.9944
+  },
+  {
+    "text": " it",
+    "startMs": 13280,
+    "endMs": 13400,
+    "timestampMs": 13340,
+    "confidence": 0.9957
+  },
+  {
+    "text": " can",
+    "startMs": 13400,
+    "endMs": 13500,
+    "timestampMs": 13450,
+    "confidence": 0.9984
+  },
+  {
+    "text": " open",
+    "startMs": 13500,
+    "endMs": 13720,
+    "timestampMs": 13610,
+    "confidence": 0.9974
+  },
+  {
+    "text": " its",
+    "startMs": 13720,
+    "endMs": 13920,
+    "timestampMs": 13820,
+    "confidence": 0.993
+  },
+  {
+    "text": " jaws",
+    "startMs": 13920,
+    "endMs": 14140,
+    "timestampMs": 14030,
+    "confidence": 0.9987
+  },
+  {
+    "text": " underwater",
+    "startMs": 14140,
+    "endMs": 14580,
+    "timestampMs": 14360,
+    "confidence": 0.919
+  },
+  {
+    "text": " without",
+    "startMs": 14580,
+    "endMs": 14960,
+    "timestampMs": 14770,
+    "confidence": 0.9947
+  },
+  {
+    "text": " drowning.",
+    "startMs": 14960,
+    "endMs": 15300,
+    "timestampMs": 15130,
+    "confidence": 0.9982
+  },
+  {
+    "text": " Second,",
+    "startMs": 16060,
+    "endMs": 16380,
+    "timestampMs": 16220,
+    "confidence": 0.9895
+  },
+  {
+    "text": " losing",
+    "startMs": 16640,
+    "endMs": 16780,
+    "timestampMs": 16710,
+    "confidence": 0.9866
+  },
+  {
+    "text": " a",
+    "startMs": 16780,
+    "endMs": 17000,
+    "timestampMs": 16890,
+    "confidence": 0.9926
+  },
+  {
+    "text": " tooth",
+    "startMs": 17000,
+    "endMs": 17200,
+    "timestampMs": 17100,
+    "confidence": 0.9987
+  },
+  {
+    "text": " never",
+    "startMs": 17200,
+    "endMs": 17420,
+    "timestampMs": 17310,
+    "confidence": 0.9967
+  },
+  {
+    "text": " slows",
+    "startMs": 17420,
+    "endMs": 17680,
+    "timestampMs": 17550,
+    "confidence": 0.9996
+  },
+  {
+    "text": " it",
+    "startMs": 17680,
+    "endMs": 17860,
+    "timestampMs": 17770,
+    "confidence": 0.9968
+  },
+  {
+    "text": " down.",
+    "startMs": 17860,
+    "endMs": 18120,
+    "timestampMs": 17990,
+    "confidence": 0.9993
+  },
+  {
+    "text": " Hidden",
+    "startMs": 18880,
+    "endMs": 19000,
+    "timestampMs": 18940,
+    "confidence": 0.9785
+  },
+  {
+    "text": " inside",
+    "startMs": 19000,
+    "endMs": 19400,
+    "timestampMs": 19200,
+    "confidence": 0.9967
+  },
+  {
+    "text": " every",
+    "startMs": 19400,
+    "endMs": 19660,
+    "timestampMs": 19530,
+    "confidence": 0.8125
+  },
+  {
+    "text": " socket,",
+    "startMs": 19660,
+    "endMs": 20040,
+    "timestampMs": 19850,
+    "confidence": 0.9978
+  },
+  {
+    "text": " stem",
+    "startMs": 20620,
+    "endMs": 20680,
+    "timestampMs": 20650,
+    "confidence": 0.9925
+  },
+  {
+    "text": " cells",
+    "startMs": 20680,
+    "endMs": 20960,
+    "timestampMs": 20820,
+    "confidence": 0.9966
+  },
+  {
+    "text": " grow",
+    "startMs": 20960,
+    "endMs": 21180,
+    "timestampMs": 21070,
+    "confidence": 0.9887
+  },
+  {
+    "text": " a",
+    "startMs": 21180,
+    "endMs": 21420,
+    "timestampMs": 21300,
+    "confidence": 0.9863
+  },
+  {
+    "text": " spare",
+    "startMs": 21420,
+    "endMs": 21520,
+    "timestampMs": 21470,
+    "confidence": 0.9916
+  },
+  {
+    "text": " tooth",
+    "startMs": 21520,
+    "endMs": 21840,
+    "timestampMs": 21680,
+    "confidence": 0.9916
+  },
+  {
+    "text": " beneath",
+    "startMs": 21840,
+    "endMs": 22060,
+    "timestampMs": 21950,
+    "confidence": 0.9985
+  },
+  {
+    "text": " the",
+    "startMs": 22060,
+    "endMs": 22260,
+    "timestampMs": 22160,
+    "confidence": 0.9987
+  },
+  {
+    "text": " active",
+    "startMs": 22260,
+    "endMs": 22440,
+    "timestampMs": 22350,
+    "confidence": 0.9835
+  },
+  {
+    "text": " one,",
+    "startMs": 22440,
+    "endMs": 22780,
+    "timestampMs": 22610,
+    "confidence": 0.9957
+  },
+  {
+    "text": " replacing",
+    "startMs": 23100,
+    "endMs": 23480,
+    "timestampMs": 23290,
+    "confidence": 0.9989
+  },
+  {
+    "text": " up",
+    "startMs": 23480,
+    "endMs": 23700,
+    "timestampMs": 23590,
+    "confidence": 0.9987
+  },
+  {
+    "text": " to",
+    "startMs": 23700,
+    "endMs": 23880,
+    "timestampMs": 23790,
+    "confidence": 0.9991
+  },
+  {
+    "text": " four",
+    "startMs": 23880,
+    "endMs": 24130,
+    "timestampMs": 24005,
+    "confidence": 1.0
+  },
+  {
+    "text": " thousand",
+    "startMs": 24130,
+    "endMs": 24380,
+    "timestampMs": 24255,
+    "confidence": 1.0
+  },
+  {
+    "text": " teeth",
+    "startMs": 24380,
+    "endMs": 24580,
+    "timestampMs": 24480,
+    "confidence": 0.9982
+  },
+  {
+    "text": " in",
+    "startMs": 24580,
+    "endMs": 24720,
+    "timestampMs": 24650,
+    "confidence": 0.999
+  },
+  {
+    "text": " a",
+    "startMs": 24720,
+    "endMs": 24780,
+    "timestampMs": 24750,
+    "confidence": 0.9973
+  },
+  {
+    "text": " lifetime.",
+    "startMs": 24780,
+    "endMs": 25120,
+    "timestampMs": 24950,
+    "confidence": 0.9933
+  },
+  {
+    "text": " Third,",
+    "startMs": 25820,
+    "endMs": 26000,
+    "timestampMs": 25910,
+    "confidence": 0.9798
+  },
+  {
+    "text": " those",
+    "startMs": 26180,
+    "endMs": 26320,
+    "timestampMs": 26250,
+    "confidence": 0.9944
+  },
+  {
+    "text": " dark",
+    "startMs": 26320,
+    "endMs": 26540,
+    "timestampMs": 26430,
+    "confidence": 0.9975
+  },
+  {
+    "text": " dots",
+    "startMs": 26540,
+    "endMs": 26760,
+    "timestampMs": 26650,
+    "confidence": 0.996
+  },
+  {
+    "text": " along",
+    "startMs": 26760,
+    "endMs": 27000,
+    "timestampMs": 26880,
+    "confidence": 0.9974
+  },
+  {
+    "text": " its",
+    "startMs": 27000,
+    "endMs": 27180,
+    "timestampMs": 27090,
+    "confidence": 0.983
+  },
+  {
+    "text": " armored",
+    "startMs": 27180,
+    "endMs": 27400,
+    "timestampMs": 27290,
+    "confidence": 0.9855
+  },
+  {
+    "text": " jaw",
+    "startMs": 27400,
+    "endMs": 27680,
+    "timestampMs": 27540,
+    "confidence": 0.9171
+  },
+  {
+    "text": " are",
+    "startMs": 27680,
+    "endMs": 27800,
+    "timestampMs": 27740,
+    "confidence": 0.9657
+  },
+  {
+    "text": " pressure",
+    "startMs": 27800,
+    "endMs": 28020,
+    "timestampMs": 27910,
+    "confidence": 0.999
+  },
+  {
+    "text": " sensors",
+    "startMs": 28020,
+    "endMs": 28400,
+    "timestampMs": 28210,
+    "confidence": 0.9877
+  },
+  {
+    "text": " more",
+    "startMs": 28400,
+    "endMs": 28660,
+    "timestampMs": 28530,
+    "confidence": 0.9813
+  },
+  {
+    "text": " sensitive",
+    "startMs": 28660,
+    "endMs": 29060,
+    "timestampMs": 28860,
+    "confidence": 0.9994
+  },
+  {
+    "text": " than",
+    "startMs": 29060,
+    "endMs": 29320,
+    "timestampMs": 29190,
+    "confidence": 0.2011
+  },
+  {
+    "text": " human",
+    "startMs": 29320,
+    "endMs": 29560,
+    "timestampMs": 29440,
+    "confidence": 0.9973
+  },
+  {
+    "text": " fingertips,",
+    "startMs": 29560,
+    "endMs": 30060,
+    "timestampMs": 29810,
+    "confidence": 0.9535
+  },
+  {
+    "text": " feeling",
+    "startMs": 30560,
+    "endMs": 30740,
+    "timestampMs": 30650,
+    "confidence": 0.9781
+  },
+  {
+    "text": " faint",
+    "startMs": 30740,
+    "endMs": 30980,
+    "timestampMs": 30860,
+    "confidence": 0.9953
+  },
+  {
+    "text": " water",
+    "startMs": 30980,
+    "endMs": 31220,
+    "timestampMs": 31100,
+    "confidence": 0.9986
+  },
+  {
+    "text": " ripples",
+    "startMs": 31220,
+    "endMs": 31560,
+    "timestampMs": 31390,
+    "confidence": 0.9952
+  },
+  {
+    "text": " in",
+    "startMs": 31560,
+    "endMs": 31760,
+    "timestampMs": 31660,
+    "confidence": 0.9816
+  },
+  {
+    "text": " pitch",
+    "startMs": 31760,
+    "endMs": 31960,
+    "timestampMs": 31860,
+    "confidence": 0.9433
+  },
+  {
+    "text": " darkness.",
+    "startMs": 31960,
+    "endMs": 32360,
+    "timestampMs": 32160,
+    "confidence": 0.9463
+  },
+  {
+    "text": " Watertight",
+    "startMs": 33260,
+    "endMs": 33620,
+    "timestampMs": 33440,
+    "confidence": 0.8545
+  },
+  {
+    "text": " lungs,",
+    "startMs": 33620,
+    "endMs": 33920,
+    "timestampMs": 33770,
+    "confidence": 0.9961
+  },
+  {
+    "text": " endless",
+    "startMs": 34100,
+    "endMs": 34280,
+    "timestampMs": 34190,
+    "confidence": 0.9915
+  },
+  {
+    "text": " teeth,",
+    "startMs": 34280,
+    "endMs": 34640,
+    "timestampMs": 34460,
+    "confidence": 0.9978
+  },
+  {
+    "text": " and",
+    "startMs": 34820,
+    "endMs": 34920,
+    "timestampMs": 34870,
+    "confidence": 0.993
+  },
+  {
+    "text": " touch-sensitive",
+    "startMs": 34920,
+    "endMs": 36200,
+    "timestampMs": 35560,
+    "confidence": 1.0
+  },
+  {
+    "text": " armor",
+    "startMs": 36200,
+    "endMs": 36400,
+    "timestampMs": 36300,
+    "confidence": 0.9137
+  },
+  {
+    "text": " make",
+    "startMs": 36400,
+    "endMs": 36620,
+    "timestampMs": 36510,
+    "confidence": 0.8068
+  },
+  {
+    "text": " crocodiles",
+    "startMs": 36620,
+    "endMs": 37100,
+    "timestampMs": 36860,
+    "confidence": 0.9955
+  },
+  {
+    "text": " living",
+    "startMs": 37100,
+    "endMs": 37380,
+    "timestampMs": 37240,
+    "confidence": 0.6898
+  },
+  {
+    "text": " stealth",
+    "startMs": 37380,
+    "endMs": 37680,
+    "timestampMs": 37530,
+    "confidence": 0.998
+  },
+  {
+    "text": " machines.",
+    "startMs": 37680,
+    "endMs": 38100,
+    "timestampMs": 37890,
+    "confidence": 0.9948
+  }
+]

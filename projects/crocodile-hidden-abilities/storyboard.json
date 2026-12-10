@@ -1,0 +1,68 @@
+{
+  "project": "crocodile-hidden-abilities",
+  "title": "3 Hidden Abilities That Make Crocodiles Unstoppable",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "scenes": [
+    {
+      "sceneId": "scene-1-hook",
+      "label": "Visual Hook — Drifting Ambush",
+      "narration": "What looks like a drifting log is actually an ambush engine built for water.",
+      "visualConcept": "Twilight swamp river at water level; ComfyUI misty cypress BG + reeds MG + articulated crocodile emerging slowly through rippling water surface with glowing golden slit eye and tail sway.",
+      "animationType": "hybrid-comfyui-svg-parallax",
+      "objectMovement": "Crocodile rises through meniscus; eyelid blinks; nostrils flare; concentric ripples radiate; tail undulates subtly.",
+      "cameraMovement": "Slow dramatic push-in from 1.0x to 1.12x centered on eye ridge.",
+      "transition": "Cross-dissolve + vertical camera dive below the surface",
+      "soundEffects": ["water_ambience", "deep_sub_whoosh", "water_ripple"],
+      "scientificAccuracyNotes": "Dorsal eyes and nostrils sit on top of the skull above waterline."
+    },
+    {
+      "sceneId": "scene-2-palatal-valve",
+      "label": "Ability 1 — Periscope Stealth & Palatal Valve Cutaway",
+      "narration": "First, periscope eyes and top-mounted nostrils let a crocodile hide ninety percent underwater. Beneath its tongue, a watertight palatal valve seals its throat, so it can open its jaws underwater without drowning.",
+      "visualConcept": "Animated anatomical side-profile cutaway of crocodile head and throat: first showing 90% submerged silhouette with nictitating membrane goggle sweep, then zooming into jaw opening underwater while the fleshy palatal valve clamps shut against the palate, blocking animated water droplets while dorsal nasal airway passes cleanly behind.",
+      "animationType": "svg-scientific-cutaway",
+      "objectMovement": "Jaw opens 26 degrees; palatal valve hinges upward to seal throat; animated water particles deflect off sealed valve; airway pulse flows from dorsal nostril past valve to lungs.",
+      "cameraMovement": "Camera cranes down and zooms 1.0x -> 1.18x into the oral/throat cross-section.",
+      "transition": "Zoom-in wipe into magnified alveolar tooth socket",
+      "soundEffects": ["underwater_whoosh", "valve_seal_pop"],
+      "scientificAccuracyNotes": "Internal choanae/nasal passage bypasses oral cavity behind the palatal valve."
+    },
+    {
+      "sceneId": "scene-3-tooth-replacement",
+      "label": "Ability 2 — 4,000 Replacement Teeth (Polyphyodonty)",
+      "narration": "Second, losing a tooth never slows it down. Hidden inside every socket, stem cells grow a spare tooth beneath the active one, replacing up to four thousand teeth in a lifetime.",
+      "visualConcept": "Detailed vector cross-section of crocodile jawbone socket (tooth family unit): active conical tooth fractures/ejects upward as root resorbs, while glowing stem-cell dental lamina niche pushes the replacement bud upward into full lock, paired with an animated counter climbing 0 -> 4,000 TEETH.",
+      "animationType": "svg-biological-diagram",
+      "objectMovement": "Old tooth root dissolves & detaches; dental lamina stem cells glow; replacement tooth erupts upward along socket track; counter ticks dynamically.",
+      "cameraMovement": "Subtle macro drift + spring punch on tooth lock-in.",
+      "transition": "Pull-back & ripple transition to armored jaw exterior",
+      "soundEffects": ["pop_snap", "chime_counter"],
+      "scientificAccuracyNotes": "Wu et al. 2013 PNAS: 3-part tooth family unit (functional tooth, replacement tooth, stem-cell dental lamina); up to ~50 cycles per ~80 sockets (~3,000-4,000 teeth)."
+    },
+    {
+      "sceneId": "scene-4-iso-sensors",
+      "label": "Ability 3 — Dome Pressure Receptors (ISOs)",
+      "narration": "Third, those dark dots along its armored jaw are pressure sensors more sensitive than human fingertips, feeling faint water ripples in pitch darkness.",
+      "visualConcept": "Nighttime pitch-dark water surface cutaway: a distant water droplet / small fish movement sends expanding concentric ripple rings toward the crocodile's armored snout; dark dome ISOs along the jawline light up sequentially on wave impact, firing animated glowing trigeminal nerve impulses into the skull.",
+      "animationType": "hybrid-comfyui-svg-neural-overlay",
+      "objectMovement": "Ripples travel across dark water; each dome receptor pulses gold/lime on contact; neural paths draw smoothly via strokeDashoffset along jawline.",
+      "cameraMovement": "Slow lateral pan along jawline from snout tip toward eye.",
+      "transition": "Pull-out to full underwater predator reveal",
+      "soundEffects": ["sonar_ripple_ping", "electric_nerve_hum"],
+      "scientificAccuracyNotes": "Leitch & Catania 2012 JEB: ISOs innervated by trigeminal nerve, more sensitive to pressure/vibration than human fingertips."
+    },
+    {
+      "sceneId": "scene-5-payoff",
+      "label": "Payoff — Living Stealth Machine",
+      "narration": "Watertight lungs, endless teeth, and touch-sensitive armor make crocodiles living stealth machines.",
+      "visualConcept": "Cinematic pull-out combining ComfyUI twilight swamp parallax, swimming crocodile silhouette, and three crisp summary badges (WATERTIGHT VALVE · 4,000 TEETH · RIPPLE RADAR) settling cleanly back into the floating-log ambush waterline for a natural loop.",
+      "animationType": "hybrid-comfyui-svg-parallax",
+      "objectMovement": "Crocodile glides forward smoothly with tail sweep; 3 summary pills pop sequentially; camera eases back to opening water-level framing.",
+      "cameraMovement": "Smooth zoom-out 1.15x -> 1.0x matching Scene 1 horizon.",
+      "transition": "Natural loop back to Frame 0",
+      "soundEffects": ["deep_resolve_whoosh"],
+      "scientificAccuracyNotes": "Synthesizes all three verified crocodilian adaptations."
+    }
+  ]
+}
