@@ -1,19 +1,20 @@
-# Production Workflow — Viral Reel Studio
+# Production Workflow — UnknownEnergy (`Viral Reel Studio`)
 
 ## Project Lifecycle Statuses
 Every project tracks one of these exact statuses in `production/production-queue.json`:
 1. `Idea` — Researched topic concept queued in `ideas.json`
 2. `Research` — Gathering peer-reviewed / museum / university / government science citations
-3. `Scripting` — Evaluating hooks, writing conversational narration, building `narration-direction.json`
+3. `Scripting` — Evaluating 5+ hooks, writing conversational narration (`30–38s` sweet spot), building `narration-direction.json` (`170–190 WPM` measured)
 4. `Animation` — Synthesizing `am_fenrir` audio, measuring Whisper timestamps, generating ComfyUI layers (if needed), building Remotion scenes & SFX mix
-5. `Rendering` — Generating full `1080x1920` @ `30 FPS` MP4 (`--concurrency=2`)
+5. `Rendering` — Generating opening preview and full `1080x1920` @ `30 FPS` MP4 (`--concurrency=2`)
 6. `Quality review` — Running `npm run lint`, `ffprobe`, `volumedetect`, and inspecting extracted frames visually
-7. `Awaiting approval` — Complete `review.mp4` + `quality-report.md` + `publishing.md` delivered to user
-8. `Approved` — User approved; copied as versioned MP4 into `exports/` (never overwrite prior approved files)
-9. `Published` — User supplied platform URL & date -> logged in `production/publishing-log.csv`
-10. `Archived` — Completed experiment or superseded draft retained in `archive/`
+7. `Awaiting approval` — Complete `review.mp4` + `quality-report.md` + complete `publishing.md` (title alternatives, recommended title, description, `#` hashtags, comma-separated YouTube tags, Instagram caption, suggested pinned comment, cover frame, sources) delivered to user
+8. `Approved` — User approved; copied as versioned MP4 + publishing package into `exports/` (never overwrite prior approved files)
+9. `Published` — User explicitly confirmed publication URL & date -> logged in `production/publishing-log.csv`
+10. `Archived` — Completed experiment or superseded preview retained in `archive/`
 
-## Versioning & Guardrails
-- Sequential project folders: `projects/<NNN>-<slug>/` (with legacy `projects/crocodile-hidden-abilities/` preserved cleanly as ID `001` to keep verified links intact).
-- Never publish automatically. Never invent metrics in `performance-log.csv`.
-- Use real retention/view data when supplied to refine hooks and pacing in `narration-direction`.
+## Operating Cadence & Guardrails
+- **Batch Production:** Produce sequentially (2 Shorts per batch) to protect 4 GB VRAM & 16 GB RAM.
+- **Maintenance:** Weekly workspace cleanup & weekly performance review (`performance-log.csv`), plus strategy review every 10 published Shorts.
+- **Sequential project folders:** `projects/<NNN>-<slug>/` (with legacy `projects/crocodile-hidden-abilities/` preserved cleanly as ID `001` to keep verified links intact).
+- **Truthfulness:** Mark `Published` only when the user supplies confirmed publication details; never publish automatically or invent URLs, dates, views, or analytics.

@@ -24,5 +24,5 @@ Never declare a video verified or complete until ALL of the following pass:
    Extract representative frames (frame 0, every ~2–4s, and key transitions) via `npx remotion render/still` or `ffmpeg`, and inspect them with `read_file` to verify:
    - **Opening Hook & First Reveal:** Frame 0 launches directly into the surprising visual without intros; first reveal lands inside `0–3s`.
    - **Visual Pacing & Clarity:** Meaningful visual development every `1.5–3s` (no lingering static diagrams or bloated dashboard cards); labels `>= 22px` inside safe zones with zero collisions.
-   - **Audio & Storytelling:** Actual measured narration WPM within **`165–185 WPM`**, natural cohesive cadence, zero unnecessary repetition, and a crisp memorable ending.
+   - **Audio & Storytelling:** Actual measured narration WPM within **`170–190 WPM`** (adjusted for clarity), natural cohesive cadence, zero unnecessary repetition, and a crisp topic-specific ending.
 5. **Write `projects/<NNN>-<slug>/quality-report.md`** summarizing technical, audio WPM/loudness, storytelling, scientific, and license checks before asking the user for approval (note creative standards are refined later via real retention metrics, never framed as viral guarantees).

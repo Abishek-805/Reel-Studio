@@ -1,5 +1,6 @@
 {
   "updatedAt": "2026-12-10",
+  "channelName": "UnknownEnergy",
   "allowedStatuses": [
     "Idea",
     "Research",
@@ -12,7 +13,7 @@
     "Published",
     "Archived"
   ],
-  "nextProjectId": 3,
+  "nextProjectId": 5,
   "projects": [
     {
       "projectId": "001",
@@ -22,8 +23,12 @@
       "title": "3 Hidden Abilities That Make Crocodiles Unstoppable",
       "status": "Approved",
       "currentVersion": "v2",
+      "approvalStatus": "Approved",
+      "publicationStatus": "Uploaded (awaiting confirmed URL & date)",
+      "durationSeconds": 40.0,
       "exportPath": "exports/001-crocodile-hidden-abilities-v2.mp4",
-      "notes": "Baseline approved v2 with Kokoro am_fenrir narration, unboxed organic cutaways, and ArticulatedCrocodile."
+      "publishingPackage": "exports/001-crocodile-hidden-abilities-v2-publishing.md",
+      "notes": "Baseline approved v2 with Kokoro am_fenrir narration and unboxed organic cutaways. User noted initial upload on UnknownEnergy; awaiting confirmed URL & publication date before marking Published."
     },
     {
       "projectId": "002",
@@ -33,28 +38,40 @@
       "title": "This Animal Has Three Hearts—and One Stops When It Swims",
       "status": "Awaiting approval",
       "currentVersion": "v3",
+      "approvalStatus": "Awaiting user approval",
+      "publicationStatus": "Unpublished",
+      "durationSeconds": 40.0,
       "exportPath": null,
-      "notes": "V3 voice, hook & visual-pacing upgrade rendered in review-v3.mp4 (40.00s, 1200f, 1080x1920, 30fps; 171.6 WPM measured Kokoro am_fenrir; -18.9 dB mean / -3.8 dB max). Preview preview-v3-opening.mp4 (14.02s) & v1/v2 renders preserved."
+      "publishingPackage": "projects/002-octopus-three-hearts/publishing.md",
+      "notes": "V3 voice, hook & visual-pacing upgrade rendered in review-v3.mp4 (40.00s, 1200f, 1080x1920, 30fps; 171.6 WPM measured Kokoro am_fenrir; -18.9 dB mean / -3.8 dB max). Opening preview archived in archive/previews/002-octopus-three-hearts/; v1/v2 renders preserved."
     },
     {
       "projectId": "003",
       "slug": "pistol-shrimp-plasma-bubble",
       "folder": "projects/003-pistol-shrimp-plasma-bubble",
       "compositionId": "PistolShrimpPlasmaBubble",
-      "title": "The Shrimp That Snaps Water Hotter Than the Sun",
-      "status": "Idea",
+      "title": "The Pistol Shrimp That Fires a Bubble",
+      "status": "Research",
       "currentVersion": null,
-      "exportPath": null
+      "approvalStatus": "Pending",
+      "publicationStatus": "Unpublished",
+      "durationSeconds": null,
+      "exportPath": null,
+      "publishingPackage": null
     },
     {
       "projectId": "004",
       "slug": "wood-frog-freeze-survival",
       "folder": "projects/004-wood-frog-freeze-survival",
       "compositionId": "WoodFrogFreezeSurvival",
-      "title": "The Frog That Freezes Solid Every Winter and Wakes Up Alive",
+      "title": "The Frog That Survives Freezing",
       "status": "Idea",
       "currentVersion": null,
-      "exportPath": null
+      "approvalStatus": "Pending",
+      "publicationStatus": "Unpublished",
+      "durationSeconds": null,
+      "exportPath": null,
+      "publishingPackage": null
     },
     {
       "projectId": "005",

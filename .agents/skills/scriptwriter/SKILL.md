@@ -7,15 +7,15 @@ description: Write tight, curiosity-driven 30-45 second conversational voiceover
 
 Use this skill during Stage 3 (Script) and Stage 4 (Storyboard), paired with `narration-direction`.
 
-## Hook-First Storytelling Structure (34–40s Target)
-1. **0–3s Scroll-Stopping Hook:** Reveal the single most surprising fact immediately — no intros, no "Did you know?", no slow background lecture.
-2. **3–6s Curiosity Gap:** Pose the crisp question viewers want answered.
-3. **6–20s Animated Visual Explanation:** Demonstrate the core mechanism in motion, introducing jargon only when essential.
-4. **20–32s Main Payoff / Escalation:** Reveal the sharpest twist visually happening in action.
-5. **32–38s Memorable Ending:** Close cleanly with a punchy takeaway rather than a repetitive recap list.
+## Hook-First Storytelling Structure (30–38s Preferred Target)
+1. **0–2s Scroll-Stopping Hook:** Reveal the single most surprising fact immediately — no intros, no "Did you know?", no slow background lecture.
+2. **2–6s Curiosity Gap:** Pose the crisp question viewers want answered.
+3. **6–18s Animated Visual Explanation:** Demonstrate the core mechanism in motion, introducing jargon only when essential.
+4. **18–29s Main Payoff / Escalation:** Reveal the sharpest twist visually happening in action.
+5. **29–38s Memorable Ending:** Close cleanly with a topic-specific punchy takeaway rather than a generic ending or sluggish recap.
 
 ## Script & Verification Rules
-- **Write for the Ear (`narration-direction`):** Conversational English as if explaining something astonishing to a friend (`95–120` spoken words targeting **`165–185 WPM`** measured; never pad a crisp 34s story to 45s).
+- **Write for the Ear (`narration-direction`):** Conversational English as if explaining something astonishing to a friend (`85–115` spoken words targeting **`170–190 WPM`** measured, adjusted for clarity; never pad a crisp 30–38s story).
 - **Hook Engineering (`hooks.md`):** Generate **at least 5 alternative hooks**, scoring curiosity, surprise, accuracy, visual action potential, `0–2s` clarity, and payoff fit before choosing the opener.
 - **Visual Pacing:** Plan a meaningful visual development every **`1.5–3 seconds`** (camera push-ins, cutaway transitions, animated flow, character motion).
 - **Fact Discipline:** Never invent percentages, counters, or over-absolute claims ("exclusively", "always"); use qualitative indicators unless verified by a cited study.

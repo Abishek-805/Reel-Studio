@@ -16,7 +16,7 @@ Use this skill during Stage 5 (Voice Production) via `.\.venv\Scripts\python.exe
   - `bm_george` — Natural-history documentary cadence (British male, auto-selects `en-gb`)
   - `af_heart` — Clear, conversational explainer tone (American female)
   - `am_onyx` — Deeper punchy delivery (American male)
-- **Pacing & Direction (`narration-direction`):** Kokoro exposes speech `speed`, punctuation cadence, and pauses rather than emotion tags. Synthesize in **coherent multi-sentence blocks** (never choppy 3-word fragments), target **165–185 WPM measured**, keep `--sentence-pause 0.14..0.18`, `--clause-pause 0.06..0.08`, `pause_after 0.16..0.24s`, and always verify actual WPM via `ffprobe` (`words / duration * 60`).
+- **Pacing & Direction (`narration-direction`):** Kokoro exposes speech `speed`, punctuation cadence, and pauses rather than emotion tags. Synthesize in **coherent multi-sentence blocks** (never choppy 3-word fragments), target **170–190 WPM measured** (adjusted for clarity), keep `--sentence-pause 0.12..0.16`, `--clause-pause 0.05..0.07`, `pause_after 0.12..0.18s`, and always verify actual WPM via `ffprobe` (`words / duration * 60`).
 - **Standard Command:**
   ```powershell
   .\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --normalize --captions

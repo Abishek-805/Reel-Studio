@@ -1,0 +1,29 @@
+{
+  "voice": "am_fenrir",
+  "cues": [
+    {
+      "beat": "hook",
+      "text": "Opening hook line.",
+      "speed": 1.03,
+      "pause_after": 0.30
+    },
+    {
+      "beat": "reveal-1",
+      "text": "First conversational explanation.",
+      "speed": 1.00,
+      "pause_after": 0.26
+    },
+    {
+      "beat": "reveal-2",
+      "text": "Surprising scientific detail.",
+      "speed": 0.96,
+      "pause_after": 0.30
+    },
+    {
+      "beat": "payoff",
+      "text": "Confident closing takeaway.",
+      "speed": 0.98,
+      "pause_after": 0.0
+    }
+  ]
+}

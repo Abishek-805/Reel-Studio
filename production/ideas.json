@@ -11,7 +11,7 @@
       "hook": "One heart isn't enough for this animal. It needs three — and one stops beating when it swims.",
       "coreScience": "Two branchial hearts pump hemocyanin-rich blue blood through the gills; one systemic heart distributes it to the body, pausing during energy-expensive jet swimming — why octopuses prefer crawling.",
       "visualPotential": "Articulated crawling/swimming octopus + glowing dual-gill branchial hearts & central systemic heart circulatory cutaway.",
-      "status": "In Queue -> Next Production"
+      "status": "Awaiting approval (v3)"
     },
     {
       "rank": 2,
@@ -19,10 +19,10 @@
       "slug": "pistol-shrimp-plasma-bubble",
       "title": "The Shrimp That Snaps Water Hotter Than the Sun",
       "category": "Physics & Marine Biology",
-      "hook": "This finger-sized shrimp turns an underwater bubble into a miniature star.",
+      "hook": "This tiny shrimp fires a bubble powerful enough to stun its prey.",
       "coreScience": "Asymmetric snap-claw fires a ~20 m/s water jet causing Bernoulli cavitation; bubble collapse spikes adiabatically to ~4,000-5,000 K and emits a microsecond sonoluminescence flash + ~218 dB shockwave.",
       "visualPotential": "Close-up spring claw snap, collapsing cavitation bubble cutaway with temperature gauge & light flash.",
-      "status": "Idea"
+      "status": "In Queue -> Active Production (Batch 003)"
     },
     {
       "rank": 3,
@@ -30,10 +30,10 @@
       "slug": "wood-frog-freeze-survival",
       "title": "The Frog That Freezes Solid Every Winter and Wakes Up Alive",
       "category": "Biology & Cryobiology",
-      "hook": "Every winter, this frog's heart stops beating and two-thirds of its body turns to ice.",
+      "hook": "This frog's heart can stop in winter — and start beating again in spring.",
       "coreScience": "Wood frogs (Rana sylvatica) flood cells with liver-derived glucose and urea cryoprotectants so extracellular water freezes while intracellular organelles remain unfrozen.",
       "visualPotential": "Frozen forest floor frog with cellular zoom cutaway comparing frozen extracellular ice vs syrupy glucose-protected cells.",
-      "status": "Idea"
+      "status": "In Queue -> Active Production (Batch 004)"
     },
     {
       "rank": 4,
