@@ -1,5 +1,5 @@
 {
-  "target_lufs": -16,
+  "target_lufs": -17.1,
   "true_peak_target_db": -2,
   "tracks": [
     {
@@ -38,5 +38,7 @@
       "end_seconds": 190.24266666666668,
       "human_review": "required; no automatic maturity/expression score"
     }
-  ]
+  ],
+  "compilation": "artifacts/narrator-auditions-v2.wav",
+  "measured_max_loudness_spread_lu": 0.01
 }
