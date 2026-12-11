@@ -1,0 +1,33 @@
+{
+  "output": "experiments/cinematic-v1/logs/standard-watermark-fixed",
+  "stages": [
+    {
+      "name": "standard-default",
+      "gpu": true,
+      "minimum_free_mib": 4000,
+      "timeout_seconds": 1800,
+      "command": [
+        ".venv-experimental-standard/Scripts/python.exe",
+        "scripts/experimental_standard_chatterbox.py",
+        "--file",
+        "experiments/cinematic-v1/audition.txt",
+        "--out",
+        "experiments/cinematic-v1/artifacts/standard-default.wav",
+        "--audition-variants"
+      ],
+      "minimum_free_ram_mib": 4000,
+      "cpu_minimum_free_ram_mib": 5000,
+      "cpu_fallback": [
+        ".venv-experimental-standard/Scripts/python.exe",
+        "scripts/experimental_standard_chatterbox.py",
+        "--file",
+        "experiments/cinematic-v1/audition.txt",
+        "--out",
+        "experiments/cinematic-v1/artifacts/standard-default.wav",
+        "--audition-variants",
+        "--device",
+        "cpu"
+      ]
+    }
+  ]
+}

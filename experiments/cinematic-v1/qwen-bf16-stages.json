@@ -1,0 +1,21 @@
+{
+  "output": "experiments/cinematic-v1/logs/qwen-bf16",
+  "stages": [
+    {
+      "name": "qwen-06-ryan",
+      "gpu": true,
+      "minimum_free_mib": 2800,
+      "timeout_seconds": 600,
+      "command": [
+        ".venv-experimental-qwen/Scripts/python.exe",
+        "scripts/experimental_qwen.py",
+        "--file",
+        "experiments/cinematic-v1/audition.txt",
+        "--out",
+        "experiments/cinematic-v1/artifacts/qwen-ryan-bf16.wav"
+      ],
+      "minimum_free_ram_mib": 4000,
+      "cpu_minimum_free_ram_mib": 5000
+    }
+  ]
+}

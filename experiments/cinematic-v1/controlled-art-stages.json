@@ -1,0 +1,49 @@
+{
+  "output": "experiments/cinematic-v1/logs/controlled-art",
+  "stages": [
+    {
+      "name": "render-anatomy-guide",
+      "gpu": true,
+      "minimum_free_mib": 600,
+      "cwd": "video-engine",
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "still",
+        "src/experimental.tsx",
+        "PistolShrimpCinematicOpening",
+        "../experiments/cinematic-v1/artifacts/anatomy-guide.png",
+        "--frame=0",
+        "--scale=0.5333333333333333",
+        "--props={\"guide\":true}",
+        "--is-production=false"
+      ]
+    },
+    {
+      "name": "controlled-subject-illustration",
+      "gpu": true,
+      "minimum_free_mib": 2000,
+      "timeout_seconds": 900,
+      "command": [
+        "tools/ComfyUI/.venv/Scripts/python.exe",
+        "scripts/comfy_pipeline.py",
+        "generate",
+        "natural history field guide illustration of a coral orange snapping shrimp Alpheus in side view, exactly one large snapping claw on right, follow the given anatomy silhouette precisely, segmented abdomen on left and antennae above, hinged claw finger and socket, moderately detailed painted shell surfaces with fine stippled gouache texture, mature illustrated wildlife documentary, teal shallow water reef, upper left soft sunlight, matching warm coral and petrol teal palette, one animal only, no text no collage",
+        "--width",
+        "576",
+        "--height",
+        "1024",
+        "--seed",
+        "60304",
+        "--steps",
+        "28",
+        "--control-image",
+        "experiments/cinematic-v1/artifacts/anatomy-guide.png",
+        "--control-strength",
+        "1.1",
+        "--out",
+        "experiments/cinematic-v1/artifacts/style-controlled.png"
+      ]
+    }
+  ]
+}

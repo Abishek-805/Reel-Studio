@@ -35,7 +35,7 @@
       "slug": "octopus-three-hearts",
       "folder": "projects/002-octopus-three-hearts",
       "compositionId": "OctopusThreeHearts",
-      "title": "This Animal Has Three Hearts—and One Stops When It Swims",
+      "title": "This Animal Has Three Hearts\u00e2\u20ac\u201dand One Stops When It Swims",
       "status": "Awaiting approval",
       "currentVersion": "v3",
       "approvalStatus": "Awaiting user approval",
@@ -58,7 +58,15 @@
       "durationSeconds": 21.21,
       "exportPath": null,
       "publishingPackage": "projects/003-pistol-shrimp-plasma-bubble/publishing.md",
-      "notes": "V3 simplified 4-beat visual story + provisional Candidate H (Kokoro am_liam) rendered in review-v3.mp4 (21.205s, 636f, 1080x1920, 30fps; 100.0% Whisper completeness; -15.0 LUFS / -3.0 dBFS peak; QC in quality-report-v3.md). Original v1 review.mp4 and v2 review-v2.mp4 preserved."
+      "notes": "V3 simplified 4-beat visual story + provisional Candidate H (Kokoro am_liam) rendered in review-v3.mp4 (21.205s, 636f, 1080x1920, 30fps; 100.0% Whisper completeness; -15.0 LUFS / -3.0 dBFS peak; QC in quality-report-v3.md). Original v1 review.mp4 and v2 review-v2.mp4 preserved.",
+      "experimentalEdition": {
+        "id": "cinematic-v1",
+        "status": "Animation",
+        "approvalStatus": "Not ready for approval",
+        "configuration": "experiments/cinematic-v1/README.md",
+        "productionConfigurationChanged": false,
+        "fullRenderRequiresNarratorAndVisualApproval": true
+      }
     },
     {
       "projectId": "004",

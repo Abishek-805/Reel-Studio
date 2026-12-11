@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB], memory.used [MiB], utilization.gpu [%]
+NVIDIA GeForce RTX 3050 A Laptop GPU, 617.71, 4094 MiB, 1321 MiB, 2 %

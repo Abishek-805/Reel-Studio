@@ -1,0 +1,138 @@
+{
+  "onnx": [
+    {
+      "name": "q8-hybrid-probe",
+      "before": {
+        "used_mib": 1320,
+        "total_mib": 4094,
+        "free_mib": 2774
+      },
+      "fallback_reason": null,
+      "started_utc": "2026-12-11T14:32:11.099707+00:00",
+      "attempts": [
+        {
+          "command": [
+            ".venv-experimental-onnx/Scripts/python.exe",
+            "scripts/experimental_onnx.py",
+            "--out-dir",
+            "experiments/cinematic-v1/artifacts/onnx-probe"
+          ],
+          "returncode": 0,
+          "timed_out": false,
+          "seconds": 687.75,
+          "sampled_peak_worker_tree_ram_mib": 1610.6,
+          "sampled_peak_device_mib": 1320
+        }
+      ],
+      "after": {
+        "used_mib": 1213,
+        "total_mib": 4094,
+        "free_mib": 2881
+      }
+    }
+  ],
+  "onnx-cu12": [
+    {
+      "name": "q8-hybrid-probe",
+      "before": {
+        "used_mib": 1145,
+        "total_mib": 4094,
+        "free_mib": 2949
+      },
+      "fallback_reason": null,
+      "started_utc": "2026-12-11T14:45:25.035150+00:00",
+      "attempts": [
+        {
+          "command": [
+            ".venv-experimental-onnx-cu12/Scripts/python.exe",
+            "scripts/experimental_onnx.py",
+            "--out-dir",
+            "experiments/cinematic-v1/artifacts/onnx-probe-cu12"
+          ],
+          "returncode": 1,
+          "timed_out": false,
+          "seconds": 185.604,
+          "sampled_peak_worker_tree_ram_mib": 1377.1,
+          "sampled_peak_device_mib": 2613
+        }
+      ],
+      "after": {
+        "used_mib": 1215,
+        "total_mib": 4094,
+        "free_mib": 2879
+      }
+    }
+  ],
+  "onnx-cu12-hybrid": [
+    {
+      "name": "q8-hybrid-probe",
+      "before": {
+        "used_mib": 1351,
+        "total_mib": 4094,
+        "free_mib": 2743
+      },
+      "fallback_reason": null,
+      "started_utc": "2026-12-11T14:48:52.291470+00:00",
+      "attempts": [
+        {
+          "command": [
+            ".venv-experimental-onnx-cu12/Scripts/python.exe",
+            "scripts/experimental_onnx.py",
+            "--out-dir",
+            "experiments/cinematic-v1/artifacts/onnx-probe-cu12-hybrid",
+            "--cpu-sessions",
+            "embed_tokens"
+          ],
+          "returncode": 0,
+          "timed_out": false,
+          "seconds": 81.081,
+          "sampled_peak_worker_tree_ram_mib": 2054.1,
+          "sampled_peak_device_mib": 2747
+        }
+      ],
+      "after": {
+        "used_mib": 1253,
+        "total_mib": 4094,
+        "free_mib": 2841
+      }
+    }
+  ],
+  "voice-next": [
+    {
+      "name": "whisper-cuda",
+      "before": {
+        "used_mib": 1144,
+        "total_mib": 4094,
+        "free_mib": 2950
+      },
+      "fallback_reason": null,
+      "started_utc": "2026-12-11T14:43:52.531418+00:00",
+      "attempts": [
+        {
+          "command": [
+            ".venv/Scripts/python.exe",
+            "scripts/experimental_whisper.py",
+            "--device",
+            "cuda",
+            "--audio",
+            "experiments/cinematic-v1/artifacts/kokoro-michael.wav",
+            "--script",
+            "experiments/cinematic-v1/audition.txt",
+            "--out",
+            "experiments/cinematic-v1/whisper-kokoro-cuda.json"
+          ],
+          "returncode": 0,
+          "timed_out": false,
+          "seconds": 39.399,
+          "sampled_peak_worker_tree_ram_mib": 827.7,
+          "sampled_peak_device_mib": 1603
+        }
+      ],
+      "after": {
+        "used_mib": 1111,
+        "total_mib": 4094,
+        "free_mib": 2983
+      }
+    }
+  ]
+}

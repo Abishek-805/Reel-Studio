@@ -1,0 +1,18 @@
+{
+  ".venv-experimental-onnx": {
+    "logical_bytes": 689427024,
+    "gib": 0.642
+  },
+  ".venv-experimental-onnx-cu12": {
+    "logical_bytes": 831587227,
+    "gib": 0.774
+  },
+  ".venv-experimental-qwen": {
+    "logical_bytes": 5099031381,
+    "gib": 4.749
+  },
+  ".venv-experimental-standard": {
+    "logical_bytes": 5361600871,
+    "gib": 4.993
+  }
+}

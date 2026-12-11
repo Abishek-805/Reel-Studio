@@ -1,0 +1,51 @@
+{
+  "seconds": 384.4679569,
+  "sessions": [
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\speech_encoder_quantized.onnx",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 8.549385100000109,
+      "executed_node_events": {
+        "CUDAExecutionProvider": 2056,
+        "CPUExecutionProvider": 842
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\embed_tokens_quantized.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 0.03204430000005232,
+      "executed_node_events": {
+        "CPUExecutionProvider": 5047
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\language_model_quantized.onnx",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 4.267550399999891,
+      "executed_node_events": {
+        "CUDAExecutionProvider": 351848,
+        "CPUExecutionProvider": 18746
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\conditional_decoder_quantized.onnx",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 35.85422269999981,
+      "executed_node_events": {
+        "CUDAExecutionProvider": 40890,
+        "CPUExecutionProvider": 12380
+      }
+    }
+  ]
+}

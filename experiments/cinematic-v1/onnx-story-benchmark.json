@@ -1,0 +1,37 @@
+[
+  {
+    "name": "q8-hybrid-probe",
+    "before": {
+      "used_mib": 1261,
+      "total_mib": 4094,
+      "free_mib": 2833
+    },
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T14:56:30.191360+00:00",
+    "attempts": [
+      {
+        "command": [
+          ".venv-experimental-onnx-cu12/Scripts/python.exe",
+          "scripts/experimental_onnx.py",
+          "--out-dir",
+          "experiments/cinematic-v1/artifacts/onnx-story",
+          "--cpu-sessions",
+          "embed_tokens",
+          "--file",
+          "experiments/cinematic-v1/audition.txt",
+          "--preserve-pauses"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "seconds": 404.585,
+        "sampled_peak_worker_tree_ram_mib": 3402.9,
+        "sampled_peak_device_mib": 2820
+      }
+    ],
+    "after": {
+      "used_mib": 1246,
+      "total_mib": 4094,
+      "free_mib": 2848
+    }
+  }
+]

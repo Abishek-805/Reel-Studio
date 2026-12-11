@@ -1,0 +1,197 @@
+[
+  {
+    "name": "render-default",
+    "before": {
+      "used_mib": 1339,
+      "total_mib": 4094,
+      "free_mib": 2755
+    },
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T14:28:51.192506+00:00",
+    "attempts": [
+      {
+        "command": [
+          "node",
+          "node_modules/@remotion/cli/remotion-cli.js",
+          "render",
+          "src/experimental.tsx",
+          "PistolShrimpCinematicOpening",
+          "../experiments/cinematic-v1/artifacts/render-default.mp4",
+          "--concurrency=2",
+          "--frames=0-29",
+          "--is-production=false"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "seconds": 26.087,
+        "sampled_peak_worker_tree_ram_mib": 1045.8,
+        "sampled_peak_device_mib": 1340
+      }
+    ],
+    "after": {
+      "used_mib": 1313,
+      "total_mib": 4094,
+      "free_mib": 2781
+    }
+  },
+  {
+    "name": "render-angle",
+    "before": {
+      "used_mib": 1313,
+      "total_mib": 4094,
+      "free_mib": 2781
+    },
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T14:29:17.760040+00:00",
+    "attempts": [
+      {
+        "command": [
+          "node",
+          "node_modules/@remotion/cli/remotion-cli.js",
+          "render",
+          "src/experimental.tsx",
+          "PistolShrimpCinematicOpening",
+          "../experiments/cinematic-v1/artifacts/render-angle.mp4",
+          "--concurrency=2",
+          "--frames=0-29",
+          "--is-production=false",
+          "--gl=angle"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "seconds": 28.604,
+        "sampled_peak_worker_tree_ram_mib": 1022.6,
+        "sampled_peak_device_mib": 1512
+      }
+    ],
+    "after": {
+      "used_mib": 1512,
+      "total_mib": 4094,
+      "free_mib": 2582
+    }
+  },
+  {
+    "name": "render-swangle",
+    "before": {
+      "used_mib": 1512,
+      "total_mib": 4094,
+      "free_mib": 2582
+    },
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T14:29:47.152952+00:00",
+    "attempts": [
+      {
+        "command": [
+          "node",
+          "node_modules/@remotion/cli/remotion-cli.js",
+          "render",
+          "src/experimental.tsx",
+          "PistolShrimpCinematicOpening",
+          "../experiments/cinematic-v1/artifacts/render-swangle.mp4",
+          "--concurrency=2",
+          "--frames=0-29",
+          "--is-production=false",
+          "--gl=swangle"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "seconds": 112.568,
+        "sampled_peak_worker_tree_ram_mib": 1043.1,
+        "sampled_peak_device_mib": 1512
+      }
+    ],
+    "after": {
+      "used_mib": 1313,
+      "total_mib": 4094,
+      "free_mib": 2781
+    }
+  },
+  {
+    "name": "encode-libx264",
+    "before": null,
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T14:31:40.074757+00:00",
+    "attempts": [
+      {
+        "command": [
+          "ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-y",
+          "-f",
+          "lavfi",
+          "-i",
+          "testsrc2=size=1080x1920:rate=30",
+          "-t",
+          "4",
+          "-c:v",
+          "libx264",
+          "-preset",
+          "medium",
+          "-crf",
+          "18",
+          "-pix_fmt",
+          "yuv420p",
+          "experiments/cinematic-v1/artifacts/libx264.mp4"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "seconds": 13.614,
+        "sampled_peak_worker_tree_ram_mib": 911.1,
+        "sampled_peak_device_mib": 1313
+      }
+    ],
+    "after": {
+      "used_mib": 1313,
+      "total_mib": 4094,
+      "free_mib": 2781
+    }
+  },
+  {
+    "name": "encode-h264_nvenc",
+    "before": {
+      "used_mib": 1313,
+      "total_mib": 4094,
+      "free_mib": 2781
+    },
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T14:31:54.431976+00:00",
+    "attempts": [
+      {
+        "command": [
+          "ffmpeg",
+          "-nostdin",
+          "-hide_banner",
+          "-y",
+          "-f",
+          "lavfi",
+          "-i",
+          "testsrc2=size=1080x1920:rate=30",
+          "-t",
+          "4",
+          "-c:v",
+          "h264_nvenc",
+          "-preset",
+          "p5",
+          "-cq",
+          "18",
+          "-b:v",
+          "0",
+          "-pix_fmt",
+          "yuv420p",
+          "experiments/cinematic-v1/artifacts/h264_nvenc.mp4"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "seconds": 4.75,
+        "sampled_peak_worker_tree_ram_mib": 360.3,
+        "sampled_peak_device_mib": 1520
+      }
+    ],
+    "after": {
+      "used_mib": 1320,
+      "total_mib": 4094,
+      "free_mib": 2774
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "output": "experiments/cinematic-v1/logs/voice-next",
+  "stages": [
+    {
+      "name": "whisper-cuda",
+      "gpu": true,
+      "minimum_free_mib": 1500,
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/experimental_whisper.py",
+        "--device",
+        "cuda",
+        "--audio",
+        "experiments/cinematic-v1/artifacts/kokoro-michael.wav",
+        "--script",
+        "experiments/cinematic-v1/audition.txt",
+        "--out",
+        "experiments/cinematic-v1/whisper-kokoro-cuda.json"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "output": "experiments/cinematic-v1/logs/render-v2",
+  "stages": [
+    {
+      "name": "render-default",
+      "gpu": true,
+      "minimum_free_mib": 600,
+      "timeout_seconds": 600,
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/experimental.tsx",
+        "PistolShrimpCinematicOpening",
+        "../experiments/cinematic-v1/artifacts/render-default.mp4",
+        "--concurrency=2",
+        "--frames=0-29",
+        "--is-production=false"
+      ],
+      "cwd": "video-engine"
+    },
+    {
+      "name": "render-angle",
+      "gpu": true,
+      "minimum_free_mib": 600,
+      "timeout_seconds": 600,
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/experimental.tsx",
+        "PistolShrimpCinematicOpening",
+        "../experiments/cinematic-v1/artifacts/render-angle.mp4",
+        "--concurrency=2",
+        "--frames=0-29",
+        "--is-production=false",
+        "--gl=angle"
+      ],
+      "cwd": "video-engine"
+    },
+    {
+      "name": "render-swangle",
+      "gpu": true,
+      "minimum_free_mib": 600,
+      "timeout_seconds": 600,
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/experimental.tsx",
+        "PistolShrimpCinematicOpening",
+        "../experiments/cinematic-v1/artifacts/render-swangle.mp4",
+        "--concurrency=2",
+        "--frames=0-29",
+        "--is-production=false",
+        "--gl=swangle"
+      ],
+      "cwd": "video-engine"
+    },
+    {
+      "name": "encode-libx264",
+      "gpu": false,
+      "minimum_free_mib": 500,
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-hide_banner",
+        "-y",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=1080x1920:rate=30",
+        "-t",
+        "4",
+        "-c:v",
+        "libx264",
+        "-preset",
+        "medium",
+        "-crf",
+        "18",
+        "-pix_fmt",
+        "yuv420p",
+        "experiments/cinematic-v1/artifacts/libx264.mp4"
+      ]
+    },
+    {
+      "name": "encode-h264_nvenc",
+      "gpu": true,
+      "minimum_free_mib": 500,
+      "command": [
+        "ffmpeg",
+        "-nostdin",
+        "-hide_banner",
+        "-y",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=1080x1920:rate=30",
+        "-t",
+        "4",
+        "-c:v",
+        "h264_nvenc",
+        "-preset",
+        "p5",
+        "-cq",
+        "18",
+        "-b:v",
+        "0",
+        "-pix_fmt",
+        "yuv420p",
+        "experiments/cinematic-v1/artifacts/h264_nvenc.mp4"
+      ]
+    }
+  ]
+}

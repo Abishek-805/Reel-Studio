@@ -1,0 +1,20 @@
+{
+  "output": "experiments/cinematic-v1/artifacts/auditions-working-v1.wav",
+  "takes": [
+    {
+      "name": "Candidate 06 baseline \u2014 Turbo ONNX Michael, hybrid CUDA",
+      "file": "experiments/cinematic-v1/artifacts/onnx-story/take.wav",
+      "verification": "experiments/cinematic-v1/whisper-onnx-story.json"
+    },
+    {
+      "name": "Qwen 0.6B Ryan \u2014 CPU float32",
+      "file": "experiments/cinematic-v1/artifacts/qwen-ryan.wav",
+      "verification": "experiments/cinematic-v1/whisper-qwen-ryan.json"
+    },
+    {
+      "name": "Kokoro Michael \u2014 CPU fallback",
+      "file": "experiments/cinematic-v1/artifacts/kokoro-michael.wav",
+      "verification": "experiments/cinematic-v1/whisper-kokoro-cpu.json"
+    }
+  ]
+}

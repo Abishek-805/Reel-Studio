@@ -1,0 +1,22 @@
+{
+  "output": "experiments/cinematic-v1/logs/onnx-story",
+  "stages": [
+    {
+      "name": "q8-hybrid-probe",
+      "gpu": true,
+      "minimum_free_mib": 2000,
+      "timeout_seconds": 1200,
+      "command": [
+        ".venv-experimental-onnx-cu12/Scripts/python.exe",
+        "scripts/experimental_onnx.py",
+        "--out-dir",
+        "experiments/cinematic-v1/artifacts/onnx-story",
+        "--cpu-sessions",
+        "embed_tokens",
+        "--file",
+        "experiments/cinematic-v1/audition.txt",
+        "--preserve-pauses"
+      ]
+    }
+  ]
+}

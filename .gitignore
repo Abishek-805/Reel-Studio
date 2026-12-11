@@ -2,6 +2,14 @@ node_modules/
 .venv/
 .venv-kokoro/
 .venv-chatterbox/
+.venv-experimental*/
+experiments/**/artifacts/
+experiments/**/logs/
+*.safetensors
+*.onnx
+*.onnx_data
+*.pth
+*.pt
 __pycache__/
 *.pyc
 .hyperframes/

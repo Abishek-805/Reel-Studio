@@ -1,0 +1,49 @@
+{
+  "seconds": 596.0117089000005,
+  "sessions": [
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\speech_encoder_quantized.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 8.926700799999708,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe\\speech_encoder_quantized_2026-12-11_20-03-42_039.json",
+      "executed_node_events": {
+        "CPUExecutionProvider": 2608
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\embed_tokens_quantized.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 0.3080582000002323,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe\\embed_tokens_quantized_2026-12-11_20-03-50_945.json",
+      "executed_node_events": {
+        "CPUExecutionProvider": 721
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\language_model_quantized.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 2.065943700000389,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe\\language_model_quantized_2026-12-11_20-03-51_247.json",
+      "executed_node_events": {
+        "CPUExecutionProvider": 30591
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\conditional_decoder_quantized.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 11.219191000000137,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe\\conditional_decoder_quantized_2026-12-11_20-03-53_314.json",
+      "executed_node_events": {
+        "CPUExecutionProvider": 5025
+      }
+    }
+  ]
+}

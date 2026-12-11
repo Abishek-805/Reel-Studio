@@ -208,6 +208,46 @@
       "commercialUse": true,
       "seed": 81202,
       "prompt": "KidsRedmAF, atmospheric 2.5D animated science documentary background of sunlit spring woodland forest floor with warm golden sunbeams piercing emerald moss, damp forest leaves, and meltwater pond reflections, vibrant spring teal and warm amber palette, no animals, no frog, no people, no text"
+    },
+    {
+      "id": "comfy-style-habitat-b47743d4",
+      "type": "illustration",
+      "path": "experiments/cinematic-v1/artifacts/style-habitat.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 60301,
+      "prompt": "moderately detailed natural history illustration, underwater macro side profile of a small coral orange pistol shrimp with ONE oversized snapping claw, slender segmented body antennae walking legs, in teal seagrass habitat, soft directional sunlight from upper left, consistent fine gouache grain, mature scientific documentary art, cinematic composition, animal occupying middle third, deep teal negative space above, no lettering"
+    },
+    {
+      "id": "comfy-style-environment-f515914d",
+      "type": "illustration",
+      "path": "experiments/cinematic-v1/artifacts/style-environment.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 60303,
+      "prompt": "underwater shallow reef habitat with NO animals, empty central teal water, seagrass and coral at bottom edges, moderately detailed gouache natural history illustration, flat graphic shapes with softly textured edges, pale shafts of sunlight upper left, dark petrol blue shadows, ochre sand, warm muted coral, mature illustrated documentary, no text"
+    },
+    {
+      "id": "comfy-style-claw-b7c94a26",
+      "type": "illustration",
+      "path": "experiments/cinematic-v1/artifacts/style-claw.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 60302,
+      "prompt": "moderately detailed natural history illustration, extreme macro side profile of a coral orange pistol shrimp snapping claw, one large fixed claw with socket and one hinged moving finger with rounded plunger, open claw, teal ocean background, fine gouache grain, soft sunlight from upper left, mature scientific documentary art, crisp coherent shapes, no lettering, no panels, no diagram arrows"
+    },
+    {
+      "id": "comfy-style-controlled-b581da41",
+      "type": "illustration",
+      "path": "experiments/cinematic-v1/artifacts/style-controlled.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + control_v11p_sd15_canny_fp16.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 60304,
+      "prompt": "natural history field guide illustration of a coral orange snapping shrimp Alpheus in side view, exactly one large snapping claw on right, follow the given anatomy silhouette precisely, segmented abdomen on left and antennae above, hinged claw finger and socket, moderately detailed painted shell surfaces with fine stippled gouache texture, mature illustrated wildlife documentary, teal shallow water reef, upper left soft sunlight, matching warm coral and petrol teal palette, one animal only, no text no collage"
     }
   ]
 }

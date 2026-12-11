@@ -306,5 +306,71 @@
       "target_height": 1920,
       "remove_bg": false
     }
+  },
+  "b47743d4808ef064": {
+    "path": "experiments/cinematic-v1/artifacts/style-habitat.png",
+    "params": {
+      "prompt": "moderately detailed natural history illustration, underwater macro side profile of a small coral orange pistol shrimp with ONE oversized snapping claw, slender segmented body antennae walking legs, in teal seagrass habitat, soft directional sunlight from upper left, consistent fine gouache grain, mature scientific documentary art, cinematic composition, animal occupying middle third, deep teal negative space above, no lettering",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 576,
+      "height": 1024,
+      "seed": 60301,
+      "steps": 28,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "b7c94a263a5d8955": {
+    "path": "experiments/cinematic-v1/artifacts/style-claw.png",
+    "params": {
+      "prompt": "moderately detailed natural history illustration, extreme macro side profile of a coral orange pistol shrimp snapping claw, one large fixed claw with socket and one hinged moving finger with rounded plunger, open claw, teal ocean background, fine gouache grain, soft sunlight from upper left, mature scientific documentary art, crisp coherent shapes, no lettering, no panels, no diagram arrows",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 576,
+      "height": 1024,
+      "seed": 60302,
+      "steps": 28,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "b581da410e7d52d9": {
+    "path": "experiments/cinematic-v1/artifacts/style-controlled.png",
+    "params": {
+      "prompt": "natural history field guide illustration of a coral orange snapping shrimp Alpheus in side view, exactly one large snapping claw on right, follow the given anatomy silhouette precisely, segmented abdomen on left and antennae above, hinged claw finger and socket, moderately detailed painted shell surfaces with fine stippled gouache texture, mature illustrated wildlife documentary, teal shallow water reef, upper left soft sunlight, matching warm coral and petrol teal palette, one animal only, no text no collage",
+      "negative": "blurry, lowres, watermark, text, logo, signature, jpeg artifacts, photorealistic photograph, 3d render, deformed, extra limbs, cropped",
+      "width": 576,
+      "height": 1024,
+      "seed": 60304,
+      "steps": 28,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": "control_v11p_sd15_canny_fp16.safetensors",
+      "control_hash": "bc460284c7fe",
+      "control_strength": 1.1,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
   }
 }

@@ -1,0 +1,1090 @@
+{
+  "language": "en",
+  "duration": 32.64,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 2.64,
+      "text": "This shrimp can stun its",
+      "words": [
+        {
+          "word": "This",
+          "start": 1.2,
+          "end": 1.4,
+          "probability": 0.9406
+        },
+        {
+          "word": "shrimp",
+          "start": 1.4,
+          "end": 1.8,
+          "probability": 0.9574
+        },
+        {
+          "word": "can",
+          "start": 1.8,
+          "end": 2.1,
+          "probability": 0.9944
+        },
+        {
+          "word": "stun",
+          "start": 2.1,
+          "end": 2.42,
+          "probability": 0.9878
+        },
+        {
+          "word": "its",
+          "start": 2.42,
+          "end": 2.64,
+          "probability": 0.9728
+        }
+      ]
+    },
+    {
+      "start": 2.64,
+      "end": 4.82,
+      "text": "prey without touching it. Watch",
+      "words": [
+        {
+          "word": "prey",
+          "start": 2.64,
+          "end": 3.02,
+          "probability": 0.9943
+        },
+        {
+          "word": "without",
+          "start": 3.02,
+          "end": 3.44,
+          "probability": 0.994
+        },
+        {
+          "word": "touching",
+          "start": 3.44,
+          "end": 3.82,
+          "probability": 0.9977
+        },
+        {
+          "word": "it.",
+          "start": 3.82,
+          "end": 4.24,
+          "probability": 0.9968
+        },
+        {
+          "word": "Watch",
+          "start": 4.64,
+          "end": 4.82,
+          "probability": 0.9781
+        }
+      ]
+    },
+    {
+      "start": 4.82,
+      "end": 6.5,
+      "text": "its claw. When it snaps",
+      "words": [
+        {
+          "word": "its",
+          "start": 4.82,
+          "end": 5.04,
+          "probability": 0.9714
+        },
+        {
+          "word": "claw.",
+          "start": 5.04,
+          "end": 5.36,
+          "probability": 0.9975
+        },
+        {
+          "word": "When",
+          "start": 5.82,
+          "end": 6.02,
+          "probability": 0.9953
+        },
+        {
+          "word": "it",
+          "start": 6.02,
+          "end": 6.14,
+          "probability": 0.9083
+        },
+        {
+          "word": "snaps",
+          "start": 6.14,
+          "end": 6.5,
+          "probability": 0.9941
+        }
+      ]
+    },
+    {
+      "start": 6.5,
+      "end": 7.96,
+      "text": "shut, a jet of water",
+      "words": [
+        {
+          "word": "shut,",
+          "start": 6.5,
+          "end": 6.86,
+          "probability": 0.9988
+        },
+        {
+          "word": "a",
+          "start": 7.2,
+          "end": 7.32,
+          "probability": 0.996
+        },
+        {
+          "word": "jet",
+          "start": 7.32,
+          "end": 7.52,
+          "probability": 0.9674
+        },
+        {
+          "word": "of",
+          "start": 7.52,
+          "end": 7.68,
+          "probability": 0.9988
+        },
+        {
+          "word": "water",
+          "start": 7.68,
+          "end": 7.96,
+          "probability": 0.9987
+        }
+      ]
+    },
+    {
+      "start": 7.96,
+      "end": 10.26,
+      "text": "shoots forward. The pressure drops,",
+      "words": [
+        {
+          "word": "shoots",
+          "start": 7.96,
+          "end": 8.3,
+          "probability": 0.9812
+        },
+        {
+          "word": "forward.",
+          "start": 8.3,
+          "end": 8.82,
+          "probability": 0.9944
+        },
+        {
+          "word": "The",
+          "start": 9.3,
+          "end": 9.54,
+          "probability": 0.9962
+        },
+        {
+          "word": "pressure",
+          "start": 9.54,
+          "end": 9.84,
+          "probability": 0.9982
+        },
+        {
+          "word": "drops,",
+          "start": 9.84,
+          "end": 10.26,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 10.26,
+      "end": 11.74,
+      "text": "and a tiny bubble forms.",
+      "words": [
+        {
+          "word": "and",
+          "start": 10.26,
+          "end": 10.52,
+          "probability": 0.7223
+        },
+        {
+          "word": "a",
+          "start": 10.52,
+          "end": 10.66,
+          "probability": 0.9961
+        },
+        {
+          "word": "tiny",
+          "start": 10.66,
+          "end": 10.94,
+          "probability": 0.9987
+        },
+        {
+          "word": "bubble",
+          "start": 10.94,
+          "end": 11.24,
+          "probability": 0.9979
+        },
+        {
+          "word": "forms.",
+          "start": 11.24,
+          "end": 11.74,
+          "probability": 0.9977
+        }
+      ]
+    },
+    {
+      "start": 12.24,
+      "end": 13.86,
+      "text": "Then the surrounding water crushes",
+      "words": [
+        {
+          "word": "Then",
+          "start": 12.24,
+          "end": 12.46,
+          "probability": 0.9925
+        },
+        {
+          "word": "the",
+          "start": 12.46,
+          "end": 12.6,
+          "probability": 0.9582
+        },
+        {
+          "word": "surrounding",
+          "start": 12.6,
+          "end": 12.94,
+          "probability": 0.9985
+        },
+        {
+          "word": "water",
+          "start": 12.94,
+          "end": 13.38,
+          "probability": 0.9988
+        },
+        {
+          "word": "crushes",
+          "start": 13.38,
+          "end": 13.86,
+          "probability": 0.9933
+        }
+      ]
+    },
+    {
+      "start": 13.86,
+      "end": 15.82,
+      "text": "it. That sudden collapse sends",
+      "words": [
+        {
+          "word": "it.",
+          "start": 13.86,
+          "end": 14.16,
+          "probability": 0.9972
+        },
+        {
+          "word": "That",
+          "start": 14.46,
+          "end": 14.66,
+          "probability": 0.9885
+        },
+        {
+          "word": "sudden",
+          "start": 14.66,
+          "end": 15.04,
+          "probability": 0.9959
+        },
+        {
+          "word": "collapse",
+          "start": 15.04,
+          "end": 15.5,
+          "probability": 0.9984
+        },
+        {
+          "word": "sends",
+          "start": 15.5,
+          "end": 15.82,
+          "probability": 0.9934
+        }
+      ]
+    },
+    {
+      "start": 15.82,
+      "end": 17.32,
+      "text": "a powerful pressure wave toward",
+      "words": [
+        {
+          "word": "a",
+          "start": 15.82,
+          "end": 16.02,
+          "probability": 0.9974
+        },
+        {
+          "word": "powerful",
+          "start": 16.02,
+          "end": 16.34,
+          "probability": 0.9989
+        },
+        {
+          "word": "pressure",
+          "start": 16.34,
+          "end": 16.8,
+          "probability": 0.9961
+        },
+        {
+          "word": "wave",
+          "start": 16.8,
+          "end": 17.06,
+          "probability": 0.9905
+        },
+        {
+          "word": "toward",
+          "start": 17.06,
+          "end": 17.32,
+          "probability": 0.9526
+        }
+      ]
+    },
+    {
+      "start": 17.32,
+      "end": 19.56,
+      "text": "the prey. Inside the collapsing",
+      "words": [
+        {
+          "word": "the",
+          "start": 17.32,
+          "end": 17.5,
+          "probability": 0.9978
+        },
+        {
+          "word": "prey.",
+          "start": 17.5,
+          "end": 17.78,
+          "probability": 0.998
+        },
+        {
+          "word": "Inside",
+          "start": 18.48,
+          "end": 18.84,
+          "probability": 0.9974
+        },
+        {
+          "word": "the",
+          "start": 18.84,
+          "end": 19.06,
+          "probability": 0.9914
+        },
+        {
+          "word": "collapsing",
+          "start": 19.06,
+          "end": 19.56,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 19.56,
+      "end": 22.26,
+      "text": "bubble, temperatures can briefly reach",
+      "words": [
+        {
+          "word": "bubble,",
+          "start": 19.56,
+          "end": 20.02,
+          "probability": 0.9985
+        },
+        {
+          "word": "temperatures",
+          "start": 20.5,
+          "end": 20.78,
+          "probability": 0.9959
+        },
+        {
+          "word": "can",
+          "start": 20.78,
+          "end": 21.24,
+          "probability": 0.9992
+        },
+        {
+          "word": "briefly",
+          "start": 21.24,
+          "end": 21.72,
+          "probability": 0.9968
+        },
+        {
+          "word": "reach",
+          "start": 21.72,
+          "end": 22.26,
+          "probability": 0.9984
+        }
+      ]
+    },
+    {
+      "start": 22.26,
+      "end": 24.84,
+      "text": "thousands of degrees. Just inside",
+      "words": [
+        {
+          "word": "thousands",
+          "start": 22.26,
+          "end": 22.7,
+          "probability": 0.982
+        },
+        {
+          "word": "of",
+          "start": 22.7,
+          "end": 23.1,
+          "probability": 0.9988
+        },
+        {
+          "word": "degrees.",
+          "start": 23.1,
+          "end": 23.5,
+          "probability": 0.9982
+        },
+        {
+          "word": "Just",
+          "start": 24.14,
+          "end": 24.46,
+          "probability": 0.9962
+        },
+        {
+          "word": "inside",
+          "start": 24.46,
+          "end": 24.84,
+          "probability": 0.9983
+        }
+      ]
+    },
+    {
+      "start": 24.84,
+      "end": 26.52,
+      "text": "that tiny bubble \u2014 not",
+      "words": [
+        {
+          "word": "that",
+          "start": 24.84,
+          "end": 25.14,
+          "probability": 0.9896
+        },
+        {
+          "word": "tiny",
+          "start": 25.14,
+          "end": 25.5,
+          "probability": 0.9983
+        },
+        {
+          "word": "bubble",
+          "start": 25.5,
+          "end": 25.88,
+          "probability": 0.9989
+        },
+        {
+          "word": "\u2014",
+          "start": 25.88,
+          "end": 26.0,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "not",
+          "start": 26.28,
+          "end": 26.52,
+          "probability": 0.9972
+        }
+      ]
+    },
+    {
+      "start": 26.52,
+      "end": 28.08,
+      "text": "the sea around it. A",
+      "words": [
+        {
+          "word": "the",
+          "start": 26.52,
+          "end": 26.72,
+          "probability": 0.9934
+        },
+        {
+          "word": "sea",
+          "start": 26.72,
+          "end": 26.9,
+          "probability": 0.995
+        },
+        {
+          "word": "around",
+          "start": 26.9,
+          "end": 27.22,
+          "probability": 0.9991
+        },
+        {
+          "word": "it.",
+          "start": 27.22,
+          "end": 27.54,
+          "probability": 0.9954
+        },
+        {
+          "word": "A",
+          "start": 27.86,
+          "end": 28.08,
+          "probability": 0.9952
+        }
+      ]
+    },
+    {
+      "start": 28.08,
+      "end": 29.96,
+      "text": "little claw starts it. A",
+      "words": [
+        {
+          "word": "little",
+          "start": 28.08,
+          "end": 28.28,
+          "probability": 0.9987
+        },
+        {
+          "word": "claw",
+          "start": 28.28,
+          "end": 28.66,
+          "probability": 0.9976
+        },
+        {
+          "word": "starts",
+          "start": 28.66,
+          "end": 29.0,
+          "probability": 0.9925
+        },
+        {
+          "word": "it.",
+          "start": 29.0,
+          "end": 29.38,
+          "probability": 0.998
+        },
+        {
+          "word": "A",
+          "start": 29.38,
+          "end": 29.96,
+          "probability": 0.5355
+        }
+      ]
+    },
+    {
+      "start": 29.96,
+      "end": 31.96,
+      "text": "collapsing bubble delivers the blow.",
+      "words": [
+        {
+          "word": "collapsing",
+          "start": 29.96,
+          "end": 30.42,
+          "probability": 0.9868
+        },
+        {
+          "word": "bubble",
+          "start": 30.42,
+          "end": 30.92,
+          "probability": 0.9992
+        },
+        {
+          "word": "delivers",
+          "start": 30.92,
+          "end": 31.42,
+          "probability": 0.9964
+        },
+        {
+          "word": "the",
+          "start": 31.42,
+          "end": 31.7,
+          "probability": 0.9981
+        },
+        {
+          "word": "blow.",
+          "start": 31.7,
+          "end": 31.96,
+          "probability": 0.9964
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 1.2,
+      "end": 1.4,
+      "probability": 0.9406
+    },
+    {
+      "word": "shrimp",
+      "start": 1.4,
+      "end": 1.8,
+      "probability": 0.9574
+    },
+    {
+      "word": "can",
+      "start": 1.8,
+      "end": 2.1,
+      "probability": 0.9944
+    },
+    {
+      "word": "stun",
+      "start": 2.1,
+      "end": 2.42,
+      "probability": 0.9878
+    },
+    {
+      "word": "its",
+      "start": 2.42,
+      "end": 2.64,
+      "probability": 0.9728
+    },
+    {
+      "word": "prey",
+      "start": 2.64,
+      "end": 3.02,
+      "probability": 0.9943
+    },
+    {
+      "word": "without",
+      "start": 3.02,
+      "end": 3.44,
+      "probability": 0.994
+    },
+    {
+      "word": "touching",
+      "start": 3.44,
+      "end": 3.82,
+      "probability": 0.9977
+    },
+    {
+      "word": "it.",
+      "start": 3.82,
+      "end": 4.24,
+      "probability": 0.9968
+    },
+    {
+      "word": "Watch",
+      "start": 4.64,
+      "end": 4.82,
+      "probability": 0.9781
+    },
+    {
+      "word": "its",
+      "start": 4.82,
+      "end": 5.04,
+      "probability": 0.9714
+    },
+    {
+      "word": "claw.",
+      "start": 5.04,
+      "end": 5.36,
+      "probability": 0.9975
+    },
+    {
+      "word": "When",
+      "start": 5.82,
+      "end": 6.02,
+      "probability": 0.9953
+    },
+    {
+      "word": "it",
+      "start": 6.02,
+      "end": 6.14,
+      "probability": 0.9083
+    },
+    {
+      "word": "snaps",
+      "start": 6.14,
+      "end": 6.5,
+      "probability": 0.9941
+    },
+    {
+      "word": "shut,",
+      "start": 6.5,
+      "end": 6.86,
+      "probability": 0.9988
+    },
+    {
+      "word": "a",
+      "start": 7.2,
+      "end": 7.32,
+      "probability": 0.996
+    },
+    {
+      "word": "jet",
+      "start": 7.32,
+      "end": 7.52,
+      "probability": 0.9674
+    },
+    {
+      "word": "of",
+      "start": 7.52,
+      "end": 7.68,
+      "probability": 0.9988
+    },
+    {
+      "word": "water",
+      "start": 7.68,
+      "end": 7.96,
+      "probability": 0.9987
+    },
+    {
+      "word": "shoots",
+      "start": 7.96,
+      "end": 8.3,
+      "probability": 0.9812
+    },
+    {
+      "word": "forward.",
+      "start": 8.3,
+      "end": 8.82,
+      "probability": 0.9944
+    },
+    {
+      "word": "The",
+      "start": 9.3,
+      "end": 9.54,
+      "probability": 0.9962
+    },
+    {
+      "word": "pressure",
+      "start": 9.54,
+      "end": 9.84,
+      "probability": 0.9982
+    },
+    {
+      "word": "drops,",
+      "start": 9.84,
+      "end": 10.26,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 10.26,
+      "end": 10.52,
+      "probability": 0.7223
+    },
+    {
+      "word": "a",
+      "start": 10.52,
+      "end": 10.66,
+      "probability": 0.9961
+    },
+    {
+      "word": "tiny",
+      "start": 10.66,
+      "end": 10.94,
+      "probability": 0.9987
+    },
+    {
+      "word": "bubble",
+      "start": 10.94,
+      "end": 11.24,
+      "probability": 0.9979
+    },
+    {
+      "word": "forms.",
+      "start": 11.24,
+      "end": 11.74,
+      "probability": 0.9977
+    },
+    {
+      "word": "Then",
+      "start": 12.24,
+      "end": 12.46,
+      "probability": 0.9925
+    },
+    {
+      "word": "the",
+      "start": 12.46,
+      "end": 12.6,
+      "probability": 0.9582
+    },
+    {
+      "word": "surrounding",
+      "start": 12.6,
+      "end": 12.94,
+      "probability": 0.9985
+    },
+    {
+      "word": "water",
+      "start": 12.94,
+      "end": 13.38,
+      "probability": 0.9988
+    },
+    {
+      "word": "crushes",
+      "start": 13.38,
+      "end": 13.86,
+      "probability": 0.9933
+    },
+    {
+      "word": "it.",
+      "start": 13.86,
+      "end": 14.16,
+      "probability": 0.9972
+    },
+    {
+      "word": "That",
+      "start": 14.46,
+      "end": 14.66,
+      "probability": 0.9885
+    },
+    {
+      "word": "sudden",
+      "start": 14.66,
+      "end": 15.04,
+      "probability": 0.9959
+    },
+    {
+      "word": "collapse",
+      "start": 15.04,
+      "end": 15.5,
+      "probability": 0.9984
+    },
+    {
+      "word": "sends",
+      "start": 15.5,
+      "end": 15.82,
+      "probability": 0.9934
+    },
+    {
+      "word": "a",
+      "start": 15.82,
+      "end": 16.02,
+      "probability": 0.9974
+    },
+    {
+      "word": "powerful",
+      "start": 16.02,
+      "end": 16.34,
+      "probability": 0.9989
+    },
+    {
+      "word": "pressure",
+      "start": 16.34,
+      "end": 16.8,
+      "probability": 0.9961
+    },
+    {
+      "word": "wave",
+      "start": 16.8,
+      "end": 17.06,
+      "probability": 0.9905
+    },
+    {
+      "word": "toward",
+      "start": 17.06,
+      "end": 17.32,
+      "probability": 0.9526
+    },
+    {
+      "word": "the",
+      "start": 17.32,
+      "end": 17.5,
+      "probability": 0.9978
+    },
+    {
+      "word": "prey.",
+      "start": 17.5,
+      "end": 17.78,
+      "probability": 0.998
+    },
+    {
+      "word": "Inside",
+      "start": 18.48,
+      "end": 18.84,
+      "probability": 0.9974
+    },
+    {
+      "word": "the",
+      "start": 18.84,
+      "end": 19.06,
+      "probability": 0.9914
+    },
+    {
+      "word": "collapsing",
+      "start": 19.06,
+      "end": 19.56,
+      "probability": 0.9985
+    },
+    {
+      "word": "bubble,",
+      "start": 19.56,
+      "end": 20.02,
+      "probability": 0.9985
+    },
+    {
+      "word": "temperatures",
+      "start": 20.5,
+      "end": 20.78,
+      "probability": 0.9959
+    },
+    {
+      "word": "can",
+      "start": 20.78,
+      "end": 21.24,
+      "probability": 0.9992
+    },
+    {
+      "word": "briefly",
+      "start": 21.24,
+      "end": 21.72,
+      "probability": 0.9968
+    },
+    {
+      "word": "reach",
+      "start": 21.72,
+      "end": 22.26,
+      "probability": 0.9984
+    },
+    {
+      "word": "thousands",
+      "start": 22.26,
+      "end": 22.7,
+      "probability": 0.982
+    },
+    {
+      "word": "of",
+      "start": 22.7,
+      "end": 23.1,
+      "probability": 0.9988
+    },
+    {
+      "word": "degrees.",
+      "start": 23.1,
+      "end": 23.5,
+      "probability": 0.9982
+    },
+    {
+      "word": "Just",
+      "start": 24.14,
+      "end": 24.46,
+      "probability": 0.9962
+    },
+    {
+      "word": "inside",
+      "start": 24.46,
+      "end": 24.84,
+      "probability": 0.9983
+    },
+    {
+      "word": "that",
+      "start": 24.84,
+      "end": 25.14,
+      "probability": 0.9896
+    },
+    {
+      "word": "tiny",
+      "start": 25.14,
+      "end": 25.5,
+      "probability": 0.9983
+    },
+    {
+      "word": "bubble",
+      "start": 25.5,
+      "end": 25.88,
+      "probability": 0.9989
+    },
+    {
+      "word": "\u2014",
+      "start": 25.88,
+      "end": 26.0,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "not",
+      "start": 26.28,
+      "end": 26.52,
+      "probability": 0.9972
+    },
+    {
+      "word": "the",
+      "start": 26.52,
+      "end": 26.72,
+      "probability": 0.9934
+    },
+    {
+      "word": "sea",
+      "start": 26.72,
+      "end": 26.9,
+      "probability": 0.995
+    },
+    {
+      "word": "around",
+      "start": 26.9,
+      "end": 27.22,
+      "probability": 0.9991
+    },
+    {
+      "word": "it.",
+      "start": 27.22,
+      "end": 27.54,
+      "probability": 0.9954
+    },
+    {
+      "word": "A",
+      "start": 27.86,
+      "end": 28.08,
+      "probability": 0.9952
+    },
+    {
+      "word": "little",
+      "start": 28.08,
+      "end": 28.28,
+      "probability": 0.9987
+    },
+    {
+      "word": "claw",
+      "start": 28.28,
+      "end": 28.66,
+      "probability": 0.9976
+    },
+    {
+      "word": "starts",
+      "start": 28.66,
+      "end": 29.0,
+      "probability": 0.9925
+    },
+    {
+      "word": "it.",
+      "start": 29.0,
+      "end": 29.38,
+      "probability": 0.998
+    },
+    {
+      "word": "A",
+      "start": 29.38,
+      "end": 29.96,
+      "probability": 0.5355
+    },
+    {
+      "word": "collapsing",
+      "start": 29.96,
+      "end": 30.42,
+      "probability": 0.9868
+    },
+    {
+      "word": "bubble",
+      "start": 30.42,
+      "end": 30.92,
+      "probability": 0.9992
+    },
+    {
+      "word": "delivers",
+      "start": 30.92,
+      "end": 31.42,
+      "probability": 0.9964
+    },
+    {
+      "word": "the",
+      "start": 31.42,
+      "end": 31.7,
+      "probability": 0.9981
+    },
+    {
+      "word": "blow.",
+      "start": 31.7,
+      "end": 31.96,
+      "probability": 0.9964
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 10.944924700000229,
+  "device": "cpu"
+}

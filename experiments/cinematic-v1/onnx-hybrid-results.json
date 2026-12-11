@@ -1,0 +1,55 @@
+{
+  "seconds": 60.64849789999971,
+  "sessions": [
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\speech_encoder_quantized.onnx",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 6.793379900000218,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe-cu12-hybrid\\speech_encoder_quantized_2026-12-11_20-19-06_757.json",
+      "executed_node_events": {
+        "CUDAExecutionProvider": 2056,
+        "CPUExecutionProvider": 842
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\embed_tokens_quantized.onnx",
+      "providers": [
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 0.022357499999998254,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe-cu12-hybrid\\embed_tokens_quantized_2026-12-11_20-19-13_552.json",
+      "executed_node_events": {
+        "CPUExecutionProvider": 721
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\language_model_quantized.onnx",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 4.747288800000206,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe-cu12-hybrid\\language_model_quantized_2026-12-11_20-19-13_575.json",
+      "executed_node_events": {
+        "CUDAExecutionProvider": 50264,
+        "CPUExecutionProvider": 2678
+      }
+    },
+    {
+      "model": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\assets\\models\\chatterbox-turbo-onnx\\onnx\\conditional_decoder_quantized.onnx",
+      "providers": [
+        "CUDAExecutionProvider",
+        "CPUExecutionProvider"
+      ],
+      "load_seconds": 34.537351599999965,
+      "profile": "experiments\\cinematic-v1\\artifacts\\onnx-probe-cu12-hybrid\\conditional_decoder_quantized_2026-12-11_20-19-18_321.json",
+      "executed_node_events": {
+        "CUDAExecutionProvider": 4089,
+        "CPUExecutionProvider": 1238
+      }
+    }
+  ]
+}
