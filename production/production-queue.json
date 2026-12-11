@@ -13,7 +13,7 @@
     "Published",
     "Archived"
   ],
-  "nextProjectId": 5,
+  "nextProjectId": 8,
   "projects": [
     {
       "projectId": "001",
@@ -98,9 +98,22 @@
     },
     {
       "projectId": "006",
+      "slug": "studio-experiment-blink",
+      "folder": "projects/006-studio-experiment-blink",
+      "compositionId": "StudioExperimentBlink",
+      "title": "Why You Never See Darkness When You Blink!",
+      "status": "Awaiting approval",
+      "currentVersion": "preview-experimental",
+      "approvalStatus": "Awaiting user approval",
+      "publicationStatus": "Unpublished",
+      "durationSeconds": 12.5,
+      "exportPath": null,
+      "publishingPackage": "projects/006-studio-experiment-blink/publishing.md",
+      "notes": "12.50s experimental studio integration preview testing unknownenergy-studio, draw-better-svg, SvgCharacterRig, motion-design-craft, hookscore/scriptcheck, Chatterbox q8 (100% completeness), and audit_studio_project.mjs."
+    },
+    {
+      "projectId": "007",
       "slug": "tardigrade-glass-survival",
-      "folder": "projects/006-tardigrade-glass-survival",
-      "compositionId": "TardigradeGlassSurvival",
       "title": "Why Microscopic Water Bears Can Turn Inside Water Into Glass",
       "status": "Idea",
       "currentVersion": null,

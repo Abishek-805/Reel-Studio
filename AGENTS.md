@@ -14,7 +14,8 @@ Antigravity operates as the autonomous **science researcher, creative director, 
 
 ## Directory Layout
 
-- `.agents/skills/` — Official Remotion skills + V4 channel skills (`/create-short`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`)
+- `.agents/skills/` — Official Remotion skills + consolidated UnknownEnergy studio skills (`unknownenergy-studio` master coordinator, `/create-short`, `draw-better-svg`, `motion-design-craft`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`)
+- `scripts/studio_tools/` — Offline preflight utilities (`hookscore.py`, `scriptcheck.py`, `audit_studio_project.mjs`; MIT upstream attribution in `UPSTREAM_ATTRIBUTION.md`)
 - `video-engine/` — Remotion workspace (`src/animations/`, `src/components/` shared & V4 educational primitives, `src/projects/<NNN>-<slug>/`, `public/<slug>/`)
 - `compositions/`, `index.html`, `hyperframes.json` — HyperFrames alternative engine
 - `scripts/` — Automation (`voice_pipeline.py`, `kokoro_tts.py`, `chatterbox_tts.py`, `comfy_pipeline.py`, `sound_design.py`, `setup_windows.ps1`)

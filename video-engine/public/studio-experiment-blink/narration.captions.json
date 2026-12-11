@@ -1,0 +1,247 @@
+[
+  {
+    "text": "You",
+    "startMs": 0,
+    "endMs": 180,
+    "timestampMs": 90,
+    "confidence": 0.592
+  },
+  {
+    "text": " lose",
+    "startMs": 180,
+    "endMs": 400,
+    "timestampMs": 290,
+    "confidence": 0.9868
+  },
+  {
+    "text": " your",
+    "startMs": 400,
+    "endMs": 600,
+    "timestampMs": 500,
+    "confidence": 0.9923
+  },
+  {
+    "text": " sight",
+    "startMs": 600,
+    "endMs": 880,
+    "timestampMs": 740,
+    "confidence": 0.997
+  },
+  {
+    "text": " ten",
+    "startMs": 880,
+    "endMs": 1220,
+    "timestampMs": 1050,
+    "confidence": 0.5592
+  },
+  {
+    "text": " times",
+    "startMs": 1220,
+    "endMs": 1660,
+    "timestampMs": 1440,
+    "confidence": 0.9975
+  },
+  {
+    "text": " every",
+    "startMs": 1660,
+    "endMs": 2000,
+    "timestampMs": 1830,
+    "confidence": 0.9965
+  },
+  {
+    "text": " minute.",
+    "startMs": 2000,
+    "endMs": 2320,
+    "timestampMs": 2160,
+    "confidence": 0.9987
+  },
+  {
+    "text": " Wait,",
+    "startMs": 2860,
+    "endMs": 2900,
+    "timestampMs": 2860,
+    "confidence": 0.9573
+  },
+  {
+    "text": " why",
+    "startMs": 3160,
+    "endMs": 3300,
+    "timestampMs": 3230,
+    "confidence": 0.9881
+  },
+  {
+    "text": " don't",
+    "startMs": 3300,
+    "endMs": 3460,
+    "timestampMs": 3380,
+    "confidence": 0.9967
+  },
+  {
+    "text": " you",
+    "startMs": 3460,
+    "endMs": 3600,
+    "timestampMs": 3530,
+    "confidence": 0.9964
+  },
+  {
+    "text": " ever",
+    "startMs": 3600,
+    "endMs": 3800,
+    "timestampMs": 3700,
+    "confidence": 0.9957
+  },
+  {
+    "text": " see",
+    "startMs": 3800,
+    "endMs": 4060,
+    "timestampMs": 3930,
+    "confidence": 0.9978
+  },
+  {
+    "text": " black?",
+    "startMs": 4060,
+    "endMs": 4400,
+    "timestampMs": 4230,
+    "confidence": 0.9924
+  },
+  {
+    "text": " When",
+    "startMs": 4880,
+    "endMs": 5040,
+    "timestampMs": 4960,
+    "confidence": 0.9807
+  },
+  {
+    "text": " eyelids",
+    "startMs": 5040,
+    "endMs": 5520,
+    "timestampMs": 5280,
+    "confidence": 0.9967
+  },
+  {
+    "text": " drop,",
+    "startMs": 5520,
+    "endMs": 5860,
+    "timestampMs": 5690,
+    "confidence": 0.9984
+  },
+  {
+    "text": " your",
+    "startMs": 6260,
+    "endMs": 6380,
+    "timestampMs": 6320,
+    "confidence": 0.9872
+  },
+  {
+    "text": " brain",
+    "startMs": 6380,
+    "endMs": 6640,
+    "timestampMs": 6510,
+    "confidence": 0.9927
+  },
+  {
+    "text": " quickly",
+    "startMs": 6640,
+    "endMs": 7000,
+    "timestampMs": 6820,
+    "confidence": 0.9965
+  },
+  {
+    "text": " hits",
+    "startMs": 7000,
+    "endMs": 7340,
+    "timestampMs": 7170,
+    "confidence": 0.9936
+  },
+  {
+    "text": " mute",
+    "startMs": 7340,
+    "endMs": 7620,
+    "timestampMs": 7480,
+    "confidence": 0.988
+  },
+  {
+    "text": " on",
+    "startMs": 7620,
+    "endMs": 7880,
+    "timestampMs": 7750,
+    "confidence": 0.9976
+  },
+  {
+    "text": " darkness",
+    "startMs": 7880,
+    "endMs": 8320,
+    "timestampMs": 8100,
+    "confidence": 0.9927
+  },
+  {
+    "text": " and",
+    "startMs": 8320,
+    "endMs": 8660,
+    "timestampMs": 8490,
+    "confidence": 0.9168
+  },
+  {
+    "text": " stitches",
+    "startMs": 8660,
+    "endMs": 9000,
+    "timestampMs": 8830,
+    "confidence": 0.9682
+  },
+  {
+    "text": " your",
+    "startMs": 9000,
+    "endMs": 9240,
+    "timestampMs": 9120,
+    "confidence": 0.9953
+  },
+  {
+    "text": " last",
+    "startMs": 9240,
+    "endMs": 9580,
+    "timestampMs": 9410,
+    "confidence": 0.9986
+  },
+  {
+    "text": " crisp",
+    "startMs": 9580,
+    "endMs": 9920,
+    "timestampMs": 9750,
+    "confidence": 0.9127
+  },
+  {
+    "text": " image",
+    "startMs": 9920,
+    "endMs": 10280,
+    "timestampMs": 10100,
+    "confidence": 0.9985
+  },
+  {
+    "text": " right",
+    "startMs": 10280,
+    "endMs": 10560,
+    "timestampMs": 10420,
+    "confidence": 0.9923
+  },
+  {
+    "text": " across",
+    "startMs": 10560,
+    "endMs": 10840,
+    "timestampMs": 10700,
+    "confidence": 0.9986
+  },
+  {
+    "text": " the",
+    "startMs": 10840,
+    "endMs": 11080,
+    "timestampMs": 10960,
+    "confidence": 0.999
+  },
+  {
+    "text": " gap.",
+    "startMs": 11080,
+    "endMs": 11280,
+    "timestampMs": 11180,
+    "confidence": 0.9965
+  }
+]

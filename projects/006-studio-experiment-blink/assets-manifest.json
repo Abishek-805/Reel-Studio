@@ -1,0 +1,32 @@
+{
+  "project": "006-studio-experiment-blink",
+  "assets": [
+    {
+      "id": "narration-chatterbox-puck-ref",
+      "type": "voice-narration",
+      "path": "video-engine/public/studio-experiment-blink/narration.wav",
+      "source": "Local Chatterbox-Turbo-ONNX q8 (MIT weights + Apache-2.0 ref_puck_8s.wav)",
+      "license": "MIT / Apache-2.0",
+      "commercialUse": true,
+      "notes": "Mature expressive local narration tested for 10-15s experimental studio preview."
+    },
+    {
+      "id": "curiosity-soundscape",
+      "type": "master-audio-mix",
+      "path": "video-engine/public/studio-experiment-blink/master_audio.wav",
+      "source": "Workspace scripts/sound_design.py (--mood curiosity)",
+      "license": "Original workspace synthesized audio",
+      "commercialUse": true,
+      "notes": "Voice normalized near -16 LUFS with sidechain-ducked Cmaj9 curiosity bed and tactile event SFX."
+    },
+    {
+      "id": "explorer-head-neural-svg",
+      "type": "illustration",
+      "path": "video-engine/src/projects/006-studio-experiment-blink/ExplorerHeadRig.tsx",
+      "source": "Original programmatic SVG constructed using draw-better-svg 4-pass lighting + svg-character-animator Idle×Morph rig",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true,
+      "notes": "Warm amber key light paired with cool slate-indigo shadows, unified face translation, and animated optic cutaway."
+    }
+  ]
+}

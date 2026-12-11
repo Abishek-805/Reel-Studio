@@ -1,0 +1,200 @@
+[
+    {
+        "repo":  "ZetaZeroHub/agentic-video-foundry",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  2,
+        "pushed":  "2026-08-26T06:01:06Z",
+        "branch":  "main",
+        "desc":  "Agent-native short-video production pipeline for Codex, Claude Code and compatible Agent Skills runtimes"
+    },
+    {
+        "repo":  "Zulgo/video-generation-automation",
+        "exists":  true,
+        "license":  "AGPL-3.0",
+        "stars":  2,
+        "pushed":  "2026-11-01T09:37:07Z",
+        "branch":  "main",
+        "desc":  "Agent-driven video production: pipelines, AI image/video/TTS providers, Remotion composition, QA and social publishing"
+    },
+    {
+        "repo":  "DojoCodingLabs/remotion-superpowers",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  206,
+        "pushed":  "2026-12-11T06:34:42Z",
+        "branch":  "main",
+        "desc":  "?? Full video production studio for Remotion — for Claude Code, Codex, Gemini CLI \u0026 any Agent Skills agent. AI voiceovers, music, stock footage, image/video generation, TikTok captions, transitions \u0026 AI review loop. 15 skills, 5 MCP servers. Free \u0026 open source by Dojo Coding."
+    },
+    {
+        "repo":  "ersinkoc/AI-Video-Factory",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  858,
+        "pushed":  "2026-11-29T11:38:41Z",
+        "branch":  "main",
+        "desc":  "AI video factory: from one topic to a finished, multilingual YouTube video. Claude agents write, plan, draw and review; a Studio keeps the human in charge."
+    },
+    {
+        "repo":  "iamaanahmad/agents-video-editing-skills",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  17,
+        "pushed":  "2026-12-07T17:28:32Z",
+        "branch":  "main",
+        "desc":  "AI Video editing skills for agents: Claude Code, Codex, Kiro, Copilot, Antigravity, Windsurf, Cursor, Zed. FFmpeg, Remotion, moviepy, captions, voiceover, export."
+    },
+    {
+        "repo":  "MengTo/Skills",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  10158,
+        "pushed":  "2026-12-11T11:01:20Z",
+        "branch":  "main",
+        "desc":  "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+    },
+    {
+        "repo":  "arlinamid/draw-better-svg",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  4,
+        "pushed":  "2026-10-09T17:11:13Z",
+        "branch":  "main",
+        "desc":  "Agent skill for planning, drawing, animating, render-checking, and repairing editable SVG graphics - with an interactive review loop. Installs with npx skills and as a Claude Code, Codex, and Cursor plugin."
+    },
+    {
+        "repo":  "syi0808/svg-skills",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  9,
+        "pushed":  "2026-11-24T08:39:56Z",
+        "branch":  "main",
+        "desc":  "Standalone skills for editable SVG illustration and image-to-SVG conversion, installable with npx skills"
+    },
+    {
+        "repo":  "molauu/svg-character-animator",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  39,
+        "pushed":  "2026-08-19T05:45:29Z",
+        "branch":  "main",
+        "desc":  "Agent Skill for production-quality SVG character animation — morph state machines, idle motion, SwiftUI export"
+    },
+    {
+        "repo":  "madhavsomani/animation-skills",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  25,
+        "pushed":  "2026-10-25T20:40:33Z",
+        "branch":  "main",
+        "desc":  "Animation and video-style skills for Claude Code / Codex, built during Madhav Somani\u0027s content-creation journey: storyboards, styles and working Remotion/HyperFrames templates."
+    },
+    {
+        "repo":  "akramania/buat-video-motion-grafik",
+        "exists":  true,
+        "license":  "NONE",
+        "stars":  35,
+        "pushed":  "2026-11-07T08:50:28Z",
+        "branch":  "main",
+        "desc":  "A video production skill for ChatGPT Work and Codex that turns scripts, websites, products, and references into animated MP4 videos up to 30 minutes. Includes motion graphics, kinetic typography, layered SVG animation, maps, charts, reusable presets, voice-over, music, and sound effects."
+    },
+    {
+        "repo":  "remotion-dev/skills",
+        "exists":  true,
+        "license":  "NONE",
+        "stars":  9152,
+        "pushed":  "2026-12-07T10:56:44Z",
+        "branch":  "main",
+        "desc":  "Agent Skills"
+    },
+    {
+        "repo":  "Develifture/reel-maker",
+        "exists":  true,
+        "license":  "NONE",
+        "stars":  4,
+        "pushed":  "2026-10-05T21:31:31Z",
+        "branch":  "main",
+        "desc":  "AI agent skill for Instagram Reels, TikTok \u0026 YouTube Shorts: hooks, video scripts, captions, hashtags and CTAs. Works with Codex, Claude Code and Cursor; pairs with HyperFrames. Based on 199 analyzed reels."
+    },
+    {
+        "repo":  "vyralcontent/content-skills",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  374,
+        "pushed":  "2026-06-22T06:23:12Z",
+        "branch":  "main",
+        "desc":  "A free Agent Skill for writing short-form hooks, scripts, and carousels for TikTok, Reels, and YouTube Shorts."
+    },
+    {
+        "repo":  "utillayer/youtube-agent-skill",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  35,
+        "pushed":  "2026-10-29T04:02:55Z",
+        "branch":  "main",
+        "desc":  "Check a YouTube video before you upload it: score the hook, test the title against the thumbnail, cut dead air from the transcript, find where viewers drop off, and pull Shorts from long videos. Works in Claude Code, Codex and claude.ai."
+    },
+    {
+        "repo":  "sergebulaev/youtube-skills",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  122,
+        "pushed":  "2026-12-09T08:53:14Z",
+        "branch":  "main",
+        "desc":  "YouTube and YouTube Shorts marketing skills for Claude Code and Codex: high-CTR titles, SEO descriptions, retention hooks, thumbnails, and a content plan. Publish via Publora. MIT. Content engineering by Creative Content Crafts."
+    },
+    {
+        "repo":  "meshcode-ai/skills-video",
+        "exists":  true,
+        "license":  "NOASSERTION",
+        "stars":  1,
+        "pushed":  "2026-09-13T06:54:25Z",
+        "branch":  "main",
+        "desc":  "Video skills for Claude Code, Codex, Cursor — YouTube Shorts/Reels/TikTok clip creation from long-form video, 9:16 reframing and captions, video script structure with retention checkpoints and hook formulas, thumbnail/title packaging and CTR diagnosis. Knowledge-first agent skills: judgment criteria + output contracts, no scripts. MIT."
+    },
+    {
+        "repo":  "captjt/skill-tts",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  4,
+        "pushed":  "2026-10-15T15:52:04Z",
+        "branch":  "main",
+        "desc":  "Text-to-speech skill for Claude Code \u0026 coding agents: timed voiceovers for product videos, read-aloud, 7 providers (Kokoro, ElevenLabs, OpenAI, Gemini…)."
+    },
+    {
+        "repo":  "resemble-ai/chatterbox",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  28669,
+        "pushed":  "2026-11-04T18:48:12Z",
+        "branch":  "master",
+        "desc":  "SoTA open-source TTS"
+    },
+    {
+        "repo":  "QwenLM/Qwen3-TTS",
+        "exists":  true,
+        "license":  "Apache-2.0",
+        "stars":  15036,
+        "pushed":  "2026-03-17T06:38:41Z",
+        "branch":  "main",
+        "desc":  "Qwen3-TTS is an open-source series of TTS models developed by the Qwen team at Alibaba Cloud, supporting stable, expressive, and streaming speech generation, free-form voice design, and vivid voice cloning."
+    },
+    {
+        "repo":  "ohade/narrated-explainer",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  1,
+        "pushed":  "2026-12-04T01:09:27Z",
+        "branch":  "main",
+        "desc":  "Turn notes, a document or an idea into a narrated, animated explainer page. Local open-source voice, sound and SVG animation."
+    },
+    {
+        "repo":  "ninjasweb/video-engine-skill",
+        "exists":  true,
+        "license":  "MIT",
+        "stars":  4,
+        "pushed":  "2026-10-27T21:32:14Z",
+        "branch":  "main",
+        "desc":  "Claude Code skill: narrated, animated videos with code (voice ? word alignment ? Remotion + SVG ? MP4, SRT, thumbnails)"
+    }
+]

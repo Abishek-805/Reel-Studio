@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" width="640" height="520">
+  <title>Blink Visual Suppression Mechanism</title>
+  <defs>
+    <radialGradient id="headKey" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#fdba74" />
+      <stop offset="55%" stop-color="#ea8c55" />
+      <stop offset="100%" stop-color="#475569" />
+    </radialGradient>
+    <linearGradient id="cortexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+  </defs>
+  <g id="backdrop">
+    <rect width="640" height="520" rx="36" fill="#0b172a" />
+  </g>
+  <g id="character-silhouette">
+    <path d="M180 460 C190 365 245 340 315 340 C395 340 445 375 460 460 Z" fill="#1e293b" />
+    <path d="M225 225 C225 110 395 105 420 220 C432 275 398 335 335 346 C272 355 225 305 225 225 Z" fill="url(#headKey)" />
+  </g>
+  <g id="neural-pathway">
+    <path d="M265 185 C280 135 385 135 400 198 C405 242 365 272 305 262 C265 256 254 222 265 185 Z" fill="url(#cortexGrad)" opacity="0.88" />
+    <circle cx="242" cy="222" r="20" fill="#f8fafc" stroke="#38bdf8" stroke-width="4" />
+    <path d="M262 222 Q305 220 356 205" fill="none" stroke="#facc15" stroke-width="6" stroke-linecap="round" />
+  </g>
+</svg>

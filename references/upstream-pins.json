@@ -1,0 +1,66 @@
+{
+  "pinnedAt": "2026-12-11",
+  "modules": [
+    {
+      "repo": "arlinamid/draw-better-svg",
+      "commit": "5e65ee36fb4a98f5c7f43a25c924b4f0b735eb22",
+      "license": "MIT",
+      "mode": "modular-skill-copy",
+      "localPaths": [
+        ".agents/skills/draw-better-svg/SKILL.md",
+        ".agents/skills/draw-better-svg/references/",
+        ".agents/skills/draw-better-svg/scripts/audit_svg.py",
+        ".agents/skills/draw-better-svg/scripts/path_audit.py"
+      ]
+    },
+    {
+      "repo": "iamaanahmad/agents-video-editing-skills",
+      "commit": "46b6dc3e4f8a224d8623d13dc0f5b5aa15426614",
+      "license": "MIT",
+      "mode": "modular-skill-copy",
+      "localPaths": [
+        ".agents/skills/motion-design-craft/SKILL.md"
+      ]
+    },
+    {
+      "repo": "utillayer/youtube-agent-skill",
+      "commit": "e0ac1e7476e7f7fc895d62467c46a0be743b2cf8",
+      "license": "MIT",
+      "mode": "modular-python-tools",
+      "localPaths": [
+        "scripts/studio_tools/hookscore.py",
+        "scripts/studio_tools/hooks.json",
+        "scripts/studio_tools/scriptcheck.py"
+      ]
+    },
+    {
+      "repo": "molauu/svg-character-animator",
+      "commit": "5ee1e7845caed855be8aa26c2a0bbff9b93ee012f",
+      "license": "MIT",
+      "mode": "adapted-remotion-component",
+      "localPaths": [
+        "video-engine/src/components/SvgCharacterRig.tsx",
+        ".agents/skills/animation-2d/SKILL.md"
+      ]
+    },
+    {
+      "repo": "ZetaZeroHub/agentic-video-foundry",
+      "commit": "10226bd24005e4aabeb26caa3ab7c9f9db7abbed",
+      "license": "MIT",
+      "mode": "adapted-workflow-auditor",
+      "localPaths": [
+        ".agents/skills/unknownenergy-studio/SKILL.md",
+        "scripts/studio_tools/audit_studio_project.mjs"
+      ]
+    },
+    {
+      "repo": "MengTo/Skills",
+      "commit": "ff2e339f75fc52ea9c3c4b7d6ea3bc0f529f6ec8",
+      "license": "MIT",
+      "mode": "adapted-illustration-craft",
+      "localPaths": [
+        ".agents/skills/visual-director/SKILL.md"
+      ]
+    }
+  ]
+}

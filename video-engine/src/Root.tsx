@@ -8,6 +8,7 @@ import { WoodFrogFreezeSurvival } from "./projects/004-wood-frog-freeze-survival
 import { WoodFrogV3 } from "./projects/004-wood-frog-freeze-survival/WoodFrogV3";
 import { WoodFrogV4 } from "./projects/004-wood-frog-freeze-survival/WoodFrogV4";
 import { MetalFeelsColder } from "./projects/005-metal-feels-colder/MetalFeelsColder";
+import { BlinkPreviewScene } from "./projects/006-studio-experiment-blink/BlinkPreviewScene";
 import { CrocodileScene } from "./archive/CrocodileScene";
 import { HybridCrocodileScene } from "./archive/HybridCrocodileScene";
 import { ThreeDemoScene } from "./archive/ThreeDemoScene";
@@ -83,6 +84,14 @@ export const RemotionRoot: React.FC = () => {
         id="MetalFeelsColder"
         component={MetalFeelsColder}
         durationInFrames={1410}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="StudioExperimentBlink"
+        component={BlinkPreviewScene}
+        durationInFrames={375}
         fps={30}
         width={1080}
         height={1920}

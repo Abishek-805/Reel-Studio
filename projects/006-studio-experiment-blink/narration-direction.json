@@ -1,0 +1,28 @@
+{
+  "voice": "am_puck",
+  "mood": "curiosity",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "warm mature curiosity",
+      "purpose": "Immediate surprising sensory reality + relatable question without jargon.",
+      "emphasize": ["lose your sight", "ten times", "why don't you", "black"],
+      "rhythm": "confident conversational hook with brief wondering question",
+      "visual_sync": "Close-up expressive character blinking smoothly as light dims briefly",
+      "text": "You lose your sight ten times every minute. Wait, why don't you ever see black?",
+      "speed": 0.92,
+      "pause_after": 0.24
+    },
+    {
+      "beat": "mechanism-payoff",
+      "emotion": "clear satisfied wonder",
+      "purpose": "Show brain motor pause signal + seamless snapshot bridge across blink gap.",
+      "emphasize": ["hits mute", "darkness", "stitches", "across the gap"],
+      "rhythm": "smooth unhurried reveal settling cleanly",
+      "visual_sync": "Brain neural cutaway lights mute signal & bridges crisp last visual frame",
+      "text": "When eyelids drop, your brain quickly hits mute on darkness and stitches your last crisp image right across the gap.",
+      "speed": 0.90,
+      "pause_after": 0.0
+    }
+  ]
+}
