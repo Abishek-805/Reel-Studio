@@ -1,0 +1,22 @@
+{
+  "output": "experiments/studio-integration-v2/logs/narration",
+  "stages": [
+    {
+      "name": "ryan-local-bf16",
+      "command": [
+        ".venv-experimental-qwen/Scripts/python.exe",
+        "scripts/experimental_qwen.py",
+        "--file",
+        "projects\\006-studio-experiment-blink\\script-v2.txt",
+        "--out",
+        "experiments\\studio-integration-v2\\artifacts\\narration-raw.wav",
+        "--device",
+        "cuda"
+      ],
+      "minimum_free_ram_mib": 3200,
+      "timeout_seconds": 600,
+      "gpu": true,
+      "minimum_free_mib": 3000
+    }
+  ]
+}

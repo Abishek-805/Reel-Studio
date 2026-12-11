@@ -7,6 +7,10 @@ description: Synthesize and verify local offline edutainment narration (Kokoro-8
 
 Invoke via `.\.venv\Scripts\python.exe scripts\voice_pipeline.py`.
 
+Read the [local audio contract](references/local-audio-contract.md) for reusable
+takes and narration-driven visuals. Keep production intact; measured experimental
+Qwen, standard Chatterbox and hybrid ONNX workers remain opt-in and isolated.
+
 ## Narrator Selection Status & Policy
 - **Benchmarked Candidates (`45–60s` Full-Story Edutainment Testing):**
   - **Candidate H (`Kokoro-82M` CPU ONNX `am_liam`):** Apache-2.0 weights, `~1–5s` warm synthesis per cue (`~45s` cold model load), crisp US English, consistent tone across long `50s` stories.

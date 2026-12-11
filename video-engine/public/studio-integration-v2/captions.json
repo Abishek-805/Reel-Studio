@@ -1,0 +1,212 @@
+[
+  {
+    "text": "Why",
+    "startMs": 80.0,
+    "endMs": 600.0,
+    "timestampMs": 339.99999999999994,
+    "confidence": 0.8892
+  },
+  {
+    "text": "doesn't",
+    "startMs": 600.0,
+    "endMs": 900.0,
+    "timestampMs": 750.0,
+    "confidence": 0.9902
+  },
+  {
+    "text": "every",
+    "startMs": 900.0,
+    "endMs": 1240.0,
+    "timestampMs": 1070.0,
+    "confidence": 0.9956
+  },
+  {
+    "text": "blink",
+    "startMs": 1240.0,
+    "endMs": 1600.0,
+    "timestampMs": 1420.0,
+    "confidence": 0.9961
+  },
+  {
+    "text": "make",
+    "startMs": 1600.0,
+    "endMs": 1880.0,
+    "timestampMs": 1740.0,
+    "confidence": 0.9966
+  },
+  {
+    "text": "the",
+    "startMs": 1880.0,
+    "endMs": 2040.0,
+    "timestampMs": 1960.0,
+    "confidence": 0.998
+  },
+  {
+    "text": "world",
+    "startMs": 2040.0,
+    "endMs": 2280.0,
+    "timestampMs": 2160.0,
+    "confidence": 0.998
+  },
+  {
+    "text": "flash",
+    "startMs": 2280.0,
+    "endMs": 2660.0,
+    "timestampMs": 2469.9999999999995,
+    "confidence": 0.9937
+  },
+  {
+    "text": "black?",
+    "startMs": 2660.0,
+    "endMs": 3060.0,
+    "timestampMs": 2860.0000000000005,
+    "confidence": 0.9688
+  },
+  {
+    "text": "Your",
+    "startMs": 3640.0,
+    "endMs": 3700.0,
+    "timestampMs": 3670.0,
+    "confidence": 0.9878
+  },
+  {
+    "text": "eyelids",
+    "startMs": 3700.0,
+    "endMs": 4200.0,
+    "timestampMs": 3950.0,
+    "confidence": 0.9983
+  },
+  {
+    "text": "block",
+    "startMs": 4200.0,
+    "endMs": 4520.0,
+    "timestampMs": 4359.999999999999,
+    "confidence": 0.9873
+  },
+  {
+    "text": "the",
+    "startMs": 4520.0,
+    "endMs": 4760.0,
+    "timestampMs": 4640.0,
+    "confidence": 0.9961
+  },
+  {
+    "text": "light.",
+    "startMs": 4760.0,
+    "endMs": 5060.0,
+    "timestampMs": 4910.0,
+    "confidence": 0.9985
+  },
+  {
+    "text": "But",
+    "startMs": 5320.0,
+    "endMs": 5560.0,
+    "timestampMs": 5439.999999999999,
+    "confidence": 0.9922
+  },
+  {
+    "text": "your",
+    "startMs": 5560.0,
+    "endMs": 5740.0,
+    "timestampMs": 5650.0,
+    "confidence": 0.9971
+  },
+  {
+    "text": "brain",
+    "startMs": 5740.0,
+    "endMs": 6080.0,
+    "timestampMs": 5910.0,
+    "confidence": 0.9985
+  },
+  {
+    "text": "also",
+    "startMs": 6080.0,
+    "endMs": 6460.0,
+    "timestampMs": 6270.0,
+    "confidence": 0.9907
+  },
+  {
+    "text": "turns",
+    "startMs": 6460.0,
+    "endMs": 6940.0,
+    "timestampMs": 6700.0,
+    "confidence": 0.998
+  },
+  {
+    "text": "down",
+    "startMs": 6940.0,
+    "endMs": 7280.0,
+    "timestampMs": 7110.0,
+    "confidence": 0.998
+  },
+  {
+    "text": "its",
+    "startMs": 7280.0,
+    "endMs": 7520.0,
+    "timestampMs": 7400.0,
+    "confidence": 0.9673
+  },
+  {
+    "text": "response",
+    "startMs": 7520.0,
+    "endMs": 7960.0,
+    "timestampMs": 7740.0,
+    "confidence": 0.9976
+  },
+  {
+    "text": "during",
+    "startMs": 7960.0,
+    "endMs": 8280.0,
+    "timestampMs": 8119.999999999999,
+    "confidence": 0.998
+  },
+  {
+    "text": "a",
+    "startMs": 8280.0,
+    "endMs": 8460.0,
+    "timestampMs": 8370.000000000002,
+    "confidence": 0.9863
+  },
+  {
+    "text": "blink,",
+    "startMs": 8460.0,
+    "endMs": 8760.0,
+    "timestampMs": 8610.0,
+    "confidence": 0.9995
+  },
+  {
+    "text": "helping",
+    "startMs": 9200.0,
+    "endMs": 9540.0,
+    "timestampMs": 9370.0,
+    "confidence": 0.9912
+  },
+  {
+    "text": "your",
+    "startMs": 9540.0,
+    "endMs": 9800.0,
+    "timestampMs": 9670.0,
+    "confidence": 0.9941
+  },
+  {
+    "text": "view",
+    "startMs": 9800.0,
+    "endMs": 10060.0,
+    "timestampMs": 9930.0,
+    "confidence": 0.9956
+  },
+  {
+    "text": "feel",
+    "startMs": 10060.0,
+    "endMs": 10380.0,
+    "timestampMs": 10220.0,
+    "confidence": 0.9946
+  },
+  {
+    "text": "continuous.",
+    "startMs": 10380.0,
+    "endMs": 10880.0,
+    "timestampMs": 10630.0,
+    "confidence": 0.9976
+  }
+]

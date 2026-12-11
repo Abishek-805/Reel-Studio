@@ -17,7 +17,7 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
 | **4. Vector Artwork & Palette Craft** | `draw-better-svg` + `visual-director` + `comfyui-art` | 4-pass construction (solids -> cross-contours -> warm light / cool shadow), `audit_svg.py` / `path_audit.py` |
 | **5. Character Animation & Rigging** | `animation-2d` + `SvgCharacterRig.tsx` (+ `animation-3d` selective) | Adapted from `svg-character-animator`: `Idle×Morph` blend (`0.1` over `40%` sine), `50% 100%` pivots, face-group sync, joint arcs |
 | **6. Video Production & Compositing** | `remotion-best-practices` (`remotion-markup`, `remotion-render`) & HyperFrames | Audio is clock; cue timestamps drive React visuals inside `video-engine/` (`--concurrency=2`) |
-| **7. Expressive Local Narration** | `narration-direction` + `voice-production` (`scripts/voice_pipeline.py`) | Offline CPU `Kokoro-82M` / `Chatterbox-Turbo-ONNX` / `Piper` ONLY; strict Whisper raw `verify_spoken_completeness` |
+| **7. Expressive Local Narration** | `narration-direction` + `voice-production` (`scripts/voice_pipeline.py`) | Preserve CPU Kokoro/Chatterbox/Piper; opt-in experimental engines remain isolated. Raw completeness before reconciliation; human narrator approval |
 | **8. Editing Rhythm & Sound Design** | `motion-design-craft` + `sound-design` (`scripts/sound_design.py --mood`) + `captions` | Cut on action, exits ~70% faster than entrances, anti-AI-slop rules, `-16 LUFS` voice + mood-matched ducked BGM |
 | **9. Quality Control & Security Gate** | `video-quality-check` + `scripts/studio_tools/audit_studio_project.mjs` | Child/Student/Adult comprehension + 15-criterion scorecard + zero `Math.random()` + `ffprobe` + PNG frame inspection |
 | **10. Publishing & Studio Management** | `production/production-queue.json` + `publishing.md` | Never auto-publish; copy to `exports/` or mark `Published` strictly after explicit human confirmation |
@@ -31,3 +31,27 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
   3. `.\.venv\Scripts\python.exe .agents\skills\draw-better-svg\scripts\audit_svg.py <svg_path> --json` *(when generating standalone SVGs)*
   4. `cd video-engine && npm run lint`
   5. `node scripts\studio_tools\audit_studio_project.mjs --project projects\<slug> --comp-dir video-engine\src\projects\<slug> --video projects\<slug>\renders\<file>.mp4`
+
+## Integration and rule precedence
+
+- For repository decisions, licenses, example-review limits and exact source pins,
+  read [the comparison report](../../../references/github-skill-comparison-report.md).
+- Verify skills and pins with `python scripts/studio_tools/check_skill_integration.py`.
+  Project-local `.agents/skills/<name>/SKILL.md` is the discovery location; new
+  skills become available on the next turn. Do not duplicate them globally.
+- The user brief and workspace guardrails govern adaptations. Story-led clarity
+  takes priority over marketing formulas, fixed durations or hook-tool scores.
+  A 10–15s integration preview does not change full-story duration guidance.
+- Audio timestamps govern cuts and captions; music beats support that clock.
+  Exit timing is a motion recipe, not a rule for biological motion. Use frame-driven
+  joints rather than upstream rAF/GSAP loops.
+- Use components only when they explain. No mandatory cards, progress bars,
+  CTA endings, paid-provider setup, separate review servers or cloud publishing.
+- Draft publishing metadata and source notes locally. Publish only with explicit
+  authorization; record actual supplied analytics only. Preflight is not approval.
+- The pistol-shrimp benchmark retains its pending narrator/style gates. This
+  integration preview does not approve it or authorize other-project rerenders.
+
+Hook lint is advisory for science: when a clear visual question scores poorly on
+marketing stakes/numbers, document the editorial reason and use scriptcheck
+`--hook-min 0` for spoken-text hygiene. Never add false stakes or rates to pass.

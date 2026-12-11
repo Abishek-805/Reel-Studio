@@ -1,0 +1,48 @@
+{
+  "engine": "Qwen 0.6B CustomVoice (experimental)",
+  "voice": "Ryan",
+  "nativeInstructionControl": false,
+  "delivery": "Generated as one connected take; cue direction is editorial, not unsupported model controls",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "curious conversational",
+      "purpose": "Notice the familiar blink mystery",
+      "emphasize": [
+        "blink",
+        "flash black"
+      ],
+      "rhythm": "one connected question",
+      "pause_after": 0.5,
+      "visual_sync": "Lid closes at 1.39s; hold the question",
+      "text": "Why doesn't every blink make the world flash black?"
+    },
+    {
+      "beat": "physical mechanism",
+      "emotion": "clear warm explanation",
+      "purpose": "Separate lid occlusion from neural response",
+      "emphasize": [
+        "block",
+        "light"
+      ],
+      "rhythm": "brief direct phrase",
+      "pause_after": 0.26,
+      "visual_sync": "Close-up at 3.4s, lid blocks rays at 4.3s",
+      "text": "Your eyelids block the light."
+    },
+    {
+      "beat": "neural contribution and payoff",
+      "emotion": "restrained discovery",
+      "purpose": "Introduce blink suppression without a literal snapshot theory",
+      "emphasize": [
+        "brain",
+        "turns down",
+        "continuous"
+      ],
+      "rhythm": "connected clause with breath before helping",
+      "pause_after": 0,
+      "visual_sync": "Cutaway 5.3s; attenuation 6.5\u20137.4s, replay blink 8.48s, return open view",
+      "text": "But your brain also turns down its response during a blink, helping your view feel continuous."
+    }
+  ]
+}

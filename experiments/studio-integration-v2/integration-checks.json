@@ -1,0 +1,44 @@
+[
+  {
+    "test": "stale audio rejected",
+    "returncode": 1,
+    "expected": 1,
+    "pass": true,
+    "output": "[FAIL] Audio manifest: Stale audio: audio.wav\n"
+  },
+  {
+    "test": "matching audio accepted",
+    "returncode": 0,
+    "expected": 0,
+    "pass": true,
+    "output": "[PASS] Audio asset hashes match the reviewed manifest\n[OK] UnknownEnergy studio audit passed.\n"
+  },
+  {
+    "test": "nondeterministic composition rejected",
+    "returncode": 1,
+    "expected": 1,
+    "pass": true,
+    "output": "[FAIL] Nondeterministic animation call (Math.random/Date.now) in bad.ts\n"
+  },
+  {
+    "test": "wrong video specs rejected",
+    "returncode": 1,
+    "expected": 1,
+    "pass": true,
+    "output": "[FAIL] Expected 1080x1920, got 32x32\n[FAIL] Expected 30 FPS\n[FAIL] MP4 missing audio stream\n[INFO] Probed h264 32x32 24/1, no-audio, 0.25s\n"
+  },
+  {
+    "test": "valid rendered preview accepted",
+    "returncode": 0,
+    "expected": 0,
+    "pass": true,
+    "output": "[INFO] Probed h264 1080x1920 30/1, aac, 13.42s\n[OK] UnknownEnergy studio audit passed.\n"
+  },
+  {
+    "test": "skills and reviewed pins",
+    "returncode": 0,
+    "expected": 0,
+    "pass": true,
+    "output": "{\n  \"skills\": [\n    \"unknownenergy-studio\",\n    \"draw-better-svg\",\n    \"motion-design-craft\",\n    \"scriptwriter\",\n    \"visual-director\",\n    \"voice-production\",\n    \"animation-2d\"\n  ],\n  \"pinsChecked\": 8,\n  \"errors\": [],\n  \"scope\": \"Filesystem discovery layout and source evidence; live session catalog refreshes on a later turn\"\n}\n"
+  }
+]

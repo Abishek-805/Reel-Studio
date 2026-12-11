@@ -1,0 +1,22 @@
+{
+  "output": "experiments/studio-integration-v2/logs/render-final",
+  "stages": [
+    {
+      "name": "preview-render",
+      "cwd": "video-engine",
+      "gpu": true,
+      "minimum_free_mib": 600,
+      "minimum_free_ram_mib": 1800,
+      "timeout_seconds": 600,
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/studio-integration-experimental.tsx",
+        "StudioIntegrationBlinkV2",
+        "../projects/006-studio-experiment-blink/renders/preview-skills-integration-v1.mp4",
+        "--concurrency=2"
+      ]
+    }
+  ]
+}

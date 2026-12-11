@@ -1,0 +1,418 @@
+{
+  "language": "en",
+  "duration": 13.419,
+  "segments": [
+    {
+      "start": 0.08,
+      "end": 1.88,
+      "text": "Why doesn't every blink make",
+      "words": [
+        {
+          "word": "Why",
+          "start": 0.08,
+          "end": 0.6,
+          "probability": 0.8794
+        },
+        {
+          "word": "doesn't",
+          "start": 0.6,
+          "end": 0.92,
+          "probability": 0.9944
+        },
+        {
+          "word": "every",
+          "start": 0.92,
+          "end": 1.24,
+          "probability": 0.9937
+        },
+        {
+          "word": "blink",
+          "start": 1.24,
+          "end": 1.6,
+          "probability": 0.9951
+        },
+        {
+          "word": "make",
+          "start": 1.6,
+          "end": 1.88,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 1.88,
+      "end": 3.72,
+      "text": "the world flash black? Your",
+      "words": [
+        {
+          "word": "the",
+          "start": 1.88,
+          "end": 2.04,
+          "probability": 0.9956
+        },
+        {
+          "word": "world",
+          "start": 2.04,
+          "end": 2.28,
+          "probability": 0.9976
+        },
+        {
+          "word": "flash",
+          "start": 2.28,
+          "end": 2.66,
+          "probability": 0.9927
+        },
+        {
+          "word": "black?",
+          "start": 2.66,
+          "end": 3.08,
+          "probability": 0.978
+        },
+        {
+          "word": "Your",
+          "start": 3.6,
+          "end": 3.72,
+          "probability": 0.9907
+        }
+      ]
+    },
+    {
+      "start": 3.72,
+      "end": 5.58,
+      "text": "eyelids block the light. But",
+      "words": [
+        {
+          "word": "eyelids",
+          "start": 3.72,
+          "end": 4.2,
+          "probability": 0.998
+        },
+        {
+          "word": "block",
+          "start": 4.2,
+          "end": 4.54,
+          "probability": 0.9941
+        },
+        {
+          "word": "the",
+          "start": 4.54,
+          "end": 4.78,
+          "probability": 0.9976
+        },
+        {
+          "word": "light.",
+          "start": 4.78,
+          "end": 5.04,
+          "probability": 0.9985
+        },
+        {
+          "word": "But",
+          "start": 5.3,
+          "end": 5.58,
+          "probability": 0.9961
+        }
+      ]
+    },
+    {
+      "start": 5.58,
+      "end": 7.28,
+      "text": "your brain also turns down",
+      "words": [
+        {
+          "word": "your",
+          "start": 5.58,
+          "end": 5.76,
+          "probability": 0.9956
+        },
+        {
+          "word": "brain",
+          "start": 5.76,
+          "end": 6.08,
+          "probability": 0.9971
+        },
+        {
+          "word": "also",
+          "start": 6.08,
+          "end": 6.48,
+          "probability": 0.9854
+        },
+        {
+          "word": "turns",
+          "start": 6.48,
+          "end": 6.94,
+          "probability": 0.9971
+        },
+        {
+          "word": "down",
+          "start": 6.94,
+          "end": 7.28,
+          "probability": 0.9961
+        }
+      ]
+    },
+    {
+      "start": 7.28,
+      "end": 8.76,
+      "text": "its response during a blink,",
+      "words": [
+        {
+          "word": "its",
+          "start": 7.28,
+          "end": 7.5,
+          "probability": 0.9702
+        },
+        {
+          "word": "response",
+          "start": 7.5,
+          "end": 7.98,
+          "probability": 0.9956
+        },
+        {
+          "word": "during",
+          "start": 7.98,
+          "end": 8.28,
+          "probability": 0.9976
+        },
+        {
+          "word": "a",
+          "start": 8.28,
+          "end": 8.46,
+          "probability": 0.9868
+        },
+        {
+          "word": "blink,",
+          "start": 8.46,
+          "end": 8.76,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 9.16,
+      "end": 10.92,
+      "text": "helping your view feel continuous.",
+      "words": [
+        {
+          "word": "helping",
+          "start": 9.16,
+          "end": 9.54,
+          "probability": 0.9966
+        },
+        {
+          "word": "your",
+          "start": 9.54,
+          "end": 9.8,
+          "probability": 0.9922
+        },
+        {
+          "word": "view",
+          "start": 9.8,
+          "end": 10.06,
+          "probability": 0.9932
+        },
+        {
+          "word": "feel",
+          "start": 10.06,
+          "end": 10.38,
+          "probability": 0.9932
+        },
+        {
+          "word": "continuous.",
+          "start": 10.38,
+          "end": 10.92,
+          "probability": 0.9971
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.08,
+      "end": 0.6,
+      "probability": 0.8794
+    },
+    {
+      "word": "doesn't",
+      "start": 0.6,
+      "end": 0.92,
+      "probability": 0.9944
+    },
+    {
+      "word": "every",
+      "start": 0.92,
+      "end": 1.24,
+      "probability": 0.9937
+    },
+    {
+      "word": "blink",
+      "start": 1.24,
+      "end": 1.6,
+      "probability": 0.9951
+    },
+    {
+      "word": "make",
+      "start": 1.6,
+      "end": 1.88,
+      "probability": 0.9976
+    },
+    {
+      "word": "the",
+      "start": 1.88,
+      "end": 2.04,
+      "probability": 0.9956
+    },
+    {
+      "word": "world",
+      "start": 2.04,
+      "end": 2.28,
+      "probability": 0.9976
+    },
+    {
+      "word": "flash",
+      "start": 2.28,
+      "end": 2.66,
+      "probability": 0.9927
+    },
+    {
+      "word": "black?",
+      "start": 2.66,
+      "end": 3.08,
+      "probability": 0.978
+    },
+    {
+      "word": "Your",
+      "start": 3.6,
+      "end": 3.72,
+      "probability": 0.9907
+    },
+    {
+      "word": "eyelids",
+      "start": 3.72,
+      "end": 4.2,
+      "probability": 0.998
+    },
+    {
+      "word": "block",
+      "start": 4.2,
+      "end": 4.54,
+      "probability": 0.9941
+    },
+    {
+      "word": "the",
+      "start": 4.54,
+      "end": 4.78,
+      "probability": 0.9976
+    },
+    {
+      "word": "light.",
+      "start": 4.78,
+      "end": 5.04,
+      "probability": 0.9985
+    },
+    {
+      "word": "But",
+      "start": 5.3,
+      "end": 5.58,
+      "probability": 0.9961
+    },
+    {
+      "word": "your",
+      "start": 5.58,
+      "end": 5.76,
+      "probability": 0.9956
+    },
+    {
+      "word": "brain",
+      "start": 5.76,
+      "end": 6.08,
+      "probability": 0.9971
+    },
+    {
+      "word": "also",
+      "start": 6.08,
+      "end": 6.48,
+      "probability": 0.9854
+    },
+    {
+      "word": "turns",
+      "start": 6.48,
+      "end": 6.94,
+      "probability": 0.9971
+    },
+    {
+      "word": "down",
+      "start": 6.94,
+      "end": 7.28,
+      "probability": 0.9961
+    },
+    {
+      "word": "its",
+      "start": 7.28,
+      "end": 7.5,
+      "probability": 0.9702
+    },
+    {
+      "word": "response",
+      "start": 7.5,
+      "end": 7.98,
+      "probability": 0.9956
+    },
+    {
+      "word": "during",
+      "start": 7.98,
+      "end": 8.28,
+      "probability": 0.9976
+    },
+    {
+      "word": "a",
+      "start": 8.28,
+      "end": 8.46,
+      "probability": 0.9868
+    },
+    {
+      "word": "blink,",
+      "start": 8.46,
+      "end": 8.76,
+      "probability": 0.999
+    },
+    {
+      "word": "helping",
+      "start": 9.16,
+      "end": 9.54,
+      "probability": 0.9966
+    },
+    {
+      "word": "your",
+      "start": 9.54,
+      "end": 9.8,
+      "probability": 0.9922
+    },
+    {
+      "word": "view",
+      "start": 9.8,
+      "end": 10.06,
+      "probability": 0.9932
+    },
+    {
+      "word": "feel",
+      "start": 10.06,
+      "end": 10.38,
+      "probability": 0.9932
+    },
+    {
+      "word": "continuous.",
+      "start": 10.38,
+      "end": 10.92,
+      "probability": 0.9971
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 3.8471634000006816,
+  "device": "cuda"
+}

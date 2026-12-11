@@ -1,0 +1,27 @@
+[
+  {
+    "time_s": 1.39,
+    "type": "soft_tap",
+    "volume": 0.07
+  },
+  {
+    "time_s": 3.4,
+    "type": "whoosh",
+    "volume": 0.045
+  },
+  {
+    "time_s": 4.25,
+    "type": "soft_tap",
+    "volume": 0.08
+  },
+  {
+    "time_s": 5.35,
+    "type": "whoosh",
+    "volume": 0.045
+  },
+  {
+    "time_s": 8.5,
+    "type": "soft_tap",
+    "volume": 0.07
+  }
+]

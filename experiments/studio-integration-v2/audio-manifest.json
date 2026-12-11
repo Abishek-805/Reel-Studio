@@ -1,0 +1,28 @@
+{
+  "narration": {
+    "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "speaker": "Ryan",
+    "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+    "device": "cuda",
+    "load_seconds": 7.314203599999928,
+    "total_seconds": 47.838308999999754,
+    "dtype": "bfloat16",
+    "audio_seconds": 11.76,
+    "instruction_control": false,
+    "peak_torch_allocated_mib": 2309.328125,
+    "model_license": "Apache-2.0",
+    "reference_recording": "none; built-in speaker",
+    "text_sha256": "299cc30e1437755ddf686baeb57414ce3e7461a57138644ba50909ada999218b",
+    "spokenCompletenessEvidence": "narration-verification.json"
+  },
+  "assets": [
+    {
+      "path": "artifacts/narration-raw.wav",
+      "sha256": "6dbe77bb3f0db80c93a68cc253a22501fab93f65dffde72ad2893cca3ebdde17"
+    },
+    {
+      "path": "../../video-engine/public/studio-integration-v2/master_audio.wav",
+      "sha256": "fb6a98344bd31925974dfd26dce113bdd076c6fae1bdd21ef65f6e8f86a05bfe"
+    }
+  ]
+}

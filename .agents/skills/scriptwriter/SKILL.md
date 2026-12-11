@@ -39,3 +39,15 @@ Before drafting a single line of voiceover, answer all 8 questions:
 - **Hooks (`hooks.md`):** Draft `5+` distinct curiosity openings for new topics (`2+` for revisions). Never use *"Did you know..."*, *"Have you ever wondered..."*, *"In today's video..."*, *"You won't believe..."*, or slow logo intros.
 - **Zero-Jargon Voiceover:** Speak like a curious, warm storyteller using everyday words and natural contractions. Explain one idea per beat; save technical taxonomy/terminology (`shrimpoluminescence`, `cryoprotectants`) for YouTube descriptions & pinned comments unless intuitive context makes a simple label fun.
 - **Analogy Accuracy:** Never stretch an analogy into scientific falsehood; if an analogy has an exception (*e.g., extracellular ice still freezes around frog cells*), clarify it cleanly.
+
+## Consolidated short-form review
+
+Adapted from MIT Vyral hook guidance (pin and notice in `references/upstream-pins.json`
+and `UPSTREAM_ATTRIBUTION.md`). Specify what viewers see, hear and read in the hook;
+those layers should ask the same question. Test distinct angles, reveal one causal
+step at a time, and pay off the exact opening question.
+
+Use `scripts/studio_tools/hookscore.py` and `scriptcheck.py` as offline lint aids.
+Scores describe text heuristics; they do not predict retention or override science.
+Do not insert a number just to raise specificity, copy creator hooks, promise views,
+or inherit unsourced platform-algorithm claims from marketing skill packs.

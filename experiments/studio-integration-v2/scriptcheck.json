@@ -1,0 +1,8 @@
+{
+ "words": 30,
+ "paragraphs": 1,
+ "errors": [],
+ "warnings": [
+  "no turn near the middle - a question or a reversal around 45% resets attention"
+ ]
+}

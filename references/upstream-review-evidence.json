@@ -1,0 +1,1336 @@
+{
+  "reviewDate": "2026-12-12",
+  "method": "Read-only commit/tree API and pinned raw source, representative file review, no upstream installers or full stacks executed",
+  "repositories": [
+    {
+      "repo": "akramania/buat-video-motion-grafik",
+      "commit": "7a533d41ec43e7f31740de6634b2be598e9d5b15",
+      "commitDate": "2026-11-07T08:50:28Z",
+      "message": "Merge pull request #4 from akramania/all-styles-20261107",
+      "treeTruncated": false,
+      "fileCount": 298,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "bytes": 125494,
+          "sha256": "9fb0eb0a0563e9b991629a59cdd3ba8cb5e66ea91718a09cb8d52c32924c7cac"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 61363,
+          "sha256": "ac1bdce3d9a8c337e3e861b50ba53e064299cc6514ea5e5d8638a55a68a062fb"
+        },
+        {
+          "path": "package.json",
+          "bytes": 1196,
+          "sha256": "6aa037596415880bf3871d8fba07d6a2ddbfdb46d348d9fcdf609e00bec56ed7"
+        },
+        {
+          "path": "assets/motion_array/render_motion.mjs",
+          "bytes": 4027,
+          "sha256": "2a31e7fda5fc7d40a96e827afaa4b1561f3d403b83b892c2f764a2dc2ad3aaef"
+        },
+        {
+          "path": "assets/motion_presets/render.py",
+          "bytes": 11068,
+          "sha256": "94f80565329ff4d8b3f78e730edc0e9327456af416cbaf37d115b5356b24fa8e"
+        },
+        {
+          "path": "scripts/check_video_modules.mjs",
+          "bytes": 1461,
+          "sha256": "13c380897b50d777762cf0c9b6b2092462470559a4f33938be89d7a380c0b08d"
+        },
+        {
+          "path": "assets/director_critic_examples/critic-ledger.example.md",
+          "bytes": 376,
+          "sha256": "cf8788101e9c5b5c173ddbee97e7930ec7bcbb365098079efd2c694ae6cbaa55"
+        },
+        {
+          "path": "assets/director_critic_examples/qa-report.example.json",
+          "bytes": 483,
+          "sha256": "6cb6e2fb9a1af3a9cb882fd2d0d859ce494fa9182cede4dde9116565692a55fc"
+        },
+        {
+          "path": "assets/director_critic_examples/timing.example.json",
+          "bytes": 729,
+          "sha256": "c86f50210b2b6fb4fadf9f6a2e0838f73f735281b9f209d9eb4916017371906f"
+        }
+      ]
+    },
+    {
+      "repo": "arlinamid/draw-better-svg",
+      "commit": "5e65ee36fb4ad431267defcac268b020d096d7f4",
+      "commitDate": "2026-10-09T17:10:44Z",
+      "message": "Release v1.3.0",
+      "treeTruncated": false,
+      "fileCount": 94,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1077,
+          "sha256": "ba4dcf06f5041049fb5664bc3ea8ff5a36357438e67c40be69f61743f3f9115e"
+        },
+        {
+          "path": "README.md",
+          "bytes": 10309,
+          "sha256": "3c910e00f77296eebdb0dd1221e06609ef50427910d3e5391250e0399a459f87"
+        },
+        {
+          "path": "package.json",
+          "bytes": 710,
+          "sha256": "2eda1df3479338f6c7cc0d880e5a89c703a1933ab5e5fd85e5987db89e58e162"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/SKILL.md",
+          "bytes": 11153,
+          "sha256": "939b47dcc4e05af76e677384e2b625179b5fc16e65c9a63e18d8637ba607e9e1"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/scripts/audit_svg.py",
+          "bytes": 7285,
+          "sha256": "37faa995df3dac1de378791627c6f15ac0bae92cd61c41ae72353da0158ddc18"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/scripts/path_audit.py",
+          "bytes": 21245,
+          "sha256": "20da413673767824d1143d200f07895cac9d7317e1964d902d4ab0906071e31f"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/scripts/render_review.mjs",
+          "bytes": 1784,
+          "sha256": "24db6e3a6a720a0e90bab6b753745ff02c4f9a1d421ac5b3d1a9fe45ab156944"
+        },
+        {
+          "path": "examples/README.md",
+          "bytes": 1847,
+          "sha256": "7d75242be47ddfec37c73a7bcc55fc5f62fbf24cc3b40d3dcca019055ef25ccb"
+        },
+        {
+          "path": "examples/bicycle-boy/README.md",
+          "bytes": 3648,
+          "sha256": "6d9647b8083ed4f0b73f04de49e71161fcc231c5951a37d4a15b9b130987bf85"
+        },
+        {
+          "path": "examples/bicycle-boy/boy-bike.svg",
+          "bytes": 26151,
+          "sha256": "cf5d41565390dfe753f04d427b4e0c45427d4dc531096921aa4525037dfe963c"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/ecosystem.md",
+          "bytes": 8648,
+          "sha256": "f23b87cdb96136d1e9ccf98fe82a92cad5887011dfa8892a0aaa8c2496898f5b"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/effects.md",
+          "bytes": 10269,
+          "sha256": "ff9d07597d4e24ce131f882eb1a74b4333cdf09ef96cfed25412615e7adec940"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/form-and-light.md",
+          "bytes": 16582,
+          "sha256": "cdd164bb5ab1584819d6f02e0a0666690bd39edbd4fe34e4e839cf546eb7ea49"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/joints-and-faces.md",
+          "bytes": 11073,
+          "sha256": "83c9aecce6e3e1ef2f24da0526888ea188871998e039cbbe37f1f375eef06e26"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/motion.md",
+          "bytes": 13160,
+          "sha256": "0fa597b9a5674cf872346a6c775cbb3a92b487c9bef858e4ae9a4e99b12fb7c7"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/prompting-guide.md",
+          "bytes": 12141,
+          "sha256": "ce68347aec6e109a85b4173ce7a7407be119e07d5b4e8fe34d90b031871fdaa1"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/review-and-repair.md",
+          "bytes": 13830,
+          "sha256": "be62e83b189a6278af5240a93b1c23b04115f6a7f967eb1fdc56d52fab58c043"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/scripting-guide.md",
+          "bytes": 17346,
+          "sha256": "20ff4211ba598d762f9ae68c86a5c5da82826c9441227051292cdedf30c08687"
+        },
+        {
+          "path": "plugins/draw-better-svg/skills/draw-better-svg/references/taxonomy.md",
+          "bytes": 6762,
+          "sha256": "16da424320f8fb6a776fca5ed1998fbbe8491acf97cfe41931c8aefd8930613b"
+        }
+      ]
+    },
+    {
+      "repo": "captjt/skill-tts",
+      "commit": "51ff049aa1c8c811fec12b1ebf6230456aa60536",
+      "commitDate": "2026-10-15T15:52:03Z",
+      "message": "Update README.md",
+      "treeTruncated": false,
+      "fileCount": 58,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1070,
+          "sha256": "2179e29533a53b1f6bc537a90880d3afa81cea0f887721a81ebba21bdc5610aa"
+        },
+        {
+          "path": "README.md",
+          "bytes": 13093,
+          "sha256": "b119cd52d86c0cca11bbaa37e0afcdd18d30f4c5cc43cc1e70a578d0e3a912e8"
+        },
+        {
+          "path": "skills/tts/SKILL.md",
+          "bytes": 8018,
+          "sha256": "b9bbfd8fe947f12cd16af993c35520e90534d188a268d876fae13039759af343"
+        },
+        {
+          "path": "skills/tts/references/providers.md",
+          "bytes": 4985,
+          "sha256": "ee2d13b61c94aa00698bd47556441d8f3b41da13ae754b586f1b99ed3cbf51ef"
+        },
+        {
+          "path": "skills/tts/src/internal/pipeline/pipeline.go",
+          "bytes": 4194,
+          "sha256": "6f63a08c1d346b4453a3673b216d72f4234731cbbc57e6ecf2e0ef41e985c8ea"
+        },
+        {
+          "path": "skills/tts/src/render.go",
+          "bytes": 16578,
+          "sha256": "73cf04fe034dbdeed48a6f55076b5389440ce01ccf654c6cf76b79dce2ef37ec"
+        },
+        {
+          "path": "skills/tts/src/internal/audio/device_other.go",
+          "bytes": 74,
+          "sha256": "66fda5c7a9b5b1e551ce7db14e8c9654c141c858e4e4d07bd567641e712e44cf"
+        }
+      ]
+    },
+    {
+      "repo": "Develifture/reel-maker",
+      "commit": "56f6dc1e45c2b3b2fcb46aca4836a0975cda32b1",
+      "commitDate": "2026-10-05T21:31:29Z",
+      "message": "Improve search metadata and agent discovery",
+      "treeTruncated": false,
+      "fileCount": 12,
+      "reviewedFiles": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 1705,
+          "sha256": "7dcea43ec1ba9b87f11d6e03b547499227a1b29aaa92a4e7702159cc0e9bc2e7"
+        },
+        {
+          "path": "README.md",
+          "bytes": 14402,
+          "sha256": "585618f1e0def4a986d088a57e11136051301878475470912501b09b762eed4f"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 9561,
+          "sha256": "00cb073ff1dbb6eb0192edc19fd65d2167918ba0fe726f280ed4dc0f36342285"
+        },
+        {
+          "path": "scripts/features.py",
+          "bytes": 7594,
+          "sha256": "2c0af12467b4f4cc71befa91daa4a64ae5bf75da590708bccd2efd38ccf03822"
+        },
+        {
+          "path": "references/cta-and-caption.md",
+          "bytes": 3650,
+          "sha256": "16e54b09ea4887dd0a9f64b5193147711e5eb9355efed1838af52f448ee759bd"
+        },
+        {
+          "path": "references/evidence.md",
+          "bytes": 6606,
+          "sha256": "96a528bbdfc68f19276ea2533b0bac4a45e4752bc830e46533bf2f353ad32aeb"
+        },
+        {
+          "path": "references/hook-bank.md",
+          "bytes": 7729,
+          "sha256": "11e8d9b53c468af21de85ccd8e78abbb12442bb6132cf9c48047e2cbd506ad14"
+        }
+      ]
+    },
+    {
+      "repo": "DojoCodingLabs/remotion-superpowers",
+      "commit": "b784e09ad1d3e54c21db39878cacc72881edde7b",
+      "commitDate": "2026-12-06T04:45:39Z",
+      "message": "Log Q25: STATS_TOKEN source (#24)",
+      "treeTruncated": false,
+      "fileCount": 64,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1073,
+          "sha256": "1f88027eb3a319338ee6dd1dec5e7e7cdd6de45fc7dedccaf6db37434fce52ac"
+        },
+        {
+          "path": "README.md",
+          "bytes": 19737,
+          "sha256": "acea70f71532e17987d6cbc02fb72c9ee0231b3ab61696ff51d004975d224560"
+        },
+        {
+          "path": "skills/add-captions/SKILL.md",
+          "bytes": 6302,
+          "sha256": "a851b6d8d205797de72a23be8ca621cfcd0fcd12c5c8fa07de30c5219ddfcb21"
+        },
+        {
+          "path": "skills/add-music/SKILL.md",
+          "bytes": 4442,
+          "sha256": "c6a2e1fea4f804a393ce1a52639a48714ce32c68d11cac646f5c03169a53f81f"
+        },
+        {
+          "path": "skills/add-transitions/SKILL.md",
+          "bytes": 4493,
+          "sha256": "3a7216cec61608835077646bd3becb1bbc828936ea2d5cb435face772c0c43ba"
+        },
+        {
+          "path": "skills/add-voiceover/SKILL.md",
+          "bytes": 4411,
+          "sha256": "2f53b06028d7e8d2a415b3914090408125b16b873209b8387a3b441331d9590b"
+        },
+        {
+          "path": "scripts/check-mcp-server.sh",
+          "bytes": 1538,
+          "sha256": "16cc9af3d4ae22ad4296011667aeeca68ef94272bf9b2354c5780f84f9a44a24"
+        },
+        {
+          "path": "scripts/setup-check.sh",
+          "bytes": 4180,
+          "sha256": "756bf0de8c9e8267a8b05bfeecae018712786e0b4cbc4dd5209fe303a39ce9e6"
+        }
+      ]
+    },
+    {
+      "repo": "ersinkoc/AI-Video-Factory",
+      "commit": "4460b0f5e23cccb80ee417e25519dbd92057a678",
+      "commitDate": "2026-11-29T11:38:39Z",
+      "message": "Release v0.7.8",
+      "treeTruncated": false,
+      "fileCount": 684,
+      "reviewedFiles": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 5393,
+          "sha256": "e13c41c2e94decd5a015921b360a0bec40a266ca7544ebaf452d5abb7eb236f1"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1067,
+          "sha256": "e3cfb97b744f8391177244cd991b126875adac85d13b76d526a5fd603fcb548b"
+        },
+        {
+          "path": "README-TR.md",
+          "bytes": 19907,
+          "sha256": "960def54726a5165dd0e9e0a5b32e15f0a245ac16f50190c03ee13e14fc21310"
+        },
+        {
+          "path": "README.md",
+          "bytes": 18620,
+          "sha256": "48e57b76b69a7c9d03fdc45598c90f1534916a53bb21436b128a305785f2d3c5"
+        },
+        {
+          "path": "package.json",
+          "bytes": 2141,
+          "sha256": "4014f90fcbd5b5052c7b48665b055780efe22e64ceda3021754f3f08321d5b4b"
+        },
+        {
+          "path": "apps/studio/src/app/episodes/[id]/render-audit-card.tsx",
+          "bytes": 5701,
+          "sha256": "05356728964043e1d075ddebfdcf0bb8d876155b983c4278d6f457fda608b6d8"
+        },
+        {
+          "path": "apps/studio/src/app/episodes/[id]/voice-audit-card.tsx",
+          "bytes": 5536,
+          "sha256": "fcfcb684882d6cb692213074210081b09b8dd229321577f4f1b48cb9fbbf30a6"
+        },
+        {
+          "path": "apps/studio/test/client/render-audit.test.tsx",
+          "bytes": 8246,
+          "sha256": "18af427246f3b70ec95e1c15430b1bd11e80708eeff37691eda987e2ec5a50c4"
+        }
+      ]
+    },
+    {
+      "repo": "iamaanahmad/agents-video-editing-skills",
+      "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+      "commitDate": "2026-12-07T17:28:21Z",
+      "message": "docs: Add Spanish, Japanese, and Chinese translations of README",
+      "treeTruncated": false,
+      "fileCount": 34,
+      "reviewedFiles": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 1735,
+          "sha256": "b70a6cd46374c0473915fd202c091d4a23c0ea35d6ff349a2a0ff748c530af55"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1097,
+          "sha256": "29b1aa03aed95107aa1058bbc123970b20c63e46ccf192a6a3bdf82ba16cdf60"
+        },
+        {
+          "path": "README.es.md",
+          "bytes": 8759,
+          "sha256": "d5a5f27038e184a9443eeb9f3a0d8034876c467f262c6a24f746e2768d8d6fb1"
+        },
+        {
+          "path": "README.ja.md",
+          "bytes": 10272,
+          "sha256": "4e66c4843b95b2785ef4b4396908857bfd4a820e00b286c6ffee07508c1dce27"
+        },
+        {
+          "path": "README.md",
+          "bytes": 10844,
+          "sha256": "5e08543086e3180396d94854e2e33d473af01a7686f72532eea96cc6af9ed527"
+        },
+        {
+          "path": "README.zh-CN.md",
+          "bytes": 7980,
+          "sha256": "5951c74a3796228580e5bc938e97fe4523055adedf3dff02361b3468dd9d39db"
+        },
+        {
+          "path": "package.json",
+          "bytes": 1241,
+          "sha256": "eb75a20130526556da53fcacf497eed46a0814eddbd83d709ec75d27f62bf798"
+        },
+        {
+          "path": "skills/audio-mixing/SKILL.md",
+          "bytes": 2991,
+          "sha256": "66acde6cb9897be5e2ac83adc50239bad3bbadfba9998a7cb10ff0af140aa809"
+        },
+        {
+          "path": "skills/captions-subtitles/SKILL.md",
+          "bytes": 4140,
+          "sha256": "f4a6cb4f0fedbb9e3a7a20f6d45ba7500be7cd32c50c1febef088c55bbe540f2"
+        },
+        {
+          "path": "skills/ffmpeg-essentials/SKILL.md",
+          "bytes": 5016,
+          "sha256": "87057a21ea007b579359a935efbcef10c93f700ae98e1413c1e93853a646017d"
+        },
+        {
+          "path": "skills/motion-design-craft/SKILL.md",
+          "bytes": 3492,
+          "sha256": "8cb3000ae80bd42604faf68b25d7cbaab89d6286af74f0859e8a50bec5f631de"
+        },
+        {
+          "path": "skills/video-qa/SKILL.md",
+          "bytes": 2920,
+          "sha256": "7cf1825dd06897448c99baf9561f47564f0884793c9c3c8b44a5917d980a9571"
+        }
+      ]
+    },
+    {
+      "repo": "madhavsomani/animation-skills",
+      "commit": "d2b562dd4a0aa1a8cf7d6a35b6719318cf372c51",
+      "commitDate": "2026-10-25T20:40:23Z",
+      "message": "Madhav's animation skills: 16 recipes built during his content-creation journey",
+      "treeTruncated": false,
+      "fileCount": 687,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1070,
+          "sha256": "9e27ff0717d328d7fb3a49e31611b0b5df0f7653c347c37d2bcfb9e8a21e5377"
+        },
+        {
+          "path": "README.md",
+          "bytes": 14188,
+          "sha256": "861f1348de73e4499bc7a5dacd12530e2f6a5cc106b042189e660b3be0277ad6"
+        },
+        {
+          "path": "skills/ai-demo-reel/SKILL.md",
+          "bytes": 7780,
+          "sha256": "6687f719ed3532fe89e6deb5a599e6de398f52e63abb3d4b82f6b8d9f53466e2"
+        },
+        {
+          "path": "skills/board-explainer/SKILL.md",
+          "bytes": 11237,
+          "sha256": "fabd80c7278eb4eb4b3c867f632f8316cbafcac7b93c71478dccbb8291b78746"
+        },
+        {
+          "path": "skills/canvas-explainer/SKILL.md",
+          "bytes": 9125,
+          "sha256": "12e564a4007e3645a21c507ae90e132d0146db4c413fa2c1108fbbbfef4fe940"
+        },
+        {
+          "path": "skills/case-file-explainer/SKILL.md",
+          "bytes": 10889,
+          "sha256": "dd253167354134afddc4f2f3d152c5d967092ee2988e77d06718c946755a8f7a"
+        },
+        {
+          "path": "skills/board-explainer/template/live/el_tts_v4.py",
+          "bytes": 1612,
+          "sha256": "8923dea3fe67e65377cf725d2802ecfca72e4caa5e4a49de7f67018b12ae61f6"
+        },
+        {
+          "path": "skills/canvas-explainer/template-remotion/render_ig.sh",
+          "bytes": 2112,
+          "sha256": "e14a85c28e35f1a491ca76ac3350334bace0e18f6423e7b1063906dc32f7c54c"
+        },
+        {
+          "path": "skills/case-file-explainer/scripts/tts_lines.py",
+          "bytes": 2221,
+          "sha256": "c832836386f084f0f5e7d58b53212f312c8fe3c34c9a3e3b3ee4d4f010bd9893"
+        },
+        {
+          "path": "skills/ai-demo-reel/references/implementation.md",
+          "bytes": 9991,
+          "sha256": "7b5753802cd2dca354619c4abc2419010066c82fccc23f75158a7eabea11697e"
+        },
+        {
+          "path": "skills/ai-demo-reel/references/production-workflow.md",
+          "bytes": 7913,
+          "sha256": "f94c3be50747971495612ea4fac4af9bcc6c2845a1a801514279dda67f26b533"
+        },
+        {
+          "path": "skills/ai-demo-reel/references/style-contract.md",
+          "bytes": 6669,
+          "sha256": "8426fb1c2f104c52ad5aa6cfae40af84a0d8d65ff9fd39e854512f58ac910e8e"
+        }
+      ]
+    },
+    {
+      "repo": "MengTo/Skills",
+      "commit": "ff2e339f75fcfcf4f331e0d87a674feebdf66c3b",
+      "commitDate": "2026-12-11T11:01:17Z",
+      "message": "Share the Slipstream caption, layered mapping and Blender lighting skills",
+      "treeTruncated": false,
+      "fileCount": 2399,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1064,
+          "sha256": "b2a071ba22fefd803f4e9d1f5c777dd79c62d191695586a1a73fd4d0ebd051c6"
+        },
+        {
+          "path": "README.md",
+          "bytes": 53418,
+          "sha256": "e5bc2bf3772cc9593fa752a714801c908488936a2e574b7977b8dcea3bb6f2c7"
+        },
+        {
+          "path": "agent-skills/3d/3d-cloth-material/SKILL.md",
+          "bytes": 9799,
+          "sha256": "c5a4a06037b65ae9958438462ef696cd15a7434b3a170d36a5e90e482edbbf3c"
+        },
+        {
+          "path": "agent-skills/3d/3d-construction-sequence/SKILL.md",
+          "bytes": 3753,
+          "sha256": "93127eeb59116e8eaa029c6885c1a3e0234151a4daa7ac731a7836cd58d107c4"
+        },
+        {
+          "path": "agent-skills/3d/3d-falling-leaves/SKILL.md",
+          "bytes": 5214,
+          "sha256": "63adf8b5ec0d96d397f56ff09facd9f68248f6ed881a2e05427f1c4e3ccf1d11"
+        },
+        {
+          "path": "agent-skills/3d/3d-feature-objects/SKILL.md",
+          "bytes": 2985,
+          "sha256": "a35d8f0db06158bee45f05913496af08b303169e1d8c0da1f6fa7d373880b23d"
+        },
+        {
+          "path": "agent-skills/3d/3d-ultra-realistic-water/references/check-creek.mjs",
+          "bytes": 626,
+          "sha256": "25b5ea719966b9e2f2c2e6f1bd128243b7ea19b18d6acf8764ce942adb707c49"
+        },
+        {
+          "path": "agent-skills/3d/endless-riding-parallax/examples/check.mjs",
+          "bytes": 774,
+          "sha256": "8dcbbd61c027c1f66453cf9f2f2f7ec05ecd2817352072f9d491cf076cbda238"
+        },
+        {
+          "path": "agent-skills/3d/ride-particles-and-clouds/examples/check.mjs",
+          "bytes": 783,
+          "sha256": "2ea461ff8ce054f16a736ec63cb0eec7f27413df510010e9f120ee6407f5a96f"
+        },
+        {
+          "path": "agent-skills/3d/3d-floorplan-intro/references/blueprint-plan-canvas.md",
+          "bytes": 5669,
+          "sha256": "3d052642ff146dee033c184b9bb2e0d1d3c8d846da973a528aa9b5506b9dbcc3"
+        },
+        {
+          "path": "agent-skills/3d/3d-floorplan-intro/references/origami-clay-fold.md",
+          "bytes": 4927,
+          "sha256": "e671b93fd92c9c7c69ef7454f7ead1eaf98c8f8568d614730e9030bd6728d4ca"
+        },
+        {
+          "path": "agent-skills/3d/3d-floorplan-intro/references/relief-props-and-perf.md",
+          "bytes": 4142,
+          "sha256": "1c7e623d30e1ed73737392dcdf27d5a728920a007974ecf81022bb278c0a1219"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-grainy-gouache/SKILL.md",
+          "bytes": 20962,
+          "sha256": "a43ee40bd82072ad35424183577c3f823a9df7fc70250103e520627e8c91e168"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-grainy-gouache/style.json",
+          "bytes": 14335,
+          "sha256": "1f8769b8219866a57de71ae54937bfeabc88c171c214fd725291c975bccf0218"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-grainy-gouache/scripts/gouache.mjs",
+          "bytes": 18750,
+          "sha256": "bde4c5d67868359f852b435563f7e9ec3b5301e66b8d9f635f7bb351b8319205"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-grainy-gouache/examples/cozy-commit.svg",
+          "bytes": 26247,
+          "sha256": "b58554e2e1403597e3cbef8d8722d18d307e80b315949c93f3c8f3197eb6fb1a"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-outlined-cartoon/SKILL.md",
+          "bytes": 18424,
+          "sha256": "2bfa28fdf6456316aa5bb4d161234251e233855ae35b698de5ee439a034edd2e"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-outlined-cartoon/style.json",
+          "bytes": 4427,
+          "sha256": "5aef37c9e29f278b4ce46431f91fda107f4251d3ad7a9419c9711b57c7bd4745"
+        },
+        {
+          "path": "agent-skills/illustration/illustration-outlined-cartoon/examples/designer.svg",
+          "bytes": 95310,
+          "sha256": "d3b2d758fd525d23ca32cb422e360e7e57ef714efbcb7ac7a34d06cfda9b95bb"
+        }
+      ]
+    },
+    {
+      "repo": "meshcode-ai/skills-video",
+      "commit": "e6a7e82b11d40041ca7423ab1a346e416f08138a",
+      "commitDate": "2026-09-13T06:54:25Z",
+      "message": "docs: add UTM tags to meshcode.ai links",
+      "treeTruncated": false,
+      "fileCount": 6,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 691,
+          "sha256": "0afbc470594d4d402812da46069db300de0d75c366825431b5b950b8bdf35c3d"
+        },
+        {
+          "path": "README.md",
+          "bytes": 4411,
+          "sha256": "13e383d83e97d5ff9d4e263ecfb804aa4066c0fa8d6efc11b92de067e5f4f9bb"
+        },
+        {
+          "path": "video-packaging/SKILL.md",
+          "bytes": 2508,
+          "sha256": "479bc17e809a4b2f270fad7199d48485ff209c535ad68b7fd644442411a79f75"
+        },
+        {
+          "path": "video-script/SKILL.md",
+          "bytes": 2813,
+          "sha256": "a51461d5a2c35e9b364d72014fc8c0fabfabdf9ad12307fc9bf4c3d36ae683f7"
+        },
+        {
+          "path": "video-shorts/SKILL.md",
+          "bytes": 3209,
+          "sha256": "dba7ba1e35531c691e9ccc3f88ec02fe9872e51b6798435af06f085fbc111c2b"
+        }
+      ]
+    },
+    {
+      "repo": "molauu/svg-character-animator",
+      "commit": "5ee1e7845caefe2c9ab51c64a2aa6f386e72ef5b",
+      "commitDate": "2026-08-19T05:45:22Z",
+      "message": "Improve documentation and preload studio examples",
+      "treeTruncated": false,
+      "fileCount": 35,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1063,
+          "sha256": "d21ee31f695e75cf9abf15f11a66d67117b9dd957431157a362827741a7a045c"
+        },
+        {
+          "path": "README.md",
+          "bytes": 11653,
+          "sha256": "5ceb97b1d3de929b43d7810212d7a6b5fae576cb52345b994a5c6fefadf66623"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 49983,
+          "sha256": "e48627f8dda9e1bd8273f80ac8b53123d7e5b7352238099943e8d2bf1c73e72d"
+        },
+        {
+          "path": "templates/MorphAnimator.jsx",
+          "bytes": 31358,
+          "sha256": "abbeb455cb3a7b4f09dc0ec451b459cad74d02dd8292461f98b5c46a9a97cccb"
+        },
+        {
+          "path": "examples/LICENSE.md",
+          "bytes": 453,
+          "sha256": "af641415823e3f5e41abce4e98aa10c15fa0b6e56d5cc8b632ccdc07083ac51a"
+        },
+        {
+          "path": "references/idle-animation-recipes.md",
+          "bytes": 14222,
+          "sha256": "8051160a18295e6ed0764b8039abc57a779d63fae9bb998b7200ecee16f3e09d"
+        },
+        {
+          "path": "references/ios-porting.md",
+          "bytes": 11805,
+          "sha256": "fd536eddb90297a2bb159d07cef6175c416ea5dcec09f073dc0e59db81268faa"
+        }
+      ]
+    },
+    {
+      "repo": "ninjasweb/video-engine-skill",
+      "commit": "cf35b05a9ecf3e878eff30c9ffaa8a911248d7c5",
+      "commitDate": "2026-10-27T21:32:12Z",
+      "message": "docs: subtitle rules as a general standard (digits in captions, karaoke, final-MP4 check)",
+      "treeTruncated": false,
+      "fileCount": 14,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "960bc1779567c3d37b64a09c9eba6f9674730227375dddccf76e8d2d0cb73903"
+        },
+        {
+          "path": "README.md",
+          "bytes": 2455,
+          "sha256": "6094d13314df952c3197c328a92f6da478b462cb38a245974a25dc28895d575d"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 14503,
+          "sha256": "fe0f55bde26f2e8b83ffbe38c220f401b94f2333328e8da89e1e45b31009a4cf"
+        },
+        {
+          "path": "references/animation-remotion.md",
+          "bytes": 4350,
+          "sha256": "08957377390cad702215c3dd9541f67e108baf3bb122f7d1971ba52332e618fc"
+        },
+        {
+          "path": "references/formats-and-niches.md",
+          "bytes": 2911,
+          "sha256": "e816e0a14059f5d2d4024e8ec23e160ed975495203d45f00a1c78f54772978ea"
+        },
+        {
+          "path": "references/project-layout.md",
+          "bytes": 5241,
+          "sha256": "14e8c7202b2fcc977a56214019fbf3e4a7445caaa86b611b60d50b8004ca286f"
+        }
+      ]
+    },
+    {
+      "repo": "ohade/narrated-explainer",
+      "commit": "abf62d56312777448222e945f25dee033861990e",
+      "commitDate": "2026-12-03T19:36:11Z",
+      "message": "Deck keys: a soft click on every press",
+      "treeTruncated": false,
+      "fileCount": 248,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1087,
+          "sha256": "7befeecc7f1e9ef9fcc85ab706ff9e6a2064bc76006f6b9bcd44d315a3a35ee3"
+        },
+        {
+          "path": "README.md",
+          "bytes": 8290,
+          "sha256": "67c13b841daf509df8a87409d678602fbde2386e10da39783291d2da715b9ca9"
+        },
+        {
+          "path": "pyproject.toml",
+          "bytes": 1028,
+          "sha256": "5d5d18bb904f769c09722ad0bdc224be6ef12b62c5ae7f89c9b978f944244644"
+        },
+        {
+          "path": "skills/narrated-explainer/SKILL.md",
+          "bytes": 3363,
+          "sha256": "ed2229cab052a1407de0384448cdb515dad5f016330681ef12a481c25b6b2289"
+        },
+        {
+          "path": "src/narrated_explainer/check.py",
+          "bytes": 3577,
+          "sha256": "864b3aab6c5e5dd914bdcf9aecefb022482d4ab1d8ee999d5c26336f87edc26a"
+        },
+        {
+          "path": "src/narrated_explainer/code_review/cue-check.mjs",
+          "bytes": 11371,
+          "sha256": "9cd4b683fbdd95707a7b7e533e0cc78fb314e258598f02e4eb579774f937bfbe"
+        },
+        {
+          "path": "src/narrated_explainer/code_review/render.py",
+          "bytes": 22040,
+          "sha256": "1dd82befd9f9896a4407d882957e755f88aaee8046e914b44f914ca1c34d091c"
+        },
+        {
+          "path": "examples/deadline-race/narration/manifest.json",
+          "bytes": 15535,
+          "sha256": "dd3aafb04c05edcfdca20b17cd8569c7341781a50db1d368c3e6be652e9b1e8a"
+        },
+        {
+          "path": "examples/deadline-race/story.json",
+          "bytes": 4689,
+          "sha256": "9ffbfe474bfc24e8fe278bd67dc41758c6c9e225e9652efc53eb7d1b344c4dac"
+        },
+        {
+          "path": "skills/narrated-explainer/references/delivery.md",
+          "bytes": 3706,
+          "sha256": "fc0dbe2ef45c549adcdd18b1a4ffc4e65a319cb189b1998f4390150fe6adf4ff"
+        }
+      ]
+    },
+    {
+      "repo": "QwenLM/Qwen3-TTS",
+      "commit": "022e286b98fbec7e1e916cb940cdf532cd9f488e",
+      "commitDate": "2026-03-17T06:38:41Z",
+      "message": "fix finetuning bug",
+      "treeTruncated": false,
+      "fileCount": 37,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 11343,
+          "sha256": "a44a6081c73ad75f0255bb2bb5cab74ef1829565a895a24e53a4f11290ab7655"
+        },
+        {
+          "path": "README.md",
+          "bytes": 60501,
+          "sha256": "51f4497e70e9ae024b10ee4bbcb470366f10592edeab56c58d2194ba2dadb745"
+        },
+        {
+          "path": "pyproject.toml",
+          "bytes": 1099,
+          "sha256": "3e82fcb21b9d48bba789a7c0a2c2dcb88ad60c4d297d60ae4575ee3eb4e4d5aa"
+        },
+        {
+          "path": "qwen_tts/__init__.py",
+          "bytes": 839,
+          "sha256": "ea52de59d070fde366467a6902d0edcfc1b0575b8c570a0c71020c41d6a593ed"
+        },
+        {
+          "path": "qwen_tts/__main__.py",
+          "bytes": 800,
+          "sha256": "7791bc1fe172af87902c52d83262aaf32f1029219a013db1df16dc6730501d97"
+        },
+        {
+          "path": "qwen_tts/cli/demo.py",
+          "bytes": 29160,
+          "sha256": "ea28e0930753e05cbdd53ab7bd90b7be81ab859549902771db15f0b3abfcd5eb"
+        },
+        {
+          "path": "examples/test_model_12hz_base.py",
+          "bytes": 6427,
+          "sha256": "73f7cba58548990a3a3f602db593fe8ae4516a81535cfe38e15943733928fb29"
+        },
+        {
+          "path": "examples/test_model_12hz_custom_voice.py",
+          "bytes": 2275,
+          "sha256": "70a6933d26f1bf951c30fb2c62030915c64c927c31eab1cf9a3a301abb8fb5b5"
+        },
+        {
+          "path": "examples/test_model_12hz_voice_design.py",
+          "bytes": 2546,
+          "sha256": "6d770da93ca10bb8c769c56d36a4b19ad215ac904f9c4b947c368bbff632978f"
+        },
+        {
+          "path": "qwen_tts/inference/qwen3_tts_model.py",
+          "bytes": 37121,
+          "sha256": "e1da450732857c1f5fe3e36ebab85db2f6dc6a48caaff6973f463384e30275e4"
+        }
+      ]
+    },
+    {
+      "repo": "remotion-dev/skills",
+      "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+      "commitDate": "2026-12-07T10:56:42Z",
+      "message": "Update template",
+      "treeTruncated": false,
+      "fileCount": 264,
+      "reviewedFiles": [
+        {
+          "path": "README.md",
+          "bytes": 3900,
+          "sha256": "f9a499940b6a8ac6d0cf0c28813a24d39c99f0c0ed91a1ce0c76cfae525c6e69"
+        },
+        {
+          "path": "package.json",
+          "bytes": 611,
+          "sha256": "33daa09214e2d84f9660dfc7102f362aaed8f1169d46ab17274167e400ba442b"
+        },
+        {
+          "path": "skills/remotion-best-practices/SKILL.md",
+          "bytes": 4787,
+          "sha256": "e5ca100fe59e22be63a8504c6dbf7952d5cce8fba4c6fa3eb3e105b3f31c6765"
+        },
+        {
+          "path": "skills/remotion-captions/SKILL.md",
+          "bytes": 1172,
+          "sha256": "04b16789eeb6e74418af19b2381ee5aa76f115a914a5f38458c211e4b089b245"
+        },
+        {
+          "path": "skills/remotion-create/SKILL.md",
+          "bytes": 3073,
+          "sha256": "7ddacd4f6b3e8d20403d70fab6cf71993c4a57ea00a97f84c719d518577ae4c3"
+        },
+        {
+          "path": "skills/remotion-docs/SKILL.md",
+          "bytes": 1374,
+          "sha256": "a6b5e4d744e2a90fa7c923b95e32f6e601d0b30d41f99b4c58c8ba08765a9e99"
+        },
+        {
+          "path": "skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+          "bytes": 1622,
+          "sha256": "8bb1b1a4bb1236c9b1be4db165be7c6f860db3374bff0ace300bc6b48b7a5ab4"
+        },
+        {
+          "path": "skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+          "bytes": 7954,
+          "sha256": "ef5e639352effffb6ae80764c5bfd885ef8e1697a6d5bc932c622df12fa03459"
+        },
+        {
+          "path": "skills/remotion-best-practices/remotion-maps/techniques/cesium/references/3d-troubleshooting.md",
+          "bytes": 6741,
+          "sha256": "c803fe443f5bab1a50408f1f6aa6aded7913577eaefcb586b320c5a96c391bf2"
+        }
+      ]
+    },
+    {
+      "repo": "resemble-ai/chatterbox",
+      "commit": "ab55923c27757c90cfcc407baa57dc25a7d25217",
+      "commitDate": "2026-11-04T18:48:10Z",
+      "message": "Update README (#581)",
+      "treeTruncated": false,
+      "fileCount": 66,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1067,
+          "sha256": "4248e910a928849fe5815a0f9236e17fa07768d95b9193212752c464b93d6caa"
+        },
+        {
+          "path": "README.md",
+          "bytes": 15885,
+          "sha256": "8e94dfd0a943d95dc2d24db51c71a6da2e3401563637409f26782e36a266b4ae"
+        },
+        {
+          "path": "pyproject.toml",
+          "bytes": 1328,
+          "sha256": "e1aab210e1eb6023a694a05e92ae4cbb08efa9510d295401303e90eec41d594f"
+        },
+        {
+          "path": "example_tts.py",
+          "bytes": 1391,
+          "sha256": "d0736f855d99c173977020fd9e5130d054465ae2117deaffaffde4de1aadcb4f"
+        },
+        {
+          "path": "example_tts_nano.py",
+          "bytes": 754,
+          "sha256": "ae99bf2c4f8cd0275aaff6326831da26ba13b54ae198943d642bda33d49f76de"
+        },
+        {
+          "path": "example_tts_turbo.py",
+          "bytes": 664,
+          "sha256": "4e2062e56140bd8113e22073026678e32572e2bd27b821491a0e7b8435a0a1b9"
+        }
+      ]
+    },
+    {
+      "repo": "sergebulaev/youtube-skills",
+      "commit": "ace74da11c417d112fe787c68d7982f525cf048e",
+      "commitDate": "2026-12-04T10:18:30Z",
+      "message": "v1.0.37: your own rules, a clean-context judge, and learning from your edits",
+      "treeTruncated": false,
+      "fileCount": 148,
+      "reviewedFiles": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 10692,
+          "sha256": "c1927d845066418c1664caf5a021ec68f8a76a600a9fdf1b54938e6f7e35f10d"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1070,
+          "sha256": "1a21cf7c208981ef516dcf2edb4517dab907b8dc94c2cfc523565c794ea8e148"
+        },
+        {
+          "path": "README.md",
+          "bytes": 24611,
+          "sha256": "b26496264b0d2809f68bae7e36a9668a60c91afd957ca220a2430ba25b8e7548"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 3414,
+          "sha256": "a3c8c44dedd46a631f6d2403d3395d06220d7ba0b08fb87ce3ecbdf8763c1334"
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 38,
+          "sha256": "6602f8cb4d70a2d3001dd4fb9b52965429afed672fa1c2880ffc93ce0b398aa3"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/SKILL.md",
+          "bytes": 3414,
+          "sha256": "a3c8c44dedd46a631f6d2403d3395d06220d7ba0b08fb87ce3ecbdf8763c1334"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/skills/yt-audience-insights/SKILL.md",
+          "bytes": 6009,
+          "sha256": "25ed687af87b69b0a09afc1d0f9282e4b3cf6f158604fe65717e69dc9b4407f5"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/skills/yt-channel-optimizer/SKILL.md",
+          "bytes": 7735,
+          "sha256": "94bc6d43ba986d0b95ac4d4aef6531d2b11005bb4c67b1f46b8261589939c034"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/skills/yt-community-post-writer/SKILL.md",
+          "bytes": 11508,
+          "sha256": "52012e8b64528d9d1a3979364cd3fd27e12d152985b43455028081e1af05ce2e"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/scripts/check_frontmatter.py",
+          "bytes": 3856,
+          "sha256": "f52ca33a25571e48acd6456f6e480eb069963fda585d06a741df0c21700b19ef"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/scripts/check_no_secrets.py",
+          "bytes": 4793,
+          "sha256": "199c5223ed7480fef30e18666564066baac8e46190ae39577216e0890af0e150"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/scripts/check_security_boundaries.py",
+          "bytes": 3922,
+          "sha256": "5e4bbdabfbe6897f083bffc73f65932b6ab2259a870fe1e8c8d80d948d5a0d5e"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/memory.example/README.md",
+          "bytes": 805,
+          "sha256": "0e5da3b559abc8fccc459e14a52cdbd3f42e00a349f9f9e077a74fdc6bea237a"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/memory.example/choices.md",
+          "bytes": 193,
+          "sha256": "416ac59d150acb6aa652f1bacfd4b4159bba6b192138213aa5e0b35fcde6bf79"
+        },
+        {
+          "path": ".codex-marketplace/youtube-skills/memory.example/gold/README.md",
+          "bytes": 534,
+          "sha256": "6942d416db03443dffca15f4c284d34020d7c27d5436a9948609b66bba09e8cc"
+        }
+      ]
+    },
+    {
+      "repo": "syi0808/svg-skills",
+      "commit": "61265b82d7800728a0c6521eb4cd89bc2b9451c2",
+      "commitDate": "2026-11-24T08:10:40Z",
+      "message": "Add upper-right and frontal gear lighting variants",
+      "treeTruncated": false,
+      "fileCount": 66,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1066,
+          "sha256": "0d4dd2ed18a03a2992af5b12a5f2893875fbe3b112609ffe73cec9d30938c166"
+        },
+        {
+          "path": "README.md",
+          "bytes": 13249,
+          "sha256": "fc09643bb28dded2913bbc8747b77ec00b5f31ec0400129e93ee48daeb73ea31"
+        },
+        {
+          "path": "illustration-plan/SKILL.md",
+          "bytes": 3898,
+          "sha256": "3272cbc509ebd0f24b55fc426e7b3e124df495fc5073ef10ca1b8ff6f0ce2251"
+        },
+        {
+          "path": "image-to-svg/SKILL.md",
+          "bytes": 8387,
+          "sha256": "6739efeae45b02425dd5c417e1d7b3514bbd5ad4813ff5942d2a29f10d0c3b05"
+        },
+        {
+          "path": "vector-illustration/SKILL.md",
+          "bytes": 8269,
+          "sha256": "c6a84ed5788a28d0975d97a59fbbee2d1b4a23e9c642d5a4b79d5817946620c3"
+        },
+        {
+          "path": "image-to-svg/scripts/compare_render.py",
+          "bytes": 3080,
+          "sha256": "ec994a5e5ca6e566a88be8f71f093ef22011b628ab10c80c6f9cfdce9cbc93bc"
+        },
+        {
+          "path": "image-to-svg/scripts/render_svg.py",
+          "bytes": 3779,
+          "sha256": "cb6ee8600daf7d2d2d44631757b4ca368dc2bfe11fcc0fd75ae043ed339ed53d"
+        },
+        {
+          "path": "vector-illustration/scripts/compare_render.py",
+          "bytes": 3080,
+          "sha256": "ec994a5e5ca6e566a88be8f71f093ef22011b628ab10c80c6f9cfdce9cbc93bc"
+        },
+        {
+          "path": "examples/mint-gear/converted.svg",
+          "bytes": 19676,
+          "sha256": "c3d9738ba5a2f2ddf922ffe929d3352c81b1f16cd65e31352446e46c2f3f059e"
+        },
+        {
+          "path": "examples/mint-gear/sky-blue-front.svg",
+          "bytes": 14415,
+          "sha256": "5d56a49e457a81e7b93d6857abd6549ec8872c2befebd6c4609a781a6463d515"
+        },
+        {
+          "path": "examples/mint-gear/sky-blue-upper-right.svg",
+          "bytes": 38096,
+          "sha256": "8fcc8ec4704f1552264dd4bdc599d2eee7042f86b61b4d4894e929cb7a3a9dec"
+        }
+      ]
+    },
+    {
+      "repo": "utillayer/youtube-agent-skill",
+      "commit": "e0ac1e7476e71bed780a6e2ae19a929e40146c87",
+      "commitDate": "2026-10-29T04:02:51Z",
+      "message": "chore(release): 1.2.0",
+      "treeTruncated": false,
+      "fileCount": 38,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1102,
+          "sha256": "a706f8db650445e3636dca47f11c22981635903130133bfe5ff51535f51a4a64"
+        },
+        {
+          "path": "README.md",
+          "bytes": 12138,
+          "sha256": "191e3aa3d13e9b6f430dd89eebab3785d956582ac47ee7d2ed1d2420ab235f0b"
+        },
+        {
+          "path": "skills/yt-audit/SKILL.md",
+          "bytes": 2020,
+          "sha256": "75bb009f0d9a60146b0f73c9e520e6dae707d4c378f13ab040963c59e1e4dbf0"
+        },
+        {
+          "path": "skills/yt-chapters/SKILL.md",
+          "bytes": 1929,
+          "sha256": "0aafecdd21c3192e167d954b7e0cb5ec589be3b2f299f535af673bf143cbc255"
+        },
+        {
+          "path": "skills/yt-comment/SKILL.md",
+          "bytes": 1749,
+          "sha256": "eac9a9cc1d8fb6e39a23b958e0fe8a8d08a1948e1c984bfa2ec5db8752de5974"
+        },
+        {
+          "path": "skills/yt-edit/SKILL.md",
+          "bytes": 2409,
+          "sha256": "3381a15a9d820f0a33f849385d4be4a0a862676c1936df412bf617ce573efb1a"
+        },
+        {
+          "path": "skills/yt-script/hookscore.py",
+          "bytes": 7175,
+          "sha256": "bca38eed1475dd81cffb94f9581767f74d44560fc928674a343ce6c023326f73"
+        },
+        {
+          "path": "skills/yt-script/scriptcheck.py",
+          "bytes": 5178,
+          "sha256": "d7139562032fe2014a9493f859bef24bc5d7a0cfbddd97e4ae1788be9d7cf9bd"
+        },
+        {
+          "path": "templates/voice.md",
+          "bytes": 1234,
+          "sha256": "82d42ca6892ab39ad08666063361eb741e84dee57e58c6cb563e4e1d06090445"
+        }
+      ]
+    },
+    {
+      "repo": "vyralcontent/content-skills",
+      "commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "commitDate": "2026-06-22T06:23:10Z",
+      "message": "viral-short-form skill @ e0971e5",
+      "treeTruncated": false,
+      "fileCount": 84,
+      "reviewedFiles": [
+        {
+          "path": "LICENSE",
+          "bytes": 1062,
+          "sha256": "be8811056fcb4e42ffc633e7d6a81d24891b08df063e58178128c5061257265d"
+        },
+        {
+          "path": "README.md",
+          "bytes": 6141,
+          "sha256": "d5fa06cb78e2b7c993a6833cd6489aa6ab6ee13f0b238f99cc40908429cc4c22"
+        },
+        {
+          "path": "skills/viral-captions-and-ctas/SKILL.md",
+          "bytes": 11195,
+          "sha256": "f8c1b642c35e7cddffa4f474c6e2a38d705a62d4973d9942f3c6d4a04b99363a"
+        },
+        {
+          "path": "skills/viral-hooks/SKILL.md",
+          "bytes": 10122,
+          "sha256": "4a9548a9c90623d424dc7ea0e1a5d62519eef610c59283575d7929c394b9ebb9"
+        },
+        {
+          "path": "skills/viral-instagram-reels/SKILL.md",
+          "bytes": 11605,
+          "sha256": "bef61d6b5ccf348fb10f251d51016f4609a1d188a27c0fd84c280570e60a4972"
+        },
+        {
+          "path": "skills/viral-short-form-ideas/SKILL.md",
+          "bytes": 11430,
+          "sha256": "8a8807438741972c463896e681a2b145f42ea0da661d5c4c7c3fae1fc42d6eae"
+        },
+        {
+          "path": "skills/viral-captions-and-ctas/references/anti-patterns.md",
+          "bytes": 5927,
+          "sha256": "27205fc16261149ccc7b2b55b3a57c74639c3f0fe98c3b066888735248f497ec"
+        },
+        {
+          "path": "skills/viral-captions-and-ctas/references/caption-craft.md",
+          "bytes": 5254,
+          "sha256": "13d9926c65c24788a01d98998e4b1b3c011bb9d50c586ed8c118ce530186463a"
+        },
+        {
+          "path": "skills/viral-captions-and-ctas/references/ctas-that-work.md",
+          "bytes": 6006,
+          "sha256": "f3fbd5b4139c2477fb91ab86e63613f102b778b479595bf9db3733977fafc28f"
+        }
+      ]
+    },
+    {
+      "repo": "ZetaZeroHub/agentic-video-foundry",
+      "commit": "10226bd24005e4aabeb26caa3ab7c9f9db7abbed",
+      "commitDate": "2026-08-26T06:00:46Z",
+      "message": "feat(skill): add existing-video analysis workflow",
+      "treeTruncated": false,
+      "fileCount": 97,
+      "reviewedFiles": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 763,
+          "sha256": "0a8e10f5e3e9d33f37e45a451e8f4198474a90669bf43e45d714babeb211c2f1"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 1091,
+          "sha256": "f1bff188ca93c840f850bfb075c2d97d649faba97c1a1bad1c666fbdbae9bbbc"
+        },
+        {
+          "path": "README.md",
+          "bytes": 10804,
+          "sha256": "c33ede685e22a02f335edb3a0968f45ab9ab2ee0caf1eb5d1ba46ed05586ca40"
+        },
+        {
+          "path": "README.zh-CN.md",
+          "bytes": 9637,
+          "sha256": "3ac2d7d6028e5b98f1d004e70f74cd2108e8776a0530aa89e07c8ecb3d247a67"
+        },
+        {
+          "path": "skills/agentic-video-foundry/SKILL.md",
+          "bytes": 9413,
+          "sha256": "3dfd96c4623bab8ff0cbdde5bf4d3237e8b83943abf31efa17fabdfddd525344"
+        },
+        {
+          "path": "skills/agentic-video-foundry/scripts/audit-video-project.mjs",
+          "bytes": 5051,
+          "sha256": "330f6d582479d38eae137ed0fcea3df2149f2ea61b1814fb715d931573541677"
+        },
+        {
+          "path": "skills/agentic-video-foundry/references/audio-provider-routing.md",
+          "bytes": 6092,
+          "sha256": "064b2652dae3f178cbdfc8fb003eee7577b0fede961ac009fada37aabec197fb"
+        },
+        {
+          "path": "skills/agentic-video-foundry/references/case-study.md",
+          "bytes": 1542,
+          "sha256": "f7e041eb6f10ab0e15166cd2b1824ef36f41bfda4f1d77cc073c592c5cce1b8a"
+        },
+        {
+          "path": "skills/agentic-video-foundry/references/constitution.md",
+          "bytes": 2375,
+          "sha256": "a09f06bd0ef763608c08143af4f10e951f54629aeee3de241ec9736d85830381"
+        }
+      ]
+    },
+    {
+      "repo": "Zulgo/video-generation-automation",
+      "commit": "e46e9d3cc4b67d5c12ef4bde5d4587d7b36b333c",
+      "commitDate": "2026-11-01T09:36:32Z",
+      "message": "Initial commit: Video Generation Automation",
+      "treeTruncated": false,
+      "fileCount": 2032,
+      "reviewedFiles": [
+        {
+          "path": "AGENTS.md",
+          "bytes": 400,
+          "sha256": "7248bcc1477b521c11f68e9241c5b4f594f35463cee5a31ee85d420fe3544347"
+        },
+        {
+          "path": "LICENSE",
+          "bytes": 34523,
+          "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+        },
+        {
+          "path": "README.md",
+          "bytes": 25922,
+          "sha256": "71d9c5a897a2603d3d3495afedfb836020297cff58dc33689572a460c3533ce6"
+        },
+        {
+          "path": "package.json",
+          "bytes": 61,
+          "sha256": "05f8e3e793933b539ff61e17cd2c24ad8a6179c0cbdfb770ef6e33d6aabd870a"
+        },
+        {
+          "path": "requirements.txt",
+          "bytes": 477,
+          "sha256": "ebfc3ae1f6a36fb9820c729898f0da940dd0f76014291fef5998ee4442284085"
+        },
+        {
+          "path": ".agents/skills/acestep/SKILL.md",
+          "bytes": 9234,
+          "sha256": "3b645adb13f4a1c8f6ed6f0410c406ce278ae6a6b02c594b381cb2d20e62c56f"
+        },
+        {
+          "path": ".agents/skills/agents/SKILL.md",
+          "bytes": 10129,
+          "sha256": "e763c739e8a87f5cf06a06d3e962d9c09c94d30db7c8ba00df98c4ef5c7c997c"
+        },
+        {
+          "path": ".agents/skills/ai-video-gen/SKILL.md",
+          "bytes": 11921,
+          "sha256": "f805fc45aeb61691978ed06f70f58945a2023d04a9fc3fbf486307ff27126a75"
+        },
+        {
+          "path": ".agents/skills/avatar-video/SKILL.md",
+          "bytes": 6611,
+          "sha256": "2bba4e8d4e67aac672c608f7e33272883deacb4bd6a0d677077e4eaf23c394b2"
+        },
+        {
+          "path": ".agents/skills/hyperframes-media/scripts/heygen-tts.mjs",
+          "bytes": 4262,
+          "sha256": "61b8f57b4350f76038fd29e6e710a2838cfae15a997fffec7c775f695ce89e4a"
+        },
+        {
+          "path": ".agents/skills/hyperframes-media/scripts/lib/tts.mjs",
+          "bytes": 9917,
+          "sha256": "139bff17ba3da0e2b142587909e3e9f2617e140f95b3b9af6a90e751c4235183"
+        },
+        {
+          "path": ".agents/skills/remotion-to-hyperframes/scripts/render_diff.sh",
+          "bytes": 3066,
+          "sha256": "516be1130a6edbe5927106905349bafba3d8ff1a99b3f0e0394b6d0ecf7a223b"
+        },
+        {
+          "path": ".agents/skills/agents/references/agent-configuration.md",
+          "bytes": 22740,
+          "sha256": "719a8f7f0ad13202beaed916b478fe845af47301b721d47822059cc4ac1f259b"
+        },
+        {
+          "path": ".agents/skills/agents/references/client-tools.md",
+          "bytes": 16455,
+          "sha256": "8e6729e102480c53e8e19a6a3735907dc0ed4931893024edd1b6aa2995f89124"
+        },
+        {
+          "path": ".agents/skills/agents/references/installation.md",
+          "bytes": 3094,
+          "sha256": "a2f825e2de7eafd9b096d464a785c813f6e83354c5cb4f5fae6c69c26b73a61c"
+        }
+      ]
+    }
+  ]
+}

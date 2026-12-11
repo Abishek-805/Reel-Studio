@@ -25,3 +25,13 @@ Never build visuals just to fill space or mimic a narrated slideshow. Every fram
 ## Art & Palette Standards
 - Select palette, mood, and technique per topic (`Everyday Science` tactile scenes, `Space` deep-field parallax + scale spheres, `Animals` full-bleed natural habitats + articulated rigs, `Human Body` clean layered cutaways, `Low-Poly Three.js` strictly when 3D rotation clarifies spatial geometry).
 - Minimum readable callouts `>= 24px`, high contrast inside safe zones (`x: 70..900, y: 220..1500`). Zero invented numbers, zero boxed slide headers, zero decorative spinning junk.
+
+## Cohesive vector scene contract
+
+Selected MengTo illustration techniques are adapted under MIT (see root attribution):
+use a common edge hierarchy, limited material palette, and light/shadow treatment
+across character, props and habitat. Pick one recipe per scene. Do not inherit the
+examples' pink backgrounds, UI cards or decorative sparkles. Review silhouette and
+two-tone values before final shading. Keep continuity notes for light direction,
+limb lengths, joint positions, hero scale and camera axis. Make cutaways visibly
+illustrative; do not invent a measured neural circuit or exact anatomical site.

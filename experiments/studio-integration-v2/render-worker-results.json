@@ -1,0 +1,37 @@
+[
+  {
+    "name": "preview-render",
+    "before": {
+      "used_mib": 845,
+      "total_mib": 4094,
+      "free_mib": 3249
+    },
+    "fallback_reason": null,
+    "started_utc": "2026-12-11T23:54:10.140070+00:00",
+    "attempts": [
+      {
+        "command": [
+          "node",
+          "node_modules/@remotion/cli/remotion-cli.js",
+          "render",
+          "src/studio-integration-experimental.tsx",
+          "StudioIntegrationBlinkV2",
+          "../projects/006-studio-experiment-blink/renders/preview-skills-integration-v1.mp4",
+          "--concurrency=2"
+        ],
+        "returncode": 0,
+        "timed_out": false,
+        "memory_guard_triggered": false,
+        "seconds": 25.127,
+        "sampled_peak_worker_tree_ram_mib": 1868.3,
+        "sampled_peak_device_mib": 860,
+        "log": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\experiments\\studio-integration-v2\\logs\\render-final\\00.log"
+      }
+    ],
+    "after": {
+      "used_mib": 763,
+      "total_mib": 4094,
+      "free_mib": 3331
+    }
+  }
+]

@@ -1,9 +1,9 @@
 {
-  "pinnedAt": "2026-12-11",
+  "pinnedAt": "2026-12-12",
   "modules": [
     {
       "repo": "arlinamid/draw-better-svg",
-      "commit": "5e65ee36fb4a98f5c7f43a25c924b4f0b735eb22",
+      "commit": "5e65ee36fb4ad431267defcac268b020d096d7f4",
       "license": "MIT",
       "mode": "modular-skill-copy",
       "localPaths": [
@@ -11,37 +11,41 @@
         ".agents/skills/draw-better-svg/references/",
         ".agents/skills/draw-better-svg/scripts/audit_svg.py",
         ".agents/skills/draw-better-svg/scripts/path_audit.py"
-      ]
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
     },
     {
       "repo": "iamaanahmad/agents-video-editing-skills",
-      "commit": "46b6dc3e4f8a224d8623d13dc0f5b5aa15426614",
+      "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
       "license": "MIT",
       "mode": "modular-skill-copy",
       "localPaths": [
         ".agents/skills/motion-design-craft/SKILL.md"
-      ]
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
     },
     {
       "repo": "utillayer/youtube-agent-skill",
-      "commit": "e0ac1e7476e7f7fc895d62467c46a0be743b2cf8",
+      "commit": "e0ac1e7476e71bed780a6e2ae19a929e40146c87",
       "license": "MIT",
       "mode": "modular-python-tools",
       "localPaths": [
         "scripts/studio_tools/hookscore.py",
         "scripts/studio_tools/hooks.json",
         "scripts/studio_tools/scriptcheck.py"
-      ]
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
     },
     {
       "repo": "molauu/svg-character-animator",
-      "commit": "5ee1e7845caed855be8aa26c2a0bbff9b93ee012f",
+      "commit": "5ee1e7845caefe2c9ab51c64a2aa6f386e72ef5b",
       "license": "MIT",
       "mode": "adapted-remotion-component",
       "localPaths": [
         "video-engine/src/components/SvgCharacterRig.tsx",
         ".agents/skills/animation-2d/SKILL.md"
-      ]
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
     },
     {
       "repo": "ZetaZeroHub/agentic-video-foundry",
@@ -51,16 +55,38 @@
       "localPaths": [
         ".agents/skills/unknownenergy-studio/SKILL.md",
         "scripts/studio_tools/audit_studio_project.mjs"
-      ]
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
     },
     {
       "repo": "MengTo/Skills",
-      "commit": "ff2e339f75fc52ea9c3c4b7d6ea3bc0f529f6ec8",
+      "commit": "ff2e339f75fcfcf4f331e0d87a674feebdf66c3b",
       "license": "MIT",
       "mode": "adapted-illustration-craft",
       "localPaths": [
         ".agents/skills/visual-director/SKILL.md"
-      ]
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
+    },
+    {
+      "repo": "vyralcontent/content-skills",
+      "commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "license": "MIT",
+      "mode": "adapted-checklist",
+      "localPaths": [
+        ".agents/skills/scriptwriter/SKILL.md"
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
+    },
+    {
+      "repo": "captjt/skill-tts",
+      "commit": "51ff049aa1c8c811fec12b1ebf6230456aa60536",
+      "license": "MIT",
+      "mode": "adapted-manifest-contract",
+      "localPaths": [
+        ".agents/skills/voice-production/references/local-audio-contract.md"
+      ],
+      "reviewEvidence": "references/upstream-review-evidence.json"
     }
   ]
 }

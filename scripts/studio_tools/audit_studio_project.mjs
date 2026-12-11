@@ -5,6 +5,7 @@
  * for Windows + local offline Remotion pipelines (no paid cloud keys or shell-only traps).
  */
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { basename, extname, join, relative, resolve } from "node:path";
 
@@ -22,6 +23,10 @@ const videoFile = valueOf("--video") ? resolve(valueOf("--video")) : null;
 
 const findings = [];
 const add = (level, msg) => findings.push({ level, msg });
+if (!existsSync(projectDir) || !statSync(projectDir).isDirectory()) {
+  console.error("Project directory does not exist");
+  process.exit(2);
+}
 
 const walkFiles = (dir, out = []) => {
   if (!existsSync(dir) || !statSync(dir).isDirectory()) return out;
@@ -63,6 +68,25 @@ for (const reqFile of ["research.md", "assets-manifest.json"]) {
   }
 }
 
+// Opt-in audio provenance: paths resolve from the manifest, within this workspace.
+const manifestArg = valueOf("--audio-manifest");
+if (manifestArg) {
+  try {
+    const manifestPath = resolve(manifestArg);
+    const manifest = JSON.parse(readFileSync(manifestPath, "utf8"));
+    const workspace = resolve(import.meta.dirname, "../..");
+    if (!Array.isArray(manifest.assets) || !manifest.assets.length) throw new Error("No hashed audio assets");
+    for (const asset of manifest.assets) {
+      const path = resolve(manifestPath, "..", asset.path);
+      const rel = relative(workspace, path);
+      if (rel.startsWith("..") || /^[A-Za-z]:/.test(rel)) throw new Error("Asset outside workspace");
+      const hash = createHash("sha256").update(readFileSync(path)).digest("hex");
+      if (hash !== asset.sha256) throw new Error(`Stale audio: ${asset.path}`);
+    }
+    add("PASS", "Audio asset hashes match the reviewed manifest");
+  } catch (error) { add("FAIL", `Audio manifest: ${error.message}`); }
+}
+
 // 3. Rendered MP4 stream validation via ffprobe
 if (videoFile) {
   if (!existsSync(videoFile)) {
@@ -79,9 +103,15 @@ if (videoFile) {
       const v = streams.find((s) => s.codec_type === "video");
       const a = streams.find((s) => s.codec_type === "audio");
       if (!v) add("FAIL", "MP4 missing video stream");
-      else if (v.width !== 1080 || v.height !== 1920) add("WARN", `Expected 1080x1920, got ${v.width}x${v.height}`);
+      else {
+        if (v.width !== 1080 || v.height !== 1920) add("FAIL", `Expected 1080x1920, got ${v.width}x${v.height}`);
+        if (v.codec_name !== "h264") add("FAIL", "Expected H.264 video");
+        const [num, den] = v.r_frame_rate.split("/").map(Number);
+        if (num / den !== 30) add("FAIL", "Expected 30 FPS");
+      }
       if (!a) add("FAIL", "MP4 missing audio stream");
-      add("PASS", `Stream check OK (${v?.codec_name ?? "?"} ${v?.width}x${v?.height} ${v?.r_frame_rate}, ${a?.codec_name ?? "no-audio"}, ${Number(parsed.format?.duration ?? 0).toFixed(2)}s)`);
+      else if (a.codec_name !== "aac" || Number(a.sample_rate) !== 48000) add("FAIL", "Expected AAC at 48 kHz");
+      add("INFO", `Probed ${v?.codec_name ?? "?"} ${v?.width}x${v?.height} ${v?.r_frame_rate}, ${a?.codec_name ?? "no-audio"}, ${Number(parsed.format?.duration ?? 0).toFixed(2)}s`);
     } catch (err) {
       add("FAIL", `ffprobe execution failed: ${err.message}`);
     }

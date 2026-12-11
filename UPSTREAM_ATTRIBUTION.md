@@ -12,3 +12,18 @@ Viral Reel Studio / UnknownEnergy remains local-first (`Remotion + HyperFrames +
 | Measured SVG contrast, warm-light/cool-shadow & value craft | `MengTo/Skills` | `ff2e339f75fc` | MIT | Referenced in `visual-director` & `draw-better-svg` workflows |
 
 *Note: Full evaluation details of all 22 inspected repositories (including rejected copyleft `AGPL-3.0`, unlicensed `NONE`, separate Next.js studio apps, and cloud paid-API packages) are recorded in `references/github-skill-comparison-report.md`.*
+
+## Additional consolidated adaptations (2026-12-12)
+
+- Vyral hook-layer and payoff review: `scriptwriter`, MIT notice in
+  `scripts/studio_tools/LICENSE_vyral-content-skills.txt`.
+- Skill TTS manifest/cache concepts: `voice-production/references/local-audio-contract.md`,
+  MIT notice in `scripts/studio_tools/LICENSE_skill-tts.txt`. No launcher installed.
+- MengTo MIT copyright notice is now retained explicitly in
+  `scripts/studio_tools/LICENSE_mengto-skills.txt`; example assets are not shipped.
+
+Full verified revisions and reviewed source hashes are in
+`references/upstream-pins.json` and `references/upstream-review-evidence.json`.
+Local skill instructions are adapted for the user's Windows, local inference,
+frame-driven Remotion and human MP4 approval workflow. No upstream runtime is
+installed merely because its technique is referenced.

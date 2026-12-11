@@ -1,0 +1,36 @@
+{
+  "durationSeconds": 13.4,
+  "fps": 30,
+  "style": "Original shaded vector, slate/amber, warm key from right",
+  "shots": [
+    {
+      "seconds": [
+        0,
+        3.3
+      ],
+      "action": "Medium observer, articulated blink on hook"
+    },
+    {
+      "seconds": [
+        3.3,
+        5.7
+      ],
+      "action": "Eye close-up; light blocked at lid; slower reopen"
+    },
+    {
+      "seconds": [
+        5.7,
+        11.4
+      ],
+      "action": "Simplified neural response attenuates on spoken turns down; slow blink replay"
+    },
+    {
+      "seconds": [
+        11.4,
+        13.4
+      ],
+      "action": "Return to open-eye medium view; no CTA card"
+    }
+  ],
+  "timingEvidence": "experiments/studio-integration-v2/narration-verification.json"
+}

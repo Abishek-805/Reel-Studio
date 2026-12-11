@@ -51,8 +51,7 @@ correctness, and visual quality as separate requirements.
 
 Extract the subject, intended audience, target sizes, every background the asset
 will sit on (light and dark for a transparent logo or icon), visual style,
-exact text/data, required editability, and output environment. Use
-`assets/brief-template.json` as a planning example, not a fixed design prescription.
+exact text/data, required editability, and output environment. Record the brief in the project storyboard; no separate template is required.
 State useful assumptions and proceed; ask only when the answer changes the
 meaning, required geometry, or delivery format.
 
@@ -80,14 +79,10 @@ coordinates. Preserve the user's references and existing artwork constraints.
    path audit on hand-built or traced contours. For shaded art, also inspect a
    greyscale and a two-tone render ([value checks](references/form-and-light.md#value-and-shadow-shape-checks)). Fix the highest-impact visible
    defect in geometry or composition before adding detail.
-6. **Review with the user:** before handing over finished artwork, start
-   `review_server.mjs` in the background, give the user its URL, and block on
-   `review_server.mjs --wait`. The page shows the construction reveal, the motion
-   timeline, target sizes on light and dark, and the checks; the user pins
-   comments, draws marks, and presses Send or Approve. Each comment names the
-   element, its coordinates, and on animations the frame time. Apply the round,
-   let the page reload, and wait again until the status is `approved`. See
-   [review-and-repair.md](references/review-and-repair.md#review-with-the-user).
+6. **UnknownEnergy review:** use Remotion Studio and extracted PNG inspection,
+   then deliver the requested MP4 for human approval. The optional upstream review
+   server is not installed in this curated adaptation. Do not create another app
+   or block on it. Use the reference's visual criteria with installed local tools.
 7. **Delivery:** keep an editable source, generate an optimized copy only when
    useful, and rerender the copy. Report what was actually checked.
 
@@ -108,8 +103,8 @@ verified merely because XML parsing or an automated check passed.
 | Branching diagram | ELK layout, then SVG rendering |
 | Shadows, textures, grading, glass | Native filters from [effects.md](references/effects.md), clipped to the shape |
 | Fit to a raster reference | Complexity ladder + `compare_reference.mjs` overlay + `path_audit.py` |
-| Logo animation | CSS keyframes per [motion.md](references/motion.md); `capture_frames.mjs` for evidence |
-| Shaded figure, bent joints, a face at any angle | 3D skeleton + implicit anatomy (`scripts/lib/sdfkit.mjs`, `anatomy.mjs`) rendered to vector bands and lines per [joints-and-faces.md](references/joints-and-faces.md) |
+| Logo animation | Frame-driven Remotion motion; extracted PNGs for evidence |
+| Shaded figure, bent joints, a face at any angle | 3D construction landmarks and vector bands drawn with installed tools per [joints-and-faces.md](references/joints-and-faces.md) |
 | Character animation | Joint groups, IK solved at sampled poses, the principles in [Character motion](references/motion.md#character-motion); review key frames with the user |
 | Preview | sharp/librsvg or resvg; use a browser for browser-specific behavior |
 | Delivery optimization | SVGO after visual approval |
@@ -139,39 +134,21 @@ does not establish that the final result is clean, editable vector artwork.
 - Keep vector deliverables free of raster placeholders unless hybrid output is
   requested. Do not substitute a background-colored shape for a transparent hole.
 
-## Use the bundled scripts
+## Installed local tools
 
-Run from this skill directory, or use its absolute path. Install optional Node
-dependencies with `npm ci --prefix scripts` only when using the example/render
-tools. The Python audit has no third-party dependencies; where `python3` is
-missing (common on Windows), run the same commands with `python`.
+Run the two dependency-free Python audits from this skill directory:
 
-```bash
-python3 scripts/audit_svg.py drawing.svg --json
-python3 scripts/path_audit.py drawing.svg --svg-out ./review/drawing-handles.svg
-node scripts/render_review.mjs drawing.svg ./review/drawing 24,48,256
-node scripts/review_server.mjs drawing.svg --open        # background; prints the URL
-node scripts/review_server.mjs --wait drawing.svg        # blocks until Send/Approve
-node scripts/preview_html.mjs drawing.svg ./review/drawing-preview.html
-node scripts/compare_reference.mjs drawing.svg source.png ./review/fit-01
-node scripts/preview_html.mjs logo.svg ./review/logo-motion.html --mode motion --css motion.css
-node scripts/capture_frames.mjs ./review/logo-motion.html ./review/motion
-node scripts/optimize_svg.mjs drawing.svg drawing.min.svg
-node scripts/generate_examples.mjs ./review/examples
+```powershell
+python scripts/audit_svg.py drawing.svg --json
+python scripts/path_audit.py drawing.svg --svg-out ./review/drawing-handles.svg
 ```
 
-`preview_html.mjs` and `review_server.mjs` need no dependencies (the server
-adds a PNG and animation frames to each round when sharp and playwright-core are
-installed); `compare_reference.mjs` and the
-renderers need sharp; `capture_frames.mjs` needs playwright-core and an installed
-Chrome or Edge (or `CHROME_BIN`).
-
-Select meaningful raster widths for the artwork. `render_review.mjs` creates
-transparent, light, and dark static previews. Fixed backgrounds inside the SVG
-remain fixed. Neither it nor the audits verify animation, full SVG conformance,
-text collisions, appearance, accessibility behavior, or safety of untrusted files.
-Use the web audit profile only for intentional web/hybrid features; review its
-warnings. Treat optimization as optional and preserve the editable master.
+Use the workspace's existing Remotion/Chromium or Sharp to render meaningful
+sizes on the intended backgrounds. Inspect static and bracketing motion frames.
+The audits do not verify appearance, anatomy, text collision, accessibility,
+full SVG conformance or security of an untrusted asset. Keep the editable master.
+The upstream optional Node review/optimization helpers are not installed here;
+do not run their example commands from the reference documents.
 
 ## Finish
 
@@ -179,3 +156,11 @@ Deliver the requested SVG and, where useful, its generator and a preview. State
 the target sizes and renderer actually inspected; distinguish unresolved browser,
 font, or motion checks. Use the host's persistent file-saving workflow. Do not
 promise recognition, aesthetic quality, or cross-renderer fidelity without evidence.
+
+## Local rendering override
+
+This is a curated MIT adaptation. References describe optional upstream tools;
+only audit_svg.py and path_audit.py are installed here. Do not run absent scripts
+or install a review server. For Remotion use frame-driven transforms instead of
+CSS animations, GSAP or requestAnimationFrame loops. Workspace rules and the user
+brief govern all local adaptations. Preserve LICENSE.txt and upstream pins.

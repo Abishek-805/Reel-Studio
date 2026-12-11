@@ -1,0 +1,17 @@
+{
+  "approvalStatus": "Experimental / unapproved",
+  "assets": [
+    {
+      "path": "video-engine/src/projects/006-studio-experiment-blink/ExplorerHeadRigV2.tsx",
+      "source": "Original local rig adapted from preserved ExplorerHeadRig; motion wrapper technique credited to molauu",
+      "licenseNotes": "See root UPSTREAM_ATTRIBUTION.md for retained MIT technique notices; no upstream example artwork copied"
+    },
+    {
+      "path": "video-engine/public/studio-integration-v2/master_audio.wav",
+      "source": "Local Qwen Ryan narration plus original procedural curiosity score/SFX",
+      "modelLicense": "Apache-2.0",
+      "referenceRecording": "None; built-in speaker",
+      "provenance": "experiments/studio-integration-v2/audio-manifest.json"
+    }
+  ]
+}

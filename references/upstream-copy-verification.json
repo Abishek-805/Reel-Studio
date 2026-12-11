@@ -1,0 +1,22 @@
+[
+  {
+    "local": ".agents/skills/draw-better-svg/scripts/audit_svg.py",
+    "upstream": "plugins/draw-better-svg/skills/draw-better-svg/scripts/audit_svg.py",
+    "identicalText": true
+  },
+  {
+    "local": ".agents/skills/draw-better-svg/scripts/path_audit.py",
+    "upstream": "plugins/draw-better-svg/skills/draw-better-svg/scripts/path_audit.py",
+    "identicalText": true
+  },
+  {
+    "local": "scripts/studio_tools/hookscore.py",
+    "upstream": "skills/yt-script/hookscore.py",
+    "identicalText": true
+  },
+  {
+    "local": "scripts/studio_tools/scriptcheck.py",
+    "upstream": "skills/yt-script/scriptcheck.py",
+    "identicalText": true
+  }
+]
