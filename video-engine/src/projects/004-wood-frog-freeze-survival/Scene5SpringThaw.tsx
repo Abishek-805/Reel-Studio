@@ -12,26 +12,26 @@ import { ArticulatedWoodFrog } from "../../components/ArticulatedWoodFrog";
 export const Scene5SpringThaw: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // 0..85f: Winter snow melts into warm spring forest; 85..198f: heart restarts and frog breathes smoothly!
-  const springBlend = interpolate(frame, [0, 82], [0, 1], {
+  // 0..95f: Winter snow melts into warm spring forest; 108..198f: heart restarts right on "heart kicks right back on"
+  const springBlend = interpolate(frame, [8, 95], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
-  const freezeRatio = interpolate(frame, [0, 92], [0.95, 0], {
+  const freezeRatio = interpolate(frame, [8, 108], [0.95, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const heartRestarted = frame >= 86;
-  const heartPulse = heartRestarted ? interpolate(frame, [86, 120], [0.4, 1], { extrapolateRight: "clamp" }) : 0;
-  const breathPulse = heartRestarted ? interpolate(frame, [95, 130], [0.3, 1], { extrapolateRight: "clamp" }) : 0;
+  const heartRestarted = frame >= 108;
+  const heartPulse = heartRestarted ? interpolate(frame, [108, 142], [0.4, 1], { extrapolateRight: "clamp" }) : 0;
+  const breathPulse = heartRestarted ? interpolate(frame, [115, 150], [0.3, 1], { extrapolateRight: "clamp" }) : 0;
   const cameraScale = interpolate(frame, [0, 198], [1.08, 1.0], {
     easing: easeInOutCubic,
   });
 
   // Continuous pulsing ECG wave amplitude once heart restarts
-  const ecgBeat = heartRestarted ? 0.35 + 0.65 * Math.abs(Math.sin((frame - 86) * 0.24)) : 0;
+  const ecgBeat = heartRestarted ? 0.35 + 0.65 * Math.abs(Math.sin((frame - 108) * 0.24)) : 0;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#0a1f16", overflow: "hidden" }}>

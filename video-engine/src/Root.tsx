@@ -29,7 +29,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="PistolShrimpPlasmaBubble"
         component={PistolShrimpPlasmaBubble}
-        durationInFrames={945}
+        durationInFrames={1080}
         fps={30}
         width={1080}
         height={1920}
@@ -37,7 +37,7 @@ export const RemotionRoot: React.FC = () => {
       <Composition
         id="WoodFrogFreezeSurvival"
         component={WoodFrogFreezeSurvival}
-        durationInFrames={1020}
+        durationInFrames={1080}
         fps={30}
         width={1080}
         height={1920}

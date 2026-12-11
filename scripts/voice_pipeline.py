@@ -33,6 +33,9 @@ from piper_tts import PiperVoice, SynthesisConfig
 DEFAULT_PIPER_MODEL = Path("assets/models/piper/en_US-libritts_r-medium.onnx")
 KOKORO_PYTHON = Path(".venv-kokoro/Scripts/python.exe")
 KOKORO_SCRIPT = Path("scripts/kokoro_tts.py")
+CHATTERBOX_PYTHON = Path(".venv-chatterbox/Scripts/python.exe")
+CHATTERBOX_SCRIPT = Path("scripts/chatterbox_tts.py")
+CHATTERBOX_DEFAULT_REF = Path("assets/voice-samples/chatterbox_michael_ref.wav")
 
 
 def format_timestamp_srt(seconds: float) -> str:
@@ -389,6 +392,99 @@ def read_text_arg(text: str, file_arg: str | None) -> str:
     return resolved.strip()
 
 
+def cmd_chatterbox(args: argparse.Namespace) -> None:
+    """Generate local Chatterbox-Turbo-ONNX CPU narration (Michael ref) with Kokoro fallback."""
+    direction_json_path: Path | None = Path(args.direction_json) if args.direction_json else None
+    if direction_json_path:
+        raw = json.loads(direction_json_path.read_text(encoding="utf-8"))
+        cues = raw.get("cues", raw) if isinstance(raw, dict) else raw
+        text = " ".join(str(c.get("text", "")).strip() for c in cues if str(c.get("text", "")).strip())
+    else:
+        text = read_text_arg(args.text, args.file)
+
+    out_dir = Path(args.out_dir)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    raw_wav = out_dir / f"{args.name}.raw.wav" if args.normalize else out_dir / f"{args.name}.wav"
+    final_wav = out_dir / f"{args.name}.wav"
+
+    used_fallback = False
+    if not CHATTERBOX_PYTHON.exists() or not CHATTERBOX_SCRIPT.exists():
+        if not args.fallback_kokoro:
+            raise SystemExit("Error: .venv-chatterbox or scripts/chatterbox_tts.py not found.")
+        print("[voice_pipeline] Chatterbox runtime missing; falling back to Kokoro am_michael.")
+        used_fallback = True
+    else:
+        cmd = [
+            str(CHATTERBOX_PYTHON),
+            str(CHATTERBOX_SCRIPT),
+            "--ref-wav",
+            str(args.ref_wav),
+            "--dtype",
+            str(args.dtype),
+            "--repetition-penalty",
+            str(args.repetition_penalty),
+            "--tempo",
+            str(args.tempo),
+            "--auto-wpm-min",
+            str(args.auto_wpm_min),
+            "--out",
+            str(raw_wav),
+        ]
+        if args.no_trim:
+            cmd.append("--no-trim")
+        if direction_json_path:
+            cmd.extend(["--direction-json", str(direction_json_path)])
+        else:
+            cmd.append(text)
+        try:
+            subprocess.run(cmd, check=True)
+        except subprocess.CalledProcessError as exc:
+            if not args.fallback_kokoro:
+                raise SystemExit(f"Chatterbox synthesis failed (exit {exc.returncode}).") from exc
+            print(f"[voice_pipeline] Chatterbox failed (exit {exc.returncode}); falling back to Kokoro am_michael.")
+            used_fallback = True
+
+    if used_fallback:
+        fallback_args = argparse.Namespace(
+            text=args.text,
+            file=args.file,
+            direction_json=args.direction_json,
+            voice="am_michael",
+            speed=1.02,
+            sentence_pause=0.20,
+            clause_pause=0.08,
+            name=args.name,
+            out_dir=args.out_dir,
+            normalize=args.normalize,
+            captions=args.captions,
+            whisper_model=args.whisper_model,
+            language=args.language,
+        )
+        cmd_kokoro(fallback_args)
+        return
+
+    if args.normalize:
+        normalize_audio_ffmpeg(raw_wav, final_wav)
+        raw_wav.unlink(missing_ok=True)
+
+    duration = probe_duration(final_wav)
+    words = len([w for w in text.split() if w not in ("—", "-")])
+    wpm = round((words / max(0.1, duration)) * 60.0, 1)
+    print(f"Chatterbox WAV: {final_wav} ({duration}s, {words} words, {wpm} WPM, ref={args.ref_wav})")
+
+    if args.captions:
+        result = transcribe_with_whisper(
+            final_wav,
+            model_name=args.whisper_model,
+            language=args.language,
+            script_text=text,
+        )
+        paths = write_caption_files(result["segments"], result["words"], out_dir / args.name)
+        reconciled_cnt = sum(1 for w in result["words"] if w.get("reconciled"))
+        print(f"Captions:   {paths['remotion']}, {paths['srt']}, {paths['vtt']}")
+        print(f"Pronunciation check: {len(result['words'])} words aligned ({reconciled_cnt} reconciled).")
+
+
 def cmd_kokoro(args: argparse.Namespace) -> None:
     """Generate local Kokoro-82M CPU WAV narration (text or directed JSON) and optional captions."""
     if not KOKORO_PYTHON.exists():
@@ -554,11 +650,31 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Viral Reel Studio voice & caption pipeline")
     sub = parser.add_subparsers(dest="command", required=True)
 
+    cb_cmd = sub.add_parser("chatterbox", help="Generate offline Chatterbox-Turbo-ONNX CPU WAV + captions")
+    cb_cmd.add_argument("text", nargs="?", default="", help="Script text to synthesize")
+    cb_cmd.add_argument("--file", help="Path to UTF-8 text file instead of inline text")
+    cb_cmd.add_argument("--direction-json", help="Path to coherent cue blocks JSON")
+    cb_cmd.add_argument("--ref-wav", default=str(CHATTERBOX_DEFAULT_REF), help="Speaker reference WAV")
+    cb_cmd.add_argument("--dtype", default="q8", choices=["q8", "q4", "fp32"], help="Chatterbox ONNX precision")
+    cb_cmd.add_argument("--repetition-penalty", type=float, default=1.2, help="Repetition penalty")
+    cb_cmd.add_argument("--tempo", type=float, default=1.0, help="Subtle pitch-preserving atempo (1.00-1.07)")
+    cb_cmd.add_argument("--auto-wpm-min", type=float, default=160.0, help="Gentle auto-tempo target min WPM (0 disables)")
+    cb_cmd.add_argument("--no-trim", action="store_true", help="Disable edge silence trimming")
+    cb_cmd.add_argument("--no-fallback", dest="fallback_kokoro", action="store_false", help="Disable Kokoro fallback")
+    cb_cmd.set_defaults(fallback_kokoro=True)
+    cb_cmd.add_argument("--name", default="narration", help="Output filename stem")
+    cb_cmd.add_argument("--out-dir", default="assets/audio", help="Output directory")
+    cb_cmd.add_argument("--normalize", action="store_true", help="Normalize to -16 LUFS via FFmpeg")
+    cb_cmd.add_argument("--captions", action="store_true", help="Run Whisper + script alignment for captions")
+    cb_cmd.add_argument("--whisper-model", default="small.en", help="Whisper model for --captions")
+    cb_cmd.add_argument("--language", default="en", help="Language code for Whisper")
+    cb_cmd.set_defaults(func=cmd_chatterbox)
+
     kokoro_cmd = sub.add_parser("kokoro", help="Generate offline Kokoro-82M CPU WAV + optional captions")
     kokoro_cmd.add_argument("text", nargs="?", default="", help="Script text to synthesize")
-    kokoro_cmd.add_argument("--file", help="Path to UTF-8 text file instead of inline text")
+    kokoro_cmd.add_argument("--file", help="Path to UTF-8 text file")
     kokoro_cmd.add_argument("--direction-json", help="Path to directed phrase cues JSON")
-    kokoro_cmd.add_argument("--voice", default="am_fenrir", help="Kokoro voice (default: am_fenrir)")
+    kokoro_cmd.add_argument("--voice", default="am_michael", help="Kokoro voice (default: am_michael)")
     kokoro_cmd.add_argument("--speed", type=float, default=1.0, help="Speech speed multiplier")
     kokoro_cmd.add_argument("--sentence-pause", type=float, default=0.28, help="Pause between sentences (s)")
     kokoro_cmd.add_argument("--clause-pause", type=float, default=0.11, help="Pause at clauses (s)")

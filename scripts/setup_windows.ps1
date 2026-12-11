@@ -45,8 +45,19 @@ if (-not (Test-Path (Join-Path $Root ".venv-kokoro"))) {
 }
 uv pip install --python .\.venv-kokoro\Scripts\python.exe kokoro-onnx==0.6.1 soundfile==0.14.0 onnxruntime==1.32.0 espeakng-loader==0.2.4 phonemizer==3.6.0 numpy==2.5.5 truststore==0.10.5
 
+# 4b. Restore isolated .venv-chatterbox (Python 3.12 CPU runtime for Chatterbox-Turbo-ONNX)
+if (-not (Test-Path (Join-Path $Root ".venv-chatterbox"))) {
+    Write-Host "Creating isolated Python 3.12 .venv-chatterbox via uv..." -ForegroundColor Yellow
+    uv venv --python 3.12 .venv-chatterbox
+}
+uv pip install --python .\.venv-chatterbox\Scripts\python.exe onnxruntime==1.32.0 transformers==5.27.0 huggingface-hub==2.7.0 numpy==2.5.5 librosa==1.0.1 soundfile==0.14.0 tqdm==4.70.1 truststore==0.10.5
+
 # 5. Model Weights Check
 $requiredModels = @(
+    "assets/models/chatterbox-turbo-onnx/onnx/conditional_decoder_quantized.onnx",
+    "assets/models/chatterbox-turbo-onnx/onnx/language_model_quantized.onnx",
+    "assets/models/chatterbox-turbo-onnx/onnx/speech_encoder_quantized.onnx",
+    "assets/models/chatterbox-turbo-onnx/onnx/embed_tokens_quantized.onnx",
     "assets/models/kokoro/kokoro-v1.0.onnx",
     "assets/models/kokoro/voices-v1.0.bin",
     "assets/models/piper/en_US-libritts_r-medium.onnx",

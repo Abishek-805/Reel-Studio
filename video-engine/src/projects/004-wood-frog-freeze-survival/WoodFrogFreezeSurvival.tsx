@@ -28,16 +28,16 @@ export const WoodFrogFreezeSurvival: React.FC = () => {
       <Audio src={staticFile("wood-frog-freeze-survival/master_audio.wav")} />
 
       <Series>
-        <Series.Sequence durationInFrames={192}>
+        <Series.Sequence durationInFrames={219}>
           <Scene1Hook />
         </Series.Sequence>
         <Series.Sequence durationInFrames={273}>
           <Scene2WinterFreeze />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={177}>
+        <Series.Sequence durationInFrames={231}>
           <Scene3CellShield />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={180}>
+        <Series.Sequence durationInFrames={159}>
           <Scene4SyrupProtection />
         </Series.Sequence>
         <Series.Sequence durationInFrames={198}>

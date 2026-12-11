@@ -10,7 +10,7 @@ Activate when the user invokes `/create-short [topic]` or asks to produce an ani
 ## Permanent Channel Defaults (`UnknownEnergy`)
 - **Format:** `1080x1920` (9:16), `30 FPS`, H.264 MP4, AAC stereo (`30–40s`, **`30–38s` preferred tight sweet spot**).
 - **Visual Identity:** Moderately detailed, polished, stylized **2D & 2.5D organic SVG + atmospheric ComfyUI backgrounds + unboxed shaded scientific cutaways** matching the approved `001-crocodile-hidden-abilities` v2 / `002` v3 baseline.
-- **Narrator:** Local CPU **Kokoro-82M `am_fenrir`** directed via `narration-direction.json` (Piper `en_US-libritts_r-medium` & Edge TTS as fallbacks).
+- **Narrator:** Local CPU **Chatterbox-Turbo-ONNX `q8`** (`ResembleAI/chatterbox-turbo-ONNX`, MIT) using permanent **Michael** voice reference (`chatterbox_michael_ref.wav`), directed via `narration-direction.json` (Kokoro `am_michael` fallback, Piper CC BY 4.0 secondary fallback).
 - **Primary Engine:** Remotion (`video-engine/`, `--concurrency=2`). HyperFrames remains available as alternative.
 
 ## 16-Step Automated Production Pipeline
@@ -20,8 +20,8 @@ Update `production/production-queue.json` status at each transition (`Research` 
 2. **Research (`science-fact-check`):** Gather peer-reviewed, university, museum, or government science sources -> `research.md` & `claim-verification.md`.
 3. **Angle Selection (`viral-research`, `visual-director`):** Lead immediately with the most surprising fact (`0–2s`), then explain why it happens visuals-first (**`30–38s`** tight story sweet spot; never pad a crisp story).
 4. **Hook Evaluation (`scriptwriter`):** Generate **5+ distinct hooks**, evaluate curiosity/surprise/accuracy/visual action, pick the strongest `0–2s` surprise hook -> `hooks.md`.
-5. **Conversational Script & Voice Direction (`scriptwriter`, `narration-direction`):** Write `85–115` spoken words for the ear (`hook -> question -> visual mechanism -> payoff -> topic-specific memorable close`, zero textbook repetition) and group into **coherent multi-sentence blocks** (`narration-direction.json`).
-6. **Kokoro Narration (`voice-production`):** Synthesize `am_fenrir` audio via `scripts/voice_pipeline.py kokoro --direction-json ... --normalize --captions`, verify duration & actual **measured WPM (`170–190 WPM`, adjusted for clarity)** with `ffprobe`, adjusting speed/copy before moving to animation.
+5. **Conversational Script & Voice Direction (`scriptwriter`, `narration-direction`):** Write `85–108` spoken words for the listener (varied hooks, contractions, cause-and-effect storytelling, zero paragraph recitation) and group into **2–3 coherent multi-sentence blocks** (`narration-direction.json`).
+6. **Chatterbox Michael Narration (`voice-production`):** Synthesize approved Chatterbox Michael narration via `scripts/voice_pipeline.py chatterbox --direction-json ... --normalize --captions` (caching per block on disk, auto-fallback to Kokoro `am_michael` if needed), verify Whisper pronunciation accuracy, `ffprobe` duration, and natural cadence (**`~160–175 WPM`**) before moving to animation.
 7. **Storyboard Sync (`scriptwriter`):** Inspect `narration.captions.json` word timestamps and build exact `storyboard.json` timed to real spoken boundaries.
 8. **Support Backgrounds (`comfyui-art`):** Generate atmospheric SD 1.5 parallax backgrounds/layers (`--lowvram`, cached & logged in `assets-manifest.json`) when beneficial.
 9. **Animate Scenes (`animation-2d`, `animation-3d`, `remotion-markup`):** Build organic articulated SVG rigs, cutaways, parallax motion, and camera framing inside `video-engine/src/projects/<NNN>-<slug>/` and register in `video-engine/src/Root.tsx`. Explain processes visually, avoid unnecessary dashboard-like info boxes, keep labels `>= 22px`, and never invent numerical metrics for counters/bars.

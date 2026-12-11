@@ -8,7 +8,7 @@
   3. Zero Heartbeat, Zero Breaths: The Frog That Survives Winter Ice
   4. Why Sugar and Urea Turn This Frozen Frog's Cells Into Protective Syrup
   5. Alive After Winter Ice: Inside the Wood Frog's Secret Survival Trick
-- **Thumbnail / Cover-Frame Suggestion:** Frame `120` (`4.00s`) — Frosted wood frog resting beneath snowy forest leaves with internal glowing cyan extracellular ice crystals surrounding unfrozen amber cells (`FROZEN BODY. HEART STOPPED.`).
+- **Thumbnail / Cover-Frame Suggestion:** Frame `135` (`4.50s`) or Frame `1026` (`34.20s`) — Frosted winter wood frog with glowing cyan frozen heart (`HEARTBEAT: STOPPED`) or lush spring revival cutaway (`Frozen Pause. Spring Revival.`).
 - **YouTube Description:**
   Every winter, North America's wood frog (*Rana sylvatica*) does something that sounds impossible: its heartbeat, breathing, and blood circulation stop completely.
 

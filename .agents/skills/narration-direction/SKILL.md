@@ -1,21 +1,21 @@
 ---
 name: narration-direction
-description: Write energetic, conversational spoken scripts and coherent sentence/paragraph pacing cues for Kokoro-82M (`am_fenrir`) targeting 170-190 WPM (adjusted for clarity) without robotic micro-chopping or artificial pitch shifting.
+description: Write mature, conversational spoken scripts and coherent sentence/paragraph pacing cues for Chatterbox-Turbo-ONNX (Michael reference) targeting 160-175 WPM naturally without paragraph recitation or artificial pitch shifting.
 ---
 
-# Narration Direction (Energetic Storytelling · Kokoro-82M `am_fenrir`)
+# Narration Direction (Confident Storyteller · Chatterbox Michael)
 
 Use alongside `scriptwriter` and `voice-production` before rendering audio.
 
 ## Core Principles
-1. **Spoken Storytelling (`170–190 WPM`, adjusted for clarity):** Write short, rhythmic, conversational sentences with immediate curiosity — like an enthusiastic friend sharing a wild science secret, not a textbook reader.
-2. **Coherent Sentence/Paragraph Synthesis:** Avoid synthesizing tiny 3–5 word fragments separately in `narration-direction.json`, which breaks prosody and inflates pauses. Group into **2–4 coherent multi-sentence blocks** (`--sentence-pause 0.12..0.16`, `--clause-pause 0.05..0.07`, inter-block `pause_after: 0.12..0.18s`).
-3. **Measure Real WPM (`ffprobe`):** Do **not** assume `--speed` scales linearly; measure actual `words / duration * 60` on generated WAVs and tune `speed` (`1.04–1.18`) so real delivery hits **`170–190 WPM`** cleanly while keeping technical terms crisp and intelligible.
-4. **Honest Kokoro Controls:** Kokoro has **no neural emotion tags**, and we never apply artificial pitch shifting or distortion.
+1. **Spoken Storytelling (`~160–175 WPM` natural):** Write like a confident adult telling an astonishing story to a friend — short connected sentences, contractions, contrasts, questions, and revelations, never memorized paragraph recitation or textbook prose. Prioritize realistic delivery over forced fixed speed.
+2. **Coherent Sentence/Paragraph Synthesis:** Group script lines into **2–3 coherent multi-sentence blocks** in `narration-direction.json` (`pause_after: 0.12–0.16s`) so intonation flows naturally across thoughts without choppy fragment slicing or excessive pauses between every sentence.
+3. **Preserve Voice Character & Clean Pacing:** Keep Candidate 06's warm mature resonance unaltered (no artificial pitch shifting or distortion). Trim leading/trailing dead air automatically, and apply gentle pitch-preserving `atempo` (`<= 1.07x`) only if natural blocks fall slightly slow.
+4. **Honest Controls:** Use clean punctuation, natural contractions, and coherent grouping rather than inventing unsupported emotion tags; Chatterbox Turbo executes deterministic greedy ONNX inference with `--repetition-penalty` (`1.2`).
 
-## Beat-by-Beat Pacing Profile
-| Narrative Beat | Intent | Text Pattern | Speed Guidance | Pause Between Blocks |
-| :--- | :--- | :--- | :--- | :--- |
-| **1. Hook + Question (0–6s)** | Immediate shock & question | Unexpected contrast + short question | `+0.02..+0.04` above base | `0.12–0.16s` |
-| **2. Core Mechanism & Discovery** | Crisp visual flow | Plain, vivid cause-and-effect clauses | Base speed (`170–190 WPM`) | `0.14–0.18s` |
-| **3. Payoff & Ending** | Punchy surprise + close | Energetic reveal -> crisp topic-specific closing sentence | Base or `-0.02` for clarity | `0.00s` |
+## Performance Arc
+| Beat | Intent | Text Pattern | Transition Pause |
+| :--- | :--- | :--- | :--- |
+| **1. Hook + Curiosity (0–6s)** | Immediate curiosity & confident energy | Short intriguing opener + natural question | `0.12–0.16s` |
+| **2. Visual Explanation** | Conversational cause-and-effect | Plain spoken beats giving visuals clear action | `0.12–0.16s` |
+| **3. Escalation & Payoff** | Controlled suspense -> memorable ending | Contrast twist -> crisp topic-specific closer | `0.00s` |

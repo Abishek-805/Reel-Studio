@@ -4,8 +4,8 @@
 Every project tracks one of these exact statuses in `production/production-queue.json`:
 1. `Idea` — Researched topic concept queued in `ideas.json`
 2. `Research` — Gathering peer-reviewed / museum / university / government science citations
-3. `Scripting` — Evaluating 5+ hooks, writing conversational narration (`30–38s` sweet spot), building `narration-direction.json` (`170–190 WPM` measured)
-4. `Animation` — Synthesizing `am_fenrir` audio, measuring Whisper timestamps, generating ComfyUI layers (if needed), building Remotion scenes & SFX mix
+3. `Scripting` — Evaluating 5+ hooks, writing conversational spoken stories (`30–38s` sweet spot), building `narration-direction.json` (`~160–175 WPM` natural storyteller cadence)
+4. `Animation` — Synthesizing approved `Chatterbox Michael` audio (`am_michael` fallback), verifying Whisper pronunciation & timestamps, generating ComfyUI layers (if needed), building Remotion scenes & SFX mix
 5. `Rendering` — Generating opening preview and full `1080x1920` @ `30 FPS` MP4 (`--concurrency=2`)
 6. `Quality review` — Running `npm run lint`, `ffprobe`, `volumedetect`, and inspecting extracted frames visually
 7. `Awaiting approval` — Complete `review.mp4` + `quality-report.md` + complete `publishing.md` (title alternatives, recommended title, description, `#` hashtags, comma-separated YouTube tags, Instagram caption, suggested pinned comment, cover frame, sources) delivered to user

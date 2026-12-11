@@ -34,27 +34,27 @@ export const Scene1Hook: React.FC = () => {
   });
   const bgShiftX = parallaxShift(progress, 0.4, 55);
 
-  // 0..48f: live heartbeat stops as subzero frost locks in; 100..135f: warm spring hint pulse; 135..192f: zoom to torso
-  const freezeRatio = interpolate(frame, [6, 56], [0.18, 0.96], {
+  // 0..92f: live heartbeat stops as subzero frost locks in on "heart stops"; 130..180f: spring hint pulse; 175..219f: zoom to torso
+  const freezeRatio = interpolate(frame, [8, 96], [0.18, 0.96], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const heartPulse = frame < 48 ? interpolate(frame, [0, 34, 48], [1, 0.7, 0]) : 0;
-  const breathPulse = frame < 45 ? interpolate(frame, [0, 45], [0.9, 0]) : 0;
+  const heartPulse = frame < 92 ? interpolate(frame, [0, 68, 92], [1, 0.72, 0]) : 0;
+  const breathPulse = frame < 86 ? interpolate(frame, [0, 86], [0.9, 0]) : 0;
   const springFlash =
-    frame >= 96 && frame <= 145
-      ? interpolate(frame, [96, 114, 145], [0, 0.85, 0], { extrapolateRight: "clamp" })
+    frame >= 130 && frame <= 182
+      ? interpolate(frame, [130, 154, 182], [0, 0.85, 0], { extrapolateRight: "clamp" })
       : 0;
 
-  const cameraScale = interpolate(frame, [0, 56, 130, 192], [1.02, 1.08, 1.08, 1.28], {
+  const cameraScale = interpolate(frame, [0, 96, 175, 219], [1.02, 1.08, 1.08, 1.28], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
 
   const badgePop = springProgress(frame, fps, 0, 14, 175);
-  const stoppedHeart = frame >= 48;
+  const stoppedHeart = frame >= 92;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#04101e", overflow: "hidden" }}>
@@ -192,7 +192,7 @@ export const Scene1Hook: React.FC = () => {
             textShadow: "0 4px 20px rgba(0,0,0,0.8)",
           }}
         >
-          {frame >= 128 ? "Frozen Without Dying?" : "Heart Stopped. Still Alive."}
+          {frame >= 174 ? "Frozen Without Dying?" : "Heart Stopped. Still Alive."}
         </h1>
       </div>
     </AbsoluteFill>

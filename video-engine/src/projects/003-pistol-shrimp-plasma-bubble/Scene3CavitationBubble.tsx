@@ -17,8 +17,8 @@ export const Scene3CavitationBubble: React.FC = () => {
     easing: easeInOutCubic,
   });
 
-  // Beat 1 (0..62f): Low pressure drops inside jet stream -> Beat 2 (62..138f): Bubble tears open & swells!
-  const bubbleGrow = interpolate(frame, [45, 118, 138], [0, 1, 1.04], {
+  // Beat 1 (0..62f): Low pressure drops inside jet stream -> Beat 2 (62..141f): Bubble tears open & swells!
+  const bubbleGrow = interpolate(frame, [45, 120, 141], [0, 1, 1.04], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,

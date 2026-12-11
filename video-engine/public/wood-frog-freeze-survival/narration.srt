@@ -1,75 +1,75 @@
 1
-00:00:00,000 --> 00:00:01,360
-This frog's heart can stop
+00:00:00,000 --> 00:00:01,720
+This little frog freezes every
 
 2
-00:00:01,360 --> 00:00:02,460
-in winter — and start
+00:00:01,720 --> 00:00:03,340
+winter until its heart stops,
 
 3
-00:00:02,460 --> 00:00:04,180
-beating again in spring. How
+00:00:03,660 --> 00:00:04,840
+then comes right back to
 
 4
-00:00:04,180 --> 00:00:05,760
-can any animal freeze without
+00:00:04,840 --> 00:00:07,120
+life in spring. Wait, how?
 
 5
-00:00:05,760 --> 00:00:07,880
-dying? When subzero cold hits
+00:00:07,460 --> 00:00:09,080
+When subzero cold hits a
 
 6
-00:00:07,880 --> 00:00:09,600
-a wood frog, ice spreads
+00:00:09,080 --> 00:00:11,040
+wood frog, ice takes over,
 
 7
-00:00:09,600 --> 00:00:11,120
-across its body, turning up
+00:00:11,360 --> 00:00:12,580
+turning up to two thirds
 
 8
-00:00:11,120 --> 00:00:12,320
-to two-thirds of its water
+00:00:12,580 --> 00:00:14,460
+of its water solid. Breathing
 
 9
-00:00:12,320 --> 00:00:14,320
-solid. Breathing and blood flow
+00:00:14,460 --> 00:00:16,340
+and blood flow halt completely.
 
 10
-00:00:14,320 --> 00:00:16,100
-halt completely. But here's the
+00:00:16,600 --> 00:00:18,280
+Here's the secret. That ice
 
 11
-00:00:16,100 --> 00:00:17,840
-secret: the ice stays strictly
+00:00:18,280 --> 00:00:20,200
+forms strictly outside its living
 
 12
-00:00:17,840 --> 00:00:19,760
-outside its living cells. Its
+00:00:20,200 --> 00:00:22,120
+cells, while its liver floods
 
 13
-00:00:19,760 --> 00:00:21,360
-liver floods the bloodstream with
+00:00:22,120 --> 00:00:23,580
+the blood with glucose and
 
 14
-00:00:21,360 --> 00:00:23,380
-glucose and urea, turning cell
+00:00:23,580 --> 00:00:25,680
+urea. That turns cell interiors
 
 15
-00:00:23,380 --> 00:00:25,540
-interiors into thick unfrozen syrup
+00:00:25,680 --> 00:00:27,880
+into thick, unfrozen syrup so
 
 16
-00:00:25,540 --> 00:00:27,700
-so membranes never rupture. When
+00:00:27,880 --> 00:00:30,080
+membranes never rupture. Then, when
 
 17
-00:00:27,700 --> 00:00:29,420
+00:00:30,080 --> 00:00:32,100
 spring warmth returns, the ice
 
 18
-00:00:29,420 --> 00:00:30,860
-melts away and the frog's
+00:00:32,100 --> 00:00:33,560
+melts away and that heart
 
 19
-00:00:30,860 --> 00:00:32,400
-heartbeat kicks right back on.
+00:00:33,560 --> 00:00:34,680
+kicks right back on.

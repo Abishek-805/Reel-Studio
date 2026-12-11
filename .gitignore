@@ -31,6 +31,7 @@ projects/**/frames-qc/
 projects/**/renders/
 assets/voice-samples/**/*.wav
 assets/voice-samples/**/*.mp4
+assets/voice-samples/.chatterbox_cache/
 archive/**/*.mp4
 archive/**/*.wav
 archive/**/*.mp3

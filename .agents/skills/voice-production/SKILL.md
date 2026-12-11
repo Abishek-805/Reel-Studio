@@ -1,38 +1,32 @@
 ---
 name: voice-production
-description: Generate natural local offline English narration with Kokoro-82M (primary, CPU via kokoro-onnx), OHF-Voice Piper TTS (offline fallback), or Edge TTS (cloud fallback), with loudness normalization and duration measurement.
+description: Generate natural local offline English narration with Chatterbox-Turbo-ONNX Q8 using the approved Michael voice reference (primary offline storyteller, CPU), with Kokoro am_michael, Piper, or Edge TTS fallbacks, loudness normalization, caching, and duration measurement.
 ---
 
-# Voice Production (Kokoro-82M Primary · Piper & Edge TTS Fallbacks)
+# Voice Production (Chatterbox Michael Primary · Kokoro Michael Fallback)
 
 Use this skill during Stage 5 (Voice Production) via `.\.venv\Scripts\python.exe scripts\voice_pipeline.py`.
 
-## Primary Engine: Kokoro-82M (`kokoro-onnx` on CPU)
-- **Runtime:** Isolated Python 3.12 virtual environment `.venv-kokoro` (`ONNX_PROVIDER=CPUExecutionProvider`, leaves RTX 3050 VRAM free).
-- **Models & Licensing:** `assets/models/kokoro/kokoro-v1.0.onnx` and `voices-v1.0.bin` (**Apache-2.0**, commercial use permitted; `kokoro-onnx` wrapper is **MIT**).
-- **Selected Channel Narrator:** **`am_fenrir`** (energetic, engaging American male storytelling voice, approved by user).
-- **Other Auditioned Voices:**
-  - `am_michael` — Measured, calm documentary narration (American male)
-  - `bm_george` — Natural-history documentary cadence (British male, auto-selects `en-gb`)
-  - `af_heart` — Clear, conversational explainer tone (American female)
-  - `am_onyx` — Deeper punchy delivery (American male)
-- **Pacing & Direction (`narration-direction`):** Kokoro exposes speech `speed`, punctuation cadence, and pauses rather than emotion tags. Synthesize in **coherent multi-sentence blocks** (never choppy 3-word fragments), target **170–190 WPM measured** (adjusted for clarity), keep `--sentence-pause 0.12..0.16`, `--clause-pause 0.05..0.07`, `pause_after 0.12..0.18s`, and always verify actual WPM via `ffprobe` (`words / duration * 60`).
-- **Standard Command:**
+## Primary Engine: Chatterbox-Turbo-ONNX `q8` (`Chatterbox Michael`)
+- **Runtime:** Isolated Python 3.12 virtual environment `.venv-chatterbox` (`CPUExecutionProvider`, `~1.9 GB` system RAM, leaves RTX 3050 4 GB VRAM free for ComfyUI).
+- **Models & Licensing:** `ResembleAI/chatterbox-turbo-ONNX` (`assets/models/chatterbox-turbo-onnx/`, **MIT** license). Permanent voice reference `assets/voice-samples/chatterbox_michael_ref.wav` (`8.0s` prompt derived from **Apache-2.0** Kokoro `am_michael`, commercial use permitted). Never clone unconsented creators or celebrities.
+- **Caching & Reproducibility:** Deterministic greedy decoding + SHA-256 per-block disk cache (`assets/voice-samples/.chatterbox_cache/`). Keep coherent 2–3 block structure in `narration-direction.json`; trim leading/trailing dead air and preserve natural speech character (`~160–175 WPM` target, using only gentle pitch-preserving `atempo` `<= 1.07x` if needed).
+- **Standard Command (with automatic Kokoro `am_michael` fallback + Whisper pronunciation check):**
   ```powershell
-  .\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --normalize --captions
+  .\.venv\Scripts\python.exe scripts\voice_pipeline.py chatterbox --direction-json projects\<slug>\narration-direction.json --name narration --out-dir video-engine\public\<slug> --normalize --captions
   ```
-  (Or `--file projects\<slug>\script.txt --speed 1.04 --sentence-pause 0.16 --clause-pause 0.07` for coherent plain-text generation.)
 
-## Fallback Engine 1: OHF-Voice Piper (Offline)
-- **Default Voice Model:** `assets/models/piper/en_US-libritts_r-medium.onnx` (**CC BY 4.0** — commercial use permitted). Never use non-commercial `lessac` or `ryan`.
+## Fallback Engine 1: Kokoro-82M (`am_michael` on CPU)
+- **Runtime & Licensing:** `.venv-kokoro` (`assets/models/kokoro/`, **Apache-2.0** weights, MIT `kokoro-onnx`). Approved fast fallback when Chatterbox CPU runtime is unavailable (`--fallback-kokoro` runs automatically on Chatterbox failure).
 ```powershell
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py piper --file projects\<slug>\script.txt --name narration --out-dir video-engine\public\<slug> --speed 1.05 --sentence-silence 0.22 --normalize --captions
+.\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_michael --name narration --out-dir video-engine\public\<slug> --normalize --captions
 ```
 
-## Fallback Engine 2: Edge TTS
-```powershell
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py tts --file projects\<slug>\script.txt --voice en-US-AndrewNeural --name narration --out-dir video-engine\public\<slug> --normalize
-```
+## Fallback Engine 2: OHF-Voice Piper (Offline)
+- **Voice Model:** `assets/models/piper/en_US-libritts_r-medium.onnx` (**CC BY 4.0** — commercial use permitted). Never use non-commercial `lessac` or `ryan`.
 
-## Timing Rule
-Measure the generated audio duration via `ffprobe` (printed automatically by `voice_pipeline.py`), recalculate scene boundaries/timings, and regenerate caption alignment (`--captions`) whenever narration changes. Never clip narration mid-sentence.
+## Non-Commercial Cloud Reference Only: Edge TTS
+- `edge-tts` calls Microsoft Edge's consumer Read Aloud endpoint without a commercial ToS grant; use only for internal prototyping, never for commercial **UnknownEnergy** releases unless covered by paid Azure AI Speech.
+
+## Timing & Pronunciation Rule
+Verify `ffprobe` duration, natural WPM, and Whisper pronunciation check output (`reconciled` count), recalculate scene timings, and update captions whenever narration changes.

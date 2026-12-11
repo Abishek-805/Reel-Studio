@@ -18,14 +18,14 @@ export const Scene2WinterFreeze: React.FC = () => {
   const zoom = interpolate(frame, [0, durationInFrames], [1.06, 1.24], {
     easing: easeInOutCubic,
   });
-  const iceSpread = interpolate(frame, [10, 145], [0.45, 1], {
+  const iceSpread = interpolate(frame, [10, 175], [0.45, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
 
-  // Flatline ECG waveform once frozen (~frame 155+)
-  const pausedVital = frame >= 145;
+  // Flatline ECG waveform once frozen (~frame 182+, matching "Breathing and blood flow halt completely.")
+  const pausedVital = frame >= 182;
 
   return (
     <AbsoluteFill style={{ backgroundColor: "#03101d", overflow: "hidden" }}>
@@ -153,7 +153,7 @@ export const Scene2WinterFreeze: React.FC = () => {
         cardWidth={370}
         title="HEART & FLOW HALTED"
         subtitle="Circulation & breathing pause cleanly"
-        startFrame={115}
+        startFrame={140}
         endFrame={273}
         accentColor="#38bdf8"
       />
@@ -165,7 +165,7 @@ export const Scene2WinterFreeze: React.FC = () => {
         cardWidth={395}
         title="ICE OUTSIDE CELLS"
         subtitle="Body cavities freeze — cells stay liquid"
-        startFrame={175}
+        startFrame={192}
         endFrame={273}
         accentColor="#7dd3fc"
       />

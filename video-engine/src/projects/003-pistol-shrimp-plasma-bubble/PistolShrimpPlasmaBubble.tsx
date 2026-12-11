@@ -28,19 +28,19 @@ export const PistolShrimpPlasmaBubble: React.FC = () => {
       <Audio src={staticFile("pistol-shrimp-plasma-bubble/master_audio.wav")} />
 
       <Series>
-        <Series.Sequence durationInFrames={267}>
+        <Series.Sequence durationInFrames={348}>
           <Scene1Hook />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={165}>
+        <Series.Sequence durationInFrames={177}>
           <Scene2PlungerJet />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={138}>
+        <Series.Sequence durationInFrames={141}>
           <Scene3CavitationBubble />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={204}>
+        <Series.Sequence durationInFrames={249}>
           <Scene4CollapseFlash />
         </Series.Sequence>
-        <Series.Sequence durationInFrames={171}>
+        <Series.Sequence durationInFrames={165}>
           <Scene5Payoff />
         </Series.Sequence>
       </Series>

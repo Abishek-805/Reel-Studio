@@ -9,6 +9,7 @@
 - **Python Environments (`uv 0.13.13`):**
   - `.venv` (Python `3.14.7`): `faster-whisper==1.2.1`, `piper-tts==1.9.0`, `edge-tts==7.4.2`, `numpy==2.5.5`, `truststore==0.10.5` (full list in `requirements.txt`)
   - `.venv-kokoro` (Python `3.12.16`, CPU): `kokoro-onnx==0.6.1`, `soundfile==0.14.0`, `onnxruntime==1.32.0`, `espeakng-loader==0.2.4`, `phonemizer==3.6.0`, `numpy==2.5.5`, `truststore==0.10.5`
+  - `.venv-chatterbox` (Python `3.12.16`, CPU): `onnxruntime==1.32.0`, `transformers==5.27.0`, `huggingface-hub==2.7.0`, `librosa==1.0.1`, `soundfile==0.14.0`, `numpy==2.5.5`, `tqdm==4.70.1`, `truststore==0.10.5`
   - `tools/ComfyUI/.venv` (Python `3.12.16`): ComfyUI `0.47.0`, `torch 2.11.0+cu128`, `rembg 2.0.91` (`--lowvram`)
 
 ## 2. Model Weights, Sources & Licenses (Not Tracked in Git)
@@ -16,6 +17,7 @@ Download into `assets/models/` when setting up a fresh machine:
 
 | Asset | Local Path | Source URL | License |
 | :--- | :--- | :--- | :--- |
+| **Chatterbox-Turbo ONNX (`q8`)** | `assets/models/chatterbox-turbo-onnx/onnx/*_quantized.onnx*` | `https://huggingface.co/ResembleAI/chatterbox-turbo-ONNX` | **MIT** (speaker prompt `chatterbox_michael_ref.wav` from **Apache-2.0** Kokoro `am_michael`) |
 | **Kokoro-82M ONNX & Voices** | `assets/models/kokoro/kokoro-v1.0.onnx`, `voices-v1.0.bin` | `https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0` | **Apache-2.0** (wrapper: MIT) |
 | **Piper Offline Voice** | `assets/models/piper/en_US-libritts_r-medium.onnx` | `https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/libritts_r/medium` | **CC BY 4.0** |
 | **DreamShaper 8 (SD 1.5)** | `assets/models/checkpoints/DreamShaper_8_pruned.safetensors` | `https://huggingface.co/Lykon/DreamShaper` | **CreativeML Open RAIL-M** |

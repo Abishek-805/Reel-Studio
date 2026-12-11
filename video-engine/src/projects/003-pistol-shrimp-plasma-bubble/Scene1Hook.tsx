@@ -32,21 +32,21 @@ export const Scene1Hook: React.FC = () => {
     easing: easeInOutCubic,
   });
 
-  // 0-42f: claw cocks wide (52 deg), 42-46f: SNAP SHUT, 110-190f: slow replay hint, 190-267f: tight claw zoom
-  const clawOpenDeg = interpolate(frame, [0, 34, 42, 46, 170, 267], [38, 54, 54, 0, 0, 26], {
+  // 0-92f: claw cocks wide (54 deg), 96-102f: SNAP SHUT, 150-296f: debunk beat, 296-348f: tight claw zoom
+  const clawOpenDeg = interpolate(frame, [0, 82, 95, 102, 240, 348], [38, 54, 54, 0, 0, 26], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
 
-  // Micro camera recoil on snap (f46..58), then zoom toward snapping claw (f190..267)
-  const recoil = frame >= 45 && frame <= 60 ? 10 * Math.sin((frame - 45) * 0.9) * Math.exp(-(frame - 45) * 0.16) : 0;
-  const cameraScale = interpolate(frame, [0, 44, 115, 190, 267], [1.03, 1.08, 1.04, 1.07, 1.32], {
+  // Micro camera recoil on snap (f100..118), then zoom toward snapping claw (f280..348)
+  const recoil = frame >= 98 && frame <= 116 ? 10 * Math.sin((frame - 98) * 0.9) * Math.exp(-(frame - 98) * 0.16) : 0;
+  const cameraScale = interpolate(frame, [0, 96, 175, 280, 348], [1.03, 1.08, 1.04, 1.07, 1.32], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
-  const cameraShiftX = interpolate(frame, [190, 267], [0, -140], {
+  const cameraShiftX = interpolate(frame, [280, 348], [0, -140], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
@@ -54,37 +54,37 @@ export const Scene1Hook: React.FC = () => {
 
   const bgShiftX = parallaxShift(progress, 0.45, 70);
 
-  // Jet + bubble sequence right at f46..98
-  const bubbleProgress = interpolate(frame, [46, 68, 72], [0, 1, 0.15], {
+  // Jet + bubble sequence right at f100..132 -> stun right on "A bubble." (4.30s = f129)
+  const bubbleProgress = interpolate(frame, [100, 124, 129], [0, 1, 0.15], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const bubbleVisible = frame >= 46 && frame <= 73;
-  const flashOpacity = frame >= 70 && frame <= 80 ? interpolate(frame, [70, 72, 80], [0, 0.95, 0]) : 0;
-  const shockRingR = interpolate(frame, [70, 115], [16, 360], {
+  const bubbleVisible = frame >= 100 && frame <= 130;
+  const flashOpacity = frame >= 127 && frame <= 139 ? interpolate(frame, [127, 130, 139], [0, 0.95, 0]) : 0;
+  const shockRingR = interpolate(frame, [127, 178], [16, 360], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const shockOpacity = frame >= 70 && frame <= 118 ? interpolate(frame, [70, 74, 118], [0, 0.9, 0]) : 0;
+  const shockOpacity = frame >= 127 && frame <= 182 ? interpolate(frame, [127, 132, 182], [0, 0.9, 0]) : 0;
 
-  // Target fish stunned at f72
-  const fishStunned = frame >= 72;
+  // Target fish stunned at f129 (4.30s)
+  const fishStunned = frame >= 129;
   const fishX = fishStunned
-    ? interpolate(frame, [72, 118, 267], [760, 860, 880], { extrapolateRight: "clamp", easing: easeOutExpo })
-    : interpolate(frame, [0, 72], [800, 755]);
+    ? interpolate(frame, [129, 178, 348], [760, 860, 880], { extrapolateRight: "clamp", easing: easeOutExpo })
+    : interpolate(frame, [0, 129], [800, 755]);
   const fishY = fishStunned
-    ? 860 + interpolate(frame, [72, 125], [0, 85], { extrapolateRight: "clamp" })
+    ? 860 + interpolate(frame, [129, 185], [0, 85], { extrapolateRight: "clamp" })
     : 860 + 10 * waveCycle(frame, 44);
   const fishTilt = fishStunned
-    ? interpolate(frame, [72, 92], [0, 148], { extrapolateRight: "clamp", easing: easeOutExpo })
+    ? interpolate(frame, [129, 150], [0, 148], { extrapolateRight: "clamp", easing: easeOutExpo })
     : -6 * waveCycle(frame, 36);
 
   const badgePop = springProgress(frame, fps, 0, 14, 175);
   const debunkOpacity =
-    frame >= 112
-      ? interpolate(frame, [112, 126, 250, 267], [0, 1, 1, 0], {
+    frame >= 156
+      ? interpolate(frame, [156, 170, 326, 348], [0, 1, 1, 0], {
           extrapolateLeft: "clamp",
           extrapolateRight: "clamp",
         })
@@ -161,8 +161,8 @@ export const Scene1Hook: React.FC = () => {
           height={1920}
           style={{ position: "absolute", inset: 0, pointerEvents: "none" }}
         >
-          {frame >= 44 && frame <= 74 && (
-            <g opacity={interpolate(frame, [44, 50, 74], [0, 0.9, 0])}>
+          {frame >= 98 && frame <= 131 && (
+            <g opacity={interpolate(frame, [98, 105, 131], [0, 0.9, 0])}>
               <line x1={635} y1={985} x2={745} y2={978} stroke="#7dd3fc" strokeWidth={7} strokeLinecap="round" />
               <line x1={640} y1={995} x2={730} y2={992} stroke="#e0f2fe" strokeWidth={4} strokeLinecap="round" />
             </g>
@@ -240,9 +240,9 @@ export const Scene1Hook: React.FC = () => {
             display: "inline-block",
             padding: "8px 18px",
             borderRadius: 999,
-            backgroundColor: frame >= 46 && frame <= 125 ? "rgba(251, 146, 60, 0.24)" : "rgba(56, 189, 248, 0.2)",
-            border: frame >= 46 && frame <= 125 ? "1.5px solid #fb923c" : "1.5px solid #38bdf8",
-            color: frame >= 46 && frame <= 125 ? "#fed7aa" : "#7dd3fc",
+            backgroundColor: frame >= 100 && frame <= 178 ? "rgba(251, 146, 60, 0.24)" : "rgba(56, 189, 248, 0.2)",
+            border: frame >= 100 && frame <= 178 ? "1.5px solid #fb923c" : "1.5px solid #38bdf8",
+            color: frame >= 100 && frame <= 178 ? "#fed7aa" : "#7dd3fc",
             fontSize: 22,
             fontWeight: 800,
             letterSpacing: 1.5,
@@ -250,9 +250,9 @@ export const Scene1Hook: React.FC = () => {
             marginBottom: 14,
           }}
         >
-          {frame >= 188
+          {frame >= 292
             ? "HOW DOES IT WORK?"
-            : frame >= 112
+            : frame >= 156
               ? "NOT CLAWS HITTING"
               : "ALPHEUS PISTOL SHRIMP"}
         </div>
@@ -267,7 +267,7 @@ export const Scene1Hook: React.FC = () => {
             textShadow: "0 4px 20px rgba(0,0,0,0.8)",
           }}
         >
-          {frame >= 112 ? "Shockwave Bubble Snap." : "1 Bubble. Instant Stun."}
+          {frame >= 156 ? "Shockwave Bubble Snap." : "1 Bubble. Instant Stun."}
         </h1>
         {debunkOpacity > 0 && (
           <div

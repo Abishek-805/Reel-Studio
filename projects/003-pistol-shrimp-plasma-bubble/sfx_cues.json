@@ -1,14 +1,14 @@
 [
-  {"time_s": 1.48, "type": "valve_pop", "volume": 0.38},
-  {"time_s": 2.86, "type": "ripple_ping", "volume": 0.34},
-  {"time_s": 6.80, "type": "whoosh", "volume": 0.28},
-  {"time_s": 8.90, "type": "whoosh", "volume": 0.26},
-  {"time_s": 12.10, "type": "valve_pop", "volume": 0.36},
-  {"time_s": 14.40, "type": "whoosh", "volume": 0.26},
-  {"time_s": 16.80, "type": "ripple_ping", "volume": 0.32},
-  {"time_s": 19.00, "type": "whoosh", "volume": 0.28},
-  {"time_s": 21.48, "type": "valve_pop", "volume": 0.42},
-  {"time_s": 22.56, "type": "tooth_chime", "volume": 0.32},
-  {"time_s": 25.80, "type": "tooth_chime", "volume": 0.30},
-  {"time_s": 28.80, "type": "whoosh", "volume": 0.24}
+  {"time_s": 3.33, "type": "valve_pop", "volume": 0.40},
+  {"time_s": 4.30, "type": "ripple_ping", "volume": 0.34},
+  {"time_s": 9.90, "type": "whoosh", "volume": 0.26},
+  {"time_s": 13.70, "type": "valve_pop", "volume": 0.38},
+  {"time_s": 14.55, "type": "whoosh", "volume": 0.28},
+  {"time_s": 18.80, "type": "ripple_ping", "volume": 0.30},
+  {"time_s": 21.65, "type": "whoosh", "volume": 0.24},
+  {"time_s": 26.15, "type": "valve_pop", "volume": 0.42},
+  {"time_s": 28.14, "type": "ripple_ping", "volume": 0.34},
+  {"time_s": 29.60, "type": "tooth_chime", "volume": 0.32},
+  {"time_s": 30.50, "type": "tooth_chime", "volume": 0.28},
+  {"time_s": 33.16, "type": "whoosh", "volume": 0.24}
 ]

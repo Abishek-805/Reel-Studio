@@ -1,66 +1,69 @@
 {
   "projectId": "003",
   "slug": "pistol-shrimp-plasma-bubble",
-  "durationSec": 31.5,
+  "version": "v2",
+  "durationSec": 36.0,
   "fps": 30,
-  "totalFrames": 945,
-  "measuredWPM": 176.9,
+  "totalFrames": 1080,
+  "narrator": "Chatterbox-Turbo-ONNX q8 (Michael ref, CPU)",
+  "measuredAudioDurationSec": 34.812,
+  "measuredWPM": 162.0,
   "scenes": [
     {
       "id": "scene1-hook",
       "component": "Scene1Hook",
       "startSec": 0.0,
-      "endSec": 8.9,
-      "frames": 267,
+      "endSec": 11.6,
+      "frames": 348,
       "beats": [
-        "0.00–1.50s: Close-up articulated pistol shrimp cocks oversized claw open against sunlit reef floor.",
-        "1.50–3.60s: Claw slams shut, firing cyan jet + cavitation bubble that stuns darting reef fish.",
-        "3.60–6.20s: 'NOT CLAWS HITTING' visual split — shockwave originates from bubble ahead of claw, not shell impact.",
-        "6.20–8.90s: Camera pushes tightly into enlarged snapper claw ('HOW DOES IT HAPPEN?')."
+        "0.00–3.33s: Close-up articulated pistol shrimp cocks oversized claw open against sunlit reef floor.",
+        "3.33–4.60s: Claw slams shut, firing cyan jet + cavitation bubble that stuns darting reef fish on 'A bubble.'",
+        "4.60–9.90s: 'NOT CLAWS HITTING' visual debunk — shockwave originates from collapsing bubble, not shell impact.",
+        "9.90–11.60s: Camera pushes tightly into enlarged snapper claw ('HOW DOES IT WORK?')."
       ]
     },
     {
       "id": "scene2-plunger-jet",
       "component": "Scene2PlungerJet",
-      "startSec": 8.9,
-      "endSec": 14.4,
-      "frames": 165,
+      "startSec": 11.6,
+      "endSec": 17.5,
+      "frames": 177,
       "beats": [
-        "8.90–11.60s: Slow-motion translucent claw shell reveals tooth-like PLUNGER poised above SOCKET.",
-        "11.60–14.40s: Plunger compresses rapidly into socket groove, shooting focused cyan water jet."
+        "11.60–13.70s: Translucent claw shell cutaway highlights tooth-like PLUNGER poised above SOCKET.",
+        "13.70–17.50s: Plunger compresses rapidly into socket groove, shooting focused high-speed cyan water jet."
       ]
     },
     {
       "id": "scene3-cavitation-bubble",
       "component": "Scene3CavitationBubble",
-      "startSec": 14.4,
-      "endSec": 19.0,
-      "frames": 138,
+      "startSec": 17.5,
+      "endSec": 22.2,
+      "frames": 141,
       "beats": [
-        "14.40–16.70s: Bernoulli pressure streamlines dip sharply inside jet core (qualitative HIGH -> EXTREME LOW meter).",
-        "16.70–19.00s: Liquid water shears open into an expanding hollow vapor cavitation bubble."
+        "17.50–19.80s: Bernoulli pressure streamlines dip sharply inside jet core (qualitative DROPPING -> EXTREME LOW meter).",
+        "19.80–22.20s: Liquid water tears open into an expanding hollow vapor cavitation bubble."
       ]
     },
     {
       "id": "scene4-collapse-flash",
       "component": "Scene4CollapseFlash",
-      "startSec": 19.0,
-      "endSec": 25.8,
-      "frames": 204,
+      "startSec": 22.2,
+      "endSec": 30.5,
+      "frames": 249,
       "beats": [
-        "19.00–21.50s: Ambient ocean pressure arrows crush vapor bubble inward to microscopic pinpoint.",
-        "21.50–25.80s: Violent implosion emits bright white-amber light flash ('SHRIMPOLUMINESCENCE') + shockwave rings."
+        "22.20–26.13s: Ambient ocean pressure arrows crush vapor bubble inward until compressed flat.",
+        "26.13–30.50s: Violent collapse blasts out shockwave rings and pinpoint light flash ('SHRIMPOLUMINESCENCE')."
       ]
     },
     {
       "id": "scene5-payoff",
       "component": "Scene5Payoff",
-      "startSec": 25.8,
-      "endSec": 31.5,
-      "frames": 171,
+      "startSec": 30.5,
+      "endSec": 36.0,
+      "frames": 165,
       "beats": [
-        "25.80–28.60s: Core flash callout highlights '> 5,000 K INSIDE BUBBLE CORE' alongside collapsing ring glow.",
-        "28.60–31.50s: Pullback to reef burrow as shrimp claims stunned fish ('Physics Over Brute Force')."
+        "30.50–33.16s: Core flash callout highlights '> 5,000 K INSIDE BUBBLE CORE' alongside collapsing ring glow.",
+        "33.16–36.00s: Pullback to reef burrow as shrimp claims stunned fish ('One Snap. Pure Physics.')."
       ]
     }
   ]

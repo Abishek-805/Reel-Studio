@@ -12,21 +12,21 @@ import { ArticulatedPistolShrimp } from "../../components/ArticulatedPistolShrim
 export const Scene5Payoff: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // Beat 1 (0..82f): Core temperature callout (>5,000 K inside microscopic bubble flash)
-  // Beat 2 (82..171f): Smooth transition back to reef burrow as pistol shrimp secures stunned prey
-  const isCoreBeat = frame < 82;
-  const pullFade = interpolate(frame, [74, 96], [0, 1], {
+  // Beat 1 (0..80f): Core temperature callout (>5,000 K inside microscopic bubble flash)
+  // Beat 2 (80..165f): Smooth transition back to reef burrow as pistol shrimp secures stunned prey
+  const isCoreBeat = frame < 80;
+  const pullFade = interpolate(frame, [72, 94], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
 
-  const shrimpAdvanceX = interpolate(frame, [82, 165], [-30, 145], {
+  const shrimpAdvanceX = interpolate(frame, [80, 158], [-30, 145], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const cameraScale = interpolate(frame, [0, 82, 171], [1.14, 1.05, 1.0], {
+  const cameraScale = interpolate(frame, [0, 80, 165], [1.14, 1.05, 1.0], {
     easing: easeInOutCubic,
   });
 

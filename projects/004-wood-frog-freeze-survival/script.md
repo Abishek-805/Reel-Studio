@@ -1,18 +1,19 @@
-# Narration Script — `004-wood-frog-freeze-survival`
+# Narration Script — `004-wood-frog-freeze-survival` (v2)
 
-- **Narrator:** Kokoro-82M `am_fenrir` (Apache-2.0, CPU)
-- **Word Count:** `95` spoken words
-- **Measured Audio Duration:** `32.56s` (`ffprobe`)
-- **Measured Speaking Rate:** **`175.1 WPM`** (inside `170–190 WPM` UnknownEnergy standard)
-- **Video Target Duration:** `34.00s` (`1020` frames @ `30 FPS`)
+- **Narrator:** Chatterbox-Turbo-ONNX `q8` (`Michael` reference, local CPU; Kokoro `am_michael` fallback)
+- **Word Count:** `93` spoken words
+- **Target Cadence:** `~160–175 WPM` natural conversational storytelling
 
-## Spoken Text
+## Spoken Blocks
 
-1. **Hook & Question (`0.00–6.7s`):**
-   > This frog's heart can stop in winter — and start beating again in spring. How can any animal freeze without dying?
+1. **Hook & Question:**
+   > This little frog freezes every winter until its heart stops, then comes right back to life in spring. Wait, how?
 
-2. **Extracellular Ice (`6.7–19.3s`):**
-   > When subzero cold hits a wood frog, ice spreads across its body, turning up to two-thirds of its water solid. Breathing and blood flow halt completely. But here's the secret: the ice stays strictly outside its living cells.
+2. **Winter Freeze:**
+   > When subzero cold hits a wood frog, ice takes over, turning up to two thirds of its water solid. Breathing and blood flow halt completely.
 
-3. **Cryoprotectants & Spring Thaw (`19.3–34.0s`):**
-   > Its liver floods the bloodstream with glucose and urea, turning cell interiors into thick unfrozen syrup so membranes never rupture. When spring warmth returns, the ice melts away and the frog's heartbeat kicks right back on.
+3. **Cell Shield & Cryoprotectants:**
+   > Here's the secret. That ice forms strictly outside its living cells, while its liver floods the blood with glucose and urea.
+
+4. **Unfrozen Syrup & Spring Thaw:**
+   > That turns cell interiors into thick, unfrozen syrup so membranes never rupture. Then, when spring warmth returns, the ice melts away and that heart kicks right back on.

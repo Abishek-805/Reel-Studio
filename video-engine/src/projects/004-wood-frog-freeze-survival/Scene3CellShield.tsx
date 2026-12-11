@@ -29,12 +29,12 @@ export const Scene3CellShield: React.FC = () => {
   const zoom = interpolate(frame, [0, durationInFrames], [1.0, 1.15], {
     easing: easeInOutCubic,
   });
-  const iceGrowth = interpolate(frame, [6, 75], [0.25, 1], {
+  const iceGrowth = interpolate(frame, [8, 95], [0.25, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const liverSurge = interpolate(frame, [104, 165], [0, 1], {
+  const liverSurge = interpolate(frame, [135, 215], [0, 1], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,

@@ -16,26 +16,26 @@ export const Scene2PlungerJet: React.FC = () => {
   const { fps } = useVideoConfig();
 
   // Smooth zoom tightly onto the snapper claw cutaway
-  const zoom = interpolate(frame, [0, 75, 165], [1.02, 1.12, 1.2], {
+  const zoom = interpolate(frame, [0, 82, 177], [1.02, 1.12, 1.2], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeInOutCubic,
   });
 
-  // Slow-mo plunger strike: 0..68 cocked open at 48 deg, 68..105 drives plunger into socket!
-  const clawOpenDeg = interpolate(frame, [0, 58, 68, 105, 165], [28, 48, 48, 0, 0], {
+  // Slow-mo plunger strike: 0..60 cocked open at 48 deg, 60..98 drives plunger into socket!
+  const clawOpenDeg = interpolate(frame, [0, 52, 60, 98, 177], [28, 48, 48, 0, 0], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
   });
-  const plungerGlow = interpolate(frame, [10, 60, 100, 165], [0.25, 0.85, 1, 0.7], {
+  const plungerGlow = interpolate(frame, [10, 56, 98, 177], [0.25, 0.85, 1, 0.7], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
   });
 
-  // High-speed jet sprays once plunger slams past halfway (frame >= 92)
-  const jetActive = frame >= 88;
-  const jetLength = interpolate(frame, [88, 130], [0, 320], {
+  // High-speed jet sprays once plunger slams past halfway (frame >= 86)
+  const jetActive = frame >= 86;
+  const jetLength = interpolate(frame, [86, 134], [0, 320], {
     extrapolateLeft: "clamp",
     extrapolateRight: "clamp",
     easing: easeOutExpo,
@@ -173,7 +173,7 @@ export const Scene2PlungerJet: React.FC = () => {
         title="SOCKET NOZZLE"
         subtitle="Expels trapped water in a focused jet"
         startFrame={52}
-        endFrame={165}
+        endFrame={177}
         accentColor="#38bdf8"
       />
       {jetActive && (
@@ -185,8 +185,8 @@ export const Scene2PlungerJet: React.FC = () => {
           cardWidth={390}
           title="HIGH-SPEED WATER JET"
           subtitle="Exceeds cavitation speed underwater"
-          startFrame={92}
-          endFrame={165}
+          startFrame={88}
+          endFrame={177}
           accentColor="#7dd3fc"
         />
       )}

@@ -6,8 +6,8 @@ Antigravity operates as the autonomous **science researcher, creative director, 
 - **No separate dashboard/app:** Antigravity + Remotion Studio (`npm run dev` inside `video-engine/`) are the production interface.
 - **Channel & Content Niche:** **UnknownEnergy** — surprising scientific facts across animal biology, wildlife, human biology, space & astronomy, physics, chemistry, nature, engineering, and scientific discoveries (`30–40s`, **`30–38s` preferred**, English).
 - **Approved Visual Identity (`001-crocodile-hidden-abilities` v2 / `002` v3 baseline):** Moderately detailed, polished, stylized **2D and 2.5D educational vector animation** — organic articulated SVG characters & anatomy, subtle scales/shading, atmospheric ComfyUI backgrounds (`2.5D` parallax), unboxed shaded scientific cutaways over radial vignettes, mobile-legible labels (`>= 22px` inside platform safe zones `x: 70..900`, `y: 220..1500`), kinetic captions (`KineticCaptions.tsx`), and procedural SFX audio mixes. Avoid dashboard-like info cards in favor of direct visual storytelling, and **never invent numerical data** for animated counters, percentages, or charts (use qualitative indicators unless verified by a cited study). Avoid hyper-detailed photorealism, boxy slide cards, or static slideshows.
-- **Approved Channel Narrator:** Offline CPU **Kokoro-82M `am_fenrir`** directed in coherent sentence/paragraph blocks via `narration-direction.json` at an energetic conversational cadence (**170–190 WPM measured** adjusted for clarity, minimal dead air `0.12–0.18s`, zero artificial pitch shifting). Fallback voices: Piper (`en_US-libritts_r-medium`) and Edge TTS.
-- **Visual Pacing & Hook Rule:** Lead with the most surprising fact in `0–2s` (`5+` hooks evaluated first), introduce a meaningful visual change every `1.5–3s` (never hold static diagrams), close with a topic-specific memorable ending, and ship a full UnknownEnergy `publishing.md` package (title alternatives, recommended title, description, hashtags, comma-separated YouTube tags, Instagram caption, pinned comment, cover frame, sources).
+- **Approved Channel Narrator:** Offline CPU **Chatterbox-Turbo-ONNX `q8`** (`ResembleAI/chatterbox-turbo-ONNX`, MIT) using the permanent **Michael** voice reference (`assets/voice-samples/chatterbox_michael_ref.wav`, Apache-2.0 `am_michael` prompt), directed in coherent multi-sentence blocks via `narration-direction.json` at a mature, conversational storyteller pace (**`~160–175 WPM`** measured, prioritising natural speech over rigid numbers, trimming dead air, and applying only gentle pitch-preserving tempo adjustment when necessary). Primary offline fallback: **Kokoro `am_michael`** (then Piper `en_US-libritts_r-medium`).
+- **Visual Pacing & Hook Rule:** Lead with an immediate curiosity hook in `0–2s` (`5+` hooks evaluated first), write conversational spoken stories (not recited textbook paragraphs), introduce a meaningful visual change every `1.5–3s`, close with a topic-specific memorable ending, and ship a full UnknownEnergy `publishing.md` package (title alternatives, recommended title, description, hashtags, comma-separated YouTube tags, Instagram caption, pinned comment, cover frame, sources).
 - **Primary Engine:** **Remotion (`video-engine/`)** (`4.0.549`) + optional lightweight Three.js (`@remotion/three`).
 - **Alternative Engine:** **HyperFrames (`0.10.28`)** at workspace root (`index.html`, `compositions/`), retained and functional.
 
@@ -29,7 +29,7 @@ Antigravity operates as the autonomous **science researcher, creative director, 
 
 ## Hardware & License Guardrails
 - **Hardware:** Windows 11 · Intel i5-13450HX · NVIDIA RTX 3050 4 GB VRAM · 16 GB RAM. Keep Remotion render concurrency at `2` (`video-engine/remotion.config.ts`), run ComfyUI with `--lowvram`, run `rembg` and Kokoro on CPU, and keep Three.js low-poly.
-- **Commercial Licensing:** Kokoro-82M weights (`kokoro-v1.0.onnx`, `voices-v1.0.bin`) are **Apache-2.0** (`kokoro-onnx` is **MIT**); Piper `en_US-libritts_r-medium` is **CC BY 4.0**. Never use non-commercial voice models (`lessac`, `ryan`), unlicensed music/SFX, or invent analytics.
+- **Commercial Licensing:** Resemble AI Chatterbox-Turbo-ONNX weights are **MIT** (`chatterbox_michael_ref.wav` & Kokoro-82M weights are **Apache-2.0**; `kokoro-onnx` is **MIT**); Piper `en_US-libritts_r-medium` is **CC BY 4.0**. Never use Edge TTS (`en-US-*`) for monetized commercial releases unless covered by paid Azure Speech S0, and never use non-commercial voice models (`lessac`, `ryan`), unlicensed music/SFX, or invent analytics.
 - **Never claim visual verification** without rendering and inspecting extracted frames (`read_file` on PNG stills) plus `ffprobe`.
 - **Sequential Workflows:** Update `production/production-queue.json` across `Idea -> Research -> Scripting -> Animation -> Rendering -> Quality review -> Awaiting approval -> Approved -> Published -> Archived`.
 
@@ -44,10 +44,11 @@ npx remotion compositions                          # List registered composition
 npx remotion render <Id> ..\projects\<folder>\renders\review.mp4 --concurrency=2
 ```
 
-### Directed Kokoro Narration & Captions (`.venv` & `.venv-kokoro`)
+### Directed Chatterbox Michael Narration & Captions (`.venv` & `.venv-chatterbox`)
 ```powershell
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --voice am_fenrir --name narration --out-dir video-engine\public\<slug> --normalize --captions
+.\.venv\Scripts\python.exe scripts\voice_pipeline.py chatterbox --direction-json projects\<slug>\narration-direction.json --name narration --out-dir video-engine\public\<slug> --normalize --captions
 ```
+*(Fallback command: replace `chatterbox` with `kokoro --voice am_michael`.)*
 
 ### HyperFrames (Alternative Engine, workspace root)
 ```powershell

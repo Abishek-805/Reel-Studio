@@ -23,10 +23,16 @@
       "license": "Original project asset"
     },
     {
+      "path": "assets/voice-samples/chatterbox_michael_ref.wav",
+      "type": "voice_reference",
+      "generator": "Kokoro-82M am_michael (8.0s clean reference prompt)",
+      "license": "Apache-2.0 (Kokoro-82M model weights)"
+    },
+    {
       "path": "video-engine/public/pistol-shrimp-plasma-bubble/narration.wav",
       "type": "audio_voice",
-      "generator": "Kokoro-82M am_fenrir (kokoro-onnx)",
-      "license": "Apache-2.0 (model weights) / MIT (kokoro-onnx)"
+      "generator": "Chatterbox-Turbo-ONNX q8 CPU (Michael reference via scripts/chatterbox_tts.py)",
+      "license": "MIT (ResembleAI/chatterbox-turbo-ONNX) + Apache-2.0 voice prompt"
     },
     {
       "path": "video-engine/public/pistol-shrimp-plasma-bubble/master_audio.wav",

@@ -7,8 +7,9 @@
 - **Duration:** `30–40 seconds` (**`30–38s` preferred tight sweet spot** — prefer a sharp `30–38s` story over an artificially stretched 40–45s video).
 
 ## Storytelling & Pacing Grammar
-- **0–2s Hook First:** Lead immediately with the most surprising fact and animate it happening on screen. Never open with generic phrases (*"Did you know"*, *"Today we'll learn"*) or slow background chemistry lectures.
-- **2–6s Curiosity Gap:** Ask the crisp question the hook creates.
+- **Write for the Listener, Not the Reader:** Write natural spoken stories using short connected sentences, contractions, contrasts, questions, and revelations — never textbook explanations or memorized paragraph recitation.
+- **0–2s Hook First:** Lead immediately with curiosity or a surprising visual action. Avoid generic openings (*"Did you know"*, *"Today we'll learn"*) or mechanically repeating one rigid hook formula across every Short.
+- **2–6s Curiosity Gap:** Pull the viewer forward cleanly with cause-and-effect curiosity.
 - **Every 1.5–3s Meaningful Visual Development:** Use camera push-ins, mask/cutaway reveals, animated fluid/energy flow, object state transformations, and SFX synchronization rather than lingering on static diagrams.
 - **Topic-Specific Memorable Ending:** Close on a punchy, topic-specific insight rather than a generic ending or sluggish multi-card recap.
 
@@ -22,6 +23,6 @@
   - Word-synchronised kinetic captions (`KineticCaptions.tsx`) with flex gap spacing + procedural SFX (`sound_design.py`)
 
 ## Voice & Technical Output
-- **Narrator:** Offline Kokoro-82M (`am_fenrir`, Apache-2.0 weights, CPU) synthesized in coherent paragraph/sentence blocks targeting **170–190 WPM measured** (adjusted for clarity, `--sentence-pause 0.12..0.16`, `--clause-pause 0.05..0.07`, speed tuned by actual `ffprobe` measurement).
+- **Narrator:** Offline CPU **Chatterbox-Turbo-ONNX `q8`** (`ResembleAI/chatterbox-turbo-ONNX`, **MIT**) with the permanent **Michael** voice reference (`assets/voice-samples/chatterbox_michael_ref.wav`, Apache-2.0 `am_michael` prompt), synthesized in coherent paragraph/sentence blocks targeting **`~160–175 WPM` measured** (prioritising natural conversational delivery over fixed speed targets, trimming dead air, and applying only gentle pitch-preserving `atempo` if needed; fallback: **Kokoro `am_michael`**).
 - **Master Format:** `1080x1920` (9:16), `30 FPS`, H.264 MP4, AAC `48 kHz` stereo (`-16 LUFS` target narration).
 - **Required Publishing Package (`publishing.md`):** Recommended YouTube title, 3–5 title alternatives, description with verified sources, `#` hashtags, comma-separated YouTube tags, Instagram caption, suggested pinned comment, and thumbnail/cover-frame suggestion.

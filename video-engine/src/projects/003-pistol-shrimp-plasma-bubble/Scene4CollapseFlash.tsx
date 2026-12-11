@@ -11,49 +11,49 @@ import { easeInOutCubic, easeOutExpo } from "../../animations/primitives";
 export const Scene4CollapseFlash: React.FC = () => {
   const frame = useCurrentFrame();
 
-  // Beat 1 (0..74f): Ocean pressure crushes bubble flat (r 136 -> 10)
-  // Beat 2 (74..135f): Violent implosion flash ("SHRIMPOLUMINESCENCE") + concentric pressure shockwaves!
-  // Beat 3 (135..204f): Expanding acoustic blast wave + high-temp core resonance
-  const collapsed = frame >= 74;
+  // Beat 1 (0..118f): Ocean pressure crushes bubble flat (r 136 -> 8) on "the ocean crushes it flat."
+  // Beat 2 (118..185f): Violent implosion flash + concentric pressure shockwaves on "blasts out a shockwave"
+  // Beat 3 (185..249f): Expanding acoustic blast wave + high-temp light flash ("a tiny flash of light")
+  const collapsed = frame >= 118;
 
   const implosionRadius = collapsed
     ? 8
-    : interpolate(frame, [0, 56, 74], [136, 52, 8], {
+    : interpolate(frame, [0, 92, 118], [136, 48, 8], {
         extrapolateLeft: "clamp",
         extrapolateRight: "clamp",
         easing: easeInOutCubic,
       });
 
-  const compressionOpacity = frame < 74 ? interpolate(frame, [0, 14, 70, 74], [0, 1, 1, 0]) : 0;
+  const compressionOpacity = frame < 118 ? interpolate(frame, [0, 18, 112, 118], [0, 1, 1, 0]) : 0;
 
-  // Intense pinpoint core flash + screen glow peak right at f74..92
+  // Intense pinpoint core flash + screen glow peak right at f118..148 & resonant flash highlight f210..235
   const flashGlowRadius = collapsed
-    ? interpolate(frame, [74, 82, 130, 204], [24, 175, 65, 38], {
+    ? interpolate(frame, [118, 130, 195, 222, 249], [28, 180, 75, 125, 55], {
         extrapolateRight: "clamp",
         easing: easeOutExpo,
       })
     : 0;
   const flashAlpha = collapsed
-    ? interpolate(frame, [74, 78, 118, 204], [1, 0.96, 0.55, 0.28], {
+    ? interpolate(frame, [118, 124, 195, 222, 249], [1, 0.96, 0.52, 0.85, 0.35], {
         extrapolateRight: "clamp",
       })
     : 0;
 
   // Expanding shockwave rings
   const ring1 = collapsed
-    ? interpolate(frame, [74, 165], [14, 720], { extrapolateRight: "clamp", easing: easeOutExpo })
+    ? interpolate(frame, [118, 215], [14, 720], { extrapolateRight: "clamp", easing: easeOutExpo })
     : 0;
-  const ring2 = collapsed && frame >= 82
-    ? interpolate(frame, [82, 185], [14, 620], { extrapolateRight: "clamp", easing: easeOutExpo })
+  const ring2 = collapsed && frame >= 128
+    ? interpolate(frame, [128, 232], [14, 620], { extrapolateRight: "clamp", easing: easeOutExpo })
     : 0;
-  const ring3 = collapsed && frame >= 92
-    ? interpolate(frame, [92, 204], [14, 540], { extrapolateRight: "clamp", easing: easeOutExpo })
+  const ring3 = collapsed && frame >= 140
+    ? interpolate(frame, [140, 249], [14, 540], { extrapolateRight: "clamp", easing: easeOutExpo })
     : 0;
 
-  const ringAlpha = collapsed ? interpolate(frame, [74, 84, 185, 204], [0.95, 0.9, 0.25, 0.08]) : 0;
+  const ringAlpha = collapsed ? interpolate(frame, [118, 130, 225, 249], [0.95, 0.9, 0.32, 0.12]) : 0;
   const cameraShake =
-    frame >= 74 && frame <= 98
-      ? 14 * Math.sin((frame - 74) * 1.1) * Math.exp(-(frame - 74) * 0.16)
+    frame >= 118 && frame <= 145
+      ? 14 * Math.sin((frame - 118) * 1.1) * Math.exp(-(frame - 118) * 0.15)
       : 0;
 
   return (

@@ -1,65 +1,68 @@
 {
   "projectId": "004",
   "slug": "wood-frog-freeze-survival",
-  "durationSec": 34.0,
+  "version": "v2",
+  "durationSec": 36.0,
   "fps": 30,
-  "totalFrames": 1020,
-  "measuredWPM": 175.1,
+  "totalFrames": 1080,
+  "narrator": "Chatterbox-Turbo-ONNX q8 (Michael ref, CPU)",
+  "measuredAudioDurationSec": 34.815,
+  "measuredWPM": 162.0,
   "scenes": [
     {
       "id": "scene1-hook",
       "component": "Scene1Hook",
       "startSec": 0.0,
-      "endSec": 6.4,
-      "frames": 192,
+      "endSec": 7.3,
+      "frames": 219,
       "beats": [
-        "0.00–1.90s: Articulated wood frog on frosted leaves; beating heart stops cold as frost sweeps across skin.",
-        "1.90–4.00s: Brief warm amber glint foreshadows spring revival ('STOPPED IN WINTER -> BEATING IN SPRING').",
-        "4.00–6.40s: Camera pushes inward toward translucent ribcage ('How can any animal freeze without dying?')."
+        "0.00–3.07s: Articulated wood frog on frosted leaves; beating heart stops cold right on 'heart stops'.",
+        "3.07–5.83s: Warm amber glint foreshadows spring revival ('RESTARTS IN SPRING').",
+        "5.83–7.30s: Camera pushes inward toward translucent ribcage ('Frozen Without Dying?')."
       ]
     },
     {
       "id": "scene2-winter-freeze",
       "component": "Scene2WinterFreeze",
-      "startSec": 6.4,
-      "endSec": 15.5,
+      "startSec": 7.3,
+      "endSec": 16.4,
       "frames": 273,
       "beats": [
-        "6.40–12.70s: Cyan extracellular frost crystals spread through spaces around vessels (up to two-thirds body water).",
-        "12.70–15.50s: Heart pulse and gular throat breathing halt completely ('BREATHING & FLOW: HALTED')."
+        "7.30–13.37s: Cyan extracellular frost crystals fill spaces around vessels (up to two thirds body water).",
+        "13.37–16.40s: Heart pulse and gular throat breathing halt completely ('HEART & FLOW HALTED')."
       ]
     },
     {
       "id": "scene3-cell-shield",
       "component": "Scene3CellShield",
-      "startSec": 15.5,
-      "endSec": 21.4,
-      "frames": 177,
+      "startSec": 16.4,
+      "endSec": 24.1,
+      "frames": 231,
       "beats": [
-        "15.50–19.30s: Macro cellular zoom shows jagged ice strictly OUTSIDE cell membranes ('ICE OUTSIDE CELLS').",
-        "19.30–21.40s: Amber wave surges inward from liver glycogen reserves ('GLUCOSE + UREA RELEASE')."
+        "16.40–20.90s: Macro cellular zoom shows jagged ice strictly OUTSIDE cell membranes ('ICE OUTSIDE LIVING CELLS').",
+        "20.90–24.10s: Amber wave surges inward from liver glycogen reserves ('LIVER FLOODS GLUCOSE & UREA')."
       ]
     },
     {
       "id": "scene4-syrup-protection",
       "component": "Scene4SyrupProtection",
-      "startSec": 21.4,
-      "endSec": 27.4,
-      "frames": 180,
+      "startSec": 24.1,
+      "endSec": 29.4,
+      "frames": 159,
       "beats": [
-        "21.40–25.50s: Glucose & urea particles pack into living cell interior, forming rich amber unfrozen syrup.",
-        "25.50–27.40s: Flexible cell membrane cushions surrounding exterior ice spikes ('MEMBRANES STAY INTACT')."
+        "24.10–27.43s: Glucose & urea molecules pack into cell interior, forming thick amber unfrozen syrup.",
+        "27.43–29.40s: Flexible cell membrane cushions exterior ice spikes ('Flexible membrane resists ice rupture')."
       ]
     },
     {
       "id": "scene5-spring-thaw",
       "component": "Scene5SpringThaw",
-      "startSec": 27.4,
-      "endSec": 34.0,
+      "startSec": 29.4,
+      "endSec": 36.0,
       "frames": 198,
       "beats": [
-        "27.40–30.50s: Winter forest frost dissolves into warm sunlit spring moss & meltwater pools.",
-        "30.50–34.00s: Wood frog thaws to warm cinnamon-tan, throat breathes again, and heart kicks back on."
+        "29.40–33.00s: Frosted winter backdrop dissolves into sunlit spring foliage as external ice melts.",
+        "33.00–36.00s: Active ECG heartbeat pulse and throat breathing resume cleanly ('Frozen Pause. Spring Revival.')."
       ]
     }
   ]

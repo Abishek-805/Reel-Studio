@@ -1,26 +1,26 @@
-# Hook Alternatives & Selection — `003-pistol-shrimp-plasma-bubble`
+# Hook Alternatives & Selection — `003-pistol-shrimp-plasma-bubble` (v2)
 
 ## Evaluated Candidates
 
-1. **Hook A (Selected · `9.6/10`):**
-   *"This tiny shrimp fires a bubble powerful enough to stun its prey. And the snap isn't its claws hitting — it's an imploding underwater shockwave."*
-   - **Scores:** Curiosity `9.5` · Surprise `9.5` · Accuracy `10` · Visual Action `10` (`claw snap -> expanding bubble -> shockwave`). Opens with concrete action in `< 2s` and immediately debunks a misconception.
+1. **Hook A (Selected · `9.7/10`):**
+   *"See that tiny shrimp? It's packing a weapon you'd never expect. A bubble. And that loud snap isn't its claws slamming together. It's an underwater shockwave."*
+   - **Scores:** Curiosity `9.8` · Surprise `9.6` · Accuracy `10` · Conversational Flow `9.8` · Visual Action `10`. Draws the viewer straight into the close-up claw cocked on screen with conversational punch ("It's packing a weapon you'd never expect. A bubble.").
 
 2. **Hook B (`9.1/10`):**
-   *"This finger-sized shrimp creates an underwater bubble briefly hotter than five thousand Kelvin."*
-   - **Scores:** Curiosity `9.0` · Surprise `9.5` · Accuracy `9.5` (`>= 5,000 K` verified inside bubble) · Visual Action `8.5`. Stronger physics angle, though saving the `5,000 K` flash for the escalating payoff creates better narrative progression.
+   *"This finger-sized shrimp fires a bubble whose collapsing core spikes past five thousand Kelvin."*
+   - **Scores:** Curiosity `9.0` · Surprise `9.5` · Accuracy `9.5` · Conversational Flow `8.5` · Visual Action `8.5`. Strong physics hook, though saving `> 5,000 K` for the escalating payoff creates stronger build-up.
 
 3. **Hook C (`8.5/10`):**
-   *"One snap from this tiny claw rips water apart and flashes with light."*
-   - **Scores:** Curiosity `8.5` · Surprise `8.5` · Accuracy `9.5` · Visual Action `9.0`. Vivid, slightly abstract before showing the target prey.
+   *"One snap from this claw tears seawater open and flashes with underwater light."*
+   - **Scores:** Curiosity `8.5` · Surprise `8.5` · Accuracy `9.5` · Visual Action `9.0`. Vivid, slightly less conversational in the first breath.
 
 4. **Hook D (`7.8/10`):**
-   *"The loudest punch in the ocean doesn't even touch its target."*
-   - **Scores:** Curiosity `8.5` · Surprise `8.0` · Accuracy `7.5` (`loudest` depends on decibel metric vs. sperm whales). Avoided superlative risk.
+   *"This shrimp stuns fish without ever touching them."*
+   - **Scores:** Curiosity `8.2` · Surprise `7.8` · Accuracy `9.5` · Visual Action `8.5`. Punchy, less specific than highlighting the bubble weapon upfront.
 
-5. **Hook E (`7.2/10`):**
-   *"Forget claws pinching — pistol shrimp hunt using fluid dynamics."*
-   - **Scores:** Curiosity `7.0` · Surprise `7.0` · Accuracy `9.0` · Visual Action `6.5`. Slightly too academic for `0–2s`.
+5. **Hook E (`7.1/10`):**
+   *"The secret behind the snapping shrimp's hunting technique is fluid cavitation."*
+   - **Scores:** Curiosity `6.5` · Surprise `6.8` · Accuracy `9.0` · Conversational Flow `6.5`. Too textbook-like for `0–2s`.
 
 ## Final Decision
-Use **Hook A**, opening Frame `0` on the close-up snapping claw snapping shut and launching a high-velocity jet & hollow cavitation bubble toward a startled small fish.
+Use **Hook A** delivered naturally by Chatterbox Michael as Frame `0` opens on the oversized snapping claw cocking wide before launching the stun bubble.
