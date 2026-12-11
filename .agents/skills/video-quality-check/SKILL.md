@@ -1,28 +1,23 @@
 ---
 name: video-quality-check
-description: Run technical (FFprobe), visual (rendered still inspection), audio, scientific, and safe-zone quality control before delivering any rendered MP4.
+description: Verify Child/Student/Adult comprehension, 15-criterion creative scorecard (4/5 target), raw Whisper completeness, FFprobe specs, audio loudness, and full-timeline PNG frame inspection before delivery.
 ---
 
-# Video Quality Control & Verification
+# Video Quality Control & Verification (UnknownEnergy V4)
 
-Use this skill during Stage 9 (Rendering) and Stage 10 (Quality Control).
+Never declare a video ready until **Comprehension Review**, **15-Criterion Creative Review**, and **Technical Verification** ALL pass.
 
-## Mandatory Verification Gate
-Never declare a video verified or complete until ALL of the following pass:
-1. **TypeScript & Lint Check:**
-   - Remotion: `cd video-engine && npm run lint`
-   - HyperFrames (if used): `npm run check`
-2. **Preview & Resource-Safe Render:**
-   - Render with `--concurrency=2` (for 16 GB RAM / RTX 3050 4 GB VRAM).
-   - Start with a low-res preview (`--scale=0.5`) if iterating on long 40s compositions, then render full `1080x1920` H.264 MP4 (`--codec=h264`).
-3. **FFprobe Technical Check:**
-   Verify `codec_name=h264`, `width=1080`, `height=1920`, `r_frame_rate=30/1`, `aac` audio stream, and expected duration:
-   ```powershell
-   ffprobe -v error -show_entries stream=codec_type,codec_name,width,height,r_frame_rate -show_entries format=duration -of default=noprint_wrappers=1 projects\<slug>\review.mp4
-   ```
-4. **Visual Frame Inspection:**
-   Extract representative frames (frame 0, every ~2–4s, and key transitions) via `npx remotion render/still` or `ffmpeg`, and inspect them with `read_file` to verify:
-   - **Opening Hook & First Reveal:** Frame 0 launches directly into the surprising visual without intros; first reveal lands inside `0–3s`.
-   - **Visual Pacing & Clarity:** Meaningful visual development every `1.5–3s` (no lingering static diagrams or bloated dashboard cards); labels `>= 22px` inside safe zones with zero collisions.
-   - **Audio & Storytelling:** Chatterbox Michael (or approved fallback) sounds like a confident adult storyteller (`~160–175 WPM`, dead air trimmed, zero artificial pitch shifting), Whisper pronunciation passes, zero unnecessary repetition, and a crisp topic-specific ending.
-5. **Write `projects/<NNN>-<slug>/quality-report.md`** summarizing technical, audio WPM/loudness, storytelling, scientific, and license checks before asking the user for approval (note creative standards are refined later via real retention metrics, never framed as viral guarantees).
+## 1. Audience Comprehension Review (Mandatory)
+- **Child (`~10yo`) Test:** Can a child follow the story without stumbling over unexplained jargon or rushed transitions?
+- **Teen / Student Logic Test:** Are cause, effect, and visual comparisons unambiguous and intuition-building?
+- **Adult Respect & Scientific Accuracy:** Does it feel genuinely interesting and scientifically honest (including honest analogy caveats) rather than patronizing?
+
+## 2. 15-Criterion Creative Scorecard (`>= 4/5` Target)
+Score honestly (`1–5` with specific fix notes if `< 4`):
+1. Hook clarity & curiosity (`0–3s`) | 2. Relatable starting connection | 3. Everyday analogy + honest caveat | 4. Step-by-step cause & effect | 5. Zero-jargon spoken clarity | 6. Respectful tone across ages | 7. Breathing pauses & unhurried flow | 8. Structure (`A`–`F`) fit | 9. Visuals explain directly (no slides) | 10. Hero prominence & composition | 11. Safe-zone text & legibility (`x: 70..900, y: 220..1500`) | 12. Caption accuracy & sync | 13. Narrator warmth & natural emphasis | 14. Topic-matched music mood & clean SFX | 15. Satisfying payoff resolving opening curiosity.
+
+## 3. Technical Verification Gate
+1. **Lint & Typecheck:** `cd video-engine && npm run lint` (`0` errors/warnings).
+2. **Render (`--concurrency=2`):** Versioned filename (`review.mp4` / `review-v4.mp4`), zero overwrites of prior revisions.
+3. **FFprobe & Audio Loudness:** `1080x1920`, `30/1 FPS`, `h264`, `aac 48 kHz`, topic-led duration (`~140–165 WPM` sweet spot), `ebur128` integrated `~-16 LUFS`, true peak `<= -1.0 dBTP`.
+4. **Spoken Completeness & Timeline Frame Inspection:** Confirm Whisper raw `coverage >= 90%` (`max_missing_run == 0`) AND inspect extracted PNG stills across EVERY scene (`0%`, transitions, reveals, end) via `read_file` before writing `quality-report*.md` (delete disposable extracted PNGs after verification).

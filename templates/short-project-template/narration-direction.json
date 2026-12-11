@@ -1,28 +1,49 @@
 {
-  "voice": "am_fenrir",
+  "voice": "am_liam",
+  "mood": "curiosity",
   "cues": [
     {
       "beat": "hook",
-      "text": "Opening hook line.",
-      "speed": 1.03,
-      "pause_after": 0.30
+      "emotion": "enthusiastic curiosity",
+      "purpose": "Connect everyday curiosity and launch the central mystery immediately.",
+      "emphasize": ["key word"],
+      "rhythm": "warm conversational lift",
+      "visual_sync": "Immediate hero reveal / relatable comparison",
+      "text": "Opening conversational hook.",
+      "speed": 0.90,
+      "pause_after": 0.24
     },
     {
-      "beat": "reveal-1",
-      "text": "First conversational explanation.",
-      "speed": 1.00,
-      "pause_after": 0.26
+      "beat": "setup-analogy",
+      "emotion": "warm, clear teaching",
+      "purpose": "Ground unfamiliar science in a familiar analogy with time to absorb.",
+      "emphasize": ["analogy word"],
+      "rhythm": "steady approachable pace",
+      "visual_sync": "Side-by-side analogy visual",
+      "text": "Simple everyday picture explaining what is about to happen.",
+      "speed": 0.90,
+      "pause_after": 0.28
     },
     {
-      "beat": "reveal-2",
-      "text": "Surprising scientific detail.",
-      "speed": 0.96,
-      "pause_after": 0.30
+      "beat": "discovery",
+      "emotion": "controlled wonder",
+      "purpose": "Deliver the surprising scientific mechanism clearly without rushing.",
+      "emphasize": ["mechanism word"],
+      "rhythm": "clear pause right before reveal",
+      "visual_sync": "Magnifier lens / cutaway demonstration",
+      "text": "Here is what actually happens inside.",
+      "speed": 0.88,
+      "pause_after": 0.34
     },
     {
       "beat": "payoff",
-      "text": "Confident closing takeaway.",
-      "speed": 0.98,
+      "emotion": "satisfied awe",
+      "purpose": "Tie the mechanism cleanly back to the opening hook.",
+      "emphasize": ["payoff word"],
+      "rhythm": "settled, memorable close",
+      "visual_sync": "Resolution back in natural habitat",
+      "text": "Memorable closing payoff.",
+      "speed": 0.90,
       "pause_after": 0.0
     }
   ]

@@ -1,27 +1,41 @@
 ---
 name: scriptwriter
-description: Write tight, curiosity-driven 30-45 second conversational voiceover scripts, 5+ evaluated hook options, and fast-paced storyboards for animated educational Shorts.
+description: Write clear, story-led edutainment scripts (25-120s topic-led; 45-60s sweet spot) using an 8-question brief, 6 adaptable storytelling structures, everyday analogies, and zero-background accessibility for UnknownEnergy Shorts.
 ---
 
-# Educational Shorts Scriptwriter & Storyboarder
+# Edutainment Scriptwriter & Storyboarder (UnknownEnergy V4)
 
-Use this skill during Stage 3 (Script) and Stage 4 (Storyboard), paired with `narration-direction`.
+Use during Stages 3–8 (`project-brief.md`, `hooks.md`, `script.md`, `script.txt`, `storyboard.json`).
 
-## Hook-First Storytelling Structure (30–38s Preferred Target)
-1. **0–2s Immediate Curiosity:** Open with a vivid visual question, contrast, or revelation — never generic phrases (*"Did you know?"*), textbook definitions, or mechanically repeating one rigid hook formula across every Short.
-2. **2–6s Curiosity Gap:** Pull viewers forward into why/how it happens in plain spoken English.
-3. **6–20s Cause-and-Effect Visual Story:** Short connected sentences with natural contractions; every line must add curiosity, advance the animation, or build contrast.
-4. **20–32s Payoff & Revelation:** Escalate to the sharpest twist visually happening in action.
-5. **32–38s Topic-Specific Memorable Ending:** Close cleanly on a satisfying topic-specific takeaway — no generic closers or sluggish recaps.
+## Story-Led Runtime & Pacing (Never Rush Clarity)
+Let comprehension and delight dictate video length — **never force a `~20s` cap or rigid 4-beat squeeze**:
+- **Simple surprising fact:** `25–40s`
+- **Animal abilities:** `40–60s`
+- **Scientific phenomenon / Human body / Nature:** `40–75s`
+- **Space mystery / Technology explanation:** `45–90s`
+- **Complex scientific concept:** `60–120s`
+- **Target cadence:** `~140–165 WPM` with `~10%` breathing room for visual demonstrations (`~115–155` spoken words for `45–60s`).
 
-## Script & Verification Rules
-- **Write for the Listener (`narration-direction`):** Spoken storytelling as if explaining something astonishing to a friend (`85–108` spoken words at a natural **`~160–175 WPM`** pace on Chatterbox Michael; prioritize natural delivery over forced word rates).
-- **Hook Engineering (`hooks.md`):** Generate **at least 5 distinct varied hooks**, scoring curiosity, surprise, accuracy, visual action potential, `0–2s` clarity, and payoff fit before choosing the opener.
-- **Visual Pacing:** Plan a meaningful visual development every **`1.5–3 seconds`** (camera push-ins, cutaway transitions, animated flow, character motion).
-- **Fact Discipline:** Never invent percentages, counters, or over-absolute claims ("exclusively", "always"); minimize unnecessary jargon.
+## Mandatory 8-Question Brief (`project-brief.md`)
+Before drafting a single line of voiceover, answer all 8 questions:
+1. Core idea in one simple sentence
+2. Why viewers care / find it astonishing
+3. Relatable everyday starting connection
+4. Everyday analogy + honest scientific caveat (where analogy ends)
+5. Unfamiliar concepts broken into 1-idea-per-beat steps
+6. Visual demonstrations proving cause & effect
+7. Plain spoken check (`10yo` understands clearly without talking down to adults)
+8. Curiosity open loop + memorable payoff tying back to opening
 
-## Deliverables (`projects/<NNN>-<slug>/`)
-1. `hooks.md` — 5+ evaluated hook alternatives + visual pairings.
-2. `script.md` & `script.txt` — Final conversational script, word count, measured duration & WPM.
-3. `narration-direction.json` — Coherent multi-sentence cue blocks (`165–185 WPM` target, minimal dead-air pauses).
-4. `storyboard.json` — Timed to measured Whisper timestamps with `1.5–3s` visual beats per scene.
+## Choose 1 of 6 Adaptable Structures (`A`–`F`)
+- **A — Everyday Mystery -> Explanation:** Familiar feeling -> weird question -> hidden mechanism -> clear payoff.
+- **B — Surprising Fact -> How Does That Work?:** Eye-opening ability -> familiar scale comparison -> step-by-step physics/biology -> twist -> close.
+- **C — Thought Experiment -> Discovery:** *"Imagine if..."* scenario -> boundary/obstacle -> test visually -> real-world payoff.
+- **D — Hidden Mechanism:** Visible outcome -> cutaway/zoom inside -> chain of cause & effect -> why it works.
+- **E — Comparison Story:** Case A vs Case B side-by-side -> test both -> surprising difference -> unifying explanation.
+- **F — Journey / Sequence:** Starting state -> environmental trigger -> transformation step-by-step -> surprising finish.
+
+## Hook & Language Standards
+- **Hooks (`hooks.md`):** Draft `5+` distinct curiosity openings for new topics (`2+` for revisions). Never use *"Did you know..."*, *"Have you ever wondered..."*, *"In today's video..."*, *"You won't believe..."*, or slow logo intros.
+- **Zero-Jargon Voiceover:** Speak like a curious, warm storyteller using everyday words and natural contractions. Explain one idea per beat; save technical taxonomy/terminology (`shrimpoluminescence`, `cryoprotectants`) for YouTube descriptions & pinned comments unless intuitive context makes a simple label fun.
+- **Analogy Accuracy:** Never stretch an analogy into scientific falsehood; if an analogy has an exception (*e.g., extracellular ice still freezes around frog cells*), clarify it cleanly.

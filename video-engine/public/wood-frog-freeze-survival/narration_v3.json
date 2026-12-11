@@ -1,0 +1,774 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.52,
+      "text": "This frog can freeze without",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.9477
+        },
+        {
+          "word": "frog",
+          "start": 0.24,
+          "end": 0.58,
+          "probability": 0.9897
+        },
+        {
+          "word": "can",
+          "start": 0.58,
+          "end": 0.84,
+          "probability": 0.9957
+        },
+        {
+          "word": "freeze",
+          "start": 0.84,
+          "end": 1.16,
+          "probability": 0.9964
+        },
+        {
+          "word": "without",
+          "start": 1.16,
+          "end": 1.52,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 1.52,
+      "end": 3.4,
+      "text": "dying. When winter hits, its",
+      "words": [
+        {
+          "word": "dying.",
+          "start": 1.52,
+          "end": 2.0,
+          "probability": 0.9974
+        },
+        {
+          "word": "When",
+          "start": 2.5,
+          "end": 2.58,
+          "probability": 0.9957
+        },
+        {
+          "word": "winter",
+          "start": 2.58,
+          "end": 2.82,
+          "probability": 0.988
+        },
+        {
+          "word": "hits,",
+          "start": 2.82,
+          "end": 3.14,
+          "probability": 0.9965
+        },
+        {
+          "word": "its",
+          "start": 3.32,
+          "end": 3.4,
+          "probability": 0.9521
+        }
+      ]
+    },
+    {
+      "start": 3.4,
+      "end": 4.74,
+      "text": "heart stops beating, and ice",
+      "words": [
+        {
+          "word": "heart",
+          "start": 3.4,
+          "end": 3.62,
+          "probability": 0.9984
+        },
+        {
+          "word": "stops",
+          "start": 3.62,
+          "end": 3.94,
+          "probability": 0.9971
+        },
+        {
+          "word": "beating,",
+          "start": 3.94,
+          "end": 4.24,
+          "probability": 0.9982
+        },
+        {
+          "word": "and",
+          "start": 4.24,
+          "end": 4.52,
+          "probability": 0.6981
+        },
+        {
+          "word": "ice",
+          "start": 4.52,
+          "end": 4.74,
+          "probability": 0.9934
+        }
+      ]
+    },
+    {
+      "start": 4.74,
+      "end": 6.88,
+      "text": "freezes outside its cells. So",
+      "words": [
+        {
+          "word": "freezes",
+          "start": 4.74,
+          "end": 5.18,
+          "probability": 0.9979
+        },
+        {
+          "word": "outside",
+          "start": 5.18,
+          "end": 5.62,
+          "probability": 0.9971
+        },
+        {
+          "word": "its",
+          "start": 5.62,
+          "end": 5.84,
+          "probability": 0.947
+        },
+        {
+          "word": "cells.",
+          "start": 5.84,
+          "end": 6.14,
+          "probability": 0.9983
+        },
+        {
+          "word": "So",
+          "start": 6.74,
+          "end": 6.88,
+          "probability": 0.9918
+        }
+      ]
+    },
+    {
+      "start": 6.88,
+      "end": 8.4,
+      "text": "how does it survive? Its",
+      "words": [
+        {
+          "word": "how",
+          "start": 6.88,
+          "end": 7.04,
+          "probability": 0.9004
+        },
+        {
+          "word": "does",
+          "start": 7.04,
+          "end": 7.24,
+          "probability": 0.9987
+        },
+        {
+          "word": "it",
+          "start": 7.24,
+          "end": 7.36,
+          "probability": 0.9959
+        },
+        {
+          "word": "survive?",
+          "start": 7.36,
+          "end": 7.7,
+          "probability": 0.9995
+        },
+        {
+          "word": "Its",
+          "start": 8.24,
+          "end": 8.4,
+          "probability": 0.9523
+        }
+      ]
+    },
+    {
+      "start": 8.4,
+      "end": 9.72,
+      "text": "body packs its cells with",
+      "words": [
+        {
+          "word": "body",
+          "start": 8.4,
+          "end": 8.68,
+          "probability": 0.999
+        },
+        {
+          "word": "packs",
+          "start": 8.68,
+          "end": 8.96,
+          "probability": 0.997
+        },
+        {
+          "word": "its",
+          "start": 8.96,
+          "end": 9.16,
+          "probability": 0.9833
+        },
+        {
+          "word": "cells",
+          "start": 9.16,
+          "end": 9.44,
+          "probability": 0.9958
+        },
+        {
+          "word": "with",
+          "start": 9.44,
+          "end": 9.72,
+          "probability": 0.9963
+        }
+      ]
+    },
+    {
+      "start": 9.72,
+      "end": 11.8,
+      "text": "glucose and urea, acting like",
+      "words": [
+        {
+          "word": "glucose",
+          "start": 9.72,
+          "end": 10.1,
+          "probability": 0.9957
+        },
+        {
+          "word": "and",
+          "start": 10.1,
+          "end": 10.36,
+          "probability": 0.9943
+        },
+        {
+          "word": "urea,",
+          "start": 10.36,
+          "end": 10.78,
+          "probability": 0.9778
+        },
+        {
+          "word": "acting",
+          "start": 11.24,
+          "end": 11.54,
+          "probability": 0.9981
+        },
+        {
+          "word": "like",
+          "start": 11.54,
+          "end": 11.8,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 11.8,
+      "end": 13.48,
+      "text": "thick unfrozen syrup so they",
+      "words": [
+        {
+          "word": "thick",
+          "start": 11.8,
+          "end": 12.08,
+          "probability": 0.9828
+        },
+        {
+          "word": "unfrozen",
+          "start": 12.08,
+          "end": 12.68,
+          "probability": 0.8363
+        },
+        {
+          "word": "syrup",
+          "start": 12.68,
+          "end": 13.1,
+          "probability": 0.9765
+        },
+        {
+          "word": "so",
+          "start": 13.1,
+          "end": 13.32,
+          "probability": 0.9199
+        },
+        {
+          "word": "they",
+          "start": 13.32,
+          "end": 13.48,
+          "probability": 0.9916
+        }
+      ]
+    },
+    {
+      "start": 13.48,
+      "end": 15.46,
+      "text": "never rupture. Then spring melts",
+      "words": [
+        {
+          "word": "never",
+          "start": 13.48,
+          "end": 13.72,
+          "probability": 0.9987
+        },
+        {
+          "word": "rupture.",
+          "start": 13.72,
+          "end": 14.1,
+          "probability": 0.9997
+        },
+        {
+          "word": "Then",
+          "start": 14.68,
+          "end": 14.82,
+          "probability": 0.9933
+        },
+        {
+          "word": "spring",
+          "start": 14.82,
+          "end": 15.16,
+          "probability": 0.9458
+        },
+        {
+          "word": "melts",
+          "start": 15.16,
+          "end": 15.46,
+          "probability": 0.9989
+        }
+      ]
+    },
+    {
+      "start": 15.46,
+      "end": 17.2,
+      "text": "the ice. Its heart starts",
+      "words": [
+        {
+          "word": "the",
+          "start": 15.46,
+          "end": 15.7,
+          "probability": 0.9982
+        },
+        {
+          "word": "ice.",
+          "start": 15.7,
+          "end": 15.98,
+          "probability": 0.9993
+        },
+        {
+          "word": "Its",
+          "start": 16.54,
+          "end": 16.64,
+          "probability": 0.9474
+        },
+        {
+          "word": "heart",
+          "start": 16.64,
+          "end": 16.88,
+          "probability": 0.9962
+        },
+        {
+          "word": "starts",
+          "start": 16.88,
+          "end": 17.2,
+          "probability": 0.9962
+        }
+      ]
+    },
+    {
+      "start": 17.2,
+      "end": 18.34,
+      "text": "beating again, and it hops",
+      "words": [
+        {
+          "word": "beating",
+          "start": 17.2,
+          "end": 17.46,
+          "probability": 0.9992
+        },
+        {
+          "word": "again,",
+          "start": 17.46,
+          "end": 17.84,
+          "probability": 0.9973
+        },
+        {
+          "word": "and",
+          "start": 17.84,
+          "end": 18.04,
+          "probability": 0.7311
+        },
+        {
+          "word": "it",
+          "start": 18.04,
+          "end": 18.14,
+          "probability": 0.9825
+        },
+        {
+          "word": "hops",
+          "start": 18.14,
+          "end": 18.34,
+          "probability": 0.9975
+        }
+      ]
+    },
+    {
+      "start": 18.34,
+      "end": 19.02,
+      "text": "away fine.",
+      "words": [
+        {
+          "word": "away",
+          "start": 18.34,
+          "end": 18.64,
+          "probability": 0.9994
+        },
+        {
+          "word": "fine.",
+          "start": 18.64,
+          "end": 19.02,
+          "probability": 0.9961
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.9477
+    },
+    {
+      "word": "frog",
+      "start": 0.24,
+      "end": 0.58,
+      "probability": 0.9897
+    },
+    {
+      "word": "can",
+      "start": 0.58,
+      "end": 0.84,
+      "probability": 0.9957
+    },
+    {
+      "word": "freeze",
+      "start": 0.84,
+      "end": 1.16,
+      "probability": 0.9964
+    },
+    {
+      "word": "without",
+      "start": 1.16,
+      "end": 1.52,
+      "probability": 0.998
+    },
+    {
+      "word": "dying.",
+      "start": 1.52,
+      "end": 2.0,
+      "probability": 0.9974
+    },
+    {
+      "word": "When",
+      "start": 2.5,
+      "end": 2.58,
+      "probability": 0.9957
+    },
+    {
+      "word": "winter",
+      "start": 2.58,
+      "end": 2.82,
+      "probability": 0.988
+    },
+    {
+      "word": "hits,",
+      "start": 2.82,
+      "end": 3.14,
+      "probability": 0.9965
+    },
+    {
+      "word": "its",
+      "start": 3.32,
+      "end": 3.4,
+      "probability": 0.9521
+    },
+    {
+      "word": "heart",
+      "start": 3.4,
+      "end": 3.62,
+      "probability": 0.9984
+    },
+    {
+      "word": "stops",
+      "start": 3.62,
+      "end": 3.94,
+      "probability": 0.9971
+    },
+    {
+      "word": "beating,",
+      "start": 3.94,
+      "end": 4.24,
+      "probability": 0.9982
+    },
+    {
+      "word": "and",
+      "start": 4.24,
+      "end": 4.52,
+      "probability": 0.6981
+    },
+    {
+      "word": "ice",
+      "start": 4.52,
+      "end": 4.74,
+      "probability": 0.9934
+    },
+    {
+      "word": "freezes",
+      "start": 4.74,
+      "end": 5.18,
+      "probability": 0.9979
+    },
+    {
+      "word": "outside",
+      "start": 5.18,
+      "end": 5.62,
+      "probability": 0.9971
+    },
+    {
+      "word": "its",
+      "start": 5.62,
+      "end": 5.84,
+      "probability": 0.947
+    },
+    {
+      "word": "cells.",
+      "start": 5.84,
+      "end": 6.14,
+      "probability": 0.9983
+    },
+    {
+      "word": "So",
+      "start": 6.74,
+      "end": 6.88,
+      "probability": 0.9918
+    },
+    {
+      "word": "how",
+      "start": 6.88,
+      "end": 7.04,
+      "probability": 0.9004
+    },
+    {
+      "word": "does",
+      "start": 7.04,
+      "end": 7.24,
+      "probability": 0.9987
+    },
+    {
+      "word": "it",
+      "start": 7.24,
+      "end": 7.36,
+      "probability": 0.9959
+    },
+    {
+      "word": "survive?",
+      "start": 7.36,
+      "end": 7.7,
+      "probability": 0.9995
+    },
+    {
+      "word": "Its",
+      "start": 8.24,
+      "end": 8.4,
+      "probability": 0.9523
+    },
+    {
+      "word": "body",
+      "start": 8.4,
+      "end": 8.68,
+      "probability": 0.999
+    },
+    {
+      "word": "packs",
+      "start": 8.68,
+      "end": 8.96,
+      "probability": 0.997
+    },
+    {
+      "word": "its",
+      "start": 8.96,
+      "end": 9.16,
+      "probability": 0.9833
+    },
+    {
+      "word": "cells",
+      "start": 9.16,
+      "end": 9.44,
+      "probability": 0.9958
+    },
+    {
+      "word": "with",
+      "start": 9.44,
+      "end": 9.72,
+      "probability": 0.9963
+    },
+    {
+      "word": "glucose",
+      "start": 9.72,
+      "end": 10.1,
+      "probability": 0.9957
+    },
+    {
+      "word": "and",
+      "start": 10.1,
+      "end": 10.36,
+      "probability": 0.9943
+    },
+    {
+      "word": "urea,",
+      "start": 10.36,
+      "end": 10.78,
+      "probability": 0.9778
+    },
+    {
+      "word": "acting",
+      "start": 11.24,
+      "end": 11.54,
+      "probability": 0.9981
+    },
+    {
+      "word": "like",
+      "start": 11.54,
+      "end": 11.8,
+      "probability": 0.999
+    },
+    {
+      "word": "thick",
+      "start": 11.8,
+      "end": 12.08,
+      "probability": 0.9828
+    },
+    {
+      "word": "unfrozen",
+      "start": 12.08,
+      "end": 12.68,
+      "probability": 0.8363
+    },
+    {
+      "word": "syrup",
+      "start": 12.68,
+      "end": 13.1,
+      "probability": 0.9765
+    },
+    {
+      "word": "so",
+      "start": 13.1,
+      "end": 13.32,
+      "probability": 0.9199
+    },
+    {
+      "word": "they",
+      "start": 13.32,
+      "end": 13.48,
+      "probability": 0.9916
+    },
+    {
+      "word": "never",
+      "start": 13.48,
+      "end": 13.72,
+      "probability": 0.9987
+    },
+    {
+      "word": "rupture.",
+      "start": 13.72,
+      "end": 14.1,
+      "probability": 0.9997
+    },
+    {
+      "word": "Then",
+      "start": 14.68,
+      "end": 14.82,
+      "probability": 0.9933
+    },
+    {
+      "word": "spring",
+      "start": 14.82,
+      "end": 15.16,
+      "probability": 0.9458
+    },
+    {
+      "word": "melts",
+      "start": 15.16,
+      "end": 15.46,
+      "probability": 0.9989
+    },
+    {
+      "word": "the",
+      "start": 15.46,
+      "end": 15.7,
+      "probability": 0.9982
+    },
+    {
+      "word": "ice.",
+      "start": 15.7,
+      "end": 15.98,
+      "probability": 0.9993
+    },
+    {
+      "word": "Its",
+      "start": 16.54,
+      "end": 16.64,
+      "probability": 0.9474
+    },
+    {
+      "word": "heart",
+      "start": 16.64,
+      "end": 16.88,
+      "probability": 0.9962
+    },
+    {
+      "word": "starts",
+      "start": 16.88,
+      "end": 17.2,
+      "probability": 0.9962
+    },
+    {
+      "word": "beating",
+      "start": 17.2,
+      "end": 17.46,
+      "probability": 0.9992
+    },
+    {
+      "word": "again,",
+      "start": 17.46,
+      "end": 17.84,
+      "probability": 0.9973
+    },
+    {
+      "word": "and",
+      "start": 17.84,
+      "end": 18.04,
+      "probability": 0.7311
+    },
+    {
+      "word": "it",
+      "start": 18.04,
+      "end": 18.14,
+      "probability": 0.9825
+    },
+    {
+      "word": "hops",
+      "start": 18.14,
+      "end": 18.34,
+      "probability": 0.9975
+    },
+    {
+      "word": "away",
+      "start": 18.34,
+      "end": 18.64,
+      "probability": 0.9994
+    },
+    {
+      "word": "fine.",
+      "start": 18.64,
+      "end": 19.02,
+      "probability": 0.9961
+    }
+  ]
+}

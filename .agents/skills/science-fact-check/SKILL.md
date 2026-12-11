@@ -1,26 +1,24 @@
 ---
 name: science-fact-check
-description: Research and verify scientific claims for educational Shorts using authoritative peer-reviewed, university, museum, and government science sources.
+description: Research, fact-check, and safeguard educational analogies so UnknownEnergy Shorts stay 100% accurate while explaining science in plain language without prior knowledge.
 ---
 
-# Science Fact-Check & Research
+# Science Fact-Check & Analogy Integrity (UnknownEnergy V4)
 
-Use this skill during Stage 1 (Research) and Stage 10 (Quality Control) of any science Short or Reel.
+Use during Stage 2 (Research) and Stage 16 (Quality Review).
 
-## Source Hierarchy
-Prioritize:
-1. Peer-reviewed journals and scientific databases
-2. Universities, museums, and botanical/zoological institutions (e.g., San Diego Zoo, Smithsonian, NASA, NOAA, NIH)
-3. Recognized national science agencies and encyclopedias
+## Authoritative Source Hierarchy
+1. Peer-reviewed journals and scientific databases (`Science`, `Nature`, `PubMed`, `arXiv`)
+2. Universities, museums, and science institutions (`Smithsonian`, `NASA`, `NOAA`, `NIH`, `USGS`, `San Diego Zoo`)
+3. Recognized encyclopedias & primary textbook references
 
-## Required Output (`projects/<slug>/research.md`)
-Document:
-- **Core Scientific Claims:** Bullet each factual statement used in the narration or on-screen labels.
-- **Source URLs:** Exact verified URLs accessed during research.
-- **Anatomical / Mechanical Accuracy Notes:** Specific constraints for the animator (e.g., number of chambers, eye/nostril placement, tooth replacement sequence, scale ratios).
-- **Uncertainty & Nuance Notes:** Any species variation, approximations, or caveats so the script never overstates science.
+## Required Outputs (`research.md` & `claim-verification.md`)
+Document every spoken claim, analogy, comparison, and on-screen label:
+- **Exact Verified Claims + Direct URLs:** Never extrapolate numbers or effects beyond the cited source.
+- **Visual Accuracy Constraints:** Exact spatial, thermal, or anatomical truth animators must respect (*e.g., extracellular winter ice surrounds unfrozen cells — never draw ice crystals piercing intact frog cells; extreme heat sits strictly inside the collapsing cavitation bubble — the ocean does not boil*).
+- **Analogy Accuracy Caveats:** When teaching with an everyday comparison (*e.g., tiny underwater water cannon, cell sugar blanket*), verify both how the analogy helps understanding AND where it stops so no misconception is taught.
 
 ## Hard Rules
-- Never invent citations, statistics, percentages, animated counter numbers, or studies (use qualitative bars/labels if quantitative values aren't verified).
-- Do not cite search snippets without verifying the underlying claim, and avoid over-absolute claims (e.g., "exclusively", "always", "never" unless biologically invariant).
-- Flag any unverified claim to the scriptwriter before animation begins.
+- Never invent statistics, percentages, animated counter numbers, or fake test results.
+- Never claim extreme words (*"exclusively"*, *"always"*, *"boils the ocean"*) unless literally true in peer-reviewed evidence.
+- Verify any new everyday-science topic (`e.g., metal vs wood thermal conductivity`, `lunar tidal locking`, `lightning vs thunder speed of light/sound`) from authoritative physics/astronomy sources before scripting.

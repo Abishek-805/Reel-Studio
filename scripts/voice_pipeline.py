@@ -309,6 +309,48 @@ def decode_audio_ffmpeg(media_path: Path, sample_rate: int = 16_000) -> np.ndarr
     return np.frombuffer(proc.stdout, np.int16).astype(np.float32) / 32768.0
 
 
+def verify_spoken_completeness(
+    raw_words: list[dict[str, Any]],
+    script_text: str,
+) -> dict[str, Any]:
+    """Compare raw Whisper tokens against script text BEFORE reconciliation to catch drops/loops."""
+    def norm(w: str) -> str:
+        return re.sub(r"[^a-z0-9']+", "", w.lower())
+
+    script_norm = [norm(w) for w in script_text.split() if norm(w)]
+    spoken_norm = [norm(w["word"]) for w in raw_words if norm(w["word"])]
+    if not script_norm:
+        return {"coverage": 1.0, "missing_runs": [], "max_missing_run": 0, "repeated_words": []}
+
+    matcher = difflib.SequenceMatcher(None, spoken_norm, script_norm, autojunk=False)
+    matched = 0
+    missing_runs: list[list[str]] = []
+    for tag, i1, i2, j1, j2 in matcher.get_opcodes():
+        if tag == "equal":
+            matched += j2 - j1
+        elif tag == "replace":
+            # Single-word homophones count toward length; larger shortfalls flag real drops
+            common = min(i2 - i1, j2 - j1)
+            matched += common
+            if (j2 - j1) > common + 1:
+                missing_runs.append(script_norm[j1 + common : j2])
+        elif tag == "insert":
+            missing_runs.append(script_norm[j1:j2])
+
+    repeated: list[str] = []
+    for idx in range(1, len(spoken_norm)):
+        if spoken_norm[idx] == spoken_norm[idx - 1] and spoken_norm[idx] not in {"had", "that"}:
+            repeated.append(spoken_norm[idx])
+
+    max_run = max((len(r) for r in missing_runs), default=0)
+    return {
+        "coverage": round(matched / len(script_norm), 3),
+        "missing_runs": [" ".join(r) for r in missing_runs],
+        "max_missing_run": max_run,
+        "repeated_words": repeated,
+    }
+
+
 def transcribe_with_whisper(
     media_path: Path,
     model_name: str = "small.en",
@@ -317,7 +359,7 @@ def transcribe_with_whisper(
     compute_type: str = "int8",
     script_text: str | None = None,
 ) -> dict[str, Any]:
-    """Transcribe audio/video using faster-whisper with optional script reconciliation."""
+    """Transcribe audio/video using faster-whisper with completeness verification."""
     resolved_device = "cpu" if device == "auto" else device
     audio = decode_audio_ffmpeg(media_path)
     model = WhisperModel(model_name, device=resolved_device, compute_type=compute_type)
@@ -329,7 +371,7 @@ def transcribe_with_whisper(
     )
 
     segments: list[dict[str, Any]] = []
-    all_words: list[dict[str, Any]] = []
+    raw_words: list[dict[str, Any]] = []
     for seg in raw_segments:
         words = [
             {
@@ -341,7 +383,7 @@ def transcribe_with_whisper(
             for w in (seg.words or [])
             if w.word.strip()
         ]
-        all_words.extend(words)
+        raw_words.extend(words)
         segments.append(
             {
                 "start": round(float(seg.start), 3),
@@ -351,8 +393,14 @@ def transcribe_with_whisper(
             }
         )
 
+    completeness = (
+        verify_spoken_completeness(raw_words, script_text)
+        if script_text and script_text.strip()
+        else {"coverage": 1.0, "missing_runs": [], "max_missing_run": 0, "repeated_words": []}
+    )
+    all_words = raw_words
     if script_text and script_text.strip():
-        all_words = reconcile_words_with_script(all_words, script_text)
+        all_words = reconcile_words_with_script(raw_words, script_text)
         segments = group_words_into_segments(all_words, max_words=5)
 
     return {
@@ -360,6 +408,7 @@ def transcribe_with_whisper(
         "duration": round(float(info.duration), 3),
         "segments": segments,
         "words": all_words,
+        "completeness": completeness,
     }
 
 
@@ -479,6 +528,39 @@ def cmd_chatterbox(args: argparse.Namespace) -> None:
             language=args.language,
             script_text=text,
         )
+        comp = result["completeness"]
+        print(
+            f"Completeness check: coverage={comp['coverage']:.1%}, "
+            f"max_missing_run={comp['max_missing_run']}, "
+            f"missing_runs={comp['missing_runs']}, "
+            f"repeated={comp['repeated_words']}"
+        )
+        if comp["max_missing_run"] >= 3 or comp["coverage"] < 0.85:
+            msg = (
+                f"[voice_pipeline] Incomplete narration detected "
+                f"(coverage={comp['coverage']:.1%}, missing={comp['missing_runs']})."
+            )
+            if args.fallback_kokoro:
+                print(f"{msg} Falling back to Kokoro am_michael.")
+                fallback_args = argparse.Namespace(
+                    text=args.text,
+                    file=args.file,
+                    direction_json=args.direction_json,
+                    voice="am_michael",
+                    speed=1.02,
+                    sentence_pause=0.20,
+                    clause_pause=0.08,
+                    name=args.name,
+                    out_dir=args.out_dir,
+                    normalize=args.normalize,
+                    captions=args.captions,
+                    whisper_model=args.whisper_model,
+                    language=args.language,
+                )
+                cmd_kokoro(fallback_args)
+                return
+            raise SystemExit(msg)
+
         paths = write_caption_files(result["segments"], result["words"], out_dir / args.name)
         reconciled_cnt = sum(1 for w in result["words"] if w.get("reconciled"))
         print(f"Captions:   {paths['remotion']}, {paths['srt']}, {paths['vtt']}")
@@ -537,8 +619,22 @@ def cmd_kokoro(args: argparse.Namespace) -> None:
             language=args.language,
             script_text=text,
         )
+        comp = result["completeness"]
+        print(
+            f"Completeness check: coverage={comp['coverage']:.1%}, "
+            f"max_missing_run={comp['max_missing_run']}, "
+            f"missing_runs={comp['missing_runs']}, "
+            f"repeated={comp['repeated_words']}"
+        )
+        if comp["max_missing_run"] >= 3 or comp["coverage"] < 0.85:
+            raise SystemExit(
+                f"[voice_pipeline] Incomplete Kokoro narration detected "
+                f"(coverage={comp['coverage']:.1%}, missing={comp['missing_runs']})."
+            )
         paths = write_caption_files(result["segments"], result["words"], out_dir / args.name)
+        reconciled_cnt = sum(1 for w in result["words"] if w.get("reconciled"))
         print(f"Captions:   {paths['remotion']}, {paths['srt']}, {paths['vtt']}")
+        print(f"Pronunciation check: {len(result['words'])} words aligned ({reconciled_cnt} reconciled).")
 
 
 def cmd_piper(args: argparse.Namespace) -> None:

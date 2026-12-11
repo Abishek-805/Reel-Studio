@@ -1,0 +1,72 @@
+{
+  "voice": "am_liam",
+  "mood": "wonder",
+  "cues": [
+    {
+      "beat": "everyday-freezer-hook",
+      "emotion": "relatable curiosity",
+      "purpose": "Ground why ice kills living cells using the familiar exploding water-bottle example.",
+      "emphasize": ["freezer", "splits it right open", "sharp ice needles"],
+      "rhythm": "warm everyday storytelling",
+      "visual_sync": "Frosty bottle expanding & cell wall hazard visual",
+      "text": "Forget a full water bottle in the freezer, and expanding ice splits it right open. Usually, freezing does the exact same thing to living cells, slicing them apart with sharp ice needles.",
+      "speed": 0.85,
+      "pause_after": 0.28
+    },
+    {
+      "beat": "winter-contradiction",
+      "emotion": "quiet amazement",
+      "purpose": "Introduce the wood frog doing the exact impossible thing cleanly under leaves.",
+      "emphasize": ["wood frog", "freezes like a stone"],
+      "rhythm": "clear inviting contrast",
+      "visual_sync": "Articulated wood frog tucking under frosty autumn leaves",
+      "text": "Yet every winter across North America, this little wood frog climbs under fallen leaves and freezes like a stone!",
+      "speed": 0.85,
+      "pause_after": 0.24
+    },
+    {
+      "beat": "suspended-state",
+      "emotion": "steady wonder",
+      "purpose": "Give listeners room to take in stopped heart + paused breath + outer freeze.",
+      "emphasize": ["heart stops", "breathing pauses", "half the water"],
+      "rhythm": "deliberate unhurried beat",
+      "visual_sync": "Frog frosting softly while translucent chest heartbeat pauses cleanly",
+      "text": "Its heart stops beating. Its breathing pauses completely. More than half the water in its body turns to ice!",
+      "speed": 0.83,
+      "pause_after": 0.34
+    },
+    {
+      "beat": "curiosity-pivot",
+      "emotion": "inquisitive sparkle",
+      "purpose": "Ask the exact question every viewer is now thinking before showing the cellular answer.",
+      "emphasize": ["how doesn't it shatter", "natural sugar"],
+      "rhythm": "curious lift right into biological reveal",
+      "visual_sync": "MagnifierLens pulls deep into liver -> golden bloodstream stream",
+      "text": "So how doesn't it shatter? As soon as frost touches its skin, the frog's liver floods its blood with huge amounts of natural sugar and protective fluid.",
+      "speed": 0.84,
+      "pause_after": 0.26
+    },
+    {
+      "beat": "sugar-shield-explain",
+      "emotion": "clear satisfied explanation",
+      "purpose": "Visually contrast syrupy unfrozen cell centers against harmless ice outside between cells.",
+      "emphasize": ["inside every cell", "safely outside between the cells"],
+      "rhythm": "warm crisp emphasis distinguishing inside vs outside",
+      "visual_sync": "ComparisonSplit showing frozen unprotected cell vs sugar-shielded wood frog cell",
+      "text": "That thick sugary syrup rushes inside every cell like warm antifreeze, while all the ice freezes safely outside between the cells instead.",
+      "speed": 0.83,
+      "pause_after": 0.34
+    },
+    {
+      "beat": "spring-awakening-payoff",
+      "emotion": "bright relief and joy",
+      "purpose": "Resolve the winter sequence cleanly with spring warmth and first heartbeat.",
+      "emphasize": ["spring sunshine", "heart starts beating again", "hops away"],
+      "rhythm": "warm uplifting finish",
+      "visual_sync": "Warm sunlight washes snow away -> pulse resumes -> lively spring hop",
+      "text": "When spring sunshine warms the forest, the ice melts, its heart starts beating again, and the frog simply hops away.",
+      "speed": 0.85,
+      "pause_after": 0.0
+    }
+  ]
+}

@@ -2,7 +2,12 @@ import { Composition } from "remotion";
 import { CrocodileHiddenAbilities } from "./projects/001-crocodile-hidden-abilities/CrocodileHiddenAbilities";
 import { OctopusThreeHearts } from "./projects/002-octopus-three-hearts/OctopusThreeHearts";
 import { PistolShrimpPlasmaBubble } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpPlasmaBubble";
+import { PistolShrimpV3 } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpV3";
+import { PistolShrimpV4 } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpV4";
 import { WoodFrogFreezeSurvival } from "./projects/004-wood-frog-freeze-survival/WoodFrogFreezeSurvival";
+import { WoodFrogV3 } from "./projects/004-wood-frog-freeze-survival/WoodFrogV3";
+import { WoodFrogV4 } from "./projects/004-wood-frog-freeze-survival/WoodFrogV4";
+import { MetalFeelsColder } from "./projects/005-metal-feels-colder/MetalFeelsColder";
 import { CrocodileScene } from "./archive/CrocodileScene";
 import { HybridCrocodileScene } from "./archive/HybridCrocodileScene";
 import { ThreeDemoScene } from "./archive/ThreeDemoScene";
@@ -35,9 +40,49 @@ export const RemotionRoot: React.FC = () => {
         height={1920}
       />
       <Composition
+        id="PistolShrimpPlasmaBubbleV3"
+        component={PistolShrimpV3}
+        durationInFrames={636}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PistolShrimpPlasmaBubbleV4"
+        component={PistolShrimpV4}
+        durationInFrames={1509}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
         id="WoodFrogFreezeSurvival"
         component={WoodFrogFreezeSurvival}
         durationInFrames={1080}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="WoodFrogFreezeSurvivalV3"
+        component={WoodFrogV3}
+        durationInFrames={612}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="WoodFrogFreezeSurvivalV4"
+        component={WoodFrogV4}
+        durationInFrames={1554}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="MetalFeelsColder"
+        component={MetalFeelsColder}
+        durationInFrames={1410}
         fps={30}
         width={1080}
         height={1920}

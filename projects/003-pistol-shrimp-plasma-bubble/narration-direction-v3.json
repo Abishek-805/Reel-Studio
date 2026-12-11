@@ -1,0 +1,33 @@
+{
+  "voice": "am_liam",
+  "note": "Provisional Candidate H V3 natural storytelling cadence (hook surprise -> relaxed curiosity -> clear emphasis -> controlled excitement -> brief 0.22s pause -> grounded payoff).",
+  "cues": [
+    {
+      "beat": "hook",
+      "text": "This tiny shrimp can fire a shockwave.",
+      "speed": 0.96,
+      "pause_after": 0.14
+    },
+    {
+      "beat": "setup",
+      "text": "But here's the weird part. It doesn't even have to touch its prey.",
+      "speed": 0.94,
+      "sentence_pause": 0.14,
+      "pause_after": 0.15
+    },
+    {
+      "beat": "discovery",
+      "text": "It snaps its claw so fast that a bubble forms in the water. When that bubble collapses, it releases a shockwave, a tiny flash of light, and brief heat of thousands of degrees right inside the bubble.",
+      "speed": 0.91,
+      "clause_pause": 0.08,
+      "sentence_pause": 0.16,
+      "pause_after": 0.22
+    },
+    {
+      "beat": "payoff",
+      "text": "That's how this little shrimp stuns its prey.",
+      "speed": 0.89,
+      "pause_after": 0.0
+    }
+  ]
+}

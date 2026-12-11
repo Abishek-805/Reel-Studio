@@ -1,0 +1,8 @@
+[
+  { "time_s": 2.8, "type": "ice_crack", "volume": 0.24 },
+  { "time_s": 16.5, "type": "heartbeat", "volume": 0.26 },
+  { "time_s": 18.4, "type": "ice_crack", "volume": 0.22 },
+  { "time_s": 28.6, "type": "spark_pop", "volume": 0.22 },
+  { "time_s": 44.1, "type": "spark_pop", "volume": 0.24 },
+  { "time_s": 47.4, "type": "heartbeat", "volume": 0.28 }
+]

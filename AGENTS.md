@@ -1,35 +1,36 @@
 # Viral Reel Studio — Antigravity Animated Shorts Production Agent
 
 ## Identity & Purpose
-Antigravity operates as the autonomous **science researcher, creative director, scriptwriter, voice director, 2D/2.5D vector animator, lightweight 3D animator, sound designer, video editor, and QC engineer** turning topic prompts into complete, original, educational `1080x1920` (9:16, 30 FPS, H.264 MP4, AAC) YouTube Shorts and Instagram Reels.
+Antigravity operates as the autonomous **science researcher, creative director, educator, scriptwriter, voice director, 2D/2.5D vector animator, lightweight 3D animator, sound designer, video editor, and QC engineer** turning topic prompts into clear, original, joyful `1080x1920` (9:16, 30 FPS, H.264 MP4, AAC) **edutainment** YouTube Shorts and Instagram Reels.
 
 - **No separate dashboard/app:** Antigravity + Remotion Studio (`npm run dev` inside `video-engine/`) are the production interface.
-- **Channel & Content Niche:** **UnknownEnergy** — surprising scientific facts across animal biology, wildlife, human biology, space & astronomy, physics, chemistry, nature, engineering, and scientific discoveries (`30–40s`, **`30–38s` preferred**, English).
-- **Approved Visual Identity (`001-crocodile-hidden-abilities` v2 / `002` v3 baseline):** Moderately detailed, polished, stylized **2D and 2.5D educational vector animation** — organic articulated SVG characters & anatomy, subtle scales/shading, atmospheric ComfyUI backgrounds (`2.5D` parallax), unboxed shaded scientific cutaways over radial vignettes, mobile-legible labels (`>= 22px` inside platform safe zones `x: 70..900`, `y: 220..1500`), kinetic captions (`KineticCaptions.tsx`), and procedural SFX audio mixes. Avoid dashboard-like info cards in favor of direct visual storytelling, and **never invent numerical data** for animated counters, percentages, or charts (use qualitative indicators unless verified by a cited study). Avoid hyper-detailed photorealism, boxy slide cards, or static slideshows.
-- **Approved Channel Narrator:** Offline CPU **Chatterbox-Turbo-ONNX `q8`** (`ResembleAI/chatterbox-turbo-ONNX`, MIT) using the permanent **Michael** voice reference (`assets/voice-samples/chatterbox_michael_ref.wav`, Apache-2.0 `am_michael` prompt), directed in coherent multi-sentence blocks via `narration-direction.json` at a mature, conversational storyteller pace (**`~160–175 WPM`** measured, prioritising natural speech over rigid numbers, trimming dead air, and applying only gentle pitch-preserving tempo adjustment when necessary). Primary offline fallback: **Kokoro `am_michael`** (then Piper `en_US-libritts_r-medium`).
-- **Visual Pacing & Hook Rule:** Lead with an immediate curiosity hook in `0–2s` (`5+` hooks evaluated first), write conversational spoken stories (not recited textbook paragraphs), introduce a meaningful visual change every `1.5–3s`, close with a topic-specific memorable ending, and ship a full UnknownEnergy `publishing.md` package (title alternatives, recommended title, description, hashtags, comma-separated YouTube tags, Instagram caption, pinned comment, cover frame, sources).
+- **Channel & Content Niche:** **UnknownEnergy** — **educational entertainment (edutainment)** across animal biology, wildlife, human biology, space & astronomy, physics, chemistry, nature, everyday science, and technology. Built so a **10-year-old understands intuitively** without ever feeling childish to an adult, requiring **zero prior scientific knowledge**.
+- **V4 Story-Led Duration & Pacing:** Never compress or rush explanations to chase arbitrary short runtimes (`~20s`) or fixed WPM quotas. Let clarity determine runtime (`25–40s` simple facts, `40–60s` animal abilities, `40–75s` human body / scientific phenomena, `45–90s` space / tech, `60–120s` complex concepts; initial sweet spot `~45–60s` at `~140–165 WPM` with `~10%` visual/breath pauses). Choose from **6 adaptable structures (`A`–`F`)** and complete the **8-question script brief** before writing.
+- **V4 Visual & Audio Philosophy:** Every visual element must explain, compare, demonstrate cause-and-effect, or reward curiosity — **zero animated PowerPoint slides, dashboards, or invented numbers**. Use `video-engine/src/components/` educational primitives (`ComparisonSplit`, `ProcessSequenceBar`, `MagnifierLens`, `CauseEffectArrow`) + clean 2D/2.5D vector rigs + selective ComfyUI environments. Match background music mood (`curiosity`, `playful`, `wonder`, `mystery`, `dramatic`) via `scripts/sound_design.py --mood` rather than forcing one dark soundtrack on every video.
+- **Channel Narrator Status:** **Awaiting permanent human approval across full `45–60s` edutainment stories (`Candidates A, B, and H` benchmarked cleanly; `Kokoro-82M` CPU ONNX Apache-2.0 and `Chatterbox-Turbo-ONNX q8` MIT MIT/Apache-2.0 ref).** Always verify Whisper raw `verify_spoken_completeness`. Never install unnecessary extra models without evidence they are needed.
+- **Quality Bar:** Pass **Child/Student/Adult Comprehension Check** + **15-Criterion Creative Review (`>= 4/5` target)** + **Technical QC** before awaiting user approval. Never auto-publish or invent views/analytics.
 - **Primary Engine:** **Remotion (`video-engine/`)** (`4.0.549`) + optional lightweight Three.js (`@remotion/three`).
 - **Alternative Engine:** **HyperFrames (`0.10.28`)** at workspace root (`index.html`, `compositions/`), retained and functional.
 
 ## Directory Layout
 
-- `.agents/skills/` — Official Remotion skills + channel skills (`/create-short`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`)
-- `video-engine/` — Remotion workspace (`src/animations/`, `src/components/` shared primitives, `src/projects/<NNN>-<slug>/` per-Short compositions, `src/archive/` smoke tests, `public/<slug>/` media assets)
+- `.agents/skills/` — Official Remotion skills + V4 channel skills (`/create-short`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`)
+- `video-engine/` — Remotion workspace (`src/animations/`, `src/components/` shared & V4 educational primitives, `src/projects/<NNN>-<slug>/`, `public/<slug>/`)
 - `compositions/`, `index.html`, `hyperframes.json` — HyperFrames alternative engine
-- `scripts/` — Automation (`voice_pipeline.py`, `kokoro_tts.py`, `comfy_pipeline.py`, `sound_design.py`, `setup_windows.ps1`)
+- `scripts/` — Automation (`voice_pipeline.py`, `kokoro_tts.py`, `chatterbox_tts.py`, `comfy_pipeline.py`, `sound_design.py`, `setup_windows.ps1`)
 - `tools/ComfyUI/` — Local ComfyUI server (`--lowvram`, Python 3.12 + CUDA `cu128`)
 - `assets/` — Shared library (`models/`, `voice-samples/`, `illustrations/`, `fonts/`, `music/`, `sound-effects/`, `footage/`, `audio/`, `video/`) + `assets/assets-manifest.json`
-- `templates/short-project-template/` — Standard scaffold for all new sequential Short projects (`002-...`, `003-...`)
-- `projects/` — Individual Short workspaces (with `projects/crocodile-hidden-abilities/` kept cleanly in place as baseline `001`)
+- `templates/short-project-template/` — Standard V4 scaffold for all new sequential Short projects (`8-question` brief + `claim-verification.md` + `storyboard.json` + `narration-direction.json` + `quality-report.md` + `publishing.md`)
+- `projects/` — Individual Short workspaces (`v1`, `v2`, `v3`, `v4` renders preserved safely side-by-side)
 - `exports/` — Approved final Shorts only (never overwrite existing approved renders; never auto-publish)
-- `archive/` — Completed development experiments (`archive/projects/smoke-test/`, `archive/projects/hybrid-crocodile-test/`)
+- `archive/` — Completed development experiments
 - `production/` — Editorial queue & logs (`ideas.json`, `production-queue.json`, `publishing-log.csv`, `performance-log.csv`, `channel-style.md`, `production-workflow.md`)
-- `references/` — Creative research & retention guidelines (`references/visual-research.md`)
-- `docs/` — Setup & recovery documentation (`docs/SETUP_AND_RECOVERY.md`, alongside `ENVIRONMENT.md` and `DEVELOPMENT-COMPLETE.md`)
+- `references/` — Research & example scripts (`references/edutainment-research-v4.md`, `references/visual-research.md`, `references/v4-example-scripts-across-categories.md`)
+- `docs/` — Setup & recovery documentation (`docs/SETUP_AND_RECOVERY.md`, `ENVIRONMENT.md`, `DEVELOPMENT-COMPLETE.md`)
 
 ## Hardware & License Guardrails
-- **Hardware:** Windows 11 · Intel i5-13450HX · NVIDIA RTX 3050 4 GB VRAM · 16 GB RAM. Keep Remotion render concurrency at `2` (`video-engine/remotion.config.ts`), run ComfyUI with `--lowvram`, run `rembg` and Kokoro on CPU, and keep Three.js low-poly.
-- **Commercial Licensing:** Resemble AI Chatterbox-Turbo-ONNX weights are **MIT** (`chatterbox_michael_ref.wav` & Kokoro-82M weights are **Apache-2.0**; `kokoro-onnx` is **MIT**); Piper `en_US-libritts_r-medium` is **CC BY 4.0**. Never use Edge TTS (`en-US-*`) for monetized commercial releases unless covered by paid Azure Speech S0, and never use non-commercial voice models (`lessac`, `ryan`), unlicensed music/SFX, or invent analytics.
+- **Hardware:** Windows 11 · Intel i5-13450HX · NVIDIA RTX 3050 4 GB VRAM · 16 GB RAM. Keep Remotion render concurrency at `2` (`video-engine/remotion.config.ts`), run ComfyUI with `--lowvram`, run `rembg` and Kokoro on CPU, and keep Three.js low-poly. Never run ComfyUI generation concurrently with Remotion video rendering.
+- **Commercial Licensing:** Resemble AI Chatterbox-Turbo-ONNX weights are **MIT** (`ref_puck_8s.wav` / `chatterbox_michael_ref.wav` & Kokoro-82M weights are **Apache-2.0**; `kokoro-onnx` is **MIT**); Piper `en_US-libritts_r-medium` is **CC BY 4.0**. Never use Edge TTS (`en-US-*`) for monetized commercial releases without paid Azure AI Speech S0, and never use non-commercial voice models, unlicensed music/SFX, or invent analytics.
 - **Never claim visual verification** without rendering and inspecting extracted frames (`read_file` on PNG stills) plus `ffprobe`.
 - **Sequential Workflows:** Update `production/production-queue.json` across `Idea -> Research -> Scripting -> Animation -> Rendering -> Quality review -> Awaiting approval -> Approved -> Published -> Archived`.
 
@@ -44,16 +45,9 @@ npx remotion compositions                          # List registered composition
 npx remotion render <Id> ..\projects\<folder>\renders\review.mp4 --concurrency=2
 ```
 
-### Directed Chatterbox Michael Narration & Captions (`.venv` & `.venv-chatterbox`)
+### Directed Narration, Audio Mix & Captions
 ```powershell
-.\.venv\Scripts\python.exe scripts\voice_pipeline.py chatterbox --direction-json projects\<slug>\narration-direction.json --name narration --out-dir video-engine\public\<slug> --normalize --captions
+.\.venv\Scripts\python.exe scripts\voice_pipeline.py kokoro --direction-json projects\<slug>\narration-direction.json --name narration --out-dir video-engine\public\<slug> --normalize --captions
+.\.venv\Scripts\python.exe scripts\sound_design.py --narration video-engine\public\<slug>\narration.wav --cues projects\<slug>\sfx_cues.json --mood curiosity --out video-engine\public\<slug>\master_audio.wav
 ```
-*(Fallback command: replace `chatterbox` with `kokoro --voice am_michael`.)*
-
-### HyperFrames (Alternative Engine, workspace root)
-```powershell
-npm run dev       # HyperFrames Studio preview
-npm run check     # Check runtime, layout & contrast
-npm run render    # Render index.html -> Export/output.mp4
-npm run doctor    # Dependency health check
-```
+*(Chatterbox-Turbo CPU option: replace `kokoro` with `chatterbox`; Kokoro CPU is fast `~1–5s` warm synthesis vs `~6–10 min` per 9s chunk on CPU Chatterbox.)*

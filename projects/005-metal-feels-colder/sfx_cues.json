@@ -1,0 +1,7 @@
+[
+  { "time_s": 1.2, "type": "soft_tap", "volume": 0.24 },
+  { "time_s": 14.1, "type": "spark_pop", "volume": 0.22 },
+  { "time_s": 24.5, "type": "whoosh", "volume": 0.18 },
+  { "time_s": 32.1, "type": "ripple_ping", "volume": 0.22 },
+  { "time_s": 37.0, "type": "spark_pop", "volume": 0.22 }
+]

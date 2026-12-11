@@ -17,6 +17,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -254,8 +255,9 @@ class ChatterboxEngine:
 
         if not stopped_early:
             print(f"[chatterbox] Token cap reached at {token_cap} ({time.perf_counter() - t0:.1f}s)", flush=True)
+            raise RuntimeError(f"Chatterbox block hit token cap ({token_cap}) without STOP token: {clean_text[:60]}...")
 
-        speech_tokens = generate_tokens[:, 1:-1] if stopped_early else generate_tokens[:, 1:]
+        speech_tokens = generate_tokens[:, 1:-1]
         silence_tokens = np.full((speech_tokens.shape[0], 2), SILENCE_TOKEN, dtype=np.int64)
         speech_tokens = np.concatenate([prompt_token, speech_tokens, silence_tokens], axis=1)
 
@@ -275,6 +277,74 @@ class ChatterboxEngine:
             flush=True,
         )
         return wav
+
+
+def synthesize_with_split_retry(
+    engine: ChatterboxEngine,
+    text: str,
+    ref_wav: Path,
+    repetition_penalty: float = 1.2,
+) -> list[np.ndarray]:
+    """Synthesize a narrative block, splitting into single sentences if a multi-sentence block hits cap."""
+    sentences = [s.strip() for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()]
+    words = len([w for w in text.split() if w not in ("—", "-")])
+    # Keep blocks <= 32w (or retry split at sentences if token_cap is hit) for connected prosody without runaway hangs
+    if words <= 32 or len(sentences) <= 1:
+        try:
+            return [engine.synthesize_block(text, ref_wav, repetition_penalty=repetition_penalty)]
+        except RuntimeError:
+            if len(sentences) <= 1:
+                raise
+    sub_wavs: list[np.ndarray] = []
+    for sent in sentences:
+        sub_wavs.append(engine.synthesize_block(sent, ref_wav, repetition_penalty=repetition_penalty))
+    return sub_wavs
+
+
+def compress_internal_silence(
+    samples: np.ndarray,
+    threshold: float = 0.01,
+    max_gap_s: float = 0.50,
+    keep_gap_s: float = 0.22,
+) -> np.ndarray:
+    """Shorten overly long silent gaps inside a block without cutting normal word breaths."""
+    win = int(SAMPLE_RATE * 0.02)
+    if len(samples) < win * 4:
+        return samples
+    max_keep = int(SAMPLE_RATE * max_gap_s)
+    keep = int(SAMPLE_RATE * keep_gap_s)
+    out: list[np.ndarray] = []
+    silent_run = 0
+    pos = 0
+    while pos < len(samples):
+        chunk = samples[pos : pos + win]
+        if float(np.max(np.abs(chunk))) < threshold:
+            silent_run += len(chunk)
+            if silent_run <= keep:
+                out.append(chunk)
+        else:
+            silent_run = 0
+            out.append(chunk)
+        pos += win
+    return np.concatenate(out) if out else samples
+
+
+def match_rms_and_fade(samples: np.ndarray, target_rms: float = 0.10, fade_ms: int = 12) -> np.ndarray:
+    """Normalize per-block RMS for consistent voice volume and smooth edges to avoid join clicks."""
+    if len(samples) == 0:
+        return samples
+    out = samples.astype(np.float32).copy()
+    active = np.abs(out) > 0.012
+    rms = float(np.sqrt(np.mean(out[active] ** 2))) if np.any(active) else float(np.sqrt(np.mean(out ** 2)))
+    if rms > 1e-4:
+        gain = min(2.5, max(0.4, target_rms / rms))
+        out = np.clip(out * gain, -0.96, 0.96)
+    fade = min(len(out) // 4, int(SAMPLE_RATE * (fade_ms / 1000.0)))
+    if fade > 1:
+        ramp = 0.5 * (1.0 - np.cos(np.pi * np.arange(fade, dtype=np.float32) / float(fade)))
+        out[:fade] *= ramp
+        out[-fade:] *= ramp[::-1]
+    return out
 
 
 def trim_dead_air(samples: np.ndarray, threshold: float = 0.008, pad_ms: int = 45) -> np.ndarray:
@@ -354,10 +424,15 @@ def main() -> int:
         if not phrase:
             continue
         full_words += len([w for w in phrase.split() if w not in ("—", "-")])
-        wav = engine.synthesize_block(phrase, ref_wav, repetition_penalty=args.repetition_penalty)
-        if not args.no_trim:
-            wav = trim_dead_air(wav)
-        chunks.append(wav)
+        sub_wavs = synthesize_with_split_retry(engine, phrase, ref_wav, repetition_penalty=args.repetition_penalty)
+        for s_idx, wav in enumerate(sub_wavs):
+            if not args.no_trim:
+                wav = trim_dead_air(wav)
+                wav = compress_internal_silence(wav)
+            wav = match_rms_and_fade(wav)
+            chunks.append(wav)
+            if s_idx < len(sub_wavs) - 1:
+                chunks.append(np.zeros(int(round(0.08 * SAMPLE_RATE)), dtype=np.float32))
         pause_after = float(cue.get("pause_after", 0.14 if idx < len(cues) - 1 else 0.0))
         if pause_after > 0:
             chunks.append(np.zeros(int(round(pause_after * SAMPLE_RATE)), dtype=np.float32))

@@ -1,0 +1,70 @@
+{
+  "project": "005-metal-feels-colder",
+  "title": "Why Does Metal Feel Colder Than Wood?",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "mood": "curiosity",
+  "structure": "E — Comparison Story",
+  "scenes": [
+    {
+      "sceneId": "scene-1-kitchen-touch",
+      "startSec": 0.0,
+      "endSec": 10.5,
+      "narration": "Touch a metal spoon and a wooden spoon sitting side by side on your kitchen counter. The metal feels freezing cold, right? While the wood feels practically warm.",
+      "visualConcept": "Warm kitchen counter morning scene: ComparisonSplit showing sleek cool-gleaming steel spoon vs warm honey-oak wooden spoon, gentle fingertip tap animation.",
+      "animationType": "ComparisonSplit + articulated SVG spoons & hand",
+      "objectMovement": "Fingertips dip lightly to tap metal (cool blue ripple aura) and wood (warm amber cushion glow)",
+      "cameraMovement": "Subtle push-in from full counter view",
+      "sfx": ["soft_tap"],
+      "scientificAccuracyNotes": "Room objects before touch sit in identical ambient lighting/air."
+    },
+    {
+      "sceneId": "scene-2-same-temp-twist",
+      "startSec": 10.5,
+      "endSec": 18.0,
+      "narration": "Here's the weird trick your fingers are playing on you. Both spoons are actually the exact same temperature!",
+      "visualConcept": "Clean side-by-side thermometer indicators floating above metal and wood spoons showing identical qualitative matching reading ('SAME TEMPERATURE').",
+      "animationType": "ComparisonSplit + synchronized thermometers",
+      "objectMovement": "Liquid levels settle to identical height with a bright gold 'SAME' badge popping cleanly",
+      "cameraMovement": "Level lock-on framing",
+      "sfx": ["spark_pop"],
+      "scientificAccuracyNotes": "Thermal equilibrium in identical room air — avoid inventing fake arbitrary numbers if not measured directly; show equal height/mark."
+    },
+    {
+      "sceneId": "scene-3-heat-speed-sensor",
+      "startSec": 18.0,
+      "endSec": 26.5,
+      "narration": "So why does one feel icy? Because your skin doesn't measure temperature like a thermometer. It measures how fast heat escapes your body.",
+      "visualConcept": "Cross-section stylized warm finger glowing orange-peach touching cool surface, with CauseEffectArrow showing outgoing warmth speed.",
+      "animationType": "2D SVG cutaway + CauseEffectArrow",
+      "objectMovement": "Warm glowing energy rings travel downward out of skin boundary",
+      "cameraMovement": "Smooth glide closer to fingertip boundary",
+      "sfx": [],
+      "scientificAccuracyNotes": "Skin ~37°C internal loses thermal energy faster when skin surface drops steeply."
+    },
+    {
+      "sceneId": "scene-4-metal-highway",
+      "startSec": 26.5,
+      "endSec": 39.5,
+      "narration": "Metal atoms pack together tightly with restless tiny particles ready to carry heat away like a wide-open highway. The moment you touch metal, it pulls warmth out of your finger fast, so your nerves shout, cold!",
+      "visualConcept": "MagnifierLens zooms inside silver metal lattice: tightly packed metal grid + rapid glowing electron waves draining heat swiftly away along spoon handle.",
+      "animationType": "MagnifierLens + CauseEffectArrow + ProcessSequenceBar",
+      "objectMovement": "Bright cyan-gold particles stream down metal shaft; fingertip cools visibly blue",
+      "cameraMovement": "Optical zoom focus inside steel lattice",
+      "sfx": ["whoosh", "ripple_ping"],
+      "scientificAccuracyNotes": "Free electrons in metallic crystal conduct kinetic/thermal energy across the whole metal piece rapidly."
+    },
+    {
+      "sceneId": "scene-5-wood-air-blanket-payoff",
+      "startSec": 39.5,
+      "endSec": 53.0,
+      "narration": "Wood is full of trapped tiny air pockets, which block heat from escaping. The spot under your finger warms up right away, keeping your heat right where it is.",
+      "visualConcept": "MagnifierLens pans to porous wood cell network full of trapped warm bubbles blocking outward flow; ComparisonSplit finale shows rapid blue arrow (Metal: Heat Leaves Fast) vs cozy amber bubble (Wood: Heat Stays Put).",
+      "animationType": "MagnifierLens + ComparisonSplit finale",
+      "objectMovement": "Warm amber pocket builds up gently right beneath fingertip, stopping heat drain",
+      "cameraMovement": "Ease back to bright unified kitchen counter finale",
+      "sfx": ["spark_pop"],
+      "scientificAccuracyNotes": "Air pockets inside wood fiber insulate thermally, slowing conduction."
+    }
+  ]
+}

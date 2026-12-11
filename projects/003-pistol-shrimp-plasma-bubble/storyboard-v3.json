@@ -1,0 +1,41 @@
+{
+  "projectId": "003",
+  "slug": "pistol-shrimp-plasma-bubble",
+  "version": "v3",
+  "durationSec": 21.2,
+  "fps": 30,
+  "totalFrames": 636,
+  "narrator": "Kokoro-82M am_liam (Provisional Candidate H, Apache-2.0)",
+  "measuredAudioDurationSec": 20.35,
+  "wordCount": 65,
+  "beats": [
+    {
+      "id": "beat1-hook-and-setup",
+      "startSec": 0.0,
+      "endSec": 6.0,
+      "frames": 180,
+      "narration": "This tiny shrimp can fire a shockwave. But here's the weird part. It doesn't even have to touch its prey."
+    },
+    {
+      "id": "beat2-snap-and-bubble",
+      "startSec": 6.0,
+      "endSec": 10.0,
+      "frames": 120,
+      "narration": "It snaps its claw so fast that a bubble forms in the water."
+    },
+    {
+      "id": "beat3-collapse-flash",
+      "startSec": 10.0,
+      "endSec": 17.6,
+      "frames": 228,
+      "narration": "When that bubble collapses, it releases a shockwave, a tiny flash of light, and brief heat of thousands of degrees right inside the bubble."
+    },
+    {
+      "id": "beat4-payoff",
+      "startSec": 17.6,
+      "endSec": 21.2,
+      "frames": 108,
+      "narration": "That's how this little shrimp stuns its prey."
+    }
+  ]
+}

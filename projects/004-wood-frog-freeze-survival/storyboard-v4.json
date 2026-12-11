@@ -1,0 +1,35 @@
+{
+  "project": "004-wood-frog-freeze-survival",
+  "title": "How Does a Frog Freeze Like a Rock and Wake Up Alive?",
+  "revision": "v4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "mood": "wonder",
+  "structure": "F — Journey / Sequence",
+  "scenes": [
+    {
+      "sceneId": "scene-1-freezer-bottle-hook",
+      "narration": "Forget a full water bottle in the freezer, and expanding ice splits it right open. Usually, freezing does the exact same thing to living cells, slicing them apart with sharp ice needles.",
+      "visualConcept": "ComparisonSplit showing frozen bottle splitting beside unprotected normal cell pierced by crystals.",
+      "sfx": ["ice_crack"]
+    },
+    {
+      "sceneId": "scene-2-frog-pause",
+      "narration": "Yet every winter across North America, this little wood frog climbs under fallen leaves and freezes like a stone! Its heart stops beating. Its breathing pauses completely. More than half the water in its body turns to ice!",
+      "visualConcept": "Articulated wood frog frosting calmly in leaf-litter winter forest as heartbeat pauses cleanly.",
+      "sfx": ["heartbeat", "ice_crack"]
+    },
+    {
+      "sceneId": "scene-3-liver-sugar-shield",
+      "narration": "So how doesn't it shatter? As soon as frost touches its skin, the frog's liver floods its blood with huge amounts of natural sugar and protective fluid. That thick sugary syrup rushes inside every cell like warm antifreeze, while all the ice freezes safely outside between the cells instead.",
+      "visualConcept": "MagnifierLens showing golden sugar stream + ComparisonSplit contrasting liquid syrupy inside vs outer ice between cells.",
+      "sfx": ["spark_pop"]
+    },
+    {
+      "sceneId": "scene-4-spring-revival",
+      "narration": "When spring sunshine warms the forest, the ice melts, its heart starts beating again, and the frog simply hops away.",
+      "visualConcept": "Spring forest sunlight glow melts frost -> heartbeat resumes -> cheerful hop.",
+      "sfx": ["heartbeat", "spark_pop"]
+    }
+  ]
+}

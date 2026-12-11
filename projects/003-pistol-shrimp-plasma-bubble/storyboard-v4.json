@@ -1,0 +1,35 @@
+{
+  "project": "003-pistol-shrimp-plasma-bubble",
+  "title": "How Can a Tiny Shrimp Fire an Underwater Shockwave?",
+  "revision": "v4",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "mood": "curiosity",
+  "structure": "B — Surprising Fact -> How Does That Work?",
+  "scenes": [
+    {
+      "sceneId": "scene-1-watergun-hook",
+      "narration": "Imagine firing a water gun so powerful you could knock something out without even touching it. Believe it or not, a shrimp smaller than your pinky finger pulls off that exact trick!",
+      "visualConcept": "ComparisonSplit showing playful water blaster vs pinky-scale shrimp silhouette.",
+      "sfx": ["whoosh"]
+    },
+    {
+      "sceneId": "scene-2-claw-spring",
+      "narration": "Look closely at this pistol shrimp, and you'll spot one giant claw bigger than the rest of its body. It cocks that claw open like a loaded spring, then snaps it shut in a fraction of a blink.",
+      "visualConcept": "Articulated shrimp with spring-cocked claw cutaway and subtle plunger highlight.",
+      "sfx": ["claw_snap"]
+    },
+    {
+      "sceneId": "scene-3-fast-jet-bubble",
+      "narration": "That snap blasts a needle-thin jet of water forward so fast it literally tears the water apart, forming one tiny bubble.",
+      "visualConcept": "CauseEffectArrow jet stream stretching open an empty low-pressure bubble pocket.",
+      "sfx": ["ripple_ping"]
+    },
+    {
+      "sceneId": "scene-4-bubble-collapse-payoff",
+      "narration": "Now, that bubble isn't what hurts its prey. Wait for what happens next. Outside ocean water crushes that empty bubble inward so violently that the pocket slams shut! It unleashes a booming pressure shockwave, and inside that tiny dot, a flash hotter than the Sun's surface for just a split second.",
+      "visualConcept": "MagnifierLens focusing inward pressure vectors -> shockwave ripple + tiny split-second core spark.",
+      "sfx": ["claw_snap", "spark_pop"]
+    }
+  ]
+}

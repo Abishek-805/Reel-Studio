@@ -1,0 +1,877 @@
+{
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.42,
+      "text": "This tiny shrimp can fire",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.944
+        },
+        {
+          "word": "tiny",
+          "start": 0.24,
+          "end": 0.6,
+          "probability": 0.9934
+        },
+        {
+          "word": "shrimp",
+          "start": 0.6,
+          "end": 0.86,
+          "probability": 0.9511
+        },
+        {
+          "word": "can",
+          "start": 0.86,
+          "end": 1.12,
+          "probability": 0.994
+        },
+        {
+          "word": "fire",
+          "start": 1.12,
+          "end": 1.42,
+          "probability": 0.9959
+        }
+      ]
+    },
+    {
+      "start": 1.42,
+      "end": 3.2,
+      "text": "a shockwave. But here's the",
+      "words": [
+        {
+          "word": "a",
+          "start": 1.42,
+          "end": 1.64,
+          "probability": 0.9983
+        },
+        {
+          "word": "shockwave.",
+          "start": 1.64,
+          "end": 2.18,
+          "probability": 0.88
+        },
+        {
+          "word": "But",
+          "start": 2.54,
+          "end": 2.72,
+          "probability": 0.9756
+        },
+        {
+          "word": "here's",
+          "start": 2.72,
+          "end": 3.04,
+          "probability": 0.9828
+        },
+        {
+          "word": "the",
+          "start": 3.04,
+          "end": 3.2,
+          "probability": 0.9987
+        }
+      ]
+    },
+    {
+      "start": 3.2,
+      "end": 4.66,
+      "text": "weird part. It doesn't even",
+      "words": [
+        {
+          "word": "weird",
+          "start": 3.2,
+          "end": 3.44,
+          "probability": 0.9958
+        },
+        {
+          "word": "part.",
+          "start": 3.44,
+          "end": 3.8,
+          "probability": 0.9994
+        },
+        {
+          "word": "It",
+          "start": 4.16,
+          "end": 4.24,
+          "probability": 0.9722
+        },
+        {
+          "word": "doesn't",
+          "start": 4.24,
+          "end": 4.46,
+          "probability": 0.9971
+        },
+        {
+          "word": "even",
+          "start": 4.46,
+          "end": 4.66,
+          "probability": 0.9709
+        }
+      ]
+    },
+    {
+      "start": 4.66,
+      "end": 5.8,
+      "text": "have to touch its prey.",
+      "words": [
+        {
+          "word": "have",
+          "start": 4.66,
+          "end": 4.92,
+          "probability": 0.9943
+        },
+        {
+          "word": "to",
+          "start": 4.92,
+          "end": 5.12,
+          "probability": 0.9988
+        },
+        {
+          "word": "touch",
+          "start": 5.12,
+          "end": 5.3,
+          "probability": 0.9989
+        },
+        {
+          "word": "its",
+          "start": 5.3,
+          "end": 5.52,
+          "probability": 0.9496
+        },
+        {
+          "word": "prey.",
+          "start": 5.52,
+          "end": 5.8,
+          "probability": 0.9981
+        }
+      ]
+    },
+    {
+      "start": 6.26,
+      "end": 7.42,
+      "text": "It snaps its claw so",
+      "words": [
+        {
+          "word": "It",
+          "start": 6.26,
+          "end": 6.36,
+          "probability": 0.9897
+        },
+        {
+          "word": "snaps",
+          "start": 6.36,
+          "end": 6.66,
+          "probability": 0.995
+        },
+        {
+          "word": "its",
+          "start": 6.66,
+          "end": 6.88,
+          "probability": 0.963
+        },
+        {
+          "word": "claw",
+          "start": 6.88,
+          "end": 7.12,
+          "probability": 0.5051
+        },
+        {
+          "word": "so",
+          "start": 7.12,
+          "end": 7.42,
+          "probability": 0.9961
+        }
+      ]
+    },
+    {
+      "start": 7.42,
+      "end": 8.66,
+      "text": "fast that a bubble forms",
+      "words": [
+        {
+          "word": "fast",
+          "start": 7.42,
+          "end": 7.8,
+          "probability": 0.9989
+        },
+        {
+          "word": "that",
+          "start": 7.8,
+          "end": 8.02,
+          "probability": 0.9558
+        },
+        {
+          "word": "a",
+          "start": 8.02,
+          "end": 8.12,
+          "probability": 0.9897
+        },
+        {
+          "word": "bubble",
+          "start": 8.12,
+          "end": 8.28,
+          "probability": 0.9985
+        },
+        {
+          "word": "forms",
+          "start": 8.28,
+          "end": 8.66,
+          "probability": 0.9964
+        }
+      ]
+    },
+    {
+      "start": 8.66,
+      "end": 10.32,
+      "text": "in the water. When that",
+      "words": [
+        {
+          "word": "in",
+          "start": 8.66,
+          "end": 8.92,
+          "probability": 0.9913
+        },
+        {
+          "word": "the",
+          "start": 8.92,
+          "end": 9.04,
+          "probability": 0.997
+        },
+        {
+          "word": "water.",
+          "start": 9.04,
+          "end": 9.36,
+          "probability": 0.9995
+        },
+        {
+          "word": "When",
+          "start": 10.0,
+          "end": 10.12,
+          "probability": 0.996
+        },
+        {
+          "word": "that",
+          "start": 10.12,
+          "end": 10.32,
+          "probability": 0.9856
+        }
+      ]
+    },
+    {
+      "start": 10.32,
+      "end": 12.08,
+      "text": "bubble collapses, it releases a",
+      "words": [
+        {
+          "word": "bubble",
+          "start": 10.32,
+          "end": 10.58,
+          "probability": 0.9971
+        },
+        {
+          "word": "collapses,",
+          "start": 10.58,
+          "end": 11.08,
+          "probability": 0.9992
+        },
+        {
+          "word": "it",
+          "start": 11.38,
+          "end": 11.46,
+          "probability": 0.997
+        },
+        {
+          "word": "releases",
+          "start": 11.46,
+          "end": 11.82,
+          "probability": 0.9924
+        },
+        {
+          "word": "a",
+          "start": 11.82,
+          "end": 12.08,
+          "probability": 0.9969
+        }
+      ]
+    },
+    {
+      "start": 12.08,
+      "end": 14.02,
+      "text": "shockwave, a tiny flash of",
+      "words": [
+        {
+          "word": "shockwave,",
+          "start": 12.08,
+          "end": 12.58,
+          "probability": 0.9769
+        },
+        {
+          "word": "a",
+          "start": 13.02,
+          "end": 13.14,
+          "probability": 0.9956
+        },
+        {
+          "word": "tiny",
+          "start": 13.14,
+          "end": 13.44,
+          "probability": 0.9964
+        },
+        {
+          "word": "flash",
+          "start": 13.44,
+          "end": 13.82,
+          "probability": 0.9985
+        },
+        {
+          "word": "of",
+          "start": 13.82,
+          "end": 14.02,
+          "probability": 0.9983
+        }
+      ]
+    },
+    {
+      "start": 14.02,
+      "end": 15.3,
+      "text": "light, and brief heat of",
+      "words": [
+        {
+          "word": "light,",
+          "start": 14.02,
+          "end": 14.24,
+          "probability": 0.9986
+        },
+        {
+          "word": "and",
+          "start": 14.48,
+          "end": 14.64,
+          "probability": 0.9967
+        },
+        {
+          "word": "brief",
+          "start": 14.64,
+          "end": 14.86,
+          "probability": 0.7664
+        },
+        {
+          "word": "heat",
+          "start": 14.86,
+          "end": 15.12,
+          "probability": 0.9941
+        },
+        {
+          "word": "of",
+          "start": 15.12,
+          "end": 15.3,
+          "probability": 0.9979
+        }
+      ]
+    },
+    {
+      "start": 15.3,
+      "end": 16.98,
+      "text": "thousands of degrees right inside",
+      "words": [
+        {
+          "word": "thousands",
+          "start": 15.3,
+          "end": 15.58,
+          "probability": 0.9752
+        },
+        {
+          "word": "of",
+          "start": 15.58,
+          "end": 15.82,
+          "probability": 0.9974
+        },
+        {
+          "word": "degrees",
+          "start": 15.82,
+          "end": 16.16,
+          "probability": 0.9939
+        },
+        {
+          "word": "right",
+          "start": 16.16,
+          "end": 16.56,
+          "probability": 0.9633
+        },
+        {
+          "word": "inside",
+          "start": 16.56,
+          "end": 16.98,
+          "probability": 0.9938
+        }
+      ]
+    },
+    {
+      "start": 16.98,
+      "end": 18.52,
+      "text": "the bubble. That's how this",
+      "words": [
+        {
+          "word": "the",
+          "start": 16.98,
+          "end": 17.16,
+          "probability": 0.9927
+        },
+        {
+          "word": "bubble.",
+          "start": 17.16,
+          "end": 17.42,
+          "probability": 0.9987
+        },
+        {
+          "word": "That's",
+          "start": 17.84,
+          "end": 18.16,
+          "probability": 0.9954
+        },
+        {
+          "word": "how",
+          "start": 18.16,
+          "end": 18.3,
+          "probability": 0.9991
+        },
+        {
+          "word": "this",
+          "start": 18.3,
+          "end": 18.52,
+          "probability": 0.9944
+        }
+      ]
+    },
+    {
+      "start": 18.52,
+      "end": 20.0,
+      "text": "little shrimp stuns its prey.",
+      "words": [
+        {
+          "word": "little",
+          "start": 18.52,
+          "end": 18.74,
+          "probability": 0.9936
+        },
+        {
+          "word": "shrimp",
+          "start": 18.74,
+          "end": 19.1,
+          "probability": 0.978
+        },
+        {
+          "word": "stuns",
+          "start": 19.1,
+          "end": 19.56,
+          "probability": 0.9881
+        },
+        {
+          "word": "its",
+          "start": 19.56,
+          "end": 19.66,
+          "probability": 0.9888
+        },
+        {
+          "word": "prey.",
+          "start": 19.66,
+          "end": 20.0,
+          "probability": 0.9991
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.944
+    },
+    {
+      "word": "tiny",
+      "start": 0.24,
+      "end": 0.6,
+      "probability": 0.9934
+    },
+    {
+      "word": "shrimp",
+      "start": 0.6,
+      "end": 0.86,
+      "probability": 0.9511
+    },
+    {
+      "word": "can",
+      "start": 0.86,
+      "end": 1.12,
+      "probability": 0.994
+    },
+    {
+      "word": "fire",
+      "start": 1.12,
+      "end": 1.42,
+      "probability": 0.9959
+    },
+    {
+      "word": "a",
+      "start": 1.42,
+      "end": 1.64,
+      "probability": 0.9983
+    },
+    {
+      "word": "shockwave.",
+      "start": 1.64,
+      "end": 2.18,
+      "probability": 0.88
+    },
+    {
+      "word": "But",
+      "start": 2.54,
+      "end": 2.72,
+      "probability": 0.9756
+    },
+    {
+      "word": "here's",
+      "start": 2.72,
+      "end": 3.04,
+      "probability": 0.9828
+    },
+    {
+      "word": "the",
+      "start": 3.04,
+      "end": 3.2,
+      "probability": 0.9987
+    },
+    {
+      "word": "weird",
+      "start": 3.2,
+      "end": 3.44,
+      "probability": 0.9958
+    },
+    {
+      "word": "part.",
+      "start": 3.44,
+      "end": 3.8,
+      "probability": 0.9994
+    },
+    {
+      "word": "It",
+      "start": 4.16,
+      "end": 4.24,
+      "probability": 0.9722
+    },
+    {
+      "word": "doesn't",
+      "start": 4.24,
+      "end": 4.46,
+      "probability": 0.9971
+    },
+    {
+      "word": "even",
+      "start": 4.46,
+      "end": 4.66,
+      "probability": 0.9709
+    },
+    {
+      "word": "have",
+      "start": 4.66,
+      "end": 4.92,
+      "probability": 0.9943
+    },
+    {
+      "word": "to",
+      "start": 4.92,
+      "end": 5.12,
+      "probability": 0.9988
+    },
+    {
+      "word": "touch",
+      "start": 5.12,
+      "end": 5.3,
+      "probability": 0.9989
+    },
+    {
+      "word": "its",
+      "start": 5.3,
+      "end": 5.52,
+      "probability": 0.9496
+    },
+    {
+      "word": "prey.",
+      "start": 5.52,
+      "end": 5.8,
+      "probability": 0.9981
+    },
+    {
+      "word": "It",
+      "start": 6.26,
+      "end": 6.36,
+      "probability": 0.9897
+    },
+    {
+      "word": "snaps",
+      "start": 6.36,
+      "end": 6.66,
+      "probability": 0.995
+    },
+    {
+      "word": "its",
+      "start": 6.66,
+      "end": 6.88,
+      "probability": 0.963
+    },
+    {
+      "word": "claw",
+      "start": 6.88,
+      "end": 7.12,
+      "probability": 0.5051
+    },
+    {
+      "word": "so",
+      "start": 7.12,
+      "end": 7.42,
+      "probability": 0.9961
+    },
+    {
+      "word": "fast",
+      "start": 7.42,
+      "end": 7.8,
+      "probability": 0.9989
+    },
+    {
+      "word": "that",
+      "start": 7.8,
+      "end": 8.02,
+      "probability": 0.9558
+    },
+    {
+      "word": "a",
+      "start": 8.02,
+      "end": 8.12,
+      "probability": 0.9897
+    },
+    {
+      "word": "bubble",
+      "start": 8.12,
+      "end": 8.28,
+      "probability": 0.9985
+    },
+    {
+      "word": "forms",
+      "start": 8.28,
+      "end": 8.66,
+      "probability": 0.9964
+    },
+    {
+      "word": "in",
+      "start": 8.66,
+      "end": 8.92,
+      "probability": 0.9913
+    },
+    {
+      "word": "the",
+      "start": 8.92,
+      "end": 9.04,
+      "probability": 0.997
+    },
+    {
+      "word": "water.",
+      "start": 9.04,
+      "end": 9.36,
+      "probability": 0.9995
+    },
+    {
+      "word": "When",
+      "start": 10.0,
+      "end": 10.12,
+      "probability": 0.996
+    },
+    {
+      "word": "that",
+      "start": 10.12,
+      "end": 10.32,
+      "probability": 0.9856
+    },
+    {
+      "word": "bubble",
+      "start": 10.32,
+      "end": 10.58,
+      "probability": 0.9971
+    },
+    {
+      "word": "collapses,",
+      "start": 10.58,
+      "end": 11.08,
+      "probability": 0.9992
+    },
+    {
+      "word": "it",
+      "start": 11.38,
+      "end": 11.46,
+      "probability": 0.997
+    },
+    {
+      "word": "releases",
+      "start": 11.46,
+      "end": 11.82,
+      "probability": 0.9924
+    },
+    {
+      "word": "a",
+      "start": 11.82,
+      "end": 12.08,
+      "probability": 0.9969
+    },
+    {
+      "word": "shockwave,",
+      "start": 12.08,
+      "end": 12.58,
+      "probability": 0.9769
+    },
+    {
+      "word": "a",
+      "start": 13.02,
+      "end": 13.14,
+      "probability": 0.9956
+    },
+    {
+      "word": "tiny",
+      "start": 13.14,
+      "end": 13.44,
+      "probability": 0.9964
+    },
+    {
+      "word": "flash",
+      "start": 13.44,
+      "end": 13.82,
+      "probability": 0.9985
+    },
+    {
+      "word": "of",
+      "start": 13.82,
+      "end": 14.02,
+      "probability": 0.9983
+    },
+    {
+      "word": "light,",
+      "start": 14.02,
+      "end": 14.24,
+      "probability": 0.9986
+    },
+    {
+      "word": "and",
+      "start": 14.48,
+      "end": 14.64,
+      "probability": 0.9967
+    },
+    {
+      "word": "brief",
+      "start": 14.64,
+      "end": 14.86,
+      "probability": 0.7664
+    },
+    {
+      "word": "heat",
+      "start": 14.86,
+      "end": 15.12,
+      "probability": 0.9941
+    },
+    {
+      "word": "of",
+      "start": 15.12,
+      "end": 15.3,
+      "probability": 0.9979
+    },
+    {
+      "word": "thousands",
+      "start": 15.3,
+      "end": 15.58,
+      "probability": 0.9752
+    },
+    {
+      "word": "of",
+      "start": 15.58,
+      "end": 15.82,
+      "probability": 0.9974
+    },
+    {
+      "word": "degrees",
+      "start": 15.82,
+      "end": 16.16,
+      "probability": 0.9939
+    },
+    {
+      "word": "right",
+      "start": 16.16,
+      "end": 16.56,
+      "probability": 0.9633
+    },
+    {
+      "word": "inside",
+      "start": 16.56,
+      "end": 16.98,
+      "probability": 0.9938
+    },
+    {
+      "word": "the",
+      "start": 16.98,
+      "end": 17.16,
+      "probability": 0.9927
+    },
+    {
+      "word": "bubble.",
+      "start": 17.16,
+      "end": 17.42,
+      "probability": 0.9987
+    },
+    {
+      "word": "That's",
+      "start": 17.84,
+      "end": 18.16,
+      "probability": 0.9954
+    },
+    {
+      "word": "how",
+      "start": 18.16,
+      "end": 18.3,
+      "probability": 0.9991
+    },
+    {
+      "word": "this",
+      "start": 18.3,
+      "end": 18.52,
+      "probability": 0.9944
+    },
+    {
+      "word": "little",
+      "start": 18.52,
+      "end": 18.74,
+      "probability": 0.9936
+    },
+    {
+      "word": "shrimp",
+      "start": 18.74,
+      "end": 19.1,
+      "probability": 0.978
+    },
+    {
+      "word": "stuns",
+      "start": 19.1,
+      "end": 19.56,
+      "probability": 0.9881
+    },
+    {
+      "word": "its",
+      "start": 19.56,
+      "end": 19.66,
+      "probability": 0.9888
+    },
+    {
+      "word": "prey.",
+      "start": 19.66,
+      "end": 20.0,
+      "probability": 0.9991
+    }
+  ]
+}

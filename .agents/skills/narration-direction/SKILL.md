@@ -1,21 +1,27 @@
 ---
 name: narration-direction
-description: Write mature, conversational spoken scripts and coherent sentence/paragraph pacing cues for Chatterbox-Turbo-ONNX (Michael reference) targeting 160-175 WPM naturally without paragraph recitation or artificial pitch shifting.
+description: Direct warm, curious, conversational edutainment narration (~140-165 WPM with purposeful visual pauses) cleanly for offline TTS engines without spoken direction leaks or fake excitement.
 ---
 
-# Narration Direction (Confident Storyteller · Chatterbox Michael)
+# Narration Direction (UnknownEnergy V4 · Curious Educator)
 
-Use alongside `scriptwriter` and `voice-production` before rendering audio.
+Use alongside `scriptwriter` and `voice-production`.
 
-## Core Principles
-1. **Spoken Storytelling (`~160–175 WPM` natural):** Write like a confident adult telling an astonishing story to a friend — short connected sentences, contractions, contrasts, questions, and revelations, never memorized paragraph recitation or textbook prose. Prioritize realistic delivery over forced fixed speed.
-2. **Coherent Sentence/Paragraph Synthesis:** Group script lines into **2–3 coherent multi-sentence blocks** in `narration-direction.json` (`pause_after: 0.12–0.16s`) so intonation flows naturally across thoughts without choppy fragment slicing or excessive pauses between every sentence.
-3. **Preserve Voice Character & Clean Pacing:** Keep Candidate 06's warm mature resonance unaltered (no artificial pitch shifting or distortion). Trim leading/trailing dead air automatically, and apply gentle pitch-preserving `atempo` (`<= 1.07x`) only if natural blocks fall slightly slow.
-4. **Honest Controls:** Use clean punctuation, natural contractions, and coherent grouping rather than inventing unsupported emotion tags; Chatterbox Turbo executes deterministic greedy ONNX inference with `--repetition-penalty` (`1.2`).
+## Target UnknownEnergy Narrator Persona
+- **Personality:** A warm, approachable, enthusiastic person who genuinely loves discovering how the universe works and wants friends of all ages (from curious 10-year-olds to adults) to experience that *"aha!"* moment.
+- **Avoid:** Monotone paragraph recitation, stiff newsreader cadence, loud movie-trailer baritone, rushed word cramming, repetitive upward inflections, or dramatic pauses after every single sentence.
 
-## Performance Arc
-| Beat | Intent | Text Pattern | Transition Pause |
-| :--- | :--- | :--- | :--- |
-| **1. Hook + Curiosity (0–6s)** | Immediate curiosity & confident energy | Short intriguing opener + natural question | `0.12–0.16s` |
-| **2. Visual Explanation** | Conversational cause-and-effect | Plain spoken beats giving visuals clear action | `0.12–0.16s` |
-| **3. Escalation & Payoff** | Controlled suspense -> memorable ending | Contrast twist -> crisp topic-specific closer | `0.00s` |
+## Per-Sentence Beat Documentation (`narration-direction.json`)
+Every cue object MUST document:
+1. `beat` (narrative role)
+2. `emotion` (e.g., `enthusiastic curiosity`, `warm conversational teaching`, `controlled wonder`, `satisfied clarity`)
+3. `purpose` (what viewer understands or feels here)
+4. `emphasize` (key concept words — never emphasized via artificial pitch-shift post-FX)
+5. `rhythm` & `pause_after` (`0.20–0.45s` breathing room after surprising reveals or big visual shifts; natural flowing gaps elsewhere)
+6. `visual_sync` (exact animation action paired to the spoken thought)
+7. `text` (strictly spoken words ONLY — verify NO emotion tags or parenthetical stage notes bleed into TTS unless intentionally validated native tokenizer cues like `[surprised]`)
+
+## Supported Engine Controls & Clean Input Rules
+- Keep blocks coherent (`~1–2` sentences, `<= 22` words when targeting CPU Chatterbox to avoid EOS token truncation).
+- Write numbers phonetically (`five thousand degrees`, `nearly boiling water`, `two thirds`) so pronunciation never stumbles.
+- Use only genuinely supported engine settings (`Kokoro` per-cue `speed ~0.86–0.96`; `Chatterbox` natural speaker reference prompt + verified tags). Never pretend speed tweaks create emotional range by themselves — **write conversational emotional rhythm into the sentences first**.

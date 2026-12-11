@@ -39,6 +39,18 @@
       "type": "audio_mix",
       "generator": "Procedural FFmpeg ambience + BGM + SFX via scripts/sound_design.py",
       "license": "Original procedural synthesis (zero external copyrighted audio)"
+    },
+    {
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/narration_v3.wav",
+      "type": "audio_voice",
+      "generator": "Kokoro-82M CPU ONNX am_liam (Provisional Candidate H V3 via scripts/kokoro_tts.py)",
+      "license": "Apache-2.0 (Kokoro-82M weights) / MIT (kokoro-onnx)"
+    },
+    {
+      "path": "video-engine/public/pistol-shrimp-plasma-bubble/master_audio_v3.wav",
+      "type": "audio_mix",
+      "generator": "Procedural FFmpeg ducked BGM + water ambience + claw_snap/ripple/chime SFX via scripts/sound_design.py",
+      "license": "Original procedural synthesis (zero external copyrighted audio)"
     }
   ]
 }

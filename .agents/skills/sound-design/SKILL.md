@@ -1,18 +1,21 @@
 ---
 name: sound-design
-description: Mix narration, subtle background music, and synchronized sound effects with FFmpeg loudness normalization while tracking asset licenses.
+description: Mix voice-first narration (~-16 LUFS), topic-matched music moods (curiosity, playful, wonder, mystery, dramatic), and restrained SFX using scripts/sound_design.py while tracking licenses.
 ---
 
-# Sound Design & Audio Mixing
+# Sound Design & Topic-Matched Mood Mixing (UnknownEnergy V4)
 
-Use this skill during Stage 8 (Sound Design).
+Use during Stage 14 via `scripts/sound_design.py`.
 
-## Principles
-- **Narration Priority:** Keep spoken narration crisp and dominant (normalized around `-16 LUFS`).
-- **Music & SFX Ducking:** Duck subtle background music to `-26` to `-30 dB` under narration, and align short SFX (whooshes, water ripples, clicks, impacts) to exact scene transitions/actions.
-- **Licensing:** Never use copyrighted music or SFX without documented permission. Record every external audio file's source URL and license in `assets/assets-manifest.json` and `projects/<slug>/assets-manifest.json`.
+## Topic-Matched Music Moods (Never One Dark Pad For Every Topic)
+Select `--mood` intentionally to match the story's emotional energy:
+- `curiosity` *(Default for Everyday Science / Animals / Physics)* — Light rhythmic warm harmonic groove (~108 BPM felt pulse, bright airy chord shimmer)
+- `playful` *(Kids-friendly wonder / Surprising animal tricks / Clever discoveries)* — Warm acoustic-style marimba/kalimba-like harmonic plucks in bright major pentatonic
+- `wonder` *(Space / Nature / Cosmic scale / Thaw & renewal)* — Open shimmering fifths & gentle rising shimmer textures
+- `mystery` *(Hidden mechanisms / Unexplained phenomena)* — Soft inquisitive suspended intervals, never harsh horror drone
+- `dramatic` *(High-stakes collapses / Extreme planetary or biological survival)* — Deeper low sub-swell + crisp atmospheric shimmer
 
-## FFmpeg Mixing Pattern
-```powershell
-ffmpeg -y -i narration.wav -i bgm.mp3 -filter_complex "[0:a]loudnorm=I=-16:TP=-1.5:LRA=11[vo];[1:a]volume=0.14[bg];[vo][bg]amix=inputs=2:duration=first:dropout_transition=2[out]" -map "[out]" -c:a pcm_s16le mixed_audio.wav
-```
+## Mixing & Licensing Rules
+- **Narration Priority:** `-16 LUFS` voice clarity; gently duck BGM (`~16–22 dB` below narration via `sidechaincompress`), master peak `<= -1.0 dBTP` (`alimiter=limit=0.89`).
+- **Restrained Event SFX:** Trigger tactile SFX (`claw_snap`, `ice_crack`, `heartbeat`, `spark_pop`, `thermometer_chime`, `water_drip`, `whoosh`) strictly where an action happens on screen — never spam whooshes on every cut.
+- **Original / Verified Free Audio:** `scripts/sound_design.py` generates pure synthesized stems cleanly (`CC0 / original workspace synthesis`); record any external stems in `assets-manifest.json`.

@@ -40,31 +40,71 @@ def lowpass_smooth(signal: np.ndarray, window: int) -> np.ndarray:
     return np.convolve(signal, kernel, mode="same")
 
 
-def synth_ambient_bed(duration_s: float, seed: int = 101) -> np.ndarray:
-    """Synthesize a dark cinematic D-minor documentary pad."""
+def synth_ambient_bed(duration_s: float, seed: int = 101, mood: str = "curiosity") -> np.ndarray:
+    """Synthesize a topic-matched harmonic bed (curiosity, playful, wonder, mystery, dramatic)."""
     n = int(duration_s * SAMPLE_RATE)
     t = np.linspace(0.0, duration_s, n, endpoint=False, dtype=np.float32)
     rng = np.random.default_rng(seed)
+    mood_key = (mood or "curiosity").strip().lower()
 
-    # Warm sub-bass + D minor 9th harmonic shimmer
-    lfo = 0.75 + 0.25 * np.sin(2.0 * np.pi * 0.22 * t)
-    pulse = 0.88 + 0.12 * np.sin(2.0 * np.pi * 1.15 * t)
-    pad = (
-        0.42 * np.sin(2.0 * np.pi * 73.42 * t)
-        + 0.24 * np.sin(2.0 * np.pi * 110.00 * t)
-        + 0.16 * np.sin(2.0 * np.pi * 146.83 * t) * lfo
-        + 0.10 * np.sin(2.0 * np.pi * 174.61 * t) * (1.0 - 0.3 * lfo)
-        + 0.08 * np.sin(2.0 * np.pi * 220.00 * t) * pulse
-        + 0.05 * np.sin(2.0 * np.pi * 329.63 * t) * lfo
-    )
+    lfo = 0.78 + 0.22 * np.sin(2.0 * np.pi * 0.25 * t)
+    if mood_key == "playful":
+        step = (t * (112.0 / 60.0) * 2.0).astype(np.int64) % 8
+        notes = np.array([174.61, 220.00, 261.63, 293.66, 349.23, 293.66, 261.63, 220.00], dtype=np.float32)
+        freq = notes[step]
+        phase = np.cumsum(2.0 * np.pi * freq / SAMPLE_RATE)
+        beat_env = np.exp(-5.0 * ((t * (112.0 / 60.0) * 2.0) % 1.0))
+        pad = (
+            0.22 * np.sin(2.0 * np.pi * 87.31 * t)
+            + 0.16 * np.sin(2.0 * np.pi * 130.81 * t)
+            + 0.20 * np.sin(phase) * (0.28 + 0.72 * beat_env)
+            + 0.08 * np.sin(2.0 * np.pi * 261.63 * t) * lfo
+        )
+    elif mood_key == "wonder":
+        shimmer = 0.7 + 0.3 * np.sin(2.0 * np.pi * 0.42 * t)
+        pad = (
+            0.30 * np.sin(2.0 * np.pi * 98.00 * t)
+            + 0.22 * np.sin(2.0 * np.pi * 146.83 * t)
+            + 0.16 * np.sin(2.0 * np.pi * 196.00 * t) * lfo
+            + 0.12 * np.sin(2.0 * np.pi * 246.94 * t) * shimmer
+            + 0.08 * np.sin(2.0 * np.pi * 392.00 * t) * (1.0 - 0.35 * shimmer)
+        )
+    elif mood_key == "mystery":
+        pulse = 0.85 + 0.15 * np.sin(2.0 * np.pi * 1.45 * t)
+        pad = (
+            0.34 * np.sin(2.0 * np.pi * 65.41 * t)
+            + 0.22 * np.sin(2.0 * np.pi * 98.00 * t)
+            + 0.15 * np.sin(2.0 * np.pi * 155.56 * t) * lfo
+            + 0.11 * np.sin(2.0 * np.pi * 220.00 * t) * pulse
+        )
+    elif mood_key == "dramatic":
+        pulse = 0.88 + 0.12 * np.sin(2.0 * np.pi * 1.15 * t)
+        pad = (
+            0.40 * np.sin(2.0 * np.pi * 73.42 * t)
+            + 0.24 * np.sin(2.0 * np.pi * 110.00 * t)
+            + 0.16 * np.sin(2.0 * np.pi * 146.83 * t) * lfo
+            + 0.10 * np.sin(2.0 * np.pi * 174.61 * t) * (1.0 - 0.3 * lfo)
+            + 0.08 * np.sin(2.0 * np.pi * 220.00 * t) * pulse
+        )
+    else:
+        step = (t * (108.0 / 60.0) * 2.0).astype(np.int64) % 8
+        notes = np.array([130.81, 164.81, 196.00, 246.94, 293.66, 246.94, 196.00, 164.81], dtype=np.float32)
+        freq = notes[step]
+        phase = np.cumsum(2.0 * np.pi * freq / SAMPLE_RATE)
+        pluck = np.exp(-4.5 * ((t * (108.0 / 60.0) * 2.0) % 1.0))
+        pad = (
+            0.24 * np.sin(2.0 * np.pi * 65.41 * t)
+            + 0.18 * np.sin(2.0 * np.pi * 130.81 * t)
+            + 0.16 * np.sin(phase) * (0.25 + 0.75 * pluck)
+            + 0.10 * np.sin(2.0 * np.pi * 196.00 * t) * lfo
+            + 0.07 * np.sin(2.0 * np.pi * 293.66 * t) * (1.0 - 0.2 * lfo)
+        )
 
-    # Subtle filtered air texture
-    air = lowpass_smooth(rng.normal(0.0, 0.03, size=n).astype(np.float32), 65)
-    bed = (pad * 0.32 + air) * pulse
+    air = lowpass_smooth(rng.normal(0.0, 0.022, size=n).astype(np.float32), 70)
+    bed = pad * 0.34 + air
 
-    # Smooth fade-in and fade-out
-    fade_in = min(n, int(0.8 * SAMPLE_RATE))
-    fade_out = min(n, int(1.2 * SAMPLE_RATE))
+    fade_in = min(n, int(0.6 * SAMPLE_RATE))
+    fade_out = min(n, int(1.0 * SAMPLE_RATE))
     bed[:fade_in] *= np.linspace(0.0, 1.0, fade_in, dtype=np.float32)
     bed[-fade_out:] *= np.linspace(1.0, 0.0, fade_out, dtype=np.float32)
     return bed.astype(np.float32)
@@ -129,11 +169,67 @@ def synth_ripple_ping(duration_s: float = 0.32) -> np.ndarray:
     return (np.sin(2.0 * np.pi * freq * t) * env * 0.4).astype(np.float32)
 
 
+def synth_claw_snap(duration_s: float = 0.28, seed: int = 404) -> np.ndarray:
+    """Synthesize crisp underwater snapping-claw + cavitation collapse transient."""
+    n = int(duration_s * SAMPLE_RATE)
+    t = np.linspace(0.0, duration_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    click = np.sin(2.0 * np.pi * np.linspace(1450.0, 190.0, n) * t) * np.exp(-t * 48.0)
+    thump = np.sin(2.0 * np.pi * np.linspace(140.0, 46.0, n) * t) * np.exp(-t * 16.0)
+    burst = lowpass_smooth(rng.normal(0.0, 1.0, size=n).astype(np.float32), 18) * np.exp(-t * 32.0)
+    return ((click * 0.55 + thump * 0.65 + burst * 0.35) * 0.80).astype(np.float32)
+
+
+def synth_ice_crack(duration_s: float = 0.36, seed: int = 505) -> np.ndarray:
+    """Synthesize subtle crystalline frost/ice settle texture."""
+    n = int(duration_s * SAMPLE_RATE)
+    t = np.linspace(0.0, duration_s, n, endpoint=False, dtype=np.float32)
+    rng = np.random.default_rng(seed)
+    sparkle = rng.normal(0.0, 1.0, size=n).astype(np.float32)
+    high = sparkle - lowpass_smooth(sparkle, 22)
+    pulses = (
+        np.exp(-((t - 0.04) ** 2) / 0.00018)
+        + 0.7 * np.exp(-((t - 0.14) ** 2) / 0.00022)
+        + 0.45 * np.exp(-((t - 0.25) ** 2) / 0.0003)
+    )
+    return (high * pulses * 0.42).astype(np.float32)
+
+
+def synth_heartbeat_pulse(duration_s: float = 0.42) -> np.ndarray:
+    """Synthesize soft natural double lub-dub heartbeat thump."""
+    n = int(duration_s * SAMPLE_RATE)
+    t = np.linspace(0.0, duration_s, n, endpoint=False, dtype=np.float32)
+    lub = np.sin(2.0 * np.pi * np.linspace(68.0, 42.0, n) * t) * np.exp(-((t - 0.055) ** 2) / 0.0007)
+    dub = np.sin(2.0 * np.pi * np.linspace(60.0, 38.0, n) * t) * np.exp(-((t - 0.195) ** 2) / 0.0006)
+    return ((lub + 0.72 * dub) * 0.70).astype(np.float32)
+
+
+def synth_soft_tap() -> np.ndarray:
+    """Crisp tactile contact tap for everyday object comparisons."""
+    dur = 0.16
+    n = int(dur * SAMPLE_RATE)
+    t = np.linspace(0.0, dur, n, endpoint=False, dtype=np.float32)
+    env = np.exp(-36.0 * t)
+    tone = 0.55 * np.sin(2.0 * np.pi * 520.0 * t) + 0.35 * np.sin(2.0 * np.pi * 1180.0 * t)
+    return (tone * env * 0.55).astype(np.float32)
+
+
+def synth_spark_pop() -> np.ndarray:
+    """Warm cheerful upward discovery shimmer pop."""
+    dur = 0.38
+    n = int(dur * SAMPLE_RATE)
+    t = np.linspace(0.0, dur, n, endpoint=False, dtype=np.float32)
+    env = np.exp(-11.0 * t)
+    tone = 0.45 * np.sin(2.0 * np.pi * 659.25 * t) + 0.35 * np.sin(2.0 * np.pi * 987.77 * t)
+    return (tone * env * 0.48).astype(np.float32)
+
+
 def mix_master_audio(
     narration_wav: Path,
     out_wav: Path,
     total_duration_s: float,
     cues: list[dict[str, Any]],
+    mood: str = "curiosity",
 ) -> Path:
     """Generate stems and mix them cleanly below narration via FFmpeg."""
     stems_dir = out_wav.parent / "_stems"
@@ -141,14 +237,20 @@ def mix_master_audio(
 
     bgm_path = stems_dir / "bgm.wav"
     amb_path = stems_dir / "ambience.wav"
-    write_wav_mono(bgm_path, synth_ambient_bed(total_duration_s))
-    write_wav_mono(amb_path, synth_water_ambience(total_duration_s))
+    write_wav_mono(bgm_path, synth_ambient_bed(total_duration_s, mood=mood))
+    amb_scale = np.float32(0.22 if mood in ("curiosity", "playful", "wonder") else 0.90)
+    write_wav_mono(amb_path, synth_water_ambience(total_duration_s) * amb_scale)
 
     sfx_generators = {
         "whoosh": synth_whoosh(),
         "valve_pop": synth_valve_pop(),
         "tooth_chime": synth_tooth_chime(),
         "ripple_ping": synth_ripple_ping(),
+        "claw_snap": synth_claw_snap(),
+        "ice_crack": synth_ice_crack(),
+        "heartbeat": synth_heartbeat_pulse(),
+        "soft_tap": synth_soft_tap(),
+        "spark_pop": synth_spark_pop(),
     }
     sfx_paths: dict[str, Path] = {}
     for name, arr in sfx_generators.items():
@@ -165,9 +267,10 @@ def mix_master_audio(
         str(amb_path),
     ]
     filter_parts: list[str] = [
-        f"[0:a]apad=whole_dur={total_duration_s:.3f},loudnorm=I=-16:TP=-1.5:LRA=11[vo]",
-        "[1:a]volume=0.16[bg]",
-        "[2:a]volume=0.12[amb]",
+        f"[0:a]apad=whole_dur={total_duration_s:.3f},loudnorm=I=-16:TP=-1.5:LRA=11,asplit=2[vo][vo_sc]",
+        "[1:a]volume=0.14[bg_raw]",
+        "[bg_raw][vo_sc]sidechaincompress=threshold=0.03:ratio=4:attack=25:release=250[bg]",
+        "[2:a]volume=0.10[amb]",
     ]
     mix_labels = ["[vo]", "[bg]", "[amb]"]
 
@@ -185,7 +288,7 @@ def mix_master_audio(
 
     mix_inputs = "".join(mix_labels)
     filter_parts.append(
-        f"{mix_inputs}amix=inputs={len(mix_labels)}:duration=first:normalize=0,alimiter=limit=0.95[out]"
+        f"{mix_inputs}amix=inputs={len(mix_labels)}:duration=first:normalize=0,alimiter=limit=0.89[out]"
     )
 
     cmd = [
@@ -215,12 +318,13 @@ def main() -> int:
     parser.add_argument("--narration", required=True, help="Path to narration WAV")
     parser.add_argument("--cues", required=True, help="JSON file or inline JSON list of SFX cues")
     parser.add_argument("--duration", type=float, required=True, help="Total duration in seconds")
+    parser.add_argument("--mood", default="curiosity", choices=["curiosity", "playful", "wonder", "mystery", "dramatic"], help="Background music mood preset")
     parser.add_argument("--out", required=True, help="Output mixed WAV path")
     args = parser.parse_args()
 
     cues_raw = Path(args.cues).read_text(encoding="utf-8") if Path(args.cues).exists() else args.cues
     cues = json.loads(cues_raw)
-    out = mix_master_audio(Path(args.narration), Path(args.out), args.duration, cues)
+    out = mix_master_audio(Path(args.narration), Path(args.out), args.duration, cues, mood=args.mood)
     print(f"Master audio: {out} ({args.duration:.3f}s)")
     return 0
 

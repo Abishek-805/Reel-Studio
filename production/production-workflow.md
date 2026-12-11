@@ -1,20 +1,27 @@
-# Production Workflow — UnknownEnergy (`Viral Reel Studio`)
+# Production Workflow — UnknownEnergy (`Viral Reel Studio` V4 — 17-Stage Edutainment Pipeline)
 
-## Project Lifecycle Statuses
-Every project tracks one of these exact statuses in `production/production-queue.json`:
-1. `Idea` — Researched topic concept queued in `ideas.json`
-2. `Research` — Gathering peer-reviewed / museum / university / government science citations
-3. `Scripting` — Evaluating 5+ hooks, writing conversational spoken stories (`30–38s` sweet spot), building `narration-direction.json` (`~160–175 WPM` natural storyteller cadence)
-4. `Animation` — Synthesizing approved `Chatterbox Michael` audio (`am_michael` fallback), verifying Whisper pronunciation & timestamps, generating ComfyUI layers (if needed), building Remotion scenes & SFX mix
-5. `Rendering` — Generating opening preview and full `1080x1920` @ `30 FPS` MP4 (`--concurrency=2`)
-6. `Quality review` — Running `npm run lint`, `ffprobe`, `volumedetect`, and inspecting extracted frames visually
-7. `Awaiting approval` — Complete `review.mp4` + `quality-report.md` + complete `publishing.md` (title alternatives, recommended title, description, `#` hashtags, comma-separated YouTube tags, Instagram caption, suggested pinned comment, cover frame, sources) delivered to user
-8. `Approved` — User approved; copied as versioned MP4 + publishing package into `exports/` (never overwrite prior approved files)
-9. `Published` — User explicitly confirmed publication URL & date -> logged in `production/publishing-log.csv`
-10. `Archived` — Completed experiment or superseded preview retained in `archive/`
+## 1. Queue Lifecycle Statuses (`production/production-queue.json`)
+`Idea` -> `Research` -> `Scripting` -> `Animation` -> `Rendering` -> `Quality review` -> `Awaiting approval` -> `Approved` -> `Published` -> `Archived`
 
-## Operating Cadence & Guardrails
-- **Batch Production:** Produce sequentially (2 Shorts per batch) to protect 4 GB VRAM & 16 GB RAM.
-- **Maintenance:** Weekly workspace cleanup & weekly performance review (`performance-log.csv`), plus strategy review every 10 published Shorts.
-- **Sequential project folders:** `projects/<NNN>-<slug>/` (with legacy `projects/crocodile-hidden-abilities/` preserved cleanly as ID `001` to keep verified links intact).
-- **Truthfulness:** Mark `Published` only when the user supplies confirmed publication details; never publish automatically or invent URLs, dates, views, or analytics.
+## 2. Standard 17-Stage End-to-End Execution
+1. **Select Topic & Queue Init:** Pick topic in `production/production-queue.json`, create `projects/<NNN>-<slug>/` from `templates/short-project-template/`.
+2. **Gather Verified Scientific Research (`science-fact-check`):** Collect peer-reviewed, university, museum, or government sources (`research.md` + `claim-verification.md`).
+3. **8-Question Pre-Script Brief (`project-brief.md`):** Define core message, relatable entry point, analogy + caveat, concepts needing plain breakdown, visual demos, and curiosity payoff.
+4. **Select Storytelling Structure (`A`–`F`) & Story-Led Runtime:** Match structure (`Everyday Mystery`, `Fact -> How?`, `Thought Experiment`, `Hidden Mechanism`, `Comparison`, or `Sequence`) and runtime (`25–120s`, `~45–60s` typical) to comprehension needs.
+5. **Explore Hooks (`hooks.md`):** Write `5+` distinct curiosity hooks (`2+` for revisions) avoiding cliché phrases (*"Did you know..."*, *"Have you ever wondered..."*).
+6. **Write Conversational Script (`script.md` & `script.txt`):** Friendly spoken language (`~140–165 WPM` pace budget + pauses), one concept per beat, child-intuitive without feeling juvenile.
+7. **Comprehension Audit Pre-Check:** Verify a 10yo, teen, and adult with zero background can follow the logic effortlessly and double-check scientific claims (`claim-verification.md`).
+8. **Narration Direction (`narration-direction.json`):** Specify beat emotion, sentence purpose, emphasized words, natural pause durations, rhythm, and corresponding visual action without leaking directions into spoken text.
+9. **Generate & Verify Narration (`voice-production`):** Synthesize offline audio (`voice_pipeline.py`), confirm Whisper raw `verify_spoken_completeness` (`0` missing runs/truncations), check pronunciation, and generate word-level `captions.json` / `.srt`.
+10. **Visual Direction & Storyboard (`storyboard.json`):** Pair every beat with explanatory visual method (2D rig, cutaway, `ComparisonSplit`, `MagnifierLens`, `CauseEffectArrow`, ComfyUI environment, or low-poly Three.js).
+11. **Source / Generate Visual Assets:** Record licenses and sources in `assets-manifest.json` (`ComfyUI --lowvram` only when Remotion is NOT rendering).
+12. **Build Remotion Composition (`video-engine/src/projects/<NNN>-<slug>/`):** Register in `Root.tsx`, sequence visuals cleanly to spoken audio timings, ensure `1080x1920` safe-zone captions (`x: 70..900, y: 220..1500`).
+13. **Opening Preview Render (`--frames=0-240`):** Render first ~8s hook + transition and inspect stills (`read_file`) to catch visual framing/pacing issues early.
+14. **Topic-Matched Audio Mix (`sound_design.py --mood`):** Mix `-16 LUFS` voice + gently ducked mood-appropriate BGM (`curiosity`, `playful`, `wonder`, `mystery`, `dramatic`) + subtle event-tied SFX (`<= -1.0 dBTP`).
+15. **Full Render (`--concurrency=2`):** Save versioned MP4 (`review.mp4` or `review-v4.mp4`), never overwriting prior versions.
+16. **Dual Quality Gate (`video-quality-check`):** Pass **Child/Student/Adult Comprehension Review**, **15-Criterion Creative Scorecard (`>= 4/5` target)**, and **Technical Verification** (`npm run lint`, `ffprobe`, `ebur128`, Whisper completeness, PNG frame inspection across full timeline -> delete temp stills afterward).
+17. **Deliver Packaging (`publishing.md`):** Present MP4 + metadata/sources/quality report -> set status `Awaiting approval` (**never auto-publish or invent live metrics**).
+
+## 3. Operational Guardrails
+- Produce renders & heavy ComfyUI tasks strictly sequentially (RTX 3050 4 GB VRAM / 16 GB RAM).
+- Preserve all prior `review*.mp4` versions until the user approves `exports/` archiving.

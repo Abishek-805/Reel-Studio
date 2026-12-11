@@ -8,7 +8,7 @@
   3. The Pistol Shrimp Snap Isn't Its Claw — It's a Shockwave Bubble
   4. Why This Underwater Shrimp Emits a Flash of Light When It Hunts
   5. One Snap, One Imploding Bubble: The Physics of the Pistol Shrimp
-- **Thumbnail / Cover-Frame Suggestion:** Frame `108` (`3.60s`) or Frame `810` (`27.00s`) — Close-up coral-orange pistol shrimp firing its cyan cavitation bubble toward the reef fish (`1 Bubble. Instant Stun.`) or the imploding `SHRIMPOLUMINESCENCE` shockwave flash.
+- **Thumbnail / Cover-Frame Suggestion:** V3 Frame `48` (`1.60s`) or Frame `375` (`12.50s`) — Full-bleed macro coral reef pistol shrimp blasting its cyan shockwave bubble or the white-gold collapsing bubble flash (`THOUSANDS OF DEGREES`).
 - **YouTube Description:**
   This tiny shrimp doesn't need to touch its prey — one snap creates a collapsing cavitation bubble that hits harder than brute force!
 

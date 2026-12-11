@@ -22,7 +22,7 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
     () =>
       createTikTokStyleCaptions({
         captions,
-        combineTokensWithinMilliseconds: 1100,
+        combineTokensWithinMilliseconds: 900,
       }),
     [captions]
   );
@@ -31,8 +31,8 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
     for (let i = pages.length - 1; i >= 0; i--) {
       const p = pages[i];
       const lastToken = p.tokens[p.tokens.length - 1];
-      const pageEnd = lastToken ? lastToken.toMs + 350 : p.startMs + p.durationMs;
-      if (currentTimeMs >= p.startMs - 80 && currentTimeMs <= pageEnd) {
+      const pageEnd = lastToken ? lastToken.toMs + 280 : p.startMs + p.durationMs;
+      if (currentTimeMs >= p.startMs - 60 && currentTimeMs <= pageEnd) {
         return p;
       }
     }
@@ -47,8 +47,8 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
     <div
       style={{
         position: "absolute",
-        left: 72,
-        right: 170,
+        left: 85,
+        right: 145,
         bottom,
         display: "flex",
         justifyContent: "center",
@@ -57,24 +57,23 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
     >
       <div
         style={{
-          backgroundColor: "rgba(5, 14, 22, 0.82)",
-          border: "2px solid rgba(250, 204, 21, 0.35)",
-          borderRadius: 22,
-          padding: "18px 28px",
-          boxShadow: "0 18px 42px rgba(0, 0, 0, 0.55)",
+          backgroundColor: "rgba(4, 10, 18, 0.74)",
+          border: "1.5px solid rgba(255, 255, 255, 0.14)",
+          borderRadius: 18,
+          padding: "14px 24px",
+          boxShadow: "0 14px 32px rgba(0, 0, 0, 0.5)",
           display: "flex",
           flexWrap: "wrap",
           justifyContent: "center",
           alignItems: "baseline",
-          gap: "8px 20px",
-          lineHeight: 1.22,
+          gap: "6px 16px",
+          lineHeight: 1.2,
           maxWidth: 820,
         }}
       >
         {activePage.tokens.map((token, idx) => {
           const isActive =
             currentTimeMs >= token.fromMs && currentTimeMs < token.toMs;
-          const isSpoken = currentTimeMs >= token.fromMs;
 
           return (
             <span
@@ -82,18 +81,11 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
               style={{
                 display: "inline-block",
                 fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
-                fontSize: 48,
+                fontSize: 52,
                 fontWeight: 800,
                 letterSpacing: "-0.015em",
-                color: isActive
-                  ? highlightColor
-                  : isSpoken
-                    ? "#f8fafc"
-                    : "rgba(226, 232, 240, 0.55)",
-                scale: isActive ? 1.04 : 1,
-                textShadow: isActive
-                  ? "0 0 18px rgba(250, 204, 21, 0.45)"
-                  : "0 2px 6px rgba(0, 0, 0, 0.8)",
+                color: isActive ? highlightColor : "#f8fafc",
+                textShadow: "0 2px 8px rgba(0, 0, 0, 0.85)",
               }}
             >
               {token.text.trim()}

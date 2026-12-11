@@ -1,0 +1,34 @@
+{
+  "projectId": "004",
+  "slug": "wood-frog-freeze-survival",
+  "version": "v3",
+  "durationSec": 20.4,
+  "fps": 30,
+  "totalFrames": 612,
+  "narrator": "Kokoro-82M am_liam (Provisional Candidate H, Apache-2.0)",
+  "measuredAudioDurationSec": 19.336,
+  "wordCount": 57,
+  "beats": [
+    {
+      "id": "beat1-and-2-winter-freeze",
+      "startSec": 0.0,
+      "endSec": 8.1,
+      "frames": 243,
+      "narration": "This frog can freeze without dying. When winter hits, its heart stops beating, and ice freezes outside its cells. So how does it survive?"
+    },
+    {
+      "id": "beat3-cell-syrup-shield",
+      "startSec": 8.1,
+      "endSec": 14.8,
+      "frames": 201,
+      "narration": "Its body packs its cells with glucose and urea, acting like thick unfrozen syrup so they never rupture."
+    },
+    {
+      "id": "beat4-spring-thaw-payoff",
+      "startSec": 14.8,
+      "endSec": 20.4,
+      "frames": 168,
+      "narration": "Then spring melts the ice. Its heart starts beating again, and it hops away fine."
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "voice": "am_liam",
+  "mood": "curiosity",
+  "cues": [
+    {
+      "beat": "relatable-hook",
+      "emotion": "playful curiosity",
+      "purpose": "Hook with a familiar water-gun image instead of jumping straight into physics jargon.",
+      "emphasize": ["water gun", "without even touching"],
+      "rhythm": "light, inviting opening pace",
+      "visual_sync": "Playful water-jet arc transitioning smoothly underwater",
+      "text": "Imagine firing a water gun so powerful you could knock something out without even touching it.",
+      "speed": 0.85,
+      "pause_after": 0.24
+    },
+    {
+      "beat": "scale-reveal",
+      "emotion": "warm surprise",
+      "purpose": "Show tiny human-finger scale next to the pistol shrimp so size contrast feels vivid.",
+      "emphasize": ["smaller than your pinky finger", "exact trick"],
+      "rhythm": "warm smile in voice",
+      "visual_sync": "ComparisonSplit / scale finger silhouette vs shrimp",
+      "text": "Believe it or not, a shrimp smaller than your pinky finger pulls off that exact trick!",
+      "speed": 0.85,
+      "pause_after": 0.24
+    },
+    {
+      "beat": "claw-setup",
+      "emotion": "clear conversational focus",
+      "purpose": "Point visually to the oversized asymmetric claw and spring-loaded lock.",
+      "emphasize": ["one giant claw", "loaded spring"],
+      "rhythm": "clear guided pace",
+      "visual_sync": "Spotlight highlight on snapper claw cocking back",
+      "text": "Look closely at this pistol shrimp, and you'll spot one giant claw bigger than the rest of its body. It cocks that claw open like a loaded spring, then snaps it shut in a fraction of a blink.",
+      "speed": 0.85,
+      "pause_after": 0.26
+    },
+    {
+      "beat": "jet-mechanism",
+      "emotion": "absorbed explanation",
+      "purpose": "Show how extreme water speed pulls water apart into a low-pressure pocket.",
+      "emphasize": ["needle-thin jet", "tears the water apart", "one tiny bubble"],
+      "rhythm": "unhurried step-by-step cause and effect",
+      "visual_sync": "Animated CauseEffectArrow water stream stretching into clear bubble",
+      "text": "That snap blasts a needle-thin jet of water forward so fast it literally tears the water apart, forming one tiny bubble.",
+      "speed": 0.84,
+      "pause_after": 0.28
+    },
+    {
+      "beat": "twist-setup",
+      "emotion": "curious intrigue",
+      "purpose": "Pause slightly and correct the misconception that the bubble hits like a bullet.",
+      "emphasize": ["isn't what hurts", "Wait"],
+      "rhythm": "conversational pivot before collapse",
+      "visual_sync": "MagnifierLens zooms straight into floating bubble",
+      "text": "Now, that bubble isn't what hurts its prey. Wait for what happens next.",
+      "speed": 0.83,
+      "pause_after": 0.34
+    },
+    {
+      "beat": "collapse-payoff",
+      "emotion": "controlled wonder",
+      "purpose": "Deliver the collapse shockwave + tiny brief flash clearly with honest micro-scale caveat.",
+      "emphasize": ["crushes", "booming pressure shockwave", "inside that tiny dot", "split second"],
+      "rhythm": "clear crisp ending resolving the opening hook",
+      "visual_sync": "Inward pressure arrows slam pocket shut -> concentric shockwave + brief core spark",
+      "text": "Outside ocean water crushes that empty bubble inward so violently that the pocket slams shut! It unleashes a booming pressure shockwave, and inside that tiny dot, a flash hotter than the Sun's surface for just a split second.",
+      "speed": 0.83,
+      "pause_after": 0.0
+    }
+  ]
+}

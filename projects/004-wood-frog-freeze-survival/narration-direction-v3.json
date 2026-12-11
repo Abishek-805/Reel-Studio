@@ -1,0 +1,35 @@
+{
+  "voice": "am_liam",
+  "note": "Provisional Candidate H V3 natural storytelling cadence for wood frog survival (hook -> setup question -> clear cellular explanation -> 0.22s breath -> spring thaw payoff).",
+  "cues": [
+    {
+      "beat": "hook",
+      "text": "This frog can freeze without dying.",
+      "speed": 0.96,
+      "pause_after": 0.14
+    },
+    {
+      "beat": "setup",
+      "text": "When winter hits, its heart stops beating, and ice freezes outside its cells. So how does it survive?",
+      "speed": 0.93,
+      "clause_pause": 0.09,
+      "sentence_pause": 0.15,
+      "pause_after": 0.16
+    },
+    {
+      "beat": "discovery",
+      "text": "Its body packs its cells with glucose and urea, acting like thick unfrozen syrup so they never rupture.",
+      "speed": 0.90,
+      "clause_pause": 0.09,
+      "pause_after": 0.22
+    },
+    {
+      "beat": "payoff",
+      "text": "Then spring melts the ice. Its heart starts beating again, and it hops away fine.",
+      "speed": 0.91,
+      "clause_pause": 0.08,
+      "sentence_pause": 0.14,
+      "pause_after": 0.0
+    }
+  ]
+}

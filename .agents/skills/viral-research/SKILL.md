@@ -1,26 +1,20 @@
 ---
 name: viral-research
-description: Analyze creative storytelling patterns, hooks, pacing, and visual retention strategies for educational science Shorts and Reels without copying creators.
+description: Analyze educational storytelling patterns, curiosity hooks, analogies, and learning-science principles across top science communicators without copying creators.
 ---
 
-# Viral Research & Creative Benchmarking
+# Edutainment Creative Research (UnknownEnergy V4)
 
-Use this skill during Stage 2 (Creative Direction) or when planning a new Short/Reel topic.
+Use when calibrating storytelling clarity or exploring new categories (`references/edutainment-research-v4.md`).
 
-## Creative Reference Channels (Study Patterns Only)
-- **Zack D. Films:** Immediate 0–2s visual curiosity hook, smooth camera push-ins, clear anatomical cutaways, curiosity-driven pacing.
-- **Kurzgesagt – In a Nutshell:** Cohesive rich color palettes, layered environments, clear scientific diagrams, smooth object transitions.
-- **MinuteEarth:** Visual size/scale comparisons, approachable animal & nature metaphors, clarity over clutter.
-- **The Infographics Show:** Articulated character & object comparisons, kinetic counters, structured visual storytelling.
+## Creative & Pedagogical Reference Channels (Methodology Only)
+- **Mark Rober:** Relatable high-stakes playgrounds, tangible physical experiments, oversized scale comparisons, *"hiding the vegetables"* rigorous learning inside delight.
+- **Kurzgesagt – In a Nutshell:** Human-scale analogies (*cities, guards, scale avatars*), rich visual worlds, progressive awe across time and space.
+- **TED-Ed / MinuteEarth / SciShow / The Dr. Binocs Show:** Detective/mystery hooks, invented visual metaphors, approachable friendliness accessible to kids while intriguing teens and adults.
+- **Cleo Abram / Veritasium / Vsauce / Zack D. Films:** Infectious human wonder, tackling everyday misconceptions, and immediate visual mechanisms.
 
-## Rules
-1. Never claim to have watched videos you cannot access directly.
-2. Never copy another creator's script, characters, branding, or exact scene layouts.
-3. Record observed patterns and original adaptations in `references/visual-research.md` or the project's `research.md`.
-4. Target the 40-second retention arc:
-   - `0–3s`: Visual Hook (start mid-action or with an unexpected question; never a blank frame or logo).
-   - `3–8s`: Establish the scientific mystery.
-   - `8–17s`: First visual/anatomical reveal.
-   - `17–26s`: Build curiosity with a second surprising mechanism or comparison.
-   - `26–35s`: Strongest visual payoff/explanation.
-   - `35–40s`: Memorable takeaway or natural loop back to the opening shot.
+## Learning-Science Rules (`Mayer` & `Cognitive Load`)
+1. Conversational *you / we* language beats formal textbook third-person narration.
+2. **Segmenting & One Idea Per Beat:** Teach step-by-step; let each beat breathe before adding the next layer.
+3. **Signaling Over Clutter:** Use pointers, zoom lenses, and before/after states to guide eyes rather than filling the frame with slide text.
+4. Distinguish direct observations from general educational principles cleanly; **never copy scripts, branding, or fabricate analytics**.

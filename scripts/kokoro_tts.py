@@ -105,7 +105,18 @@ def synthesize_directed_kokoro(
             clause_pause=cue_clause,
         )
         sr_out = sample_rate
-        chunks.append(np.asarray(samples, dtype=np.float32))
+        arr = np.asarray(samples, dtype=np.float32)
+        # Match per-cue RMS gently and fade 10ms edges so variable-pace beats join smoothly
+        active = np.abs(arr) > 0.012
+        rms = float(np.sqrt(np.mean(arr[active] ** 2))) if np.any(active) else float(np.sqrt(np.mean(arr ** 2)))
+        if rms > 1e-4:
+            arr = np.clip(arr * min(2.2, max(0.5, 0.11 / rms)), -0.96, 0.96)
+        fade = min(len(arr) // 4, int(sample_rate * 0.010))
+        if fade > 1:
+            ramp = 0.5 * (1.0 - np.cos(np.pi * np.arange(fade, dtype=np.float32) / float(fade)))
+            arr[:fade] *= ramp
+            arr[-fade:] *= ramp[::-1]
+        chunks.append(arr)
 
         pause_after = float(cue.get("pause_after", 0.22 if idx < len(cues) - 1 else 0.0))
         if pause_after > 0:

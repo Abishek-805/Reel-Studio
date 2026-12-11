@@ -1,0 +1,61 @@
+{
+  "voice": "am_liam",
+  "mood": "curiosity",
+  "cues": [
+    {
+      "beat": "kitchen-hook",
+      "emotion": "warm everyday curiosity",
+      "purpose": "Put viewer directly inside a kitchen tactile memory everyone shares.",
+      "emphasize": ["metal spoon", "wooden spoon", "freezing cold", "practically warm"],
+      "rhythm": "friendly conversational contrast",
+      "visual_sync": "ComparisonSplit showing gleaming metal spoon vs warm wood spoon on kitchen wood",
+      "text": "Touch a metal spoon and a wooden spoon sitting side by side on your kitchen counter. The metal feels freezing cold, right? While the wood feels practically warm.",
+      "speed": 0.85,
+      "pause_after": 0.24
+    },
+    {
+      "beat": "temperature-twist",
+      "emotion": "playful surprise",
+      "purpose": "Flip intuition immediately: both spoons match the room exactly.",
+      "emphasize": ["weird trick", "exact same temperature"],
+      "rhythm": "bright reveal right after brief pause",
+      "visual_sync": "Equal thermometer needles align identically above both spoons",
+      "text": "Here's the weird trick your fingers are playing on you. Both spoons are actually the exact same temperature!",
+      "speed": 0.84,
+      "pause_after": 0.30
+    },
+    {
+      "beat": "skin-sensor-reveal",
+      "emotion": "clear guiding discovery",
+      "purpose": "Explain what nerves actually detect instead of temperature: heat escape speed.",
+      "emphasize": ["doesn't measure temperature", "how fast heat escapes"],
+      "rhythm": "clear, unhurried conceptual hinge",
+      "visual_sync": "Warm finger silhouette with animated orange-red heat energy escaping downward",
+      "text": "So why does one feel icy? Because your skin doesn't measure temperature like a thermometer. It measures how fast heat escapes your body.",
+      "speed": 0.84,
+      "pause_after": 0.28
+    },
+    {
+      "beat": "metal-highway",
+      "emotion": "absorbed vivid explanation",
+      "purpose": "Zoom inside metal atoms + restless electrons pulling warmth rapidly.",
+      "emphasize": ["wide-open highway", "pulls warmth out", "shout, cold"],
+      "rhythm": "flowing energy matching rapid particle movement",
+      "visual_sync": "MagnifierLens zooms into silver metal grid with glowing electrons zipping heat away",
+      "text": "Metal atoms pack together tightly with restless tiny particles ready to carry heat away like a wide-open highway. The moment you touch metal, it pulls warmth out of your finger fast, so your nerves shout, cold!",
+      "speed": 0.85,
+      "pause_after": 0.28
+    },
+    {
+      "beat": "wood-blanket-payoff",
+      "emotion": "warm satisfied clarity",
+      "purpose": "Contrast wood's trapped air pockets warming cleanly right under your finger.",
+      "emphasize": ["trapped tiny air pockets", "warms up right away", "right where it is"],
+      "rhythm": "settled, memorable close",
+      "visual_sync": "MagnifierLens shifts to porous wood fibers trapping warm orange pocket around finger",
+      "text": "Wood is full of trapped tiny air pockets, which block heat from escaping. The spot under your finger warms up right away, keeping your heat right where it is.",
+      "speed": 0.84,
+      "pause_after": 0.0
+    }
+  ]
+}

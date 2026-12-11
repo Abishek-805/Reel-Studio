@@ -1,0 +1,32 @@
+{
+  "project": "005-metal-feels-colder",
+  "assets": [
+    {
+      "id": "narration-am-liam",
+      "type": "voice-narration",
+      "path": "video-engine/public/metal-feels-colder/narration.wav",
+      "source": "Kokoro-82M ONNX (am_liam, local CPU synthesis)",
+      "license": "Apache-2.0 (model weights) / MIT (kokoro-onnx runtime)",
+      "commercialUse": true,
+      "notes": "V4 trial narrator tuned for clear ~155-160 WPM conversational edutainment pacing."
+    },
+    {
+      "id": "music-sfx-curiosity-mix",
+      "type": "master-audio-mix",
+      "path": "video-engine/public/metal-feels-colder/master_audio.wav",
+      "source": "Workspace sound_design.py (--mood curiosity synthesized Cmaj9 harmonic bed + tactile SFX)",
+      "license": "Original synthesized audio (channel-owned)",
+      "commercialUse": true,
+      "notes": "Mixed with FFmpeg sidechain ducking (~-16 LUFS narration priority, <= -1.0 dBTP peak)."
+    },
+    {
+      "id": "kitchen-vector-components",
+      "type": "illustration",
+      "path": "video-engine/src/projects/005-metal-feels-colder/",
+      "source": "Original programmatic SVG created in workspace",
+      "license": "Original work (channel-owned)",
+      "commercialUse": true,
+      "notes": "Stainless steel & oak spoons, matched thermometers, skin heat cutaway, metallic atomic lattice, porous wood fibers."
+    }
+  ]
+}
