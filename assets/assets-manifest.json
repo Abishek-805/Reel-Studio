@@ -214,40 +214,72 @@
       "type": "illustration",
       "path": "experiments/cinematic-v1/artifacts/style-habitat.png",
       "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
-      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "license": "DreamShaper 8 creator permissions allow commercial Image output; exact checkpoint hash and permissions recorded in experiments/cinematic-v1/dreamshaper-permissions.json. Canny-derived materials also inherit originator ControlNet OpenRAIL terms.",
       "commercialUse": true,
       "seed": 60301,
-      "prompt": "moderately detailed natural history illustration, underwater macro side profile of a small coral orange pistol shrimp with ONE oversized snapping claw, slender segmented body antennae walking legs, in teal seagrass habitat, soft directional sunlight from upper left, consistent fine gouache grain, mature scientific documentary art, cinematic composition, animal occupying middle third, deep teal negative space above, no lettering"
+      "prompt": "moderately detailed natural history illustration, underwater macro side profile of a small coral orange pistol shrimp with ONE oversized snapping claw, slender segmented body antennae walking legs, in teal seagrass habitat, soft directional sunlight from upper left, consistent fine gouache grain, mature scientific documentary art, cinematic composition, animal occupying middle third, deep teal negative space above, no lettering",
+      "approvalStatus": "Experimental / unapproved",
+      "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
     },
     {
       "id": "comfy-style-environment-f515914d",
       "type": "illustration",
       "path": "experiments/cinematic-v1/artifacts/style-environment.png",
       "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
-      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "license": "DreamShaper 8 creator permissions allow commercial Image output; exact checkpoint hash and permissions recorded in experiments/cinematic-v1/dreamshaper-permissions.json. Canny-derived materials also inherit originator ControlNet OpenRAIL terms.",
       "commercialUse": true,
       "seed": 60303,
-      "prompt": "underwater shallow reef habitat with NO animals, empty central teal water, seagrass and coral at bottom edges, moderately detailed gouache natural history illustration, flat graphic shapes with softly textured edges, pale shafts of sunlight upper left, dark petrol blue shadows, ochre sand, warm muted coral, mature illustrated documentary, no text"
+      "prompt": "underwater shallow reef habitat with NO animals, empty central teal water, seagrass and coral at bottom edges, moderately detailed gouache natural history illustration, flat graphic shapes with softly textured edges, pale shafts of sunlight upper left, dark petrol blue shadows, ochre sand, warm muted coral, mature illustrated documentary, no text",
+      "approvalStatus": "Experimental / unapproved",
+      "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
     },
     {
       "id": "comfy-style-claw-b7c94a26",
       "type": "illustration",
       "path": "experiments/cinematic-v1/artifacts/style-claw.png",
       "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
-      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "license": "DreamShaper 8 creator permissions allow commercial Image output; exact checkpoint hash and permissions recorded in experiments/cinematic-v1/dreamshaper-permissions.json. Canny-derived materials also inherit originator ControlNet OpenRAIL terms.",
       "commercialUse": true,
       "seed": 60302,
-      "prompt": "moderately detailed natural history illustration, extreme macro side profile of a coral orange pistol shrimp snapping claw, one large fixed claw with socket and one hinged moving finger with rounded plunger, open claw, teal ocean background, fine gouache grain, soft sunlight from upper left, mature scientific documentary art, crisp coherent shapes, no lettering, no panels, no diagram arrows"
+      "prompt": "moderately detailed natural history illustration, extreme macro side profile of a coral orange pistol shrimp snapping claw, one large fixed claw with socket and one hinged moving finger with rounded plunger, open claw, teal ocean background, fine gouache grain, soft sunlight from upper left, mature scientific documentary art, crisp coherent shapes, no lettering, no panels, no diagram arrows",
+      "approvalStatus": "Experimental / unapproved",
+      "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
     },
     {
       "id": "comfy-style-controlled-b581da41",
       "type": "illustration",
       "path": "experiments/cinematic-v1/artifacts/style-controlled.png",
       "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + control_v11p_sd15_canny_fp16.safetensors)",
-      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "license": "DreamShaper 8 creator permissions allow commercial Image output; exact checkpoint hash and permissions recorded in experiments/cinematic-v1/dreamshaper-permissions.json. Canny-derived materials also inherit originator ControlNet OpenRAIL terms.",
       "commercialUse": true,
       "seed": 60304,
-      "prompt": "natural history field guide illustration of a coral orange snapping shrimp Alpheus in side view, exactly one large snapping claw on right, follow the given anatomy silhouette precisely, segmented abdomen on left and antennae above, hinged claw finger and socket, moderately detailed painted shell surfaces with fine stippled gouache texture, mature illustrated wildlife documentary, teal shallow water reef, upper left soft sunlight, matching warm coral and petrol teal palette, one animal only, no text no collage"
+      "prompt": "natural history field guide illustration of a coral orange snapping shrimp Alpheus in side view, exactly one large snapping claw on right, follow the given anatomy silhouette precisely, segmented abdomen on left and antennae above, hinged claw finger and socket, moderately detailed painted shell surfaces with fine stippled gouache texture, mature illustrated wildlife documentary, teal shallow water reef, upper left soft sunlight, matching warm coral and petrol teal palette, one animal only, no text no collage",
+      "approvalStatus": "Experimental / unapproved",
+      "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
+    },
+    {
+      "id": "comfy-style-habitat-cohesive-adffa0d8",
+      "type": "illustration",
+      "path": "experiments/cinematic-v1/artifacts/style-habitat-cohesive.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "DreamShaper 8 creator permissions allow commercial Image output; exact checkpoint hash and permissions recorded in experiments/cinematic-v1/dreamshaper-permissions.json. Canny-derived materials also inherit originator ControlNet OpenRAIL terms.",
+      "commercialUse": true,
+      "seed": 60305,
+      "prompt": "mature natural history illustration of an empty underwater seagrass habitat, no animals, no fish, clear central open teal water, softly shaded rounded coral silhouettes and kelp at bottom edges, moderately detailed layered paper-cut diorama, fine dry-brush gouache grain, ink contour lines, subtle dimensional shadows, muted petrol teal and warm ochre palette, soft sunlight upper left, cohesive illustrated documentary background, quiet and elegant, no text no border",
+      "approvalStatus": "Experimental / unapproved",
+      "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
+    },
+    {
+      "id": "comfy-style-habitat-graphic-cbf59f61",
+      "type": "illustration",
+      "path": "experiments/cinematic-v1/artifacts/style-habitat-graphic.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "DreamShaper 8 creator permissions allow commercial Image output; exact checkpoint hash and permissions recorded in experiments/cinematic-v1/dreamshaper-permissions.json. Canny-derived materials also inherit originator ControlNet OpenRAIL terms.",
+      "commercialUse": true,
+      "seed": 60306,
+      "prompt": "full-bleed underwater natural history landscape illustration, viewpoint beneath the sea surface, layered coral and seagrass shapes at bottom and side edges framing open teal water in the center, elegant moderately detailed graphic screen print, simple fine ink outlines, softly shaded rounded forms and dry brush paper grain, muted petrol teal pale sage and warm ochre palette, soft sun rays from upper left, marine science documentary artwork, no animals",
+      "approvalStatus": "Experimental / unapproved",
+      "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
     }
   ]
 }

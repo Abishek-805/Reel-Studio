@@ -1,0 +1,58 @@
+{
+  "qwen-ryan.json": {
+    "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "speaker": "Ryan",
+    "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+    "device": "cpu",
+    "load_seconds": 3.0642336000000796,
+    "total_seconds": 159.5693330999993,
+    "audio_seconds": 32.64,
+    "instruction_control": false,
+    "peak_torch_allocated_mib": null,
+    "model_license": "Apache-2.0",
+    "reference_recording": "none; built-in speaker"
+  },
+  "qwen-ryan-bf16.json": {
+    "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+    "speaker": "Ryan",
+    "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+    "device": "cuda",
+    "load_seconds": 5.4546933000001445,
+    "total_seconds": 318.5429644000005,
+    "dtype": "bfloat16",
+    "audio_seconds": 34.56,
+    "instruction_control": false,
+    "peak_torch_allocated_mib": 2562.6220703125,
+    "model_license": "Apache-2.0",
+    "reference_recording": "none; built-in speaker"
+  },
+  "standard-default.json": {
+    "model": "ResembleAI/chatterbox",
+    "device": "cuda",
+    "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+    "exaggeration": 0.5,
+    "cfg_weight": 0.5,
+    "load_seconds": 15.2010693000002,
+    "total_seconds": 478.4090062000005,
+    "audio_seconds": 29.68,
+    "peak_torch_allocated_mib": 3915.013671875,
+    "model_license": "MIT",
+    "reference": "existing synthetic Michael (Kokoro Apache-2.0)",
+    "watermark": "retain built-in Perth watermark; no removal"
+  },
+  "standard-default-curious.json": {
+    "model": "ResembleAI/chatterbox",
+    "device": "cuda",
+    "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18",
+    "exaggeration": 0.65,
+    "cfg_weight": 0.4,
+    "audio_seconds": 29.56,
+    "peak_torch_allocated_mib": 3915.013671875,
+    "model_license": "MIT",
+    "reference": "existing synthetic Michael (Kokoro Apache-2.0)",
+    "watermark": "retain built-in Perth watermark; no removal",
+    "warm_take_seconds": 614.1225675000005,
+    "shared_model_load_seconds": 15.2010693000002,
+    "peak_scope": "cumulative since initial batch load"
+  }
+}

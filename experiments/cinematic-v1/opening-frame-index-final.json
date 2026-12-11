@@ -1,0 +1,27 @@
+{
+  "video": "projects\\003-pistol-shrimp-plasma-bubble\\renders\\opening-cinematic-v4-unapproved.mp4",
+  "frames": [
+    0,
+    15,
+    50,
+    51,
+    60,
+    131,
+    132,
+    164,
+    166,
+    180,
+    299,
+    300,
+    375,
+    385,
+    386,
+    401
+  ],
+  "fps": 30,
+  "reference_frames": [
+    15,
+    180,
+    375
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "python": "3.12.16 (main, Dec  1 2026, 16:01:46) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\.venv-experimental-qwen\\Scripts\\python.exe",
+  "torch": {
+    "version": "2.11.0+cu128",
+    "cuda": "12.8",
+    "available": true,
+    "cudnn": 91900
+  },
+  "onnxruntime": {
+    "version": "1.32.0",
+    "providers": [
+      "AzureExecutionProvider",
+      "CPUExecutionProvider"
+    ]
+  },
+  "ctranslate2": {
+    "error": "No module named 'ctranslate2'"
+  },
+  "faster_whisper": {
+    "error": "No module named 'faster_whisper'"
+  }
+}

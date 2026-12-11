@@ -1,0 +1,53 @@
+{
+  "checked_utc": "2026-12-11T15:39:38.302004+00:00",
+  "models": [
+    {
+      "repository": "ResembleAI/chatterbox",
+      "source": "https://huggingface.co/ResembleAI/chatterbox",
+      "license_tag": "mit",
+      "revision": "5bb1f6ee58e50c3b8d408bc82a6d3740c2db6e18"
+    },
+    {
+      "repository": "ResembleAI/chatterbox-turbo-ONNX",
+      "source": "https://huggingface.co/ResembleAI/chatterbox-turbo-ONNX",
+      "license_tag": "mit",
+      "revision": "d21799bd0354adb85e348b8a0442a8405110a2cf"
+    },
+    {
+      "repository": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "source": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "license_tag": "apache-2.0",
+      "revision": "85e237c12c027371202489a0ec509ded67b5e4b5"
+    },
+    {
+      "repository": "hexgrad/Kokoro-82M",
+      "source": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "license_tag": "apache-2.0",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987"
+    },
+    {
+      "repository": "Lykon/DreamShaper",
+      "source": "https://huggingface.co/Lykon/DreamShaper",
+      "license_tag": "other",
+      "revision": "228d79cb20811466f5c5710aa91f05dabd0b8a14"
+    },
+    {
+      "repository": "comfyanonymous/ControlNet-v1-1_fp16_safetensors",
+      "source": "https://huggingface.co/comfyanonymous/ControlNet-v1-1_fp16_safetensors",
+      "license_tag": null,
+      "revision": "ab830a51c5c573a5b85bfdbaa3ae0ab7e1baf5f7"
+    }
+  ],
+  "reference_recording": {
+    "path": "assets\\voice-samples\\chatterbox_michael_ref.wav",
+    "sha256": "beb7946cfe798b11f47924858d7230e0e51b06f47041fbb2588e40487caaa935",
+    "provenance": "Existing locally generated synthetic Kokoro am_michael reference; originating weights Apache-2.0. No external human recording used."
+  },
+  "art": "Generated locally; DreamShaper and optional Canny only. SD1.5 StoryBook LoRA excluded because its distinct bespoke terms were not resolved by the SDXL model license.",
+  "sound": "Original procedural synthesis; no sampled music or third-party SFX recordings.",
+  "clarifications": {
+    "DreamShaper": "HF tag is other; exact v8 file is checked against creator Civitai SHA256 and commercial Image permission, not inferred from a generic tag.",
+    "ControlNet": "Converted mirror has no license tag; originator lllyasviel/ControlNet-v1-1 declares OpenRAIL: https://huggingface.co/lllyasviel/ControlNet-v1-1",
+    "Perth": "Installed resemble-perth metadata declares License :: OSI Approved :: MIT License. Original watermark application path is retained."
+  }
+}

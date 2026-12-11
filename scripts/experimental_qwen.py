@@ -8,6 +8,8 @@ import time
 ROOT=Path(__file__).resolve().parent.parent
 os.environ['HF_HOME']=str(ROOT/'assets/models/experimental-hf')
 os.environ['HF_HUB_DISABLE_XET']='1'
+os.environ['HF_HUB_OFFLINE']='1'
+os.environ['TRANSFORMERS_OFFLINE']='1'
 import truststore
 truststore.inject_into_ssl()
 import torch

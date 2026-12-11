@@ -6,12 +6,15 @@ there: inspect the per-session profiling output before reporting acceleration.
 import argparse
 import importlib.util
 import json
+import os
 from pathlib import Path
 import sys
 import time
 import onnxruntime as ort
 
 ROOT = Path(__file__).resolve().parent.parent
+os.environ['HF_HUB_OFFLINE']='1'
+os.environ['TRANSFORMERS_OFFLINE']='1'
 parser = argparse.ArgumentParser()
 parser.add_argument('--out-dir', type=Path, required=True)
 parser.add_argument('--text', default="Watch its claw. The snap sends a jet of water racing forward.")
@@ -20,6 +23,7 @@ parser.add_argument('--file', type=Path)
 parser.add_argument('--cpu', action='store_true')
 parser.add_argument('--cpu-sessions', default='')
 parser.add_argument('--preserve-pauses', action='store_true')
+parser.add_argument('--no-profile', action='store_true',help='Production-style timing after node placement has been verified')
 args = parser.parse_args()
 args.out_dir.mkdir(parents=True, exist_ok=True)
 ort.preload_dlls(directory=str(ROOT/'tools/ComfyUI/.venv/Lib/site-packages/torch/lib'))
@@ -29,7 +33,7 @@ sessions = []
 
 def create_session(path, options=None, **kwargs):
     options = options or ort.SessionOptions()
-    options.enable_profiling = True
+    options.enable_profiling = not args.no_profile
     options.profile_file_prefix = str(args.out_dir / Path(path).stem)
     start = time.perf_counter()
     record = {'model': str(path)}
@@ -68,7 +72,7 @@ try:
 finally:
     records = []
     for session, record in sessions:
-        profile = session.end_profiling()
+        profile = session.end_profiling() if not args.no_profile else None
         if profile:
             record['profile'] = profile
             events = json.loads(Path(profile).read_text())
@@ -79,5 +83,5 @@ finally:
                     counts[provider] = counts.get(provider, 0)+1
             record['executed_node_events'] = counts
         records.append(record)
-    (args.out_dir/'sessions.json').write_text(json.dumps({'seconds':time.perf_counter()-started,
+    (args.out_dir/'sessions.json').write_text(json.dumps({'seconds':time.perf_counter()-started,'profiling_enabled':not args.no_profile,
         'sessions':records}, indent=2), encoding='utf-8')

@@ -15,7 +15,7 @@
         "experiments/cinematic-v1/artifacts/qwen-ryan.wav"
       ],
       "minimum_free_ram_mib": 4000,
-      "cpu_minimum_free_ram_mib": 5000,
+      "cpu_minimum_free_ram_mib": 7200,
       "cpu_fallback": [
         ".venv-experimental-qwen/Scripts/python.exe",
         "scripts/experimental_qwen.py",

@@ -1,0 +1,36 @@
+{
+  "output": "experiments/cinematic-v1/artifacts/narrator-auditions-v2.wav",
+  "takes": [
+    {
+      "name": "Candidate 06 baseline \u2014 Turbo ONNX Michael, hybrid CUDA",
+      "file": "experiments/cinematic-v1/artifacts/onnx-story/take.wav",
+      "verification": "experiments/cinematic-v1/whisper-onnx-story.json"
+    },
+    {
+      "name": "Standard Chatterbox Michael \u2014 exaggeration 0.5, CFG 0.5",
+      "file": "experiments/cinematic-v1/artifacts/standard-default-gpu-preserved.wav",
+      "verification": "experiments/cinematic-v1/whisper-standard-default.json"
+    },
+    {
+      "name": "Standard Chatterbox Michael \u2014 exaggeration 0.65, CFG 0.4",
+      "file": "experiments/cinematic-v1/artifacts/standard-curious-gpu-preserved.wav",
+      "verification": "experiments/cinematic-v1/whisper-standard-curious.json"
+    },
+    {
+      "name": "Qwen 0.6B Ryan \u2014 CPU float32",
+      "file": "experiments/cinematic-v1/artifacts/qwen-ryan.wav",
+      "verification": "experiments/cinematic-v1/whisper-qwen-ryan.json"
+    },
+    {
+      "name": "Qwen 0.6B Ryan \u2014 CUDA BF16 alternate take",
+      "file": "experiments/cinematic-v1/artifacts/qwen-ryan-bf16.wav",
+      "verification": "experiments/cinematic-v1/whisper-qwen-ryan-bf16.json"
+    },
+    {
+      "name": "Kokoro Michael \u2014 CPU fallback",
+      "file": "experiments/cinematic-v1/artifacts/kokoro-michael.wav",
+      "verification": "experiments/cinematic-v1/whisper-kokoro-cpu.json"
+    }
+  ],
+  "match_target_lufs": -17.1
+}

@@ -1,5 +1,17 @@
 [
-  {"time_s": 1.68, "type": "claw_snap", "volume": 0.24},
-  {"time_s": 5.40, "type": "whoosh", "volume": 0.09},
-  {"time_s": 11.60, "type": "claw_snap", "volume": 0.22}
+  {
+    "time_s": 1.68,
+    "type": "claw_snap",
+    "volume": 0.18
+  },
+  {
+    "time_s": 5.55,
+    "type": "whoosh",
+    "volume": 0.055
+  },
+  {
+    "time_s": 12.86,
+    "type": "claw_snap",
+    "volume": 0.16
+  }
 ]

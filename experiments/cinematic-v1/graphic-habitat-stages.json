@@ -1,0 +1,29 @@
+{
+  "output": "experiments/cinematic-v1/logs/graphic-habitat",
+  "stages": [
+    {
+      "name": "full-bleed-illustrated-habitat",
+      "gpu": true,
+      "minimum_free_mib": 2000,
+      "timeout_seconds": 900,
+      "command": [
+        "tools/ComfyUI/.venv/Scripts/python.exe",
+        "scripts/comfy_pipeline.py",
+        "generate",
+        "full-bleed underwater natural history landscape illustration, viewpoint beneath the sea surface, layered coral and seagrass shapes at bottom and side edges framing open teal water in the center, elegant moderately detailed graphic screen print, simple fine ink outlines, softly shaded rounded forms and dry brush paper grain, muted petrol teal pale sage and warm ochre palette, soft sun rays from upper left, marine science documentary artwork, no animals",
+        "--negative",
+        "photorealistic, photograph, 3d render, hyperdetailed, aquarium, tank, jar, container, glass, terrarium, exhibit, diorama, tabletop, pedestal, child, face, animals, shrimp, fish, lettering, signature, watermark, border, collage, grid",
+        "--width",
+        "576",
+        "--height",
+        "1024",
+        "--seed",
+        "60306",
+        "--steps",
+        "28",
+        "--out",
+        "experiments/cinematic-v1/artifacts/style-habitat-graphic.png"
+      ]
+    }
+  ]
+}

@@ -10,8 +10,14 @@
     "environment": ".venv-experimental-onnx-cu12",
     "onnxRuntime": "1.26.0",
     "precision": "q8",
-    "cpuSessions": ["embed_tokens"],
-    "cudaSessionsWithCpuPartitions": ["speech_encoder", "language_model", "conditional_decoder"],
+    "cpuSessions": [
+      "embed_tokens"
+    ],
+    "cudaSessionsWithCpuPartitions": [
+      "speech_encoder",
+      "language_model",
+      "conditional_decoder"
+    ],
     "reference": "assets/voice-samples/chatterbox_michael_ref.wav",
     "preserveNaturalPauses": true
   },
@@ -22,10 +28,24 @@
     "dtype": "float32",
     "speaker": "Ryan",
     "instructionControl": false,
-    "humanVoiceReferenceUsed": false
+    "humanVoiceReferenceUsed": false,
+    "minimumFreeRamMiB": 7200
   },
-  "alignmentTrial": {"model": "small.en", "device": "cuda", "computeType": "int8_float16"},
-  "artTrial": {"checkpoint": "DreamShaper_8_pruned.safetensors", "lowVram": true, "anatomyReviewRequired": true},
-  "renderTrial": {"concurrency": 2, "renderer": "default", "draftEncoder": "h264_nvenc", "finalEncoderApproved": false},
+  "alignmentTrial": {
+    "model": "small.en",
+    "device": "cuda",
+    "computeType": "int8_float16"
+  },
+  "artTrial": {
+    "checkpoint": "DreamShaper_8_pruned.safetensors",
+    "lowVram": true,
+    "anatomyReviewRequired": true
+  },
+  "renderTrial": {
+    "concurrency": 2,
+    "renderer": "default",
+    "draftEncoder": "h264_nvenc",
+    "finalEncoderApproved": false
+  },
   "fullExperimentalShort": "Blocked until user approves narrator and visual direction"
 }

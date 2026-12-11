@@ -120,20 +120,42 @@ model budget. Initial Qwen HTTP transfer timed out; installed official hf-xet
 transport succeeded with pinned preparation in 481.923s. Standard preparation
 took 486.335s. These are download timings, not synthesis timings.
 
-## Prototype review
+## Final first-gate results
 
-Rendered and inspected three extracted PNG frames, plus ffprobe: 1080×1920,
-30 FPS, H.264/AAC, 12.011s container. Motion and mobile text are reviewable.
-**Creative review failed:** subject remains visibly simpler than the painted
-habitat. It is a mechanism prototype, not the requested approved visual identity.
-Kokoro track is a fallback, not a selected permanent narrator.
+Six full-story auditions are complete in narrator-auditions-v2.wav (190.24s).
+All pass raw speech completeness. Loudness spread is 0.01 LU around -17.10 LUFS.
+Qwen CPU Ryan is provisional opening narration, not a permanent selection.
 
-## Remaining evidence before approval package is complete
+Standard Chatterbox completed default .5/.5 (29.68s audio, 478.409s load+synth,
+15.201s shared load) and .65/.4 (29.56s audio, 614.123s warm take).
+Peak torch allocation reached 3915 MiB: very little 4 GB headroom. The third
+.4/.6 take hit the 1800-second batch limit before completed decoding, so it is
+excluded. A supervisor bug initiated a duplicate CPU fallback after timeout;
+only that owned process tree was stopped, original outputs remained intact.
+The runner now forbids fallback on timeout and the standard worker refuses
+existing output paths. Six guardrail tests pass. Standard CPU feasibility was
+not established; timeout is not evidence of CPU incompatibility.
 
-CUDA ONNX actual node placement and end-to-end takes; standard Chatterbox and
-Qwen feasibility; same-script loudness-matched audition compilation; GPU/CPU
-Whisper timings and raw completeness; NVENC/x264 quality/timing comparison;
-ANGLE/software render comparison; inspected three rendered style frames and
-audio-synchronized 10–15s opening with the strongest viable experimental narrator.
+A fresh unprofiled hybrid ONNX short probe generated 4.16s in 30.71s, versus
+9.26s for the earlier profiled trial. These variable single trials do not prove
+that profiling removal improves speed. Actual per-session CUDA events are
+recorded separately from requested providers; embed_tokens stays on CPU.
 
-Do not mark the experiment Awaiting approval until these deliverables exist.
+Qwen CPU whole worker took 177.342s with 6241.1 MiB sampled peak worker RAM.
+Its CPU fallback preflight now reserves 7200 MiB available RAM. GPU BF16 uses
+less host RAM but was slower in these trials; optional 1.7B is not installed.
+
+Generated malformed animal/collage plates were rejected. Accepted art uses
+cropped interior water/plant imagery and a shell material crop over a controlled
+articulated rig. Source permissions and exact DreamShaper checkpoint hash are
+recorded in dreamshaper-permissions.json. Staged skills remain uninstalled.
+
+Final opening: opening-cinematic-v4-unapproved.mp4, 13.4s, 1080x1920/30,
+H.264/AAC 48kHz; actual encoded mix -16.20 LUFS / -4.49 dBTP. Final raw
+Whisper coverage is 100%, no missing run/repetition. Inspected 16 extracted
+frames and three full-resolution references. Corrected the claw hinge and prey
+response before final inspection. Creative narrator/style approval is pending;
+no complete Short or final creative pass is claimed. See REVIEW.md.
+
+Dependencies remain about 11.16 GiB logical, selected model cache 5.3 GiB,
+measured free disk 100.776 GiB. Existing environments/models remain intact.

@@ -8,6 +8,8 @@ import time
 ROOT=Path(__file__).resolve().parent.parent
 os.environ['HF_HOME']=str(ROOT/'assets/models/experimental-hf')
 os.environ['HF_HUB_DISABLE_XET']='1'
+os.environ['HF_HUB_OFFLINE']='1'
+os.environ['TRANSFORMERS_OFFLINE']='1'
 import truststore
 truststore.inject_into_ssl()
 import torch
@@ -23,6 +25,7 @@ parser.add_argument('--cfg-weight',type=float,default=.5)
 parser.add_argument('--audition-variants',action='store_true')
 args=parser.parse_args()
 args.out.parent.mkdir(parents=True,exist_ok=True)
+if args.out.exists(): raise RuntimeError('Output already exists; choose a new take filename to preserve previous auditions')
 manifest=ROOT/'experiments/cinematic-v1/model-standard.json'
 if not manifest.exists(): raise RuntimeError('Prepare weights with experimental_fetch.py standard before claiming the GPU')
 provenance=json.loads(manifest.read_text())
@@ -59,4 +62,8 @@ if args.audition_variants:
         take_result={**result,'exaggeration':exaggeration,'cfg_weight':cfg_weight,
             'warm_take_seconds':time.perf_counter()-take_start,'audio_seconds':wav.shape[-1]/model.sr,
             'peak_torch_allocated_mib':torch.cuda.max_memory_allocated()/1048576 if args.device=='cuda' else None}
+        take_result.pop('total_seconds')
+        take_result.pop('load_seconds')
+        take_result['shared_model_load_seconds']=loaded-start
+        take_result['peak_scope']='cumulative since initial batch load'
         take_out.with_suffix('.json').write_text(json.dumps(take_result,indent=2))

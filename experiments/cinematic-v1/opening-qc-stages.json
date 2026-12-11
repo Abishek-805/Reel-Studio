@@ -1,0 +1,34 @@
+{
+  "output": "experiments/cinematic-v1/logs/opening-speech-qc",
+  "stages": [
+    {
+      "name": "opening-raw-completeness",
+      "gpu": true,
+      "minimum_free_mib": 1500,
+      "command": [
+        ".venv/Scripts/python.exe",
+        "scripts/experimental_whisper.py",
+        "--device",
+        "cuda",
+        "--audio",
+        "projects\\003-pistol-shrimp-plasma-bubble\\renders\\opening-cinematic-v4-unapproved.mp4",
+        "--script",
+        "experiments/cinematic-v1/opening-spoken.txt",
+        "--out",
+        "experiments/cinematic-v1/whisper-opening-final.json"
+      ],
+      "cpu_fallback": [
+        ".venv/Scripts/python.exe",
+        "scripts/experimental_whisper.py",
+        "--device",
+        "cpu",
+        "--audio",
+        "projects\\003-pistol-shrimp-plasma-bubble\\renders\\opening-cinematic-v4-unapproved.mp4",
+        "--script",
+        "experiments/cinematic-v1/opening-spoken.txt",
+        "--out",
+        "experiments/cinematic-v1/whisper-opening-final.json"
+      ]
+    }
+  ]
+}

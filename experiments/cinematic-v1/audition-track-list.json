@@ -1,0 +1,42 @@
+{
+  "target_lufs": -16,
+  "true_peak_target_db": -2,
+  "tracks": [
+    {
+      "name": "Candidate 06 baseline \u2014 Turbo ONNX Michael, hybrid CUDA",
+      "start_seconds": 0.0,
+      "end_seconds": 29.96,
+      "human_review": "required; no automatic maturity/expression score"
+    },
+    {
+      "name": "Standard Chatterbox Michael \u2014 exaggeration 0.5, CFG 0.5",
+      "start_seconds": 30.96,
+      "end_seconds": 60.64,
+      "human_review": "required; no automatic maturity/expression score"
+    },
+    {
+      "name": "Standard Chatterbox Michael \u2014 exaggeration 0.65, CFG 0.4",
+      "start_seconds": 61.64,
+      "end_seconds": 91.2,
+      "human_review": "required; no automatic maturity/expression score"
+    },
+    {
+      "name": "Qwen 0.6B Ryan \u2014 CPU float32",
+      "start_seconds": 92.2,
+      "end_seconds": 124.84,
+      "human_review": "required; no automatic maturity/expression score"
+    },
+    {
+      "name": "Qwen 0.6B Ryan \u2014 CUDA BF16 alternate take",
+      "start_seconds": 125.84,
+      "end_seconds": 160.4,
+      "human_review": "required; no automatic maturity/expression score"
+    },
+    {
+      "name": "Kokoro Michael \u2014 CPU fallback",
+      "start_seconds": 161.4,
+      "end_seconds": 190.24266666666668,
+      "human_review": "required; no automatic maturity/expression score"
+    }
+  ]
+}

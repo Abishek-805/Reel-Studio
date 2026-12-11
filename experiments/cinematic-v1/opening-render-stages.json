@@ -1,0 +1,37 @@
+{
+  "output": "experiments/cinematic-v1/logs/opening-render",
+  "stages": [
+    {
+      "name": "unapproved-opening-render",
+      "gpu": true,
+      "minimum_free_mib": 800,
+      "cwd": "video-engine",
+      "timeout_seconds": 900,
+      "command": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/experimental.tsx",
+        "PistolShrimpCinematicOpening",
+        "../projects/003-pistol-shrimp-plasma-bubble/renders/opening-cinematic-v1-unapproved.mp4",
+        "--concurrency=2",
+        "--crf=18",
+        "--is-production=false",
+        "--log=error"
+      ],
+      "cpu_fallback": [
+        "node",
+        "node_modules/@remotion/cli/remotion-cli.js",
+        "render",
+        "src/experimental.tsx",
+        "PistolShrimpCinematicOpening",
+        "../projects/003-pistol-shrimp-plasma-bubble/renders/opening-cinematic-v1-unapproved.mp4",
+        "--concurrency=2",
+        "--crf=18",
+        "--is-production=false",
+        "--log=error",
+        "--gl=swangle"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": 4384,
+  "name": "DreamShaper",
+  "allowNoCredit": true,
+  "allowCommercialUse": [
+    "Image",
+    "RentCivit",
+    "Rent"
+  ],
+  "allowDerivatives": true,
+  "allowDifferentLicense": true,
+  "source": "https://civitai.com/api/v1/models/4384",
+  "versions": [
+    {
+      "id": 128713,
+      "name": "8",
+      "files": [
+        {
+          "name": "DreamShaper8_pruned.safetensors",
+          "hashes": {
+            "AutoV1": "9D40847D",
+            "AutoV2": "879DB523C3",
+            "SHA256": "879DB523C30D3B9017143D56705015E15A2CB5628762C11D086FED9538ABD7FD",
+            "CRC32": "6A63EC60",
+            "BLAKE3": "771C807DB56DBFC33FEDA5638D920F6C507DB971DA44772EE44A08DC38C3B437",
+            "SHA256_12": "879DB523C30D"
+          }
+        }
+      ]
+    }
+  ],
+  "local_file": "assets\\models\\checkpoints\\DreamShaper_8_pruned.safetensors",
+  "local_sha256": "879db523c30d3b9017143d56705015e15a2cb5628762c11d086fed9538abd7fd",
+  "hash_matches_creator_record": true
+}

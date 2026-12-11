@@ -372,5 +372,49 @@
       "target_height": null,
       "remove_bg": false
     }
+  },
+  "adffa0d8cfc9dd66": {
+    "path": "experiments/cinematic-v1/artifacts/style-habitat-cohesive.png",
+    "params": {
+      "prompt": "mature natural history illustration of an empty underwater seagrass habitat, no animals, no fish, clear central open teal water, softly shaded rounded coral silhouettes and kelp at bottom edges, moderately detailed layered paper-cut diorama, fine dry-brush gouache grain, ink contour lines, subtle dimensional shadows, muted petrol teal and warm ochre palette, soft sunlight upper left, cohesive illustrated documentary background, quiet and elegant, no text no border",
+      "negative": "photorealistic, photograph, 3d render, hyperdetailed, child, cartoon face, animals, shrimp, fish, lettering, signature, watermark, frame, border, collage, grid",
+      "width": 576,
+      "height": 1024,
+      "seed": 60305,
+      "steps": 28,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "cbf59f614b5cf6ed": {
+    "path": "experiments/cinematic-v1/artifacts/style-habitat-graphic.png",
+    "params": {
+      "prompt": "full-bleed underwater natural history landscape illustration, viewpoint beneath the sea surface, layered coral and seagrass shapes at bottom and side edges framing open teal water in the center, elegant moderately detailed graphic screen print, simple fine ink outlines, softly shaded rounded forms and dry brush paper grain, muted petrol teal pale sage and warm ochre palette, soft sun rays from upper left, marine science documentary artwork, no animals",
+      "negative": "photorealistic, photograph, 3d render, hyperdetailed, aquarium, tank, jar, container, glass, terrarium, exhibit, diorama, tabletop, pedestal, child, face, animals, shrimp, fish, lettering, signature, watermark, border, collage, grid",
+      "width": 576,
+      "height": 1024,
+      "seed": 60306,
+      "steps": 28,
+      "cfg": 7.0,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
   }
 }

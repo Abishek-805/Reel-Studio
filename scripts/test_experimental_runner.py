@@ -10,6 +10,14 @@ import experimental_runner as runner
 
 
 class RunnerTests(unittest.TestCase):
+    def test_timeout_does_not_start_duplicate_cpu_fallback(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root=Path(temp); log=root/'error.log';log.write_text('CUDA error in an earlier diagnostic')
+            config=root/'stages.json';config.write_text(json.dumps({'output':'logs','stages':[{'name':'timeout','command':['gpu'],'cpu_fallback':['cpu']}]}))
+            with patch.object(runner,'ROOT',root), patch.object(runner,'gpu_memory',return_value={}), patch.object(runner,'execute',return_value={'returncode':1,'timed_out':True,'log':str(log)}) as execute:
+                with self.assertRaises(RuntimeError): runner.run(config)
+                self.assertEqual(execute.call_count,1)
+
     @unittest.skipIf(runner.psutil is None, 'psutil required for memory guard')
     def test_memory_reserve_stops_owned_worker(self):
         with tempfile.TemporaryDirectory() as temp:

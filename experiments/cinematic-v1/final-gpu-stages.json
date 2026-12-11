@@ -1,0 +1,44 @@
+{
+  "output": "experiments/cinematic-v1/logs/final-gpu-experiments",
+  "stages": [
+    {
+      "name": "q8-hybrid-probe",
+      "gpu": true,
+      "minimum_free_mib": 2000,
+      "timeout_seconds": 900,
+      "command": [
+        ".venv-experimental-onnx-cu12/Scripts/python.exe",
+        "scripts/experimental_onnx.py",
+        "--out-dir",
+        "experiments/cinematic-v1/artifacts/onnx-no-profile",
+        "--cpu-sessions",
+        "embed_tokens",
+        "--no-profile"
+      ]
+    },
+    {
+      "name": "illustrated-habitat",
+      "gpu": true,
+      "minimum_free_mib": 2000,
+      "timeout_seconds": 900,
+      "command": [
+        "tools/ComfyUI/.venv/Scripts/python.exe",
+        "scripts/comfy_pipeline.py",
+        "generate",
+        "mature natural history illustration of an empty underwater seagrass habitat, no animals, no fish, clear central open teal water, softly shaded rounded coral silhouettes and kelp at bottom edges, moderately detailed layered paper-cut diorama, fine dry-brush gouache grain, ink contour lines, subtle dimensional shadows, muted petrol teal and warm ochre palette, soft sunlight upper left, cohesive illustrated documentary background, quiet and elegant, no text no border",
+        "--negative",
+        "photorealistic, photograph, 3d render, hyperdetailed, child, cartoon face, animals, shrimp, fish, lettering, signature, watermark, frame, border, collage, grid",
+        "--width",
+        "576",
+        "--height",
+        "1024",
+        "--seed",
+        "60305",
+        "--steps",
+        "28",
+        "--out",
+        "experiments/cinematic-v1/artifacts/style-habitat-cohesive.png"
+      ]
+    }
+  ]
+}

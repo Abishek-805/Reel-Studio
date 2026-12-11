@@ -128,14 +128,15 @@ def run(config_path):
                       'fallback_reason': fallback_reason,
                       'started_utc': datetime.now(timezone.utc).isoformat()}
             cwd = ROOT / stage.get('cwd', '.')
-            if psutil is not None and psutil.virtual_memory().available/1048576 < stage.get('minimum_free_ram_mib',0):
+            ram_required = stage.get('cpu_minimum_free_ram_mib',stage.get('minimum_free_ram_mib',0)) if fallback_reason else stage.get('minimum_free_ram_mib',0)
+            if psutil is not None and psutil.virtual_memory().available/1048576 < ram_required:
                 raise RuntimeError(f"{stage['name']}: insufficient available system RAM")
             result = execute(command, out/f'{index:02d}.log', stage.get('timeout_seconds', 900), cwd=cwd,
                              memory_reserve_mib=stage.get('memory_reserve_mib',768))
             record['attempts'] = [result]
-            if result['returncode'] and not fallback_reason and stage.get('cpu_fallback'):
+            if result['returncode'] and not result.get('timed_out') and not fallback_reason and stage.get('cpu_fallback'):
                 error = Path(result['log']).read_text(encoding='utf-8', errors='replace').lower().replace('\x00', '')
-                if any(token in error for token in ['out of memory', 'cuda', 'cudnn', 'cublas', 'notimplemented']):
+                if any(token in error for token in ['out of memory', 'cuda error', 'cudaexecutionprovider', 'unsupported cuda', 'cudnn', 'cublas', 'notimplemented', 'resource guard']):
                     record['fallback_reason'] = 'recognized GPU failure; see first attempt log'
                     if psutil is not None and psutil.virtual_memory().available/1048576 < stage.get('cpu_minimum_free_ram_mib',0):
                         record['fallback_reason'] = 'CPU fallback skipped: insufficient available system RAM'

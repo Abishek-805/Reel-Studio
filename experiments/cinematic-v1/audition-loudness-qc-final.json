@@ -1,0 +1,38 @@
+[
+  {
+    "track": 1,
+    "name": "Candidate 06 baseline \u2014 Turbo ONNX Michael, hybrid CUDA",
+    "measured_lufs": -17.1,
+    "true_peak_dbtp": -2.81
+  },
+  {
+    "track": 2,
+    "name": "Standard Chatterbox Michael \u2014 exaggeration 0.5, CFG 0.5",
+    "measured_lufs": -17.1,
+    "true_peak_dbtp": -2.42
+  },
+  {
+    "track": 3,
+    "name": "Standard Chatterbox Michael \u2014 exaggeration 0.65, CFG 0.4",
+    "measured_lufs": -17.09,
+    "true_peak_dbtp": -2.75
+  },
+  {
+    "track": 4,
+    "name": "Qwen 0.6B Ryan \u2014 CPU float32",
+    "measured_lufs": -17.1,
+    "true_peak_dbtp": -2.07
+  },
+  {
+    "track": 5,
+    "name": "Qwen 0.6B Ryan \u2014 CUDA BF16 alternate take",
+    "measured_lufs": -17.1,
+    "true_peak_dbtp": -2.21
+  },
+  {
+    "track": 6,
+    "name": "Kokoro Michael \u2014 CPU fallback",
+    "measured_lufs": -17.1,
+    "true_peak_dbtp": -2.49
+  }
+]

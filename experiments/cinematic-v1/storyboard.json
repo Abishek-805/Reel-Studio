@@ -1,0 +1,22 @@
+{
+  "approval": "Unapproved direction study",
+  "timingBasis": "Provisional Qwen Ryan CPU take; one second of leading dead air removed for the opening only",
+  "fullShortRendered": false,
+  "shots": [
+    {"id":"habitat-hook","seconds":[0,4.4],"view":"wide side profile","action":"Claw snaps, a bubble collapses, a pressure pulse reaches prey without contact","teachingJob":"Establish the surprising outcome","openingPreview":true},
+    {"id":"claw-mechanism","seconds":[4.4,10],"view":"illustrated claw cutaway close-up","action":"Moving finger closes; plunger enters socket; water jet travels outward","teachingJob":"Connect claw closure to fast water and bubble formation","openingPreview":true},
+    {"id":"bubble-collapse","seconds":[10,13.4],"view":"extreme bubble macro","action":"Bubble grows, rapidly contracts, emits a short glint and outward pressure pulse","teachingJob":"Show collapse as the important event","openingPreview":true},
+    {"id":"wave-propagation","seconds":[13.4,17.4],"view":"macro-to-habitat pullback","action":"Pressure disturbance crosses water and reaches the small prey","teachingJob":"Connect the invisible pulse to the visible reaction","openingPreview":false},
+    {"id":"internal-core","seconds":[17.4,23.8],"view":"scientific bubble cutaway","action":"Momentary warm core confined inside the collapsing cavity","teachingJob":"Locate transient extreme conditions inside the bubble","openingPreview":false},
+    {"id":"thermal-boundary","seconds":[23.8,28.4],"view":"pull back to the surrounding water","action":"Core glint ends; surrounding seawater remains visually cool","teachingJob":"Prevent the misconception that the ocean becomes extremely hot","openingPreview":false},
+    {"id":"payoff","seconds":[28.4,33],"view":"habitat reaction with a changed subject perspective","action":"Return to the animal, then briefly recall the claw-to-bubble causal chain through motion","teachingJob":"Finish the story and reward the opening curiosity","openingPreview":false}
+  ],
+  "visualConstraints": [
+    "One enlarged snapping claw; correct articulated plunger/socket anatomy",
+    "The pressure wave starts at bubble collapse, not before it",
+    "Macro motion is a time-expanded explanation, not a physical-duration claim",
+    "Light is amplified for explanatory visibility; it is not a persistent flame or plasma ball",
+    "No boiling ocean, invented percentages, detached projectile, dashboard or decorative HUD",
+    "Generated animal plates failing anatomy are rejected; only an unrecognizable shell-material crop may be reused"
+  ]
+}
