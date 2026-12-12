@@ -54,4 +54,3 @@ export const Station=({cut=false,children}:{cut?:boolean;children?:React.ReactNo
 <circle r="99" fill="url(#fabric)"/><circle r="77" fill="url(#glass)" strokeWidth="10"/><path d="M-59 24Q6 -8 68 5" fill="none" stroke="#87ecff" strokeWidth="8"/>
 {list(12).map(i=><circle key={i} transform={'rotate('+i*30+')'} cy="-90" r="4" fill="white"/>)}</>}
 </g>;
-

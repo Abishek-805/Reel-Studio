@@ -1,22 +1,19 @@
 {
-  "project": "<NNN>-<slug>",
-  "commercialUseCompliant": true,
-  "assets": [
-    {
-      "id": "narration-kokoro-am-fenrir",
-      "type": "voiceover",
-      "path": "video-engine/public/<slug>/narration.wav",
-      "source": "Local Kokoro-82M CPU (kokoro-onnx MIT wrapper, voice am_fenrir, kokoro-v1.0.onnx + voices-v1.0.bin)",
-      "license": "Apache-2.0",
-      "commercialUse": true
-    },
-    {
-      "id": "master-audio-procedural",
-      "type": "mixed-audio",
-      "path": "video-engine/public/<slug>/master_audio.wav",
-      "source": "Original procedural ambient pad, environmental ambience, and SFX via scripts/sound_design.py + FFmpeg",
-      "license": "Original work (channel-owned)",
-      "commercialUse": true
-    }
-  ]
+  "hero": {
+    "path": "",
+    "license": "",
+    "source": "",
+    "revision": ""
+  },
+  "environment": {
+    "path": "",
+    "license": "",
+    "source": "",
+    "seed": null
+  },
+  "voice": {
+    "path": "",
+    "license": "",
+    "profile": "chatterbox_michael"
+  }
 }

@@ -5,7 +5,7 @@ description: Motion design rules for programmatic and edited video - durations, 
 
 # Motion Design Craft
 
-Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 Good motion is invisible: it directs attention and gets out of the way.
 

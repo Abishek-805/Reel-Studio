@@ -280,6 +280,26 @@
       "prompt": "full-bleed underwater natural history landscape illustration, viewpoint beneath the sea surface, layered coral and seagrass shapes at bottom and side edges framing open teal water in the center, elegant moderately detailed graphic screen print, simple fine ink outlines, softly shaded rounded forms and dry brush paper grain, muted petrol teal pale sage and warm ochre palette, soft sun rays from upper left, marine science documentary artwork, no animals",
       "approvalStatus": "Experimental / unapproved",
       "reviewNotes": "Source study only. Invalid whole-animal plates rejected; controlled source used only as shell texture; cohesive habitat used only as cropped interior water. See experiments/cinematic-v1/REVIEW.md."
+    },
+    {
+      "id": "comfy-moss-008773e4",
+      "type": "illustration",
+      "path": "video-engine/public/tun-v1/moss.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 90419,
+      "prompt": "exquisite hand painted natural history animation background, intimate macro view deep within miniature lush emerald moss forest, layers of tiny feathery green moss fronds framing left and right, jewelled dewdrops, shafts of warm sunlight from top left illuminating misty teal clearing, deep dark petrol blue shadows, soft blurred bokeh in the center, cinematic gouache botanical illustration, beautiful atmospheric depth, no animals"
+    },
+    {
+      "id": "comfy-dew-9ae8d1e9",
+      "type": "illustration",
+      "path": "video-engine/public/tun-v1/dew.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 90421,
+      "prompt": "extreme macro microscopic view, huge luminous jewel like water droplets clinging to tiny overlapping translucent green moss leaves, detailed green cellular leaf veins, dramatic botanical gouache illustration, deep saturated dark teal bokeh background, golden light from upper left, elegant botanical art, shadows, shallow depth of field"
     }
   ]
 }

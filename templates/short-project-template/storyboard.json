@@ -32,7 +32,23 @@
         }
       ],
       "silhouetteCheck": "",
-      "continuity": ""
+      "continuity": "",
+      "startFrame": 0,
+      "endFrame": null,
+      "claim_ids": [],
+      "narration_word_range": [],
+      "shot_size": "",
+      "camera": "",
+      "subject": "",
+      "action": "",
+      "asset_ids": [],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": []
     }
   ]
 }

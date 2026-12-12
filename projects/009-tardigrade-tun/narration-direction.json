@@ -1,0 +1,158 @@
+{
+  "voice": "chatterbox_michael",
+  "mood": "wonder",
+  "cues": [
+    {
+      "text": "Can you spot the animal on this leaf?",
+      "beat": "question",
+      "intent": "question",
+      "purpose": "dew points to tun",
+      "emotion": "curious",
+      "emphasize": [
+        "animal"
+      ],
+      "energy": "curious",
+      "connection": "open",
+      "pause_after": 0.36,
+      "pause_note": "leave space for dew points to tun",
+      "rhythm": "land on animal",
+      "pace": "land on animal",
+      "visual_sync": "dew points to tun",
+      "start_s": 0.0,
+      "end_s": 1.9
+    },
+    {
+      "text": "That little speck is a water bear, also called a tardigrade.",
+      "beat": "identify",
+      "intent": "identify",
+      "purpose": "unfold",
+      "emotion": "friendly",
+      "emphasize": [
+        "speck"
+      ],
+      "energy": "friendly",
+      "connection": "question",
+      "pause_after": 0.24,
+      "pause_note": "leave space for unfold",
+      "rhythm": "connected introduction",
+      "pace": "connected introduction",
+      "visual_sync": "unfold",
+      "start_s": 2.5,
+      "end_s": 6.02
+    },
+    {
+      "text": "When the moss dries out, this one pulls in all eight legs.",
+      "beat": "explain",
+      "intent": "explain",
+      "purpose": "feet tuck",
+      "emotion": "concern",
+      "emphasize": [
+        "eight"
+      ],
+      "energy": "concern",
+      "connection": "identify",
+      "pause_after": 0.24,
+      "pause_note": "leave space for feet tuck",
+      "rhythm": "gather momentum",
+      "pace": "gather momentum",
+      "visual_sync": "feet tuck",
+      "start_s": 6.38,
+      "end_s": 9.62
+    },
+    {
+      "text": "Muscles shorten its body, folding it into a tiny barrel called a tun.",
+      "beat": "mechanism",
+      "intent": "mechanism",
+      "purpose": "bands shorten",
+      "emotion": "discovery",
+      "emphasize": [
+        "muscles"
+      ],
+      "energy": "discovery",
+      "connection": "explain",
+      "pause_after": 0.36,
+      "pause_note": "leave space for bands shorten",
+      "rhythm": "slow on tun",
+      "pace": "slow on tun",
+      "visual_sync": "bands shorten",
+      "start_s": 10.48,
+      "end_s": 14.16
+    },
+    {
+      "text": "In one study, these animals took up about eighty seven percent less space when dry.",
+      "beat": "scale",
+      "intent": "scale",
+      "purpose": "compare volumes",
+      "emotion": "wonder",
+      "emphasize": [
+        "less"
+      ],
+      "energy": "wonder",
+      "connection": "mechanism",
+      "pause_after": 0.38,
+      "pause_note": "leave space for compare volumes",
+      "rhythm": "group number",
+      "pace": "group number",
+      "visual_sync": "compare volumes",
+      "start_s": 14.66,
+      "end_s": 19.4
+    },
+    {
+      "text": "But why use muscles?",
+      "beat": "question",
+      "intent": "question",
+      "purpose": "turn to fibers",
+      "emotion": "challenging",
+      "emphasize": [
+        "why"
+      ],
+      "energy": "challenging",
+      "connection": "scale",
+      "pause_after": 0.39,
+      "pause_note": "leave space for turn to fibers",
+      "rhythm": "brief lift",
+      "pace": "brief lift",
+      "visual_sync": "turn to fibers",
+      "start_s": 19.86,
+      "end_s": 21.02
+    },
+    {
+      "text": "When researchers disrupted those muscles, some water bears collapsed flat instead. And fewer survived.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "purpose": "flattened outline",
+      "emotion": "quiet gravity",
+      "emphasize": [
+        "flat"
+      ],
+      "energy": "quiet gravity",
+      "connection": "question",
+      "pause_after": 0.48,
+      "pause_note": "leave space for flattened outline",
+      "rhythm": "let flat land",
+      "pace": "let flat land",
+      "visual_sync": "flattened outline",
+      "start_s": 21.72,
+      "end_s": 27.62
+    },
+    {
+      "text": "But watch this one when the water returns. A leg stretches out, grips the leaf, and the water bear walks away.",
+      "beat": "return",
+      "intent": "return",
+      "purpose": "reach and step",
+      "emotion": "warm relief",
+      "emphasize": [
+        "grips"
+      ],
+      "energy": "warm relief",
+      "connection": "contrast",
+      "pause_after": 0,
+      "pause_note": "leave space for reach and step",
+      "rhythm": "relax on final verb",
+      "pace": "relax on final verb",
+      "visual_sync": "reach and step",
+      "start_s": 28.16,
+      "end_s": 34.56
+    }
+  ]
+}

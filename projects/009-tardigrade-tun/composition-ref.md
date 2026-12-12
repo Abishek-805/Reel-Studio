@@ -1,0 +1,1 @@
+WaterBear in video-engine/src/Root.tsx. Source in video-engine/src/projects/009-tardigrade-tun. Local media in video-engine/public/tun-v1. 1068 frames at 30 fps.

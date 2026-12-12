@@ -1,0 +1,488 @@
+{
+  "project": "009-tardigrade-tun",
+  "fps": 30,
+  "scenes": [
+    {
+      "startFrame": 0,
+      "endFrame": 75,
+      "startSec": 0.0,
+      "endSec": 2.5,
+      "accentFrame": 25,
+      "accentWord": "animal",
+      "focalSubject": "dry tun",
+      "before": "speck on moss",
+      "after": "droplet passes and reveals folds",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C1"
+      ],
+      "shot_size": "macro",
+      "camera": "macro",
+      "subject": "dry tun",
+      "action": "droplet passes and reveals folds",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx0"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        0,
+        8
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "speck on moss",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 25,
+          "pose": "dry tun",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 74,
+          "pose": "droplet passes and reveals folds"
+        }
+      ]
+    },
+    {
+      "startFrame": 75,
+      "endFrame": 191,
+      "startSec": 2.5,
+      "endSec": 6.366666666666666,
+      "accentFrame": 111,
+      "accentWord": "bear",
+      "focalSubject": "water bear",
+      "before": "tucked feet",
+      "after": "four pairs step into view",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C1"
+      ],
+      "shot_size": "lateral",
+      "camera": "lateral",
+      "subject": "water bear",
+      "action": "four pairs step into view",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx1"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        8,
+        19
+      ],
+      "keys": [
+        {
+          "frame": 75,
+          "pose": "tucked feet",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 111,
+          "pose": "water bear",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 190,
+          "pose": "four pairs step into view"
+        }
+      ]
+    },
+    {
+      "startFrame": 191,
+      "endFrame": 303,
+      "startSec": 6.366666666666666,
+      "endSec": 10.1,
+      "accentFrame": 270,
+      "accentWord": "eight",
+      "focalSubject": "feet",
+      "before": "extended",
+      "after": "water recedes and feet tuck",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C2"
+      ],
+      "shot_size": "tracking",
+      "camera": "tracking",
+      "subject": "feet",
+      "action": "water recedes and feet tuck",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx2",
+        "fx3"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        19,
+        31
+      ],
+      "keys": [
+        {
+          "frame": 191,
+          "pose": "extended",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 270,
+          "pose": "feet",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 302,
+          "pose": "water recedes and feet tuck"
+        }
+      ]
+    },
+    {
+      "startFrame": 303,
+      "endFrame": 438,
+      "startSec": 10.1,
+      "endSec": 14.6,
+      "accentFrame": 353,
+      "accentWord": "body",
+      "focalSubject": "muscles",
+      "before": "long fibers",
+      "after": "muscles contract and body folds",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C2"
+      ],
+      "shot_size": "cutaway",
+      "camera": "cutaway",
+      "subject": "muscles",
+      "action": "muscles contract and body folds",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx4",
+        "fx5"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        31,
+        44
+      ],
+      "keys": [
+        {
+          "frame": 303,
+          "pose": "long fibers",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 353,
+          "pose": "muscles",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 437,
+          "pose": "muscles contract and body folds"
+        }
+      ]
+    },
+    {
+      "startFrame": 438,
+      "endFrame": 596,
+      "startSec": 14.6,
+      "endSec": 19.866666666666667,
+      "accentFrame": 512,
+      "accentWord": "percent",
+      "focalSubject": "volume",
+      "before": "hydrated outline",
+      "after": "dry body inside reference",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C3"
+      ],
+      "shot_size": "comparison",
+      "camera": "comparison",
+      "subject": "volume",
+      "action": "dry body inside reference",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx6"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        44,
+        60
+      ],
+      "keys": [
+        {
+          "frame": 438,
+          "pose": "hydrated outline",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 512,
+          "pose": "volume",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 595,
+          "pose": "dry body inside reference"
+        }
+      ]
+    },
+    {
+      "startFrame": 596,
+      "endFrame": 716,
+      "startSec": 19.866666666666667,
+      "endSec": 23.866666666666667,
+      "accentFrame": 673,
+      "accentWord": "disrupted",
+      "focalSubject": "fibers",
+      "before": "ordered bands",
+      "after": "bands disengage in illustration",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C4"
+      ],
+      "shot_size": "detail",
+      "camera": "detail",
+      "subject": "fibers",
+      "action": "bands disengage in illustration",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx7"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        60,
+        68
+      ],
+      "keys": [
+        {
+          "frame": 596,
+          "pose": "ordered bands",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 673,
+          "pose": "fibers",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 715,
+          "pose": "bands disengage in illustration"
+        }
+      ]
+    },
+    {
+      "startFrame": 716,
+      "endFrame": 842,
+      "startSec": 23.866666666666667,
+      "endSec": 28.066666666666666,
+      "accentFrame": 764,
+      "accentWord": "flat",
+      "focalSubject": "failed tun",
+      "before": "extended",
+      "after": "flattens against leaf",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C4"
+      ],
+      "shot_size": "lateral",
+      "camera": "lateral",
+      "subject": "failed tun",
+      "action": "flattens against leaf",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx8"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        68,
+        77
+      ],
+      "keys": [
+        {
+          "frame": 716,
+          "pose": "extended",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 764,
+          "pose": "failed tun",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 841,
+          "pose": "flattens against leaf"
+        }
+      ]
+    },
+    {
+      "startFrame": 842,
+      "endFrame": 916,
+      "startSec": 28.066666666666666,
+      "endSec": 30.533333333333335,
+      "accentFrame": 888,
+      "accentWord": "water",
+      "focalSubject": "surviving tun",
+      "before": "folded",
+      "after": "dew lands",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C5"
+      ],
+      "shot_size": "macro",
+      "camera": "macro",
+      "subject": "surviving tun",
+      "action": "dew lands",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx9",
+        "fx10"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        77,
+        85
+      ],
+      "keys": [
+        {
+          "frame": 842,
+          "pose": "folded",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 888,
+          "pose": "surviving tun",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 915,
+          "pose": "dew lands"
+        }
+      ]
+    },
+    {
+      "startFrame": 916,
+      "endFrame": 1068,
+      "startSec": 30.533333333333335,
+      "endSec": 35.6,
+      "accentFrame": 965,
+      "accentWord": "grips",
+      "focalSubject": "front leg",
+      "before": "first extension",
+      "after": "claws grip and crawl",
+      "continuity": "head right, leaf below",
+      "claim_ids": [
+        "C5"
+      ],
+      "shot_size": "tracking",
+      "camera": "tracking",
+      "subject": "front leg",
+      "action": "claws grip and crawl",
+      "asset_ids": [
+        "leaf",
+        "rig"
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "sfx_ids": [
+        "fx11",
+        "fx12",
+        "fx13"
+      ],
+      "transition": "cut on action",
+      "narration_word_range": [
+        85,
+        98
+      ],
+      "keys": [
+        {
+          "frame": 916,
+          "pose": "first extension",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 965,
+          "pose": "front leg",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 1067,
+          "pose": "claws grip and crawl"
+        }
+      ]
+    }
+  ]
+}

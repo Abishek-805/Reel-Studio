@@ -5,7 +5,7 @@ description: Add lightweight, deterministic Three.js and React Three Fiber 3D an
 
 # Lightweight 3D Animation (`@remotion/three`)
 
-Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 Use this skill only when 3D spatial rotation, anatomy, or geometry genuinely improves educational clarity over 2D/2.5D SVG.
 

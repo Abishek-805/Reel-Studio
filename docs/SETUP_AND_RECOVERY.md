@@ -34,3 +34,13 @@ Download into `assets/models/` when setting up a fresh machine:
    ```
 4. Re-download the model weights listed in Section 2 into `assets/models/`.
 5. For Windows Git SSL issues behind SChannel proxies, use `-c http.sslBackend=openssl`; in Python scripts on locked-down networks, use `truststore.inject_into_ssl()`.
+
+## Permanent workflow recovery
+
+Read UNKNOWNENERGY-PRODUCTION-STANDARD.md and production/topic-to-post.md. Use production/voice-profile.json and confirm the local reference and graph hashes. No cloud narration or external review. Keep 006 rejected and preserve 003 and 008. Queue idea 007 was corrected into production 009.
+
+Restore ignored media from the local archive before opening compositions. Git contains code and metadata only. For 009 reproduce dew.png using assets/assets-manifest.json entry comfy-dew-9ae8d1e9, DreamShaper 8, 576x960, 26 steps, seed 90421, no LoRA. Negative prompt is landscape, trees, river, horizon, sky, animals, insect, flower, text, letters, logo. Preserve the original dry and mixed WAVs, calibration samples and reference separately. A regenerated take needs alignment and new timing.
+
+From root use .venv/Scripts/python.exe scripts/studio_tools/contract.py PROJECT for preflight, then append --render only with a new version or matching intact render. Stage evidence is atomic. After a failure, fix the named cause, keep previous media, choose fresh paths for partial outputs and run again. Use short.py qc into a fresh folder, performance.py on dry and mix, and review actual frames. Re-run unittest discovery under scripts/studio_tools after changes. No technical result can promote an export.
+
+Optional Ming test is isolated under .cache/ming-local. Code c88c023ea6ccc08fd1e7a1d289cb6246c21deff1, weights ffd36ab5764c39c7e5565dfed66a3aeeced58ab9. Use pinned upstream requirements, Python 3.12 and torch/torchaudio 2.6.0+cu124. Use only local verified safetensors, offline mode and tokenizer remote code disabled. Do not use untrusted speaker pickle files. Calibration used FREEFORM en, seed 1895, no text normalization, max_decode_steps 400. This test is optional and never a silent fallback.

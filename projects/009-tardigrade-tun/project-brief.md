@@ -1,0 +1,1 @@
+Hidden mechanism D. 1. How can a water bear shrink and recover? 2. Shrinking takes work. 3. Compare with a drying grape. 4. A raisin wrinkles passively, while this animal also uses muscles. 5. Explain volume as space occupied. 6. Show a tun, shortened fibers and a failed contraction. 7. Let a viewer predict whether it will move again. 8. A foot opens and grips the moss.

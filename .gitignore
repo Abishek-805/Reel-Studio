@@ -47,3 +47,10 @@ archive/**/*.mp3
 video-engine/public/**/*.wav
 video-engine/public/**/*.mp3
 video-engine/public/**/_stems/
+
+assets/voice-samples/studio-calibration/
+projects/*/cover*.png
+video-engine/public/orbit-v1/*.png
+video-engine/public/tun-v1/
+projects/009-tardigrade-tun/audio/*.json
+projects/009-tardigrade-tun/technical.json

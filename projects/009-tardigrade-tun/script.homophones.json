@@ -1,0 +1,12 @@
+[
+  {
+    "expected": "tun",
+    "heard": "ton",
+    "reason": "Scientific term pronounced like ton. Not a unit of mass. Retain uncertainty in voice review."
+  },
+  {
+    "expected": "muscles",
+    "heard": "mussels",
+    "reason": "Same English pronunciation. Contraction context establishes muscles."
+  }
+]

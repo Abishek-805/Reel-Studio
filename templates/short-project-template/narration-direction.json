@@ -12,7 +12,14 @@
       "rhythm": "warm conversational lift",
       "visual_sync": "<action on the stressed word>",
       "text": "<spoken thought>",
-      "pause_after": 0.24
+      "pause_after": 0.24,
+      "intent": "",
+      "energy": "",
+      "connection": "",
+      "pace": "",
+      "pause_note": "",
+      "start_s": null,
+      "end_s": null
     },
     {
       "beat": "prediction",
@@ -24,7 +31,14 @@
       "rhythm": "steady approachable pace",
       "visual_sync": "<action on the stressed word>",
       "text": "<spoken thought>",
-      "pause_after": 0.28
+      "pause_after": 0.28,
+      "intent": "",
+      "energy": "",
+      "connection": "",
+      "pace": "",
+      "pause_note": "",
+      "start_s": null,
+      "end_s": null
     },
     {
       "beat": "discovery",
@@ -36,7 +50,14 @@
       "rhythm": "clear pause right before reveal",
       "visual_sync": "<action on the stressed word>",
       "text": "<spoken thought>",
-      "pause_after": 0.34
+      "pause_after": 0.34,
+      "intent": "",
+      "energy": "",
+      "connection": "",
+      "pace": "",
+      "pause_note": "",
+      "start_s": null,
+      "end_s": null
     },
     {
       "beat": "payoff",
@@ -48,7 +69,14 @@
       "rhythm": "settled, memorable close",
       "visual_sync": "<action on the stressed word>",
       "text": "<spoken thought>",
-      "pause_after": 0.0
+      "pause_after": 0.0,
+      "intent": "",
+      "energy": "",
+      "connection": "",
+      "pace": "",
+      "pause_note": "",
+      "start_s": null,
+      "end_s": null
     }
   ]
 }

@@ -5,7 +5,7 @@ description: Master studio coordinator for UnknownEnergy animated science Shorts
 
 # UnknownEnergy Studio — Master Coordinator
 
-Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 This master skill coordinates all specialist skills inside Viral Reel Studio without creating conflicting workflows, paid API dependencies, or duplicate pipelines. Follow `create-short` for the full 17-stage edutainment production checklist.
 
@@ -15,7 +15,7 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
 | :--- | :--- | :--- |
 | **1. Studio Direction & Workflow** | `unknownenergy-studio` + `create-short` | Adapts `Agentic Video Foundry` end-to-end evidence-gated flow locally |
 | **2. Research & Fact Verification** | `science-fact-check` + `viral-research` | Peer-reviewed/university/museum sources + `research.md` + `claim-verification.md` |
-| **3. Short-Form Storytelling & Scripts** | `scriptwriter` + `scripts/studio_tools/hookscore.py` & `scriptcheck.py` | V4 `25–120s` story-led edutainment (`8-question brief`, 6 structures `A`–`F`, 0 jargon VO) |
+| **3. Short-Form Storytelling & Scripts** | `scriptwriter` + `scripts/studio_tools/hookscore.py` & `scriptcheck.py` | V4 `25–120s` story-led edutainment (`8-question brief`, 6 structures `A`–`F`, explain useful terminology) |
 | **4. Vector Artwork & Palette Craft** | `draw-better-svg` + `visual-director` + `comfyui-art` | 4-pass construction (solids -> cross-contours -> warm light / cool shadow), `audit_svg.py` / `path_audit.py` |
 | **5. Character Animation & Rigging** | `animation-2d` + `SvgCharacterRig.tsx` (+ `animation-3d` selective) | Adapted from `svg-character-animator`: `Idle×Morph` blend (`0.1` over `40%` sine), `50% 100%` pivots, face-group sync, joint arcs |
 | **6. Video Production & Compositing** | `remotion-best-practices` (`remotion-markup`, `remotion-render`) & HyperFrames | Audio is clock; cue timestamps drive React visuals inside `video-engine/` (`--concurrency=2`) |
@@ -63,8 +63,10 @@ Candidate 06, Chatterbox Turbo ONNX Michael with
 `assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
 Do not substitute Puck, Ryan or another narrator without user approval. Permanent
 narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Stop new
-repository research, skill/model installations and long audition compilations.
+unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Keep calibration bounded to the authorized candidates.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or
 pure SVG at the expense of art quality. No publishing without explicit approval.
+
+## Evidence for new productions
+Use the permanent standard sections C through H. Complete visual-bible.md and manifest.json. Check three full-size key stills, then run contract.py and performance.py as specified in topic-to-post.md. Record the 15 editorial observations under the eight weighted categories. Never assign an aggregate with unknown voice or sound scores. Review copy only until actual user approval.

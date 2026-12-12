@@ -14,7 +14,7 @@
     "Archived",
     "Rejected"
   ],
-  "nextProjectId": 9,
+  "nextProjectId": 10,
   "projects": [
     {
       "projectId": "001",
@@ -131,9 +131,10 @@
       "projectId": "007",
       "slug": "tardigrade-glass-survival",
       "title": "Why Microscopic Water Bears Can Turn Inside Water Into Glass",
-      "status": "Idea",
+      "status": "Archived",
       "currentVersion": null,
-      "exportPath": null
+      "exportPath": null,
+      "notes": "Premise corrected. Developed in 009. Do not duplicate."
     },
     {
       "projectId": "008",
@@ -149,6 +150,23 @@
       "approvalStatus": "Awaiting user creative and listening review",
       "previewPath": "projects/008-orbital-free-fall/renders/review-v1.mp4",
       "publishingPackage": "projects/008-orbital-free-fall/publishing.md"
+    },
+    {
+      "projectId": "009",
+      "slug": "tardigrade-tun",
+      "title": "How a water bear packs itself away",
+      "status": "Awaiting approval",
+      "currentVersion": "v2",
+      "exportPath": null,
+      "publicationStatus": "Unpublished",
+      "folder": "projects/009-tardigrade-tun",
+      "compositionId": "WaterBear",
+      "sourceIdea": "007",
+      "durationSeconds": 35.6,
+      "approvalStatus": "Awaiting user listening and creative review",
+      "previewPath": "projects/009-tardigrade-tun/renders/review-v2.mp4",
+      "publishingPackage": "projects/009-tardigrade-tun/publishing.md",
+      "reviewPackage": "projects/009-tardigrade-tun/quality-report.md"
     }
   ]
 }

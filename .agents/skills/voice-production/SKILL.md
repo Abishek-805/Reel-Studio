@@ -5,7 +5,7 @@ description: Synthesize and verify local offline edutainment narration (Kokoro-8
 
 # Voice Production (UnknownEnergy V4 · Offline Reliability & Benchmarking)
 
-Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 Invoke via `.\.venv\Scripts\python.exe scripts\voice_pipeline.py`.
 
@@ -35,8 +35,7 @@ Candidate 06, Chatterbox Turbo ONNX Michael with
 `assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
 Do not substitute Puck, Ryan or another narrator without user approval. Permanent
 narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Stop new
-repository research, skill/model installations and long audition compilations.
+unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Keep calibration bounded to the authorized candidates.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or
 pure SVG at the expense of art quality. No publishing without explicit approval.

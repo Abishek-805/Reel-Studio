@@ -70,4 +70,3 @@ return <g stroke={ink} strokeWidth="3.4" strokeLinejoin="round">
 <rect x="-37" y="108" width="74" height="25" rx="6" fill="url(#amber)"/>
 <g transform={'translate(0 140) rotate('+(125-bend)+')'}><Hand k={k}/></g></g></g>
 </g>};
-

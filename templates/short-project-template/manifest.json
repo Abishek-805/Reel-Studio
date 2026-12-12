@@ -1,0 +1,25 @@
+{
+  "project_id": "",
+  "topic": "",
+  "status": "Idea",
+  "version": "v1",
+  "fps": 30,
+  "duration_s": null,
+  "composition_id": "",
+  "script_hash": "",
+  "voice_profile_id": "chatterbox_michael",
+  "voice_hash": "",
+  "cache_key": "",
+  "source_ids": [],
+  "artifact_paths": {
+    "mix": "",
+    "dry": "",
+    "captions": "",
+    "raw": "",
+    "video": "",
+    "cover": "",
+    "publishing": ""
+  },
+  "stage_status": {},
+  "warnings": []
+}

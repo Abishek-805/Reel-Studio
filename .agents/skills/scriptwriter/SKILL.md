@@ -5,7 +5,7 @@ description: Write clear, story-led edutainment scripts (25-120s topic-led; 30-4
 
 # Edutainment Scriptwriter & Storyboarder (UnknownEnergy V4)
 
-Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 Use during Stages 3–8 (`project-brief.md`, `hooks.md`, `script.md`, `script.txt`, `storyboard.json`).
 
@@ -39,7 +39,7 @@ Before drafting a single line of voiceover, answer all 8 questions:
 
 ## Hook & Language Standards
 - **Hooks (`hooks.md`):** Draft `5+` distinct curiosity openings for new topics (`2+` for revisions). Never use *"Did you know..."*, *"Have you ever wondered..."*, *"In today's video..."*, *"You won't believe..."*, or slow logo intros.
-- **Zero-Jargon Voiceover:** Speak like a curious, warm storyteller using everyday words and natural contractions. Explain one idea per beat; save technical taxonomy/terminology (`shrimpoluminescence`, `cryoprotectants`) for YouTube descriptions & pinned comments unless intuitive context makes a simple label fun.
+- **Explain terms in context:** Speak like a curious, warm storyteller using everyday words and natural contractions. Explain one idea per beat; save technical taxonomy/terminology (`shrimpoluminescence`, `cryoprotectants`) for YouTube descriptions & pinned comments unless intuitive context makes a simple label fun.
 - **Analogy Accuracy:** Never stretch an analogy into scientific falsehood; if an analogy has an exception (*e.g., extracellular ice still freezes around frog cells*), clarify it cleanly.
 
 ## Consolidated short-form review

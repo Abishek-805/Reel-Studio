@@ -1,6 +1,6 @@
 # Channel Style Guide — UnknownEnergy (Viral Reel Studio V4 — Edutainment)
 
-Read [topic-to-post](topic-to-post.md) and [direction guide](../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 ## 1. Identity, Audience & Mission
 - **Channel:** **UnknownEnergy** — animated **educational entertainment (edutainment)** in plain, warm, conversational English across Space, Animals, Human Body, Everyday Science, Physics, Chemistry, Nature, and Technology.
@@ -20,7 +20,7 @@ Read [topic-to-post](topic-to-post.md) and [direction guide](../references/short
 ## 4. Visual Storytelling & Educational Primitives (Remotion Primary)
 - **Purpose Over Decoration:** Every visual element introduces the subject, compares scale, demonstrates a physical/biological mechanism step-by-step, shows before/after or side-by-side contrast, or highlights a hidden detail.
 - **Reusable Educational Components (`video-engine/src/components/`):** `ComparisonSplit`, `ProcessSequenceBar`, `MagnifierLens`, `CauseEffectArrow`, `KineticCaptions`, plus articulated 2D/2.5D SVG rigs and atmospheric ComfyUI backdrops.
-- **Typography & Mobile Safe Zones:** Bold legible callouts (`>= 24px`, high contrast), `3–6` word highlighted captions inside `x: 70..900`, `y: 220..1500`. Zero invented stats/counters, zero boxy dashboard cards, zero empty Frame 0s.
+- **Typography & Mobile Safe Zones:** Bold legible callouts (`>= 24px`, high contrast), `3–6` word highlighted captions inside `x: 80..900`, `y: 180..1500`. Zero invented stats/counters, zero boxy dashboard cards, zero empty Frame 0s.
 
 ## 5. Audio Mix & Music Mood
 - **Topic-Matched Music Moods (`scripts/sound_design.py --mood`):** Use `curiosity` (light rhythmic pluck + warm bed) or `playful` (bright acoustic bell/marimba curiosity) for everyday science & animals, `wonder` (shimmering open fifths) for space/nature, `mystery` for hidden puzzles, and `dramatic` strictly when genuine stakes call for it.
@@ -32,8 +32,7 @@ Candidate 06, Chatterbox Turbo ONNX Michael with
 `assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
 Do not substitute Puck, Ryan or another narrator without user approval. Permanent
 narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Stop new
-repository research, skill/model installations and long audition compilations.
+unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Keep calibration bounded to the authorized candidates.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or
 pure SVG at the expense of art quality. No publishing without explicit approval.

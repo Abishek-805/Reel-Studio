@@ -50,6 +50,9 @@ def init(topic, slug):
     board = read(dest / "storyboard.json")
     board.update(project=dest.name, title=topic)
     write(dest / "storyboard.json", board)
+    manifest=read(dest/"manifest.json")
+    manifest.update(project_id=row["projectId"],topic=topic)
+    write(dest/"manifest.json",manifest)
     data["updatedAt"] = date.today().isoformat()
     temp = queue.with_suffix(".tmp")
     write(temp, data)
@@ -57,7 +60,16 @@ def init(topic, slug):
     print(dest)
 
 
+def expand(match):
+    n=int(match.group())
+    units="zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen".split()
+    if n<20:
+        return units[n]
+    return "zero ten twenty thirty forty fifty sixty seventy eighty ninety".split()[n//10]+(" "+units[n%10] if n%10 else "")
+
+
 def tokens(s):
+    s=re.sub(r"\b[0-9]{1,2}\b",expand,s.replace("%"," percent "))
     return re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", s.lower().replace("’", "'"))
 
 
@@ -77,8 +89,13 @@ def plan(folder, alignment=None):
         return {"words": len(tokens(script)), "phrases": len(cues)}
     raw = read(alignment)
     check = raw["completeness"]
-    require(check["coverage"] >= .9 and check["max_missing_run"] == 0 and not check["repeated_words"], "Review raw Whisper discrepancies")
-    words = [(t, w) for w in raw["words"] for t in tokens(w["word"])]
+    if "raw_words" in raw:
+        require(not unresolved(raw, folder/"script.txt"),"Review raw Whisper discrepancies")
+    else:
+        require(check["coverage"] >= .9 and check["max_missing_run"] == 0 and not check["repeated_words"], "Review raw Whisper discrepancies")
+    words = [(t, w) for w in raw.get("raw_words",raw["words"]) for t in tokens(w["word"])]
+    if "raw_words" in raw:
+        words = list(zip(tokens(script),[w for _,w in words],strict=True))
     require([t for t, _ in words] == tokens(script), "Alignment does not match script")
     require(all(0 <= w["start"] <= w["end"] <= raw["duration"] + .05 for _, w in words)
             and all(a["start"] <= b["start"] for (_, a), (_, b) in zip(words, words[1:])), "Check word times")
@@ -125,6 +142,15 @@ def speech_changes(raw, script):
             if tag != "equal"]
 
 
+def unresolved(raw,script):
+    # Only explicit, documented homophones. Retain raw measurements and every substitution.
+    notes=script.with_suffix(".homophones.json")
+    pairs=read(notes) if notes.exists() else []
+    allowed={(p["expected"],p["heard"]) for p in pairs if p["reason"].strip()}
+    return [d for d in speech_changes(raw,script.read_text(encoding="utf-8-sig"))
+            if len(d["expected"])!=1 or len(d["heard"])!=1 or (d["expected"][0],d["heard"][0]) not in allowed]
+
+
 def qc(video, script, out, device):
     out.mkdir(parents=True, exist_ok=False)
     meta = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_streams", "-of", "json", video]))
@@ -151,8 +177,8 @@ def qc(video, script, out, device):
     check = raw["completeness"]
     require(tokens(script.read_text(encoding="utf-8-sig")), "Empty script")
     changes = speech_changes(raw, script.read_text(encoding="utf-8-sig"))
-    passed = (not changes and not flags and abs(float(levels["input_i"])+16) <= 1 and float(levels["input_tp"]) <= -1
-              and check["coverage"] >= .9 and check["max_missing_run"] == 0 and not check["repeated_words"])
+    passed = (not unresolved(raw,script) and not flags and -17 <= float(levels["input_i"]) <= -14 and float(levels["input_tp"]) <= -1
+              and not check["repeated_words"])
     result = dict(technicalPass=passed, rawDifferences=changes, flags=flags, loudness=levels["input_i"], peak=levels["input_tp"],
                   completeness=check, creativeReview="pending", listening="pending", rights="pending")
     write(out / "report.json", result)

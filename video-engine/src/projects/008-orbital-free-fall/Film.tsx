@@ -65,4 +65,3 @@ return <AbsoluteFill style={{backgroundColor:'#04152c'}}>
 <div style={{position:'absolute',top:199,left:80,fontFamily:'Arial',letterSpacing:5,fontWeight:900,fontSize:25,color:'white',textShadow:'0 2px 5px #001'}}><span style={{color:'#ffc455'}}>UNKNOWN</span>ENERGY</div>
 {c?<div style={{position:'absolute',top:1330,left:72,width:828,textAlign:'center',fontFamily:'Arial',fontSize:71,lineHeight:1.05,fontWeight:900,letterSpacing:-2,textShadow:'0 5px 8px #000b',WebkitTextStroke:'10px #041329',paintOrder:'stroke fill',color:'#fff'}}>{c.text.split(' ').map((w,i)=><span key={i} style={{color:/apple|fall|gravity|together|crash|sideways|curves|orbit|floating|does\.|around/i.test(w)?'#ffcf52':'white'}}>{w} </span>)}</div>:null}
 </AbsoluteFill>};
-

@@ -5,7 +5,7 @@ description: Direct purposeful, intuitive 2D and 2.5D visual explanations, every
 
 # Visual Director (UnknownEnergy V4 · Clarity-Driven Edutainment)
 
-Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
 
 Use before building scenes in Remotion (`video-engine/`) or HyperFrames.
 
@@ -22,11 +22,11 @@ Never build visuals just to fill space or mimic a narrated slideshow. Every fram
 - `MagnifierLens.tsx` — Smooth circular optical zoom highlighting microscopic cells, bubble cores, or grain texture without dashboard cards
 - `CauseEffectArrow.tsx` — Animated clean curved flow arrows & concise labels tracing forces, heat flow, or signal pathways
 - `ProcessSequenceBar.tsx` — Minimal unobtrusive visual chain (`Trigger -> Mechanism -> Result`) when multi-step sequencing aids memory
-- `KineticCaptions.tsx` — Bold mobile-safe 3–6 word highlighted captions (`x: 70..900, y: 220..1500`)
+- `KineticCaptions.tsx` — Bold mobile-safe 3–6 word highlighted captions (`x: 80..900, y: 180..1500`)
 
 ## Art & Palette Standards
 - Select palette, mood, and technique per topic (`Everyday Science` tactile scenes, `Space` deep-field parallax + scale spheres, `Animals` full-bleed natural habitats + articulated rigs, `Human Body` clean layered cutaways, `Low-Poly Three.js` strictly when 3D rotation clarifies spatial geometry).
-- Minimum readable callouts `>= 24px`, high contrast inside safe zones (`x: 70..900, y: 220..1500`). Zero invented numbers, zero boxed slide headers, zero decorative spinning junk.
+- Minimum readable callouts `>= 24px`, high contrast inside safe zones (`x: 80..900, y: 180..1500`). Zero invented numbers, zero boxed slide headers, zero decorative spinning junk.
 
 ## Cohesive vector scene contract
 

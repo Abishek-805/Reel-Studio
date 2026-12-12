@@ -1,0 +1,44 @@
+{
+  "project_id": "009",
+  "topic": "How a water bear packs itself away",
+  "status": "Rendering",
+  "version": "v1",
+  "fps": 30,
+  "duration_s": 35.6,
+  "composition_id": "WaterBear",
+  "script_hash": "4e464e762c780896b67ab7841d4e163573a4275ca8dbfd33f29eb64e678b78cd",
+  "voice_profile_id": "chatterbox_michael",
+  "voice_hash": "a940eff2dd28d0e4f971120cb239eb3ec7d47e619d523220ef69d56584869536",
+  "cache_key": "34d0205ca587c01446ede3484876d784f2ca5946bd38e8567af87fed402c32fb",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "artifact_paths": {
+    "mix": "video-engine/public/tun-v1/master.wav",
+    "dry": "video-engine/public/tun-v1/narration.wav",
+    "captions": "projects/009-tardigrade-tun/captions/short.srt",
+    "raw": "projects/009-tardigrade-tun/audio/raw2.json",
+    "video": "projects/009-tardigrade-tun/renders/review-v1.mp4",
+    "cover": "projects/009-tardigrade-tun/cover.png",
+    "publishing": "projects/009-tardigrade-tun/publishing.md"
+  },
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/009-tardigrade-tun/storyboard.json",
+      "hash": "df52ca7674031f9d57b8e0ec23e67d117e5e871fbd01579d3f7a80a63bb98394"
+    },
+    "render": {
+      "status": "pass",
+      "path": "projects/009-tardigrade-tun/renders/review-v1.mp4",
+      "hash": "ce626fa365387f8fc4e39b4bf27342cefed24e166027163e832e6d70491ac3cd"
+    }
+  },
+  "warnings": [
+    "Acting and platform overlay review pending"
+  ]
+}

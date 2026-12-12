@@ -1,0 +1,2 @@
+A. A raisin shrivels as it dries. So does a water bear, except this animal actually works at it. Its eight legs fold in and its muscles draw its body into a little barrel. Researchers found that when the muscles couldn't do their job, some animals flattened instead. Add water to a surviving barrel and out comes a walking animal.
+B. See script.txt. Chosen for the direct visual search, accurate volume estimate, explicit term tun, and the contrast between active packing and collapse. A leads with fruit, repeats 008's setup and lacks scale.

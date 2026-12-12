@@ -1,0 +1,114 @@
+[
+  {
+    "beat": "question",
+    "startFrame": 0,
+    "endFrame": 57,
+    "accents": [
+      {
+        "word": "animal",
+        "frame": 25
+      }
+    ],
+    "measuredGap": 0.6,
+    "wpm": 253,
+    "action": "dew points to tun"
+  },
+  {
+    "beat": "identify",
+    "startFrame": 75,
+    "endFrame": 181,
+    "accents": [
+      {
+        "word": "speck",
+        "frame": 88
+      }
+    ],
+    "measuredGap": 0.36,
+    "wpm": 188,
+    "action": "unfold"
+  },
+  {
+    "beat": "explain",
+    "startFrame": 191,
+    "endFrame": 289,
+    "accents": [
+      {
+        "word": "eight",
+        "frame": 270
+      }
+    ],
+    "measuredGap": 0.86,
+    "wpm": 222,
+    "action": "feet tuck"
+  },
+  {
+    "beat": "mechanism",
+    "startFrame": 314,
+    "endFrame": 425,
+    "accents": [
+      {
+        "word": "muscles",
+        "frame": 314
+      }
+    ],
+    "measuredGap": 0.5,
+    "wpm": 212,
+    "action": "bands shorten"
+  },
+  {
+    "beat": "scale",
+    "startFrame": 440,
+    "endFrame": 582,
+    "accents": [
+      {
+        "word": "less",
+        "frame": 545
+      }
+    ],
+    "measuredGap": 0.46,
+    "wpm": 190,
+    "action": "compare volumes"
+  },
+  {
+    "beat": "question",
+    "startFrame": 596,
+    "endFrame": 631,
+    "accents": [
+      {
+        "word": "why",
+        "frame": 601
+      }
+    ],
+    "measuredGap": 0.7,
+    "wpm": 207,
+    "action": "turn to fibers"
+  },
+  {
+    "beat": "contrast",
+    "startFrame": 652,
+    "endFrame": 829,
+    "accents": [
+      {
+        "word": "flat",
+        "frame": 764
+      }
+    ],
+    "measuredGap": 0.54,
+    "wpm": 142,
+    "action": "flattened outline"
+  },
+  {
+    "beat": "return",
+    "startFrame": 845,
+    "endFrame": 1037,
+    "accents": [
+      {
+        "word": "grips",
+        "frame": 962
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 197,
+    "action": "reach and step"
+  }
+]
