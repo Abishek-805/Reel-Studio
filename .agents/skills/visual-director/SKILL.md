@@ -35,3 +35,11 @@ examples' pink backgrounds, UI cards or decorative sparkles. Review silhouette a
 two-tone values before final shading. Keep continuity notes for light direction,
 limb lengths, joint positions, hero scale and camera axis. Make cutaways visibly
 illustrative; do not invent a measured neural circuit or exact anatomical site.
+
+## Recovery correction
+
+Hybrid artwork is preferred when it gives richer cohesive scenes: existing ComfyUI
+environments, organic shaded vector rigs, foreground/midground/background depth.
+Do not interpret style consistency as a pure-vector requirement. Every major VO
+beat needs a visible event; change action and viewpoint, not only camera scale.
+The rejected 006 avatar/gradient preview is not a style template.

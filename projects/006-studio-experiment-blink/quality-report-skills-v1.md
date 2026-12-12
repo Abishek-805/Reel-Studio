@@ -1,3 +1,5 @@
+> **Rejected by the user.** Preserve for history only; do not use this preview as the channel style or narrator baseline. Project 003 recovery is the active production.
+
 # Skill integration preview — unapproved
 
 Output: `renders/preview-skills-integration-v1.mp4`. This revision preserves the

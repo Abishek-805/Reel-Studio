@@ -1,3 +1,5 @@
+> **Rejected by the user.** Preserve for history only; do not use this preview as the channel style or narrator baseline. Project 003 recovery is the active production.
+
 # UnknownEnergy skill integration — approval preview
 
 [Watch the 13.4-second science preview](../../projects/006-studio-experiment-blink/renders/preview-skills-integration-v1.mp4).

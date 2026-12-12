@@ -1,0 +1,30 @@
+{
+  "output": "projects/003-pistol-shrimp-plasma-bubble/renders/review-recovery-v1.mp4",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "codec_name": "h264",
+    "r_frame_rate": "30/1",
+    "pix_fmt": "yuvj420p",
+    "nb_frames": "945"
+  },
+  "audio": {
+    "codec_name": "aac",
+    "sample_rate": "48000",
+    "channels": 2
+  },
+  "containerDuration": "31.509000",
+  "bytes": "32402718",
+  "measuredIntegratedLUFS": -16.16,
+  "measuredTruePeakDbtp": -3.95,
+  "rawEncodedSpeechCompleteness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "detectorFlags": [],
+  "visualInspection": "1-second samples across complete timeline plus 47 mechanism/transition frames; full-resolution wave, internal flash and ending inspected",
+  "voiceListening": "Not independently auditioned in this session; restored user-specified Candidate06 baseline, no claim of a fresh naturalness listening pass",
+  "lint": "ESLint + TypeScript passed"
+}

@@ -1,0 +1,66 @@
+{
+  "engine": "Chatterbox Turbo ONNX q8",
+  "voice": "Candidate 06 Michael (temporary user baseline)",
+  "reference": "assets/voice-samples/chatterbox_michael_ref.wav",
+  "sourceTake": "experiments/cinematic-v1/artifacts/onnx-story/take.wav",
+  "generation": "Reused verified complete existing take; no new audition or pitch processing",
+  "text": "This shrimp can stun its prey without touching it. Watch its claw.\nWhen it snaps shut, a jet of water shoots forward. The pressure drops, and a tiny bubble forms.\nThen the surrounding water crushes it. That sudden collapse sends a powerful pressure wave toward the prey.\nInside the collapsing bubble, temperatures can briefly reach thousands of degrees. Just inside that tiny bubble \u2014 not the sea around it.\nA little claw starts it. A collapsing bubble delivers the blow.\n",
+  "direction": [
+    {
+      "beat": "hook",
+      "emotion": "confident curiosity",
+      "purpose": "Reveal non-contact strike",
+      "emphasize": [
+        "without touching",
+        "claw"
+      ],
+      "rhythm": "connected opening, brief invitation",
+      "pause_after": 0.38,
+      "visual_sync": "Hook snap and prey reaction, then claw close-up"
+    },
+    {
+      "beat": "mechanism",
+      "emotion": "clear conversational explanation",
+      "purpose": "Show the complete physical chain",
+      "emphasize": [
+        "snaps shut",
+        "pressure drops",
+        "crushes"
+      ],
+      "rhythm": "one step per phrase",
+      "pause_after": 0.24,
+      "visual_sync": "Plunger closes, water moves, bubble forms and collapses"
+    },
+    {
+      "beat": "discovery",
+      "emotion": "restrained wonder",
+      "purpose": "Explain brief internal heat without heating the sea",
+      "emphasize": [
+        "briefly",
+        "inside",
+        "not the sea"
+      ],
+      "rhythm": "qualification gets its own breath",
+      "pause_after": 0.26,
+      "visual_sync": "Expanded collapse instant then pullback to reef"
+    },
+    {
+      "beat": "payoff",
+      "emotion": "satisfied clarity",
+      "purpose": "Resolve why prey is stunned without contact",
+      "emphasize": [
+        "claw starts it",
+        "bubble delivers"
+      ],
+      "rhythm": "settle after the final blow",
+      "pause_after": 1.9,
+      "visual_sync": "Complete strike sequence and shrimp advance"
+    }
+  ],
+  "rawCompleteness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  }
+}

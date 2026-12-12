@@ -25,12 +25,11 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
 ## Studio Rules & Hardware Guardrails (`RTX 3050 4 GB` · `16 GB RAM`)
 - **Zero Paid APIs / Zero Auto-Publish:** Never invoke ElevenLabs, HeyGen, Fal, Runway, Cartesia, or remote publishing APIs.
 - **No Unaudited Script Runs:** Review third-party tools before running; pinned MIT upstream commits live in `references/upstream-pins.json`.
-- **Preflight Command Checklist Before Delivery:**
-  1. `.\.venv\Scripts\python.exe scripts\studio_tools\hookscore.py --hook "<opening line>"`
-  2. `.\.venv\Scripts\python.exe scripts\studio_tools\scriptcheck.py projects\<slug>\script.txt --words 45-220`
-  3. `.\.venv\Scripts\python.exe .agents\skills\draw-better-svg\scripts\audit_svg.py <svg_path> --json` *(when generating standalone SVGs)*
-  4. `cd video-engine && npm run lint`
-  5. `node scripts\studio_tools\audit_studio_project.mjs --project projects\<slug> --comp-dir video-engine\src\projects\<slug> --video projects\<slug>\renders\<file>.mp4`
+- **Production checks:** run lint/typecheck once after source changes, then measure
+  the finished MP4 and inspect representative frames across the complete timeline.
+  Hook scores, SVG geometry scripts and integration validators are optional aids
+  when their findings can improve this production; never substitute them for art
+  direction, a complete story or actual listening.
 
 ## Integration and rule precedence
 
@@ -55,3 +54,16 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
 Hook lint is advisory for science: when a clear visual question scores poorly on
 marketing stakes/numbers, document the editorial reason and use scriptcheck
 `--hook-min 0` for spoken-text hygiene. Never add false stakes or rates to pass.
+
+## Current recovery direction — user correction
+
+Candidate 06, Chatterbox Turbo ONNX Michael with
+`assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
+Do not substitute Puck, Ryan or another narrator without user approval. Permanent
+narrator approval remains separate. Produce complete approximately 30–45s stories
+unless clarity benefits from another length. Project 006 is rejected. Finish and
+obtain approval of project 003 recovery before starting another project. Stop new
+repository research, skill/model installations and long audition compilations.
+Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
+ComfyUI environments plus polished articulated vectors, not empty gradients or
+pure SVG at the expense of art quality. No publishing without explicit approval.

@@ -37,6 +37,7 @@ projects/**/frames-v2/
 projects/**/frames-v2-qc/
 projects/**/frames-qc/
 projects/**/renders/
+projects/*/recovery-qc/
 assets/voice-samples/**/*.wav
 assets/voice-samples/**/*.mp4
 assets/voice-samples/.chatterbox_cache/

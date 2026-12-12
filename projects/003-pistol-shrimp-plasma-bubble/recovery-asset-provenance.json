@@ -1,0 +1,25 @@
+{
+  "narration": {
+    "source": "experiments/cinematic-v1/artifacts/onnx-story/take.wav",
+    "engine": "Candidate06 Turbo ONNX q8 hybrid CUDA",
+    "reference": "assets/voice-samples/chatterbox_michael_ref.wav",
+    "referenceSha256": "beb7946cfe798b11f47924858d7230e0e51b06f47041fbb2588e40487caaa935",
+    "audioSha256": "9de36033331d2df0d2b7f00481377fa1d4611762582e840956ba303c4f60b7a4",
+    "modelLicense": "MIT",
+    "referenceProvenance": "Existing synthetic Kokoro Michael, Apache-2.0 originating weights",
+    "rawCompleteness": 1
+  },
+  "reef": {
+    "source": "video-engine/public/pistol-shrimp-plasma-bubble/reef_floor_bg.png",
+    "status": "Existing original project artwork reused",
+    "basePermissions": "experiments/cinematic-v1/dreamshaper-permissions.json",
+    "loraCardSource": "https://huggingface.co/api/models/artificialguybr/storybookredmond-1-5-version-storybook-kids-lora-style-for-sd-1-5",
+    "loraLicense": {
+      "license": "other",
+      "license_name": "bespoke-lora-trained-license",
+      "license_link": "https://multimodal.art/civitai-licenses?allowNoCredit=True&allowCommercialUse=Rent&allowDerivatives=True&allowDifferentLicense=False"
+    },
+    "note": "Bespoke commercial permission recorded separately; do not mislabel the LoRA generic OpenRAIL. No model redistribution."
+  },
+  "sound": "Original procedural curiosity bed and SFX; no external recordings"
+}

@@ -4,6 +4,7 @@ import { OctopusThreeHearts } from "./projects/002-octopus-three-hearts/OctopusT
 import { PistolShrimpPlasmaBubble } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpPlasmaBubble";
 import { PistolShrimpV3 } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpV3";
 import { PistolShrimpV4 } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpV4";
+import { PistolShrimpRecovery } from "./projects/003-pistol-shrimp-plasma-bubble/PistolShrimpRecovery";
 import { WoodFrogFreezeSurvival } from "./projects/004-wood-frog-freeze-survival/WoodFrogFreezeSurvival";
 import { WoodFrogV3 } from "./projects/004-wood-frog-freeze-survival/WoodFrogV3";
 import { WoodFrogV4 } from "./projects/004-wood-frog-freeze-survival/WoodFrogV4";
@@ -44,6 +45,14 @@ export const RemotionRoot: React.FC = () => {
         id="PistolShrimpPlasmaBubbleV3"
         component={PistolShrimpV3}
         durationInFrames={636}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="PistolShrimpRecoveryV1"
+        component={PistolShrimpRecovery}
+        durationInFrames={945}
         fps={30}
         width={1080}
         height={1920}

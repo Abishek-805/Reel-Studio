@@ -1,0 +1,42 @@
+{
+  "durationSeconds": 31.5,
+  "fps": 30,
+  "composition": "PistolShrimpRecoveryV1",
+  "shots": [
+    {
+      "start": 0,
+      "end": 4,
+      "event": "Reef hunt; articulated snap; bubble pulse; prey reacts without contact"
+    },
+    {
+      "start": 4,
+      "end": 7.25,
+      "event": "Macro plunger/socket closes; moving water jet"
+    },
+    {
+      "start": 7.25,
+      "end": 13.05,
+      "event": "Low-pressure bubble grows; surrounding water flows inward; rapid collapse"
+    },
+    {
+      "start": 13.05,
+      "end": 16.7,
+      "event": "Oblique reef view; pressure wave reaches prey"
+    },
+    {
+      "start": 16.7,
+      "end": 21.7,
+      "event": "Expanded instant of internal bubble collapse and brief flash"
+    },
+    {
+      "start": 21.7,
+      "end": 25.4,
+      "event": "Pull back to rich surrounding sea; no ocean-wide heat"
+    },
+    {
+      "start": 25.4,
+      "end": 31.5,
+      "event": "Complete claw\u2192bubble\u2192wave hunt payoff; shrimp advances"
+    }
+  ]
+}

@@ -13,7 +13,7 @@
 
 ## 3. Narrator Profile & Delivery
 - **Target Voice:** Enthusiastic, friendly, trustworthy storyteller who genuinely loves sharing fascinating discoveries — warm, crisp, approachable across ages, varied emphasis without shouting, fake suspense, or uniform robot cadence.
-- **Status:** Candidates **A** (`Chatterbox q8` `am_puck` + `[surprised]`), **B** (`Kokoro bm_fable`), and **H** (`Kokoro am_liam`) benchmarked over full `45–60s` edutainment stories; permanent selection requires user listening approval (`production/production-queue.json`).
+- **Current temporary baseline:** Candidate 06, Chatterbox Turbo Michael, using `assets/voice-samples/chatterbox_michael_ref.wav`. Puck/Ryan experiments are not approved replacements. Permanent narrator selection still requires user approval.
 
 ## 4. Visual Storytelling & Educational Primitives (Remotion Primary)
 - **Purpose Over Decoration:** Every visual element introduces the subject, compares scale, demonstrates a physical/biological mechanism step-by-step, shows before/after or side-by-side contrast, or highlights a hidden detail.
@@ -23,3 +23,16 @@
 ## 5. Audio Mix & Music Mood
 - **Topic-Matched Music Moods (`scripts/sound_design.py --mood`):** Use `curiosity` (light rhythmic pluck + warm bed) or `playful` (bright acoustic bell/marimba curiosity) for everyday science & animals, `wonder` (shimmering open fifths) for space/nature, `mystery` for hidden puzzles, and `dramatic` strictly when genuine stakes call for it.
 - **Targets:** Voice normalized around `-16 LUFS`, BGM ducked gently (`~16–22 dB` below voice), restrained event-matched SFX only, master true peak `<= -1.0 dBTP`.
+
+## Current recovery direction — user correction
+
+Candidate 06, Chatterbox Turbo ONNX Michael with
+`assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
+Do not substitute Puck, Ryan or another narrator without user approval. Permanent
+narrator approval remains separate. Produce complete approximately 30–45s stories
+unless clarity benefits from another length. Project 006 is rejected. Finish and
+obtain approval of project 003 recovery before starting another project. Stop new
+repository research, skill/model installations and long audition compilations.
+Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
+ComfyUI environments plus polished articulated vectors, not empty gradients or
+pure SVG at the expense of art quality. No publishing without explicit approval.

@@ -1,3 +1,5 @@
+> **Rejected by the user.** Preserve for history only; do not use this preview as the channel style or narrator baseline. Project 003 recovery is the active production.
+
 # Quality Report — `006-studio-experiment-blink` (Experimental Studio Preview)
 
 ## 1. Purpose & Integrated Capabilities Verified

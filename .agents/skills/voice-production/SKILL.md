@@ -26,3 +26,16 @@ Qwen, standard Chatterbox and hybrid ONNX workers remain opt-in and isolated.
 ## Commercial License Rules
 - Approved offline models: **Kokoro-82M** (Apache-2.0 weights / MIT `kokoro-onnx`), **Chatterbox-Turbo-ONNX** (MIT + Apache-2.0 / CC0 / recorded custom reference), **Piper `en_US-libritts_r-medium`** (CC BY 4.0).
 - Never use consumer Edge TTS (`en-US-*`) for monetized commercial releases without paid Azure AI Speech S0, and never clone real creators' voices without explicit written permission.
+
+## Current recovery direction — user correction
+
+Candidate 06, Chatterbox Turbo ONNX Michael with
+`assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
+Do not substitute Puck, Ryan or another narrator without user approval. Permanent
+narrator approval remains separate. Produce complete approximately 30–45s stories
+unless clarity benefits from another length. Project 006 is rejected. Finish and
+obtain approval of project 003 recovery before starting another project. Stop new
+repository research, skill/model installations and long audition compilations.
+Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
+ComfyUI environments plus polished articulated vectors, not empty gradients or
+pure SVG at the expense of art quality. No publishing without explicit approval.
