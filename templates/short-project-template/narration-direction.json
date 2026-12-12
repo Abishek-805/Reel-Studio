@@ -1,6 +1,6 @@
 {
-  "voice": "chatterbox_michael",
-  "mood": "curiosity",
+  "voice": "inclusionAI/Ming-3.0-tts-0.5B",
+  "instruction": "<Topic-specific connected performance direction>",
   "cues": [
     {
       "beat": "hook",

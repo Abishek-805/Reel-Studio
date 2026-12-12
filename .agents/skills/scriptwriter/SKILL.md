@@ -5,18 +5,13 @@ description: Write clear, story-led edutainment scripts (25-120s topic-led; 30-4
 
 # Edutainment Scriptwriter & Storyboarder (UnknownEnergy V4)
 
-Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
+
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 75–100 words in 30–45 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+
+Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
 Use during Stages 3–8 (`project-brief.md`, `hooks.md`, `script.md`, `script.txt`, `storyboard.json`).
-
-## Story-Led Runtime & Pacing (Never Rush Clarity)
-Let comprehension and delight dictate video length — **never force a `~20s` cap or rigid 4-beat squeeze**:
-- **Simple surprising fact:** `25–40s`
-- **Animal abilities:** `40–60s`
-- **Scientific phenomenon / Human body / Nature:** `40–75s`
-- **Space mystery / Technology explanation:** `45–90s`
-- **Complex scientific concept:** `60–120s`
-- **Target cadence:** `~140–165 WPM` with `~10%` breathing room for visual demonstrations (`~115–155` spoken words for `30–45s`).
 
 ## Mandatory 8-Question Brief (`project-brief.md`)
 Before drafting a single line of voiceover, answer all 8 questions:

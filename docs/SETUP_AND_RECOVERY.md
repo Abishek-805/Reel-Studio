@@ -1,5 +1,12 @@
 # Setup & Recovery Guide — Viral Reel Studio
 
+## Approved Ming recovery
+
+Restore the original local .cache/ming-local folder including venv, weights and the pinned runtime, plus assets/voice-samples/studio-calibration/ming-match.wav from trusted local backup. Git excludes models and audio. Match production/voice-profile.json and its file hashes. The audition used a written prompt and seed. New takes add the approved WAV and transcript for speaker conditioning. No fixed speaker ID or exact acoustic match is implied.
+
+Run .venv/Scripts/python.exe scripts/voice_pipeline.py ming PROJECT after the first-watch review. On GPU failure close other GPU workloads and retry sequentially. After an interruption clear production.lock only after confirming the worker exited. Restore changed files from backup, never rewrite hashes to bypass validation. Preserve takes in separate version folders. Michael is archived in production/voice-michael-v1.json for historical records and explicit emergency approval only.
+
+
 ## 1. Verified Runtime Versions (Windows 11 · i5-13450HX · RTX 3050 4 GB · 16 GB RAM)
 - **Node.js / npm:** `v24.19.0` / `11.17.0`
 - **Remotion (`video-engine/`):** `4.0.549` (`@remotion/cli`, `@remotion/media`, `@remotion/captions`, `@remotion/three`, `@remotion/shapes`) + `three` / `@react-three/fiber`

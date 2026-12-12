@@ -5,7 +5,11 @@ description: Direct warm, curious, conversational edutainment narration (~140-16
 
 # Narration Direction (UnknownEnergy V4 · Curious Educator)
 
-Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
+
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 75–100 words in 30–45 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+
+Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
 Use alongside `scriptwriter` and `voice-production`.
 
@@ -24,6 +28,6 @@ Every cue object MUST document:
 7. `text` (strictly spoken words ONLY — verify NO emotion tags or parenthetical stage notes bleed into TTS unless intentionally validated native tokenizer cues like `[surprised]`)
 
 ## Supported Engine Controls & Clean Input Rules
-- Keep blocks coherent (`~1–2` sentences, `<= 22` words when targeting CPU Chatterbox to avoid EOS token truncation).
+- Keep blocks coherent (`~1–2` sentences, `<= 22` words per planning cue).
 - Write numbers phonetically (`five thousand degrees`, `nearly boiling water`, `two thirds`) so pronunciation never stumbles.
-- Use only genuinely supported engine settings (`Kokoro` per-cue `speed ~0.86–0.96`; `Chatterbox` reference, spoken phrasing and pause_after only). Never pretend speed tweaks create emotional range by themselves — **write conversational emotional rhythm into the sentences first**.
+- Ming receives one instruction for the connected read. Cue emotion, pauses and stress are editorial notes. Check them against the recording.

@@ -54,3 +54,7 @@ video-engine/public/orbit-v1/*.png
 video-engine/public/tun-v1/
 projects/009-tardigrade-tun/audio/*.json
 projects/009-tardigrade-tun/technical.json
+
+projects/**/v*/cover*.png
+projects/**/v*/audio/raw.json
+projects/**/v*/audio/aligned.json

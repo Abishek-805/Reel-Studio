@@ -10,7 +10,7 @@
 - **Story-led runtime** Start around 30-45 seconds. Follow the explanation.
 - **Music Mood:** `<curiosity | playful | wonder | mystery | dramatic>`
 - **Format:** `1080x1920` (9:16), `30 FPS`, H.264 MP4, AAC stereo
-- **Narrator** Temporary Candidate 06 Michael
+- **Narrator** Approved local Ming
 - **Composition ID (Remotion):** `<PascalCaseCompositionId>` (`video-engine/src/projects/<NNN>-<slug>/`)
 - **Public Media Dir:** `video-engine/public/<slug>/`
 

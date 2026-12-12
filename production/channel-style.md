@@ -1,6 +1,10 @@
 # Channel Style Guide — UnknownEnergy (Viral Reel Studio V4 — Edutainment)
 
-Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
+
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 75–100 words in 30–45 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+
+Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
 ## 1. Identity, Audience & Mission
 - **Channel:** **UnknownEnergy** — animated **educational entertainment (edutainment)** in plain, warm, conversational English across Space, Animals, Human Body, Everyday Science, Physics, Chemistry, Nature, and Technology.
@@ -10,12 +14,12 @@ Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full b
 ## 2. Storytelling Grammar & Duration (Story-Driven)
 - **8-Question Pre-Script Brief:** Always define: (1) core idea in one simple sentence, (2) why it matters/surprises, (3) relatable starting connection, (4) everyday analogy + honest caveat, (5) unfamiliar concepts broken into bite-sized steps, (6) visual demonstrations showing cause & effect, (7) plain spoken tone with 10yo clarity check, (8) open loop / curiosity payoff.
 - **Adaptable Structures (`A`–`F`):** Choose **Everyday Mystery**, **Surprising Fact -> How?**, **Thought Experiment**, **Hidden Mechanism**, **Comparison Story**, or **Journey / Sequence** based on what teaches the subject clearest (`references/edutainment-research-v4.md`).
-- **Duration Ranges (Starting Guidelines):** `25–40s` simple facts, `40–60s` animal abilities, `40–75s` natural/scientific phenomena & human body, `45–90s` space mysteries & tech, `60–120s` complex ideas. Sweet spot for multi-step explanations: **`~30–45s`**, **`~140–165 WPM`** with **`~10%` breathing pauses** so viewers absorb visual reveals cleanly.
+- Prefer 30–45 seconds for one question. Allow longer explanations when necessary. Choose an adaptable structure and complete the eight-question brief.
 - **Plain Spoken English:** Keep technical jargon out of voiceover unless introduced intuitively alongside an everyday picture first (put optional secondary terms in YouTube descriptions/pinned comments).
 
 ## 3. Narrator Profile & Delivery
 - **Target Voice:** Enthusiastic, friendly, trustworthy storyteller who genuinely loves sharing fascinating discoveries — warm, crisp, approachable across ages, varied emphasis without shouting, fake suspense, or uniform robot cadence.
-- **Current temporary baseline:** Candidate 06, Chatterbox Turbo Michael, using `assets/voice-samples/chatterbox_michael_ref.wav`. Puck/Ryan experiments are not approved replacements. Permanent narrator selection still requires user approval.
+- Approved permanent narrator is local Ming.
 
 ## 4. Visual Storytelling & Educational Primitives (Remotion Primary)
 - **Purpose Over Decoration:** Every visual element introduces the subject, compares scale, demonstrates a physical/biological mechanism step-by-step, shows before/after or side-by-side contrast, or highlights a hidden detail.
@@ -28,11 +32,7 @@ Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full b
 
 ## Current recovery direction — user correction
 
-Candidate 06, Chatterbox Turbo ONNX Michael with
-`assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
-Do not substitute Puck, Ryan or another narrator without user approval. Permanent
-narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Keep calibration bounded to the authorized candidates.
+Ming is approved. Project 006 is rejected. Project 003 remains unapproved.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or
 pure SVG at the expense of art quality. No publishing without explicit approval.

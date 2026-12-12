@@ -43,6 +43,46 @@ class Gates(TestCase):
             with self.assertRaises(ValueError):
                 check_voice(valid|diff,dict(voice="a"),self.root)
 
+    def test_ming_lock_and_cache(self):
+        from short import ROOT
+        from unittest.mock import patch
+        profile = read(ROOT/"production/voice-profile.json")
+        direction = dict(voice=profile["id"], instruction="Warm", cues=[dict(text="Here")])
+        with patch("contract.digest", side_effect=lambda path: profile["reference_sha256"]
+                   if path==ROOT/profile["reference"] else profile["files"][path.relative_to(ROOT).as_posix()]):
+            check_voice(profile,direction)
+            for change in [dict(revision="wrong"),dict(seed=0),dict(settings={}),dict(files={})]:
+                with self.assertRaises(ValueError):
+                    check_voice(profile|change,direction)
+            with self.assertRaises(ValueError):
+                check_voice(profile,direction|dict(speed=2))
+        self.assertEqual(key(profile,direction),key(profile,direction|dict(cues=[dict(text="Here",start_s=1)])))
+        self.assertNotEqual(key(profile,direction),key(profile,direction|dict(instruction="Joy")))
+
+    def test_review_freshness(self):
+        from ming import review
+        from short import ROOT
+        sample = ROOT/"projects/009-tardigrade-tun/v3"
+        script = self.root/"script.txt"
+        script.write_bytes((sample/"script.txt").read_bytes())
+        notes = read(sample/"first-watch.json")
+        notes["script_hash"] = digest(script)
+        write(self.root/"first-watch.json",notes)
+        review(self.root)
+        script.write_text("New words")
+        with self.assertRaises(ValueError):
+            review(self.root)
+        notes["script_hash"] = digest(script)
+        notes["answers"]["subject"] = ""
+        write(self.root/"first-watch.json",notes)
+        with self.assertRaises(ValueError):
+            review(self.root)
+
+    def test_archived_voice(self):
+        from short import profile_for,ROOT
+        self.assertEqual(profile_for(ROOT/"projects/009-tardigrade-tun")["id"],"chatterbox_michael")
+        self.assertEqual(profile_for(self.root)["id"],"inclusionAI/Ming-3.0-tts-0.5B")
+
     def test_license(self):
         from contract import check_asset
         for file,license in [("absent.svg","Original"),("manifest.json","")]:

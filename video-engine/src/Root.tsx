@@ -1,3 +1,4 @@
+import {WaterBearV3} from "./projects/009-tardigrade-tun/v3/Film";
 import {WaterBear} from "./projects/009-tardigrade-tun/Film";
 import {OrbitalFreeFall} from "./projects/008-orbital-free-fall/Film";
 import { Composition } from "remotion";
@@ -19,6 +20,7 @@ import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="WaterBearV3" component={WaterBearV3} durationInFrames={939} fps={30} width={1080} height={1920} />
       <Composition id="WaterBear" component={WaterBear} durationInFrames={1068} fps={30} width={1080} height={1920} />
       <Composition id="OrbitalFreeFall" component={OrbitalFreeFall} durationInFrames={948} fps={30} width={1080} height={1920} />
       <Composition

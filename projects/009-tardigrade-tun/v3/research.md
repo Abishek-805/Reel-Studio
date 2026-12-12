@@ -1,0 +1,2 @@
+Read 12 December 2026. S1 Halberg et al. (2013) https://pmc.ncbi.nlm.nih.gov/articles/PMC3877342/ full paper. Figure 1, Table 1, Figure 3 and discussion. S2 https://pubmed.ncbi.nlm.nih.gov/36067153/ discusses stress-dependent protein behavior. The queue headline about water turning into glass conflates protein changes and water. Focus on the physical act of packing instead.
+C1 habitat detail. Carleton Microbial Life, https://serc.carleton.edu/microbelife/topics/tardigrade/index.html describes a water film on moss. The water boundary and time-lapse are schematic.

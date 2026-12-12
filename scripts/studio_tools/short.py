@@ -73,9 +73,18 @@ def tokens(s):
     return re.findall(r"[a-z0-9]+(?:'[a-z0-9]+)*", s.lower().replace("’", "'"))
 
 
+def profile_for(folder):
+    manifest = folder / "manifest.json"
+    if manifest.exists():
+        m = read(manifest)
+        if m.get("voice_profile_id") == "chatterbox_michael" and m.get("voice_hash"):
+            return read(ROOT / "production/voice-michael-v1.json")
+    return read(ROOT / "production/voice-profile.json")
+
+
 def plan(folder, alignment=None):
     config = read(folder / "narration-direction.json")
-    require(config["voice"] == "chatterbox_michael", "Check voice against the studio baseline")
+    require(config["voice"] == profile_for(folder)["id"], "Check voice against the studio baseline")
     cues = config["cues"]
     script = (folder / "script.txt").read_text(encoding="utf-8-sig")
     require(cues and tokens(script) and tokens(script) == tokens(" ".join(c["text"] for c in cues)), "Script and cues disagree")

@@ -154,19 +154,19 @@
     {
       "projectId": "009",
       "slug": "tardigrade-tun",
-      "title": "How a water bear packs itself away",
+      "title": "How does a water bear survive drying out?",
       "status": "Awaiting approval",
-      "currentVersion": "v2",
+      "currentVersion": "v3",
       "exportPath": null,
       "publicationStatus": "Unpublished",
       "folder": "projects/009-tardigrade-tun",
-      "compositionId": "WaterBear",
+      "compositionId": "WaterBearV3",
       "sourceIdea": "007",
-      "durationSeconds": 35.6,
+      "durationSeconds": 31.3,
       "approvalStatus": "Awaiting user listening and creative review",
-      "previewPath": "projects/009-tardigrade-tun/renders/review-v2.mp4",
-      "publishingPackage": "projects/009-tardigrade-tun/publishing.md",
-      "reviewPackage": "projects/009-tardigrade-tun/quality-report.md"
+      "previewPath": "projects/009-tardigrade-tun/renders/review-v3.mp4",
+      "publishingPackage": "projects/009-tardigrade-tun/v3/publishing.md",
+      "reviewPackage": "projects/009-tardigrade-tun/v3/quality-report.md"
     }
   ]
 }

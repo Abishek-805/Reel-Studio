@@ -1,0 +1,3 @@
+Draft A. When moss dries, where can a water bear go? It folds into a shape called a tun. Scientists tested its muscles and found that the shape helps it survive. When rain comes back, it can walk again.
+Draft B in script.txt wins. A introduces an unfamiliar name before explaining the problem and skips the observed survival difference. B builds a single question around the vanishing film of water. Show the tun visually and omit the statistic.
+First-watch review. The opening names the threat, the animal and wet moss appear together, leg movement leads to folding, and the test explains why it matters. Every necessary term is everyday English. Allow a beat for each movement. The final survivor answers the question without implying guaranteed survival or a sole mechanism.

@@ -1,0 +1,158 @@
+{
+  "voice": "inclusionAI/Ming-3.0-tts-0.5B",
+  "instruction": "Mature adult male American science narrator. Ask the first question with gentle curiosity. Connect the explanation in a warm, confident voice. Emphasize fewer softly, then let the final recovery feel quietly joyful.",
+  "cues": [
+    {
+      "text": "How does this tiny animal survive when its home dries out?",
+      "beat": "question",
+      "intent": "question",
+      "emotion": "warm curiosity",
+      "energy": "warm curiosity",
+      "emphasize": [
+        "home"
+      ],
+      "purpose": "follow the shrinking drop",
+      "visual_sync": "follow the shrinking drop",
+      "connection": "opening",
+      "pace": "natural",
+      "rhythm": "warm curiosity",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 0.02,
+      "end_s": 3.2
+    },
+    {
+      "text": "It's a water bear. It lives in the thin layer of water that coats this moss.",
+      "beat": "introduce",
+      "intent": "introduce",
+      "emotion": "close and friendly",
+      "energy": "close and friendly",
+      "emphasize": [
+        "water"
+      ],
+      "purpose": "follow its feet",
+      "visual_sync": "follow its feet",
+      "connection": "question",
+      "pace": "natural",
+      "rhythm": "close and friendly",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 3.98,
+      "end_s": 7.8
+    },
+    {
+      "text": "As the water disappears, the water bear pulls in its legs.",
+      "beat": "change",
+      "intent": "change",
+      "emotion": "concern",
+      "energy": "concern",
+      "emphasize": [
+        "legs"
+      ],
+      "purpose": "tuck legs",
+      "visual_sync": "tuck legs",
+      "connection": "introduce",
+      "pace": "natural",
+      "rhythm": "concern",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 8.36,
+      "end_s": 10.9
+    },
+    {
+      "text": "Then it uses its muscles to fold its body into a tiny bundle.",
+      "beat": "explain",
+      "intent": "explain",
+      "emotion": "quiet discovery",
+      "energy": "quiet discovery",
+      "emphasize": [
+        "fold"
+      ],
+      "purpose": "shorten body",
+      "visual_sync": "shorten body",
+      "connection": "change",
+      "pace": "natural",
+      "rhythm": "quiet discovery",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 11.8,
+      "end_s": 14.68
+    },
+    {
+      "text": "How do we know that helps?",
+      "beat": "turn",
+      "intent": "turn",
+      "emotion": "curious",
+      "energy": "curious",
+      "emphasize": [
+        "helps"
+      ],
+      "purpose": "compare shapes",
+      "visual_sync": "compare shapes",
+      "connection": "explain",
+      "pace": "natural",
+      "rhythm": "curious",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 15.78,
+      "end_s": 16.8
+    },
+    {
+      "text": "Scientists found that when those muscles couldn't work properly, fewer water bears survived.",
+      "beat": "evidence",
+      "intent": "evidence",
+      "emotion": "matter of fact",
+      "energy": "matter of fact",
+      "emphasize": [
+        "fewer"
+      ],
+      "purpose": "show failed folding",
+      "visual_sync": "show failed folding",
+      "connection": "turn",
+      "pace": "natural",
+      "rhythm": "matter of fact",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 17.76,
+      "end_s": 21.86
+    },
+    {
+      "text": "Now watch what happens when the water comes back.",
+      "beat": "anticipate",
+      "intent": "anticipate",
+      "emotion": "hopeful",
+      "energy": "hopeful",
+      "emphasize": [
+        "back"
+      ],
+      "purpose": "rain lands",
+      "visual_sync": "rain lands",
+      "connection": "evidence",
+      "pace": "natural",
+      "rhythm": "hopeful",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 22.86,
+      "end_s": 24.66
+    },
+    {
+      "text": "A surviving water bear slowly unfolds, stretches out its legs, and walks away.",
+      "beat": "answer",
+      "intent": "answer",
+      "emotion": "relieved smile",
+      "energy": "relieved smile",
+      "emphasize": [
+        "walks"
+      ],
+      "purpose": "grip and crawl",
+      "visual_sync": "grip and crawl",
+      "connection": "anticipate",
+      "pace": "natural",
+      "rhythm": "relieved smile",
+      "pause_after": 0,
+      "pause_note": "natural punctuation",
+      "start_s": 25.5,
+      "end_s": 29.94
+    }
+  ]
+}

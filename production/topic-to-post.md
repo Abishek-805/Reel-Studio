@@ -1,6 +1,6 @@
 # Topic to finished Short
 
-Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
 
 When asked to make a video about a topic, take responsibility for research, direction, production, revision and delivery. Default to English, UnknownEnergy, YouTube Shorts first with Reels and TikTok packaging. Choose routine creative details autonomously. Use [direction and timing examples](../references/short-form-direction.md) throughout and [production stages](production-workflow.md) for status changes. Project 003 remains unapproved and does not block other productions. Workflow maintenance and testing do not approve a film.
 
@@ -22,15 +22,26 @@ Before artwork, complete visual-bible.md and compare two scripts. Record evidenc
 
 ## Lock the performance before the edit
 
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 75–100 words in 30–45 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+
+Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
+
+Save the winner in script.txt and the alternate plus decision in first-watch.json. Record script_hash using (Get-FileHash "$p/script.txt").Hash.ToLower(). Answer all seven checks from a newcomer’s perspective. Is the opening immediate? Is the subject clear? Does each sentence lead to the next? Are unfamiliar terms explained? Is there time to absorb each idea? Can someone follow without pausing? Does the ending answer the opening? Rewrite any failures before recording. Record evidence for each answer. The automated check only verifies documentation and freshness.
+
+Use one natural acting instruction in narration-direction.json. Cue annotations guide the edit. Finish other GPU work before Ming and wait for it to exit before Whisper or rendering.
+
 ~~~powershell
+$env:HF_HUB_OFFLINE="1"
 & $py $tool plan $p
-& $py scripts/voice_pipeline.py chatterbox --ref-wav assets/voice-samples/chatterbox_michael_ref.wav --no-fallback --auto-wpm-min 0 --direction-json "$p/narration-direction.json" --name narration --out-dir $a --normalize --captions
-& $py $tool plan $p --alignment "$a/narration.alignment.json" --out "$p/beats-v1.json"
+& $py scripts/voice_pipeline.py ming $p
+if ($LASTEXITCODE) { throw "Ming failed" }
+& $py scripts/experimental_whisper.py --device cuda --audio "$p/audio/dry.wav" --script "$p/script.txt" --out "$p/audio/raw.json"
+& $py $tool plan $p --alignment "$p/audio/raw.json" --out "$p/beats-v1.json"
 ~~~
 
-Stop dependent commands on error and fix the cause. Review raw_words against the script, including substitutions, names and numbers even at high coverage. Distinguish ASR errors from missing audio. Listen and repair weak delivery per direction guide. Keep Michael unless explicitly changed. The generated beats provide measured phrase rate, gap and candidate accent frames. Inspect repeated accents manually. A gap includes both speech timing and inserted silence. Use the actual wave and picture to refine. Version all outputs on revision.
+Stop dependent commands on error and fix the cause. Review raw_words against the script, including substitutions, names and numbers even at high coverage. Distinguish ASR errors from missing audio. Listen and repair weak delivery per direction guide. Keep Ming unless explicitly changed. The generated beats provide measured phrase rate, gap and candidate accent frames. Inspect repeated accents manually. A gap includes both speech timing and inserted silence. Use the actual wave and picture to refine. Version all outputs on revision.
 
-Use production/voice-profile.json. Verify the reference hash and q8 graph hashes before synthesis. The Turbo CLI supports text, gaps and reference conditioning. There is no per-line emotion parameter. For measured CUDA placement use the existing isolated cu12 Python with scripts/experimental_onnx.py --direction-json PATH --out-dir NEW_FOLDER --no-profile --cpu-sessions embed_tokens. Align take.wav with scripts/experimental_whisper.py. Keep every raw output local. Preserve pre-edit voice and use a fresh folder on revision. Keep a script.homophones.json only for documented, individually checked same-sound spellings. Do not waive omitted words. Match normalized digits and percentages. Resolve detected mismatches before captioning.
+Use production/voice-profile.json. Preserve dry.wav and audio/ming.json. Repeat alignment and timing on any edited take and use that take for the mix. Keep every raw output local. Preserve pre-edit voice and use a fresh folder on revision. Keep a script.homophones.json only for documented, individually checked same-sound spellings. Do not waive omitted words. Match normalized digits and percentages. Resolve detected mismatches before captioning.
 
 Using the main venv run scripts/studio_tools/performance.py AUDIO RAW_ALIGNMENT DIRECTION OUTPUT on the dry and encoded tracks after adding measured start_s and end_s to each cue. Use time-coded observations, the waveform and a local listener when available. Unknown subjective voice properties stay unverified. Limit corrections to two.
 
@@ -44,7 +55,7 @@ Set $frames to the actual integer frame count including the final readable hold.
 
 ~~~powershell
 & $py $tool board "$p/storyboard.json" $frames
-& $py scripts/sound_design.py --narration "$a/narration.wav" --duration ($frames / 30) --mood curiosity --cues "$p/sfx_cues.json" --out "$a/master_audio.wav"
+& $py scripts/sound_design.py --narration "$p/audio/dry.wav" --duration ($frames / 30) --mood curiosity --cues "$p/sfx_cues.json" --out "$a/master_audio.wav"
 Push-Location video-engine
 npm run lint
 npx remotion compositions

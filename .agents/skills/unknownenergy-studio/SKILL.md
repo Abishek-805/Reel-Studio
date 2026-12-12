@@ -1,11 +1,15 @@
 ---
 name: unknownenergy-studio
-description: Master studio coordinator for UnknownEnergy animated science Shorts and Reels (1080x1920, 30 FPS). Routes studio direction, scientific fact verification, hook scoring, V4 edutainment storytelling, multi-pass SVG craft, organic character rigging, offline local narration (Kokoro/Chatterbox/Piper), motion design craft, topic-matched sound design, deterministic audits, and human-gated publishing.
+description: Master studio coordinator for UnknownEnergy animated science Shorts and Reels (1080x1920, 30 FPS). Routes studio direction, scientific fact verification, hook scoring, V4 edutainment storytelling, multi-pass SVG craft, organic character rigging, offline local narration (Ming), motion design craft, topic-matched sound design, deterministic audits, and human-gated publishing.
 ---
 
 # UnknownEnergy Studio — Master Coordinator
 
-Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
+
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 75–100 words in 30–45 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+
+Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
 This master skill coordinates all specialist skills inside Viral Reel Studio without creating conflicting workflows, paid API dependencies, or duplicate pipelines. Follow `create-short` for the full 17-stage edutainment production checklist.
 
@@ -19,7 +23,7 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
 | **4. Vector Artwork & Palette Craft** | `draw-better-svg` + `visual-director` + `comfyui-art` | 4-pass construction (solids -> cross-contours -> warm light / cool shadow), `audit_svg.py` / `path_audit.py` |
 | **5. Character Animation & Rigging** | `animation-2d` + `SvgCharacterRig.tsx` (+ `animation-3d` selective) | Adapted from `svg-character-animator`: `Idle×Morph` blend (`0.1` over `40%` sine), `50% 100%` pivots, face-group sync, joint arcs |
 | **6. Video Production & Compositing** | `remotion-best-practices` (`remotion-markup`, `remotion-render`) & HyperFrames | Audio is clock; cue timestamps drive React visuals inside `video-engine/` (`--concurrency=2`) |
-| **7. Expressive Local Narration** | `narration-direction` + `voice-production` (`scripts/voice_pipeline.py`) | Preserve CPU Kokoro/Chatterbox/Piper; opt-in experimental engines remain isolated. Raw completeness before reconciliation; human narrator approval |
+| **7. Expressive Local Narration** | `narration-direction` + `voice-production` (`scripts/voice_pipeline.py`) | Run approved Ming locally on GPU. Raw completeness before reconciliation; separate listening review |
 | **8. Editing Rhythm & Sound Design** | `motion-design-craft` + `sound-design` (`scripts/sound_design.py --mood`) + `captions` | Cut on action, exits ~70% faster than entrances, anti-AI-slop rules, `-16 LUFS` voice + mood-matched ducked BGM |
 | **9. Quality Control & Security Gate** | `video-quality-check` + `scripts/studio_tools/audit_studio_project.mjs` | Child/Student/Adult comprehension + 15-criterion scorecard + zero `Math.random()` + `ffprobe` + PNG frame inspection |
 | **10. Publishing & Studio Management** | `production/production-queue.json` + `publishing.md` | Never auto-publish; copy to `exports/` or mark `Published` strictly after explicit human confirmation |
@@ -59,11 +63,7 @@ marketing stakes/numbers, document the editorial reason and use scriptcheck
 
 ## Current recovery direction — user correction
 
-Candidate 06, Chatterbox Turbo ONNX Michael with
-`assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
-Do not substitute Puck, Ryan or another narrator without user approval. Permanent
-narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Keep calibration bounded to the authorized candidates.
+Ming is approved. Project 006 is rejected. Project 003 remains unapproved.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or
 pure SVG at the expense of art quality. No publishing without explicit approval.

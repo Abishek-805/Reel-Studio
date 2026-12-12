@@ -1,0 +1,710 @@
+[
+  {
+    "start": 0,
+    "end": 1.5,
+    "words": [
+      {
+        "word": "How",
+        "start": 0.02,
+        "end": 0.3,
+        "probability": 0.9497
+      },
+      {
+        "word": "does",
+        "start": 0.3,
+        "end": 0.48,
+        "probability": 0.9951
+      },
+      {
+        "word": "this",
+        "start": 0.48,
+        "end": 0.7,
+        "probability": 0.9834
+      },
+      {
+        "word": "tiny",
+        "start": 0.7,
+        "end": 1.1,
+        "probability": 0.9956
+      },
+      {
+        "word": "animal",
+        "start": 1.1,
+        "end": 1.5,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "start": 1.5,
+    "end": 2.58,
+    "words": [
+      {
+        "word": "survive",
+        "start": 1.5,
+        "end": 1.94,
+        "probability": 0.998
+      },
+      {
+        "word": "when",
+        "start": 1.94,
+        "end": 2.2,
+        "probability": 0.9927
+      },
+      {
+        "word": "its",
+        "start": 2.2,
+        "end": 2.34,
+        "probability": 0.9502
+      },
+      {
+        "word": "home",
+        "start": 2.34,
+        "end": 2.58,
+        "probability": 0.9902
+      }
+    ]
+  },
+  {
+    "start": 2.58,
+    "end": 3.54,
+    "words": [
+      {
+        "word": "dries",
+        "start": 2.58,
+        "end": 2.92,
+        "probability": 0.9929
+      },
+      {
+        "word": "out?",
+        "start": 2.92,
+        "end": 3.2,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "start": 3.98,
+    "end": 5.16,
+    "words": [
+      {
+        "word": "It's",
+        "start": 3.98,
+        "end": 4.2,
+        "probability": 0.9446
+      },
+      {
+        "word": "a",
+        "start": 4.2,
+        "end": 4.3,
+        "probability": 0.9971
+      },
+      {
+        "word": "water",
+        "start": 4.3,
+        "end": 4.6,
+        "probability": 0.9526
+      },
+      {
+        "word": "bear.",
+        "start": 4.6,
+        "end": 4.82,
+        "probability": 0.9497
+      }
+    ]
+  },
+  {
+    "start": 5.22,
+    "end": 5.82,
+    "words": [
+      {
+        "word": "It",
+        "start": 5.22,
+        "end": 5.42,
+        "probability": 0.9946
+      },
+      {
+        "word": "lives",
+        "start": 5.42,
+        "end": 5.64,
+        "probability": 0.9971
+      },
+      {
+        "word": "in",
+        "start": 5.64,
+        "end": 5.82,
+        "probability": 0.998
+      }
+    ]
+  },
+  {
+    "start": 5.82,
+    "end": 6.84,
+    "words": [
+      {
+        "word": "the",
+        "start": 5.82,
+        "end": 5.96,
+        "probability": 0.9722
+      },
+      {
+        "word": "thin",
+        "start": 5.96,
+        "end": 6.16,
+        "probability": 0.9971
+      },
+      {
+        "word": "layer",
+        "start": 6.16,
+        "end": 6.4,
+        "probability": 0.9961
+      },
+      {
+        "word": "of",
+        "start": 6.4,
+        "end": 6.58,
+        "probability": 0.998
+      },
+      {
+        "word": "water",
+        "start": 6.58,
+        "end": 6.84,
+        "probability": 0.9956
+      }
+    ]
+  },
+  {
+    "start": 6.84,
+    "end": 8.14,
+    "words": [
+      {
+        "word": "that",
+        "start": 6.84,
+        "end": 7.06,
+        "probability": 0.9971
+      },
+      {
+        "word": "coats",
+        "start": 7.06,
+        "end": 7.28,
+        "probability": 0.999
+      },
+      {
+        "word": "this",
+        "start": 7.28,
+        "end": 7.56,
+        "probability": 0.9536
+      },
+      {
+        "word": "moss.",
+        "start": 7.56,
+        "end": 7.8,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "start": 8.36,
+    "end": 9.62,
+    "words": [
+      {
+        "word": "As",
+        "start": 8.36,
+        "end": 8.62,
+        "probability": 0.9971
+      },
+      {
+        "word": "the",
+        "start": 8.62,
+        "end": 8.78,
+        "probability": 0.9897
+      },
+      {
+        "word": "water",
+        "start": 8.78,
+        "end": 8.98,
+        "probability": 0.9995
+      },
+      {
+        "word": "disappears,",
+        "start": 8.98,
+        "end": 9.44,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "start": 9.62,
+    "end": 10.08,
+    "words": [
+      {
+        "word": "the",
+        "start": 9.62,
+        "end": 9.68,
+        "probability": 0.9946
+      },
+      {
+        "word": "water",
+        "start": 9.68,
+        "end": 9.88,
+        "probability": 0.9951
+      },
+      {
+        "word": "bear",
+        "start": 9.88,
+        "end": 10.08,
+        "probability": 0.9946
+      }
+    ]
+  },
+  {
+    "start": 10.08,
+    "end": 11.24,
+    "words": [
+      {
+        "word": "pulls",
+        "start": 10.08,
+        "end": 10.32,
+        "probability": 0.9971
+      },
+      {
+        "word": "in",
+        "start": 10.32,
+        "end": 10.5,
+        "probability": 0.9688
+      },
+      {
+        "word": "its",
+        "start": 10.5,
+        "end": 10.64,
+        "probability": 0.9946
+      },
+      {
+        "word": "legs.",
+        "start": 10.64,
+        "end": 10.9,
+        "probability": 0.9976
+      }
+    ]
+  },
+  {
+    "start": 11.8,
+    "end": 12.62,
+    "words": [
+      {
+        "word": "Then",
+        "start": 11.8,
+        "end": 12.06,
+        "probability": 0.9854
+      },
+      {
+        "word": "it",
+        "start": 12.06,
+        "end": 12.16,
+        "probability": 0.8477
+      },
+      {
+        "word": "uses",
+        "start": 12.16,
+        "end": 12.36,
+        "probability": 0.9976
+      },
+      {
+        "word": "its",
+        "start": 12.36,
+        "end": 12.62,
+        "probability": 0.9917
+      }
+    ]
+  },
+  {
+    "start": 12.62,
+    "end": 13.36,
+    "words": [
+      {
+        "word": "muscles",
+        "start": 12.62,
+        "end": 12.96,
+        "probability": 0.9883
+      },
+      {
+        "word": "to",
+        "start": 12.96,
+        "end": 13.18,
+        "probability": 0.999
+      },
+      {
+        "word": "fold",
+        "start": 13.18,
+        "end": 13.36,
+        "probability": 0.9961
+      }
+    ]
+  },
+  {
+    "start": 13.36,
+    "end": 14.02,
+    "words": [
+      {
+        "word": "its",
+        "start": 13.36,
+        "end": 13.56,
+        "probability": 0.9834
+      },
+      {
+        "word": "body",
+        "start": 13.56,
+        "end": 13.82,
+        "probability": 0.9985
+      },
+      {
+        "word": "into",
+        "start": 13.82,
+        "end": 14.02,
+        "probability": 0.9927
+      }
+    ]
+  },
+  {
+    "start": 14.02,
+    "end": 15.02,
+    "words": [
+      {
+        "word": "a",
+        "start": 14.02,
+        "end": 14.18,
+        "probability": 0.9941
+      },
+      {
+        "word": "tiny",
+        "start": 14.18,
+        "end": 14.42,
+        "probability": 0.9995
+      },
+      {
+        "word": "bundle.",
+        "start": 14.42,
+        "end": 14.68,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "start": 15.78,
+    "end": 16.24,
+    "words": [
+      {
+        "word": "How",
+        "start": 15.78,
+        "end": 16.02,
+        "probability": 0.9961
+      },
+      {
+        "word": "do",
+        "start": 16.02,
+        "end": 16.12,
+        "probability": 0.9951
+      },
+      {
+        "word": "we",
+        "start": 16.12,
+        "end": 16.24,
+        "probability": 0.9985
+      }
+    ]
+  },
+  {
+    "start": 16.24,
+    "end": 17.14,
+    "words": [
+      {
+        "word": "know",
+        "start": 16.24,
+        "end": 16.36,
+        "probability": 0.9995
+      },
+      {
+        "word": "that",
+        "start": 16.36,
+        "end": 16.5,
+        "probability": 0.9922
+      },
+      {
+        "word": "helps?",
+        "start": 16.5,
+        "end": 16.8,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "start": 17.76,
+    "end": 18.6,
+    "words": [
+      {
+        "word": "Scientists",
+        "start": 17.76,
+        "end": 18.08,
+        "probability": 0.9937
+      },
+      {
+        "word": "found",
+        "start": 18.08,
+        "end": 18.42,
+        "probability": 0.9878
+      },
+      {
+        "word": "that",
+        "start": 18.42,
+        "end": 18.6,
+        "probability": 0.9868
+      }
+    ]
+  },
+  {
+    "start": 18.6,
+    "end": 19.18,
+    "words": [
+      {
+        "word": "when",
+        "start": 18.6,
+        "end": 18.72,
+        "probability": 0.9854
+      },
+      {
+        "word": "those",
+        "start": 18.72,
+        "end": 18.9,
+        "probability": 0.9868
+      },
+      {
+        "word": "muscles",
+        "start": 18.9,
+        "end": 19.18,
+        "probability": 0.9878
+      }
+    ]
+  },
+  {
+    "start": 19.18,
+    "end": 20.5,
+    "words": [
+      {
+        "word": "couldn't",
+        "start": 19.18,
+        "end": 19.48,
+        "probability": 0.9934
+      },
+      {
+        "word": "work",
+        "start": 19.48,
+        "end": 19.68,
+        "probability": 0.999
+      },
+      {
+        "word": "properly,",
+        "start": 19.68,
+        "end": 20.16,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "start": 20.66,
+    "end": 22.2,
+    "words": [
+      {
+        "word": "fewer",
+        "start": 20.66,
+        "end": 20.86,
+        "probability": 0.9995
+      },
+      {
+        "word": "water",
+        "start": 20.86,
+        "end": 21.22,
+        "probability": 0.9985
+      },
+      {
+        "word": "bears",
+        "start": 21.22,
+        "end": 21.42,
+        "probability": 0.958
+      },
+      {
+        "word": "survived.",
+        "start": 21.42,
+        "end": 21.86,
+        "probability": 0.9971
+      }
+    ]
+  },
+  {
+    "start": 22.86,
+    "end": 23.7,
+    "words": [
+      {
+        "word": "Now",
+        "start": 22.86,
+        "end": 23.08,
+        "probability": 0.98
+      },
+      {
+        "word": "watch",
+        "start": 23.08,
+        "end": 23.26,
+        "probability": 0.7734
+      },
+      {
+        "word": "what",
+        "start": 23.26,
+        "end": 23.44,
+        "probability": 0.998
+      },
+      {
+        "word": "happens",
+        "start": 23.44,
+        "end": 23.7,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "start": 23.7,
+    "end": 25.0,
+    "words": [
+      {
+        "word": "when",
+        "start": 23.7,
+        "end": 23.88,
+        "probability": 0.9966
+      },
+      {
+        "word": "the",
+        "start": 23.88,
+        "end": 23.98,
+        "probability": 0.9707
+      },
+      {
+        "word": "water",
+        "start": 23.98,
+        "end": 24.14,
+        "probability": 0.9995
+      },
+      {
+        "word": "comes",
+        "start": 24.14,
+        "end": 24.36,
+        "probability": 0.9976
+      },
+      {
+        "word": "back.",
+        "start": 24.36,
+        "end": 24.66,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "start": 25.5,
+    "end": 26.64,
+    "words": [
+      {
+        "word": "A",
+        "start": 25.5,
+        "end": 25.74,
+        "probability": 0.9897
+      },
+      {
+        "word": "surviving",
+        "start": 25.74,
+        "end": 26.1,
+        "probability": 0.9995
+      },
+      {
+        "word": "water",
+        "start": 26.1,
+        "end": 26.44,
+        "probability": 0.9966
+      },
+      {
+        "word": "bear",
+        "start": 26.44,
+        "end": 26.64,
+        "probability": 0.9966
+      }
+    ]
+  },
+  {
+    "start": 26.64,
+    "end": 27.86,
+    "words": [
+      {
+        "word": "slowly",
+        "start": 26.64,
+        "end": 27.02,
+        "probability": 0.9985
+      },
+      {
+        "word": "unfolds,",
+        "start": 27.02,
+        "end": 27.52,
+        "probability": 0.999
+      }
+    ]
+  },
+  {
+    "start": 28.12,
+    "end": 29.3,
+    "words": [
+      {
+        "word": "stretches",
+        "start": 28.12,
+        "end": 28.5,
+        "probability": 0.999
+      },
+      {
+        "word": "out",
+        "start": 28.5,
+        "end": 28.74,
+        "probability": 0.9951
+      },
+      {
+        "word": "its",
+        "start": 28.74,
+        "end": 28.92,
+        "probability": 0.9966
+      },
+      {
+        "word": "legs,",
+        "start": 28.92,
+        "end": 29.16,
+        "probability": 0.9995
+      }
+    ]
+  },
+  {
+    "start": 29.3,
+    "end": 30.28,
+    "words": [
+      {
+        "word": "and",
+        "start": 29.3,
+        "end": 29.4,
+        "probability": 0.9976
+      },
+      {
+        "word": "walks",
+        "start": 29.4,
+        "end": 29.62,
+        "probability": 0.9976
+      },
+      {
+        "word": "away.",
+        "start": 29.62,
+        "end": 29.94,
+        "probability": 0.9995
+      }
+    ]
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "leaf": {
+    "path": "video-engine/public/tun-v1/dew.png",
+    "license": "DreamShaper 8 image output, local permissions archive experiments/cinematic-v1/dreamshaper-permissions.json",
+    "seed": 90421,
+    "source": "comfy-dew-9ae8d1e9 in assets/assets-manifest.json"
+  },
+  "rig": {
+    "path": "video-engine/src/projects/009-tardigrade-tun/Bear.tsx",
+    "license": "Original studio illustration"
+  },
+  "audio": {
+    "path": "video-engine/public/tun-v3/master.wav",
+    "license": "Original procedural mix and approved local Ming"
+  },
+  "habitat": {
+    "path": "video-engine/src/projects/009-tardigrade-tun/Habitat.tsx",
+    "license": "Original studio artwork"
+  },
+  "edit": {
+    "path": "projects/009-tardigrade-tun/v3/audio/edit.wav",
+    "license": "Studio Ming narration, pauses only"
+  }
+}

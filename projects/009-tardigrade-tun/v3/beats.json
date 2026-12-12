@@ -1,0 +1,118 @@
+[
+  {
+    "beat": "question",
+    "startFrame": 1,
+    "endFrame": 96,
+    "accents": [
+      {
+        "word": "home",
+        "frame": 70
+      }
+    ],
+    "measuredGap": 0.78,
+    "wpm": 208,
+    "action": "follow the shrinking drop"
+  },
+  {
+    "beat": "introduce",
+    "startFrame": 119,
+    "endFrame": 234,
+    "accents": [
+      {
+        "word": "water",
+        "frame": 129
+      },
+      {
+        "word": "water",
+        "frame": 197
+      }
+    ],
+    "measuredGap": 0.56,
+    "wpm": 251,
+    "action": "follow its feet"
+  },
+  {
+    "beat": "change",
+    "startFrame": 251,
+    "endFrame": 327,
+    "accents": [
+      {
+        "word": "legs",
+        "frame": 319
+      }
+    ],
+    "measuredGap": 0.9,
+    "wpm": 260,
+    "action": "tuck legs"
+  },
+  {
+    "beat": "explain",
+    "startFrame": 354,
+    "endFrame": 441,
+    "accents": [
+      {
+        "word": "fold",
+        "frame": 395
+      }
+    ],
+    "measuredGap": 1.1,
+    "wpm": 271,
+    "action": "shorten body"
+  },
+  {
+    "beat": "turn",
+    "startFrame": 473,
+    "endFrame": 504,
+    "accents": [
+      {
+        "word": "helps",
+        "frame": 495
+      }
+    ],
+    "measuredGap": 0.96,
+    "wpm": 353,
+    "action": "compare shapes"
+  },
+  {
+    "beat": "evidence",
+    "startFrame": 533,
+    "endFrame": 656,
+    "accents": [
+      {
+        "word": "fewer",
+        "frame": 620
+      }
+    ],
+    "measuredGap": 1.0,
+    "wpm": 190,
+    "action": "show failed folding"
+  },
+  {
+    "beat": "anticipate",
+    "startFrame": 686,
+    "endFrame": 740,
+    "accents": [
+      {
+        "word": "back",
+        "frame": 731
+      }
+    ],
+    "measuredGap": 0.84,
+    "wpm": 300,
+    "action": "rain lands"
+  },
+  {
+    "beat": "answer",
+    "startFrame": 765,
+    "endFrame": 899,
+    "accents": [
+      {
+        "word": "walks",
+        "frame": 882
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 176,
+    "action": "grip and crawl"
+  }
+]

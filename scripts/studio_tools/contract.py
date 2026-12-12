@@ -4,7 +4,7 @@ import hashlib
 import json
 import sys
 import subprocess
-from short import ROOT, read, write, require, plan, board_check, tokens
+from short import ROOT, read, write, require, plan, board_check, tokens, profile_for
 
 
 def digest(file):
@@ -13,6 +13,9 @@ def digest(file):
 
 
 def key(profile,direction):
+    if isinstance(profile,dict) and profile.get("runtime_revision"):
+        direction = dict(direction, cues=[{k:v for k,v in c.items() if k not in ("start_s","end_s")}
+                                          for c in direction["cues"]])
     return hashlib.sha256(json.dumps([profile,direction],sort_keys=True).encode()).hexdigest()
 
 
@@ -21,6 +24,14 @@ def check_voice(profile, direction, root=ROOT):
     require(profile["id"]==direction["voice"],"Voice change requires approval")
     require(digest(root/profile["reference"])==profile["reference_sha256"],"Reference changed")
     require(not profile["cloud"],"Local only")
+    if profile["id"] == "inclusionAI/Ming-3.0-tts-0.5B" or profile.get("runtime_revision"):
+        lock = hashlib.sha256(json.dumps(profile,sort_keys=True).encode()).hexdigest()
+        require(lock == "0d7517dc7e100d18a2bc09c95880a4cd15c9a7c8dcbd602879602235f4841aed",
+                "Ming configuration changed. Restore approved profile.")
+        require(set(direction)=={"voice","cues","instruction"} and direction["instruction"].strip()
+                and "<" not in direction["instruction"],"Provide Ming direction without control overrides")
+        for path, expected in profile["files"].items():
+            require(digest(root/path)==expected,"Ming file changed: "+path)
     if profile.get("revision_method"):
         fingerprint=hashlib.sha256()
         for file in sorted((root/"assets/models/chatterbox-turbo-onnx/onnx").glob("*quantized.onnx*")):
@@ -69,7 +80,7 @@ def inputs(folder,m):
                                    "assets-manifest.json","sfx_cues.json","claim-verification.md"]]
     files.extend(ROOT/a["path"] for a in assets.values())
     files.extend(ROOT/m["artifact_paths"][name] for name in ("dry","mix","captions"))
-    files.extend(sorted((ROOT/"video-engine/src/projects"/folder.name).glob("*.*")))
+    files.extend(sorted((ROOT/"video-engine/src/projects"/m.get("source_dir",folder.name)).glob("*.*")))
     return key([digest(f) for f in files],[m["composition_id"],m["duration_s"],m["fps"]])
 
 
@@ -81,7 +92,13 @@ def preflight(folder):
     file=folder/"manifest.json"
     m=read(file)
     direction=read(folder/"narration-direction.json")
-    profile=read(ROOT/"production/voice-profile.json")
+    profile=profile_for(folder)
+    if profile.get("runtime_revision"):
+        from ming import review
+        review(folder)
+        receipt=read(folder/"audio/ming.json")
+        require(all(m[field]==receipt[field] for field in ("cache_key","script_hash","voice_hash")),
+                "Ming take receipt mismatch")
     check_voice(profile,direction)
     require(profile["id"]==m["voice_profile_id"],"Wrong voice")
     require(m["script_hash"]==digest(folder/"script.txt"),"Script changed")

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fx13",
+    "type": "ripple_ping",
+    "time_s": 0.43333333333333335,
+    "volume": 0.058
+  },
+  {
+    "id": "fx222",
+    "type": "spark_pop",
+    "time_s": 7.4,
+    "volume": 0.038
+  },
+  {
+    "id": "fx316",
+    "type": "soft_tap",
+    "time_s": 10.533333333333333,
+    "volume": 0.038
+  },
+  {
+    "id": "fx390",
+    "type": "whoosh",
+    "time_s": 13.0,
+    "volume": 0.038
+  },
+  {
+    "id": "fx434",
+    "type": "soft_tap",
+    "time_s": 14.466666666666667,
+    "volume": 0.038
+  },
+  {
+    "id": "fx527",
+    "type": "whoosh",
+    "time_s": 17.566666666666666,
+    "volume": 0.038
+  },
+  {
+    "id": "fx613",
+    "type": "soft_tap",
+    "time_s": 20.433333333333334,
+    "volume": 0.038
+  },
+  {
+    "id": "fx732",
+    "type": "ripple_ping",
+    "time_s": 24.4,
+    "volume": 0.058
+  },
+  {
+    "id": "fx747",
+    "type": "spark_pop",
+    "time_s": 24.9,
+    "volume": 0.038
+  },
+  {
+    "id": "fx871",
+    "type": "soft_tap",
+    "time_s": 29.033333333333335,
+    "volume": 0.038
+  },
+  {
+    "id": "fx896",
+    "type": "soft_tap",
+    "time_s": 29.866666666666667,
+    "volume": 0.038
+  }
+]

@@ -1,0 +1,446 @@
+{
+  "scenes": [
+    {
+      "startFrame": 0,
+      "endFrame": 115,
+      "startSec": 0.0,
+      "endSec": 3.8333333333333335,
+      "accentFrame": 70,
+      "accentWord": "home",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "walking in water",
+      "after": "follow the shrinking drop",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C1"
+      ],
+      "shot_size": "macro",
+      "camera": "push",
+      "action": "follow the shrinking drop",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx13"
+      ],
+      "transition": "push",
+      "narration_word_range": [
+        0,
+        11
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "walking in water",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 70,
+          "pose": "follow the shrinking drop",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 114,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 115,
+      "endFrame": 245,
+      "startSec": 3.8333333333333335,
+      "endSec": 8.166666666666666,
+      "accentFrame": 129,
+      "accentWord": "water",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "follow the shrinking drop",
+      "after": "follow its feet",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C1"
+      ],
+      "shot_size": "macro",
+      "camera": "track",
+      "action": "follow its feet",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx222"
+      ],
+      "transition": "track",
+      "narration_word_range": [
+        11,
+        27
+      ],
+      "keys": [
+        {
+          "frame": 115,
+          "pose": "follow the shrinking drop",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 129,
+          "pose": "follow its feet",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 244,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 245,
+      "endFrame": 347,
+      "startSec": 8.166666666666666,
+      "endSec": 11.566666666666666,
+      "accentFrame": 319,
+      "accentWord": "legs",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "follow its feet",
+      "after": "tuck legs",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C2"
+      ],
+      "shot_size": "macro",
+      "camera": "close",
+      "action": "tuck legs",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx316"
+      ],
+      "transition": "close",
+      "narration_word_range": [
+        27,
+        38
+      ],
+      "keys": [
+        {
+          "frame": 245,
+          "pose": "follow its feet",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 319,
+          "pose": "tuck legs",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 346,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 347,
+      "endFrame": 465,
+      "startSec": 11.566666666666666,
+      "endSec": 15.5,
+      "accentFrame": 395,
+      "accentWord": "fold",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "tuck legs",
+      "after": "shorten body",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C2"
+      ],
+      "shot_size": "macro",
+      "camera": "cutaway",
+      "action": "shorten body",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx390",
+        "fx434"
+      ],
+      "transition": "cutaway",
+      "narration_word_range": [
+        38,
+        51
+      ],
+      "keys": [
+        {
+          "frame": 347,
+          "pose": "tuck legs",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 395,
+          "pose": "shorten body",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 464,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 465,
+      "endFrame": 526,
+      "startSec": 15.5,
+      "endSec": 17.533333333333335,
+      "accentFrame": 495,
+      "accentWord": "helps",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "shorten body",
+      "after": "compare shapes",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C2"
+      ],
+      "shot_size": "macro",
+      "camera": "macro",
+      "action": "compare shapes",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [],
+      "transition": "macro",
+      "narration_word_range": [
+        51,
+        57
+      ],
+      "keys": [
+        {
+          "frame": 465,
+          "pose": "shorten body",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 495,
+          "pose": "compare shapes",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 525,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 526,
+      "endFrame": 680,
+      "startSec": 17.533333333333335,
+      "endSec": 22.666666666666668,
+      "accentFrame": 620,
+      "accentWord": "fewer",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "compare shapes",
+      "after": "show failed folding",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C4"
+      ],
+      "shot_size": "macro",
+      "camera": "match cut",
+      "action": "show failed folding",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx527",
+        "fx613"
+      ],
+      "transition": "match cut",
+      "narration_word_range": [
+        57,
+        70
+      ],
+      "keys": [
+        {
+          "frame": 526,
+          "pose": "compare shapes",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 620,
+          "pose": "show failed folding",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 679,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 680,
+      "endFrame": 758,
+      "startSec": 22.666666666666668,
+      "endSec": 25.266666666666666,
+      "accentFrame": 731,
+      "accentWord": "back",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "show failed folding",
+      "after": "rain lands",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C5"
+      ],
+      "shot_size": "macro",
+      "camera": "pull back",
+      "action": "rain lands",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx732",
+        "fx747"
+      ],
+      "transition": "pull back",
+      "narration_word_range": [
+        70,
+        79
+      ],
+      "keys": [
+        {
+          "frame": 680,
+          "pose": "show failed folding",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 731,
+          "pose": "rain lands",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 757,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    },
+    {
+      "startFrame": 758,
+      "endFrame": 939,
+      "startSec": 25.266666666666666,
+      "endSec": 31.3,
+      "accentFrame": 882,
+      "accentWord": "walks",
+      "focalSubject": "water bear",
+      "subject": "water bear",
+      "before": "rain lands",
+      "after": "grip and crawl",
+      "continuity": "faces right on moss",
+      "claim_ids": [
+        "C5"
+      ],
+      "shot_size": "macro",
+      "camera": "track",
+      "action": "grip and crawl",
+      "asset_ids": [
+        "leaf",
+        "rig",
+        "habitat"
+      ],
+      "caption_zone": [
+        82,
+        1250,
+        896,
+        1490
+      ],
+      "sfx_ids": [
+        "fx871",
+        "fx896"
+      ],
+      "transition": "track",
+      "narration_word_range": [
+        79,
+        92
+      ],
+      "keys": [
+        {
+          "frame": 758,
+          "pose": "rain lands",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 882,
+          "pose": "grip and crawl",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 938,
+          "pose": "settle",
+          "easeToNext": "smooth"
+        }
+      ]
+    }
+  ]
+}

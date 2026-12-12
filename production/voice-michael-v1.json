@@ -1,0 +1,28 @@
+{
+  "id": "chatterbox_michael",
+  "version": 1,
+  "status": "temporary",
+  "approved_example": null,
+  "model": "ResembleAI/chatterbox-turbo-ONNX",
+  "revision": "4fe1c5e7e15a3663f6d731fa562753ee429afec5da9e8520237801e421e591c1",
+  "revision_method": "SHA256 of concatenated binary SHA256 digests sorted by q8 graph and external data filenames",
+  "reference": "assets/voice-samples/chatterbox_michael_ref.wav",
+  "reference_sha256": "beb7946cfe798b11f47924858d7230e0e51b06f47041fbb2588e40487caaa935",
+  "rights": "MIT model / synthetic Kokoro am_michael Apache 2.0 source",
+  "seed": null,
+  "controls": [
+    "text",
+    "pause_after",
+    "reference",
+    "repetition_penalty"
+  ],
+  "sample_rate": 24000,
+  "processing": {
+    "dtype": "q8",
+    "tempo": 1,
+    "auto_wpm_min": 0,
+    "decoder": "greedy",
+    "repetition_penalty": 1.2
+  },
+  "cloud": false
+}

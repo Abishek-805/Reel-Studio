@@ -5,7 +5,7 @@ description: Generate lightweight SD 1.5 illustrations, LoRA style-consistent ar
 
 # ComfyUI Hybrid Art Pipeline (4 GB VRAM Optimized)
 
-Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
 
 Use this skill during Stage 6 (Animation Production) whenever bespoke painterly/illustrated backgrounds, textures, character reference sheets, or separated foreground/midground/background layers enrich a Remotion or HyperFrames Short.
 

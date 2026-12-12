@@ -1,6 +1,6 @@
 # Production Workflow — UnknownEnergy (`Viral Reel Studio` V4 — 17-Stage Edutainment Pipeline)
 
-Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the temporary Michael profile until a replacement is explicitly approved.
+Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
 
 ## 1. Queue Lifecycle Statuses (`production/production-queue.json`)
 `Idea` -> `Research` -> `Scripting` -> `Animation` -> `Rendering` -> `Quality review` -> `Awaiting approval` -> `Approved` -> `Published` -> `Archived`

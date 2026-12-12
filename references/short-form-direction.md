@@ -27,7 +27,7 @@ Build a full explanation between these moments. Keep condition and consequence c
 
 Speak to one curious friend. Mark one contrast per thought. Alternate connected clauses with a short observation. Keep “only” beside what it qualifies. Write out numbers and test proper names. Avoid a question at every line ending, stacked adjectives and fake gasps.
 
-Michael's wrapper consumes text and pause_after in seconds. Emotion, emphasis, purpose and rhythm guide writing and listening. The engine does not interpret them as acting instructions. Try 0–0.12 s added gap for connected thoughts, 0.18–0.32 s after a reversal and 0.35–0.55 s for a silent demonstration. Account for silence already inside the take. Adjust by ear. Keep the final pause zero and budget the visual tail in the edit.
+Ming receives the full script and one topic-specific performance instruction. Measure pauses before adding any space for a visual demonstration. Preserve the original take.
 
 Listen dry at normal speed before locking poses. Check first syllable, stress, question contour, breath, joins, names, repeated cadences and final consonant. If flat, rewrite around a stronger verb, move the contrast to the end or join fragments. Render changed blocks using the existing cache. Identical deterministic input can reproduce the same problem. If rushed, cut surplus words or extend the shot. If singsong, remove surplus questions. Compare just the offending passage in context. Re-align after changes. Listen again in the final mix and in mono. Mark unavailable listening pending. ASR cannot certify acting.
 
@@ -60,3 +60,9 @@ Equal gaps between positions read as constant speed, widening gaps as accelerati
 Check once muted, once audio-only and once combined. Caption meaningful phrases, usually 2–5 words and at most two lines. Keep articles with nouns and negatives with verbs. Start near 64–76 px at 1080 wide with contrasting stroke or scrim. Start within x 70–900 and y 220–1500. Protect the subject and check variable overlays. Move captions before shrinking. Avoid rapid flashing and duplicate platform captions.
 
 Record time, defect, fix and recheck. A weak first second calls for a clearer first image or verb. A confusing midpoint calls for an intermediate causal pose. A weak ending calls for a visible answer. With real analytics only, compare similar lengths, topics and time since publication on the same platform. Track viewed versus swiped, average duration, percentage watched, retention dips, shares and saves where available. Change one variable in the next comparable production.
+
+## Applying platform guidance
+
+Start with a visible event or question in the first second ([YouTube creator discussion](https://blog.youtube/creator-and-artist-stories/youtube-shorts-deep-dive/)). Compose vertically and keep essential motion and captions clear of controls ([TikTok creative guidance](https://ads.tiktok.com/resources/help/article/creative-best-practices), [Meta Reels](https://eventsmanager.facebook.com/business/ads/facebook-instagram-reels-ads)). These are creative starting points. Check the actual interface. Advertising results do not predict organic reach.
+
+Choose interpolation for the action ([Adobe keyframes](https://helpx.adobe.com/uk/after-effects/desktop/animate-in-after-effects/animation-keyframes/keyframe-interpolation.html)). In 009 v3 the droplet accelerates into contact at frame 732, the ripple expands over 17 frames, then the body opens. Set new contact frames from each story’s measured read.
