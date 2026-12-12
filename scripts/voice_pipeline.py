@@ -408,6 +408,7 @@ def transcribe_with_whisper(
         "duration": round(float(info.duration), 3),
         "segments": segments,
         "words": all_words,
+        "raw_words": raw_words,
         "completeness": completeness,
     }
 
@@ -528,6 +529,7 @@ def cmd_chatterbox(args: argparse.Namespace) -> None:
             language=args.language,
             script_text=text,
         )
+        (out_dir / f"{args.name}.alignment.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
         comp = result["completeness"]
         print(
             f"Completeness check: coverage={comp['coverage']:.1%}, "
@@ -535,7 +537,7 @@ def cmd_chatterbox(args: argparse.Namespace) -> None:
             f"missing_runs={comp['missing_runs']}, "
             f"repeated={comp['repeated_words']}"
         )
-        if comp["max_missing_run"] >= 3 or comp["coverage"] < 0.85:
+        if comp["max_missing_run"] or comp["coverage"] < 0.90 or comp["repeated_words"]:
             msg = (
                 f"[voice_pipeline] Incomplete narration detected "
                 f"(coverage={comp['coverage']:.1%}, missing={comp['missing_runs']})."
@@ -754,10 +756,11 @@ def build_parser() -> argparse.ArgumentParser:
     cb_cmd.add_argument("--dtype", default="q8", choices=["q8", "q4", "fp32"], help="Chatterbox ONNX precision")
     cb_cmd.add_argument("--repetition-penalty", type=float, default=1.2, help="Repetition penalty")
     cb_cmd.add_argument("--tempo", type=float, default=1.0, help="Subtle pitch-preserving atempo (1.00-1.07)")
-    cb_cmd.add_argument("--auto-wpm-min", type=float, default=160.0, help="Gentle auto-tempo target min WPM (0 disables)")
+    cb_cmd.add_argument("--auto-wpm-min", type=float, default=0.0, help="Gentle auto-tempo target min WPM (0 disables)")
     cb_cmd.add_argument("--no-trim", action="store_true", help="Disable edge silence trimming")
     cb_cmd.add_argument("--no-fallback", dest="fallback_kokoro", action="store_false", help="Disable Kokoro fallback")
-    cb_cmd.set_defaults(fallback_kokoro=True)
+    cb_cmd.add_argument("--fallback-kokoro", dest="fallback_kokoro", action="store_true", help="Explicitly allow a different voice")
+    cb_cmd.set_defaults(fallback_kokoro=False)
     cb_cmd.add_argument("--name", default="narration", help="Output filename stem")
     cb_cmd.add_argument("--out-dir", default="assets/audio", help="Output directory")
     cb_cmd.add_argument("--normalize", action="store_true", help="Normalize to -16 LUFS via FFmpeg")

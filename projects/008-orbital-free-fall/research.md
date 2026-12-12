@@ -1,0 +1,1 @@
+NASA Glenn, What is Microgravity? https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/ confirms the apple, shared fall and orbit.

@@ -5,6 +5,8 @@ description: Build deterministic, frame-synchronized 2D/2.5D vector animations, 
 
 # 2D & 2.5D Vector Animation Engineering
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use this skill when implementing scenes in `video-engine/src/` (Remotion) or `compositions/` (HyperFrames).
 
 ## Core Capabilities & Reusable Primitives

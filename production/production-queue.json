@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-12",
   "channelName": "UnknownEnergy",
   "allowedStatuses": [
     "Idea",
@@ -11,9 +11,10 @@
     "Awaiting approval",
     "Approved",
     "Published",
-    "Archived"
+    "Archived",
+    "Rejected"
   ],
-  "nextProjectId": 8,
+  "nextProjectId": 9,
   "projects": [
     {
       "projectId": "001",
@@ -35,7 +36,7 @@
       "slug": "octopus-three-hearts",
       "folder": "projects/002-octopus-three-hearts",
       "compositionId": "OctopusThreeHearts",
-      "title": "This Animal Has Three Hearts\u00e2\u20ac\u201dand One Stops When It Swims",
+      "title": "This Animal Has Three Heartsâ€”and One Stops When It Swims",
       "status": "Awaiting approval",
       "currentVersion": "v3",
       "approvalStatus": "Awaiting user approval",
@@ -73,7 +74,7 @@
       "recoveryEdition": {
         "version": "recovery-v1",
         "status": "Awaiting approval",
-        "narrator": "Candidate 06 \u2014 Chatterbox Turbo Michael",
+        "narrator": "Candidate 06 — Chatterbox Turbo Michael",
         "reference": "assets/voice-samples/chatterbox_michael_ref.wav",
         "durationSeconds": 31.5,
         "previousRendersPreserved": true,
@@ -133,6 +134,21 @@
       "status": "Idea",
       "currentVersion": null,
       "exportPath": null
+    },
+    {
+      "projectId": "008",
+      "slug": "orbital-free-fall",
+      "title": "Why astronauts float in space",
+      "status": "Awaiting approval",
+      "currentVersion": "v1",
+      "exportPath": null,
+      "publicationStatus": "Unpublished",
+      "folder": "projects/008-orbital-free-fall",
+      "compositionId": "OrbitalFreeFall",
+      "durationSeconds": 31.6,
+      "approvalStatus": "Awaiting user creative and listening review",
+      "previewPath": "projects/008-orbital-free-fall/renders/review-v1.mp4",
+      "publishingPackage": "projects/008-orbital-free-fall/publishing.md"
     }
   ]
 }

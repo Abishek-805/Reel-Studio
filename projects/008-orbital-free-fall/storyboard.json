@@ -1,0 +1,214 @@
+{
+  "project": "008-orbital-free-fall",
+  "fps": 30,
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.7666666666666666,
+      "accentFrame": 16,
+      "accentWord": "apple",
+      "focalSubject": "apple",
+      "before": "glove supports apple",
+      "after": "fingers open, wrist drops away",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "glove supports apple",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 16,
+          "pose": "apple",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 82,
+          "pose": "fingers open, wrist drops away"
+        }
+      ]
+    },
+    {
+      "startSec": 2.7666666666666666,
+      "endSec": 6.333333333333333,
+      "accentFrame": 163,
+      "accentWord": "astronaut",
+      "focalSubject": "astronaut",
+      "before": "visor turns",
+      "after": "legs drift and upper arm relaxes",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 83,
+          "pose": "visor turns",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 163,
+          "pose": "astronaut",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 189,
+          "pose": "legs drift and upper arm relaxes"
+        }
+      ]
+    },
+    {
+      "startSec": 6.333333333333333,
+      "endSec": 11.333333333333334,
+      "accentFrame": 242,
+      "accentWord": "apple",
+      "focalSubject": "gravity",
+      "before": "apple above cutaway floor",
+      "after": "gold pulls appear on fruit, body and hull",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 190,
+          "pose": "apple above cutaway floor",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 242,
+          "pose": "gravity",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 339,
+          "pose": "gold pulls appear on fruit, body and hull"
+        }
+      ]
+    },
+    {
+      "startSec": 11.333333333333334,
+      "endSec": 15.7,
+      "accentFrame": 365,
+      "accentWord": "together",
+      "focalSubject": "gap",
+      "before": "station descends",
+      "after": "steady gap marked above floor",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 340,
+          "pose": "station descends",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 365,
+          "pose": "gap",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 470,
+          "pose": "steady gap marked above floor"
+        }
+      ]
+    },
+    {
+      "startSec": 15.7,
+      "endSec": 18.666666666666668,
+      "accentFrame": 516,
+      "accentWord": "crash",
+      "focalSubject": "station",
+      "before": "panels above curved horizon",
+      "after": "pull points inward",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 471,
+          "pose": "panels above curved horizon",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 516,
+          "pose": "station",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 559,
+          "pose": "pull points inward"
+        }
+      ]
+    },
+    {
+      "startSec": 18.666666666666668,
+      "endSec": 24.666666666666668,
+      "accentFrame": 592,
+      "accentWord": "sideways",
+      "focalSubject": "path",
+      "before": "sideways tangent",
+      "after": "cyan orbit departs from tangent",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 560,
+          "pose": "sideways tangent",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 592,
+          "pose": "path",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 739,
+          "pose": "cyan orbit departs from tangent"
+        }
+      ]
+    },
+    {
+      "startSec": 24.666666666666668,
+      "endSec": 27.766666666666666,
+      "accentFrame": 810,
+      "accentWord": "around",
+      "focalSubject": "Earth",
+      "before": "orbital arc",
+      "after": "station rounds the globe",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 740,
+          "pose": "orbital arc",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 810,
+          "pose": "Earth",
+          "easeToNext": "linear"
+        },
+        {
+          "frame": 832,
+          "pose": "station rounds the globe"
+        }
+      ]
+    },
+    {
+      "startSec": 27.766666666666666,
+      "endSec": 31.6,
+      "accentFrame": 907,
+      "accentWord": "floating",
+      "focalSubject": "catch",
+      "before": "arm draws back",
+      "after": "palm arrives beneath fruit",
+      "continuity": "apple on right, cool rim and amber accents",
+      "keys": [
+        {
+          "frame": 833,
+          "pose": "arm draws back",
+          "easeToNext": "smooth"
+        },
+        {
+          "frame": 907,
+          "pose": "catch",
+          "easeToNext": "brake"
+        },
+        {
+          "frame": 947,
+          "pose": "palm arrives beneath fruit"
+        }
+      ]
+    }
+  ]
+}

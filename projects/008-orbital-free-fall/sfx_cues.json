@@ -1,0 +1,57 @@
+[
+  {
+    "time_s": 0.49,
+    "type": "soft_tap",
+    "volume": 0.15
+  },
+  {
+    "time_s": 4.1,
+    "type": "spark_pop",
+    "volume": 0.055
+  },
+  {
+    "time_s": 6.3,
+    "type": "whoosh",
+    "volume": 0.06
+  },
+  {
+    "time_s": 8.04,
+    "type": "ripple_ping",
+    "volume": 0.023
+  },
+  {
+    "time_s": 8.8,
+    "type": "ripple_ping",
+    "volume": 0.025
+  },
+  {
+    "time_s": 9.8,
+    "type": "ripple_ping",
+    "volume": 0.03
+  },
+  {
+    "time_s": 15.72,
+    "type": "whoosh",
+    "volume": 0.09
+  },
+  {
+    "time_s": 19.74,
+    "type": "whoosh",
+    "volume": 0.068
+  },
+  {
+    "time_s": 24.73,
+    "type": "tooth_chime",
+    "volume": 0.047
+  },
+  {
+    "time_s": 27.75,
+    "type": "whoosh",
+    "volume": 0.053
+  },
+  {
+    "time_s": 30.25,
+    "type": "soft_tap",
+    "volume": 0.17
+  }
+]

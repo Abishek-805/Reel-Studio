@@ -1,0 +1,7 @@
+# Review v1
+31.6 s at 30 fps, 948 frames, H.264 1080x1920, stereo AAC 48 kHz. Encoded audio -15.88 LUFS and -2.69 dBTP. Raw Whisper comparison matches all 84 words. No detector flags. ESLint and TypeScript passed. Evidence in .cache/orbit-qc and .cache/orbit-detail.png.
+
+Editorial assessment, no audience test. A child can follow the fruit. Students see the floor keep pace and the path bend. Adults get an idealized, time-compressed orbit. The station and Earth are not drawn to scale.
+
+1 Hook 5, glove pulls away. 2 Connection 5, familiar fruit. 3 Demonstration 4, simplified shared fall. 4 Cause 4, gold arrows and curved trail. 5 Language 5, orbit defined through action. 6 Tone 4 on script. 7 Pauses 4 on timing, listening pending. 8 Structure 5, mystery resolved. 9 Visual mechanism 4, cutaway and tangent. 10 Framing 4, corrected glove and horizon. 11 Type 4, platform overlay preview pending. 12 Captions 4, checked timing and sampled encoded frames. 13 Acting pending. 14 Mix measured, listening pending. 15 Payoff 4, catch returns to opening.
+Inspected full timeline at one-second intervals, additional contact and transition frames and full-size cover. No real-time listening claim. Review copy only.

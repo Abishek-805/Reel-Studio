@@ -1,0 +1,1 @@
+Candidate 06 Michael. Opening prediction, short reversal, shared fall, question, orbit, soft return. See script.txt, narration-direction.json and beats-v1.json. Original rate. No substitution or time stretch.

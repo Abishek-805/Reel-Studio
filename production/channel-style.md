@@ -1,5 +1,7 @@
 # Channel Style Guide — UnknownEnergy (Viral Reel Studio V4 — Edutainment)
 
+Read [topic-to-post](topic-to-post.md) and [direction guide](../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 ## 1. Identity, Audience & Mission
 - **Channel:** **UnknownEnergy** — animated **educational entertainment (edutainment)** in plain, warm, conversational English across Space, Animals, Human Body, Everyday Science, Physics, Chemistry, Nature, and Technology.
 - **Audience & Accessibility Rule:** Zero prior science background required. Explain clearly enough for an inquisitive **10-year-old** to grasp intuitively, while remaining respectful, accurate, and intriguing for teenagers and adults.
@@ -8,7 +10,7 @@
 ## 2. Storytelling Grammar & Duration (Story-Driven)
 - **8-Question Pre-Script Brief:** Always define: (1) core idea in one simple sentence, (2) why it matters/surprises, (3) relatable starting connection, (4) everyday analogy + honest caveat, (5) unfamiliar concepts broken into bite-sized steps, (6) visual demonstrations showing cause & effect, (7) plain spoken tone with 10yo clarity check, (8) open loop / curiosity payoff.
 - **Adaptable Structures (`A`–`F`):** Choose **Everyday Mystery**, **Surprising Fact -> How?**, **Thought Experiment**, **Hidden Mechanism**, **Comparison Story**, or **Journey / Sequence** based on what teaches the subject clearest (`references/edutainment-research-v4.md`).
-- **Duration Ranges (Starting Guidelines):** `25–40s` simple facts, `40–60s` animal abilities, `40–75s` natural/scientific phenomena & human body, `45–90s` space mysteries & tech, `60–120s` complex ideas. Sweet spot for multi-step explanations: **`~45–60s`**, **`~140–165 WPM`** with **`~10%` breathing pauses** so viewers absorb visual reveals cleanly.
+- **Duration Ranges (Starting Guidelines):** `25–40s` simple facts, `40–60s` animal abilities, `40–75s` natural/scientific phenomena & human body, `45–90s` space mysteries & tech, `60–120s` complex ideas. Sweet spot for multi-step explanations: **`~30–45s`**, **`~140–165 WPM`** with **`~10%` breathing pauses** so viewers absorb visual reveals cleanly.
 - **Plain Spoken English:** Keep technical jargon out of voiceover unless introduced intuitively alongside an everyday picture first (put optional secondary terms in YouTube descriptions/pinned comments).
 
 ## 3. Narrator Profile & Delivery
@@ -30,8 +32,7 @@ Candidate 06, Chatterbox Turbo ONNX Michael with
 `assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
 Do not substitute Puck, Ryan or another narrator without user approval. Permanent
 narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Finish and
-obtain approval of project 003 recovery before starting another project. Stop new
+unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Stop new
 repository research, skill/model installations and long audition compilations.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or

@@ -1,5 +1,7 @@
 # Production Workflow — UnknownEnergy (`Viral Reel Studio` V4 — 17-Stage Edutainment Pipeline)
 
+Read [topic-to-post](topic-to-post.md) and [direction guide](../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 ## 1. Queue Lifecycle Statuses (`production/production-queue.json`)
 `Idea` -> `Research` -> `Scripting` -> `Animation` -> `Rendering` -> `Quality review` -> `Awaiting approval` -> `Approved` -> `Published` -> `Archived`
 
@@ -7,7 +9,7 @@
 1. **Select Topic & Queue Init:** Pick topic in `production/production-queue.json`, create `projects/<NNN>-<slug>/` from `templates/short-project-template/`.
 2. **Gather Verified Scientific Research (`science-fact-check`):** Collect peer-reviewed, university, museum, or government sources (`research.md` + `claim-verification.md`).
 3. **8-Question Pre-Script Brief (`project-brief.md`):** Define core message, relatable entry point, analogy + caveat, concepts needing plain breakdown, visual demos, and curiosity payoff.
-4. **Select Storytelling Structure (`A`–`F`) & Story-Led Runtime:** Match structure (`Everyday Mystery`, `Fact -> How?`, `Thought Experiment`, `Hidden Mechanism`, `Comparison`, or `Sequence`) and runtime (`25–120s`, `~45–60s` typical) to comprehension needs.
+4. **Select Storytelling Structure (`A`–`F`) & Story-Led Runtime:** Match structure (`Everyday Mystery`, `Fact -> How?`, `Thought Experiment`, `Hidden Mechanism`, `Comparison`, or `Sequence`) and runtime (`25–120s`, `~30–45s` typical) to comprehension needs.
 5. **Explore Hooks (`hooks.md`):** Write `5+` distinct curiosity hooks (`2+` for revisions) avoiding cliché phrases (*"Did you know..."*, *"Have you ever wondered..."*).
 6. **Write Conversational Script (`script.md` & `script.txt`):** Friendly spoken language (`~140–165 WPM` pace budget + pauses), one concept per beat, child-intuitive without feeling juvenile.
 7. **Comprehension Audit Pre-Check:** Verify a 10yo, teen, and adult with zero background can follow the logic effortlessly and double-check scientific claims (`claim-verification.md`).

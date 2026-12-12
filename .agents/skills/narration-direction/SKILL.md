@@ -5,6 +5,8 @@ description: Direct warm, curious, conversational edutainment narration (~140-16
 
 # Narration Direction (UnknownEnergy V4 · Curious Educator)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use alongside `scriptwriter` and `voice-production`.
 
 ## Target UnknownEnergy Narrator Persona
@@ -24,4 +26,4 @@ Every cue object MUST document:
 ## Supported Engine Controls & Clean Input Rules
 - Keep blocks coherent (`~1–2` sentences, `<= 22` words when targeting CPU Chatterbox to avoid EOS token truncation).
 - Write numbers phonetically (`five thousand degrees`, `nearly boiling water`, `two thirds`) so pronunciation never stumbles.
-- Use only genuinely supported engine settings (`Kokoro` per-cue `speed ~0.86–0.96`; `Chatterbox` natural speaker reference prompt + verified tags). Never pretend speed tweaks create emotional range by themselves — **write conversational emotional rhythm into the sentences first**.
+- Use only genuinely supported engine settings (`Kokoro` per-cue `speed ~0.86–0.96`; `Chatterbox` reference, spoken phrasing and pause_after only). Never pretend speed tweaks create emotional range by themselves — **write conversational emotional rhythm into the sentences first**.

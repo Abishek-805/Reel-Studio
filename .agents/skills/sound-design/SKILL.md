@@ -5,6 +5,8 @@ description: Mix voice-first narration (~-16 LUFS), topic-matched music moods (c
 
 # Sound Design & Topic-Matched Mood Mixing (UnknownEnergy V4)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use during Stage 14 via `scripts/sound_design.py`.
 
 ## Topic-Matched Music Moods (Never One Dark Pad For Every Topic)
@@ -17,5 +19,5 @@ Select `--mood` intentionally to match the story's emotional energy:
 
 ## Mixing & Licensing Rules
 - **Narration Priority:** `-16 LUFS` voice clarity; gently duck BGM (`~16–22 dB` below narration via `sidechaincompress`), master peak `<= -1.0 dBTP` (`alimiter=limit=0.89`).
-- **Restrained Event SFX:** Trigger tactile SFX (`claw_snap`, `ice_crack`, `heartbeat`, `spark_pop`, `thermometer_chime`, `water_drip`, `whoosh`) strictly where an action happens on screen — never spam whooshes on every cut.
+- **Restrained Event SFX:** Trigger tactile SFX (`claw_snap`, `ice_crack`, `heartbeat`, `spark_pop`, `tooth_chime`, `ripple_ping`, `whoosh`) strictly where an action happens on screen — never spam whooshes on every cut.
 - **Original / Verified Free Audio:** `scripts/sound_design.py` generates pure synthesized stems cleanly (`CC0 / original workspace synthesis`); record any external stems in `assets-manifest.json`.

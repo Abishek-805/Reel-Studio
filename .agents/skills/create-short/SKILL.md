@@ -5,10 +5,12 @@ description: End-to-end 17-stage edutainment pipeline for /create-short [topic] 
 
 # Create Short — UnknownEnergy V4 Edutainment Pipeline
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Execute sequentially; never auto-publish or copy unapproved renders to `exports/`.
 
 ## Core V4 Mandate
-Make **zero-prior-knowledge edutainment**: clear and joyful for a **10-year-old** without ever feeling patronizing to teens or adults. Let explanation clarity dictate duration (**`25–120s` range; `~45–60s` typical sweet spot at `~140–165 WPM` with breathing pauses**). Never compress stories into rushed `~20s` recaps.
+Make **zero-prior-knowledge edutainment**: clear and joyful for a **10-year-old** without ever feeling patronizing to teens or adults. Let explanation clarity dictate duration (**`25–120s` range; `~30–45s` typical sweet spot at `~140–165 WPM` with breathing pauses**). Never compress stories into rushed `~20s` recaps.
 
 ## 17-Stage Workflow Checklist
 1. **Init & Queue (`production-queue.json`):** Scaffold `projects/<NNN>-<slug>/` from `templates/short-project-template/`.

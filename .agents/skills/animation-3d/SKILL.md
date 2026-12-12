@@ -5,6 +5,8 @@ description: Add lightweight, deterministic Three.js and React Three Fiber 3D an
 
 # Lightweight 3D Animation (`@remotion/three`)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use this skill only when 3D spatial rotation, anatomy, or geometry genuinely improves educational clarity over 2D/2.5D SVG.
 
 ## Hardware Guardrails (RTX 3050 4 GB VRAM · 16 GB RAM)

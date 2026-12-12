@@ -5,6 +5,8 @@ description: Analyze educational storytelling patterns, curiosity hooks, analogi
 
 # Edutainment Creative Research (UnknownEnergy V4)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use when calibrating storytelling clarity or exploring new categories (`references/edutainment-research-v4.md`).
 
 ## Creative & Pedagogical Reference Channels (Methodology Only)

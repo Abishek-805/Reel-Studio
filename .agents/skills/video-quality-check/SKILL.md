@@ -5,6 +5,8 @@ description: Verify Child/Student/Adult comprehension, 15-criterion creative sco
 
 # Video Quality Control & Verification (UnknownEnergy V4)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Never declare a video ready until **Comprehension Review**, **15-Criterion Creative Review**, and **Technical Verification** ALL pass.
 
 ## 1. Audience Comprehension Review (Mandatory)

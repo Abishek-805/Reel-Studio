@@ -7,7 +7,7 @@
     {
       "sceneId": "scene-1-hook",
       "startSec": 0.0,
-      "endSec": 3.5,
+      "endSec": null,
       "narration": "",
       "visualConcept": "",
       "animationType": "hybrid-comfyui-svg-parallax",
@@ -15,9 +15,24 @@
       "cameraMovement": "",
       "captionText": "",
       "transition": "",
-      "soundEffects": ["whoosh"],
+      "soundEffects": [],
       "assetRequirements": [],
-      "scientificAccuracyNotes": ""
+      "scientificAccuracyNotes": "",
+      "focalSubject": "",
+      "before": "",
+      "after": "",
+      "accentWord": "",
+      "accentFrame": null,
+      "keys": [
+        {
+          "frame": null,
+          "pose": "",
+          "easeToNext": "",
+          "secondaryAction": ""
+        }
+      ],
+      "silhouetteCheck": "",
+      "continuity": ""
     }
   ]
 }

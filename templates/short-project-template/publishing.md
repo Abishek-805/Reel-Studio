@@ -18,3 +18,10 @@
 - **YouTube Tags (comma-separated):** `tag one, tag two, tag three, UnknownEnergy, science shorts`
 - **Instagram Caption:** ...
 - **Suggested Pinned Comment:** ...
+
+## Cross-platform delivery
+- TikTok caption and relevant tags
+- Reels profile crop and opening line
+- MP4, cover PNG, timed subtitles and duration
+- Commercial rights, credits and platform disclosure review
+- Unpublished, awaiting approval

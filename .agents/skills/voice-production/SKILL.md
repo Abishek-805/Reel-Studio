@@ -5,6 +5,8 @@ description: Synthesize and verify local offline edutainment narration (Kokoro-8
 
 # Voice Production (UnknownEnergy V4 · Offline Reliability & Benchmarking)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Invoke via `.\.venv\Scripts\python.exe scripts\voice_pipeline.py`.
 
 Read the [local audio contract](references/local-audio-contract.md) for reusable
@@ -15,11 +17,11 @@ Qwen, standard Chatterbox and hybrid ONNX workers remain opt-in and isolated.
 - **Benchmarked Candidates (`45–60s` Full-Story Edutainment Testing):**
   - **Candidate H (`Kokoro-82M` CPU ONNX `am_liam`):** Apache-2.0 weights, `~1–5s` warm synthesis per cue (`~45s` cold model load), crisp US English, consistent tone across long `50s` stories.
   - **Candidate B (`Kokoro-82M` CPU ONNX `bm_fable`):** Apache-2.0 weights, `~1–5s` warm synthesis, warm expressive UK storytelling tone.
-  - **Candidate A (`Chatterbox-Turbo-ONNX q8` CPU + `ref_puck_8s.wav`):** MIT weights + Apache-2.0 ref; expressive timbre with `[surprised]` token, **slow on CPU (~6–10 min per ~9s chunk / ~30–45 min for a full 50s story)** — reserve for high-impact hooks or offline batch benchmarks unless GPU/faster inference is available, and always log measured runtime honestly.
+  - **Candidate A (`Chatterbox-Turbo-ONNX q8` CPU + `ref_puck_8s.wav`):** MIT weights + Apache-2.0 ref; expressive timbre with `[surprised]` token, **slow on CPU (~6–10 min per ~9s chunk / ~30–45 min for a full 50s story)** — historical benchmark only, do not switch narrators for hooks unless GPU/faster inference is available, and always log measured runtime honestly.
 - **No Unnecessary Model Downloads:** Only investigate additional free offline engines if benchmarked candidates fail genuine clarity/naturalness testing. Never finalize permanent channel voice without explicit human user approval.
 
 ## Mandatory Completeness & Audio Quality Guardrails
-1. **Raw Whisper Completeness Check (`verify_spoken_completeness`):** Runs BEFORE script-text reconciliation inside `voice_pipeline.py` so dropped sentences (`max_missing_run >= 3`), `< 85%` coverage, or garbled repetitions fail loudly instead of hiding behind fuzzy matching.
+1. **Raw Whisper Completeness Check (`verify_spoken_completeness`):** Runs BEFORE script-text reconciliation inside `voice_pipeline.py` so dropped sentences (`max_missing_run > 0`), `< 90%` coverage, or garbled repetitions fail loudly instead of hiding behind fuzzy matching.
 2. **Chatterbox Safety (`scripts/chatterbox_tts.py`):** Rejects cached chunks hitting `token_cap` without `STOP_SPEECH_TOKEN`, auto-splits long cues at sentence boundaries, caps runaway internal silences, and matches per-cue RMS cleanly.
 3. **Pronunciation & Pacing Check:** Measure spoken `WPM` across full voice track (`~140–165 WPM` sweet spot including story pauses) and inspect actual audible cues/captions before building visuals.
 
@@ -33,8 +35,7 @@ Candidate 06, Chatterbox Turbo ONNX Michael with
 `assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
 Do not substitute Puck, Ryan or another narrator without user approval. Permanent
 narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Finish and
-obtain approval of project 003 recovery before starting another project. Stop new
+unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Stop new
 repository research, skill/model installations and long audition compilations.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or

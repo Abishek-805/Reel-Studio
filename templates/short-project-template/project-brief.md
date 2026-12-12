@@ -7,10 +7,10 @@
 - **Status:** `Idea` *(Idea | Research | Scripting | Animation | Rendering | Quality review | Awaiting approval | Approved | Published | Archived)*
 - **Revision:** `v1`
 - **Selected Structure (`A`–`F`):** `<Structure Name>`
-- **Story-Led Target Runtime:** `~45–60s` *(Category guideline: 25–120s; ~140–165 WPM + ~10% visual pauses)*
+- **Story-led runtime** Start around 30-45 seconds. Follow the explanation.
 - **Music Mood:** `<curiosity | playful | wonder | mystery | dramatic>`
 - **Format:** `1080x1920` (9:16), `30 FPS`, H.264 MP4, AAC stereo
-- **Narrator:** `<Verified candidate + voice settings>`
+- **Narrator** Temporary Candidate 06 Michael
 - **Composition ID (Remotion):** `<PascalCaseCompositionId>` (`video-engine/src/projects/<NNN>-<slug>/`)
 - **Public Media Dir:** `video-engine/public/<slug>/`
 

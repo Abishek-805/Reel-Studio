@@ -1,9 +1,11 @@
 ---
 name: scriptwriter
-description: Write clear, story-led edutainment scripts (25-120s topic-led; 45-60s sweet spot) using an 8-question brief, 6 adaptable storytelling structures, everyday analogies, and zero-background accessibility for UnknownEnergy Shorts.
+description: Write clear, story-led edutainment scripts (25-120s topic-led; 30-45s sweet spot) using an 8-question brief, 6 adaptable storytelling structures, everyday analogies, and zero-background accessibility for UnknownEnergy Shorts.
 ---
 
 # Edutainment Scriptwriter & Storyboarder (UnknownEnergy V4)
+
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
 
 Use during Stages 3–8 (`project-brief.md`, `hooks.md`, `script.md`, `script.txt`, `storyboard.json`).
 
@@ -14,7 +16,7 @@ Let comprehension and delight dictate video length — **never force a `~20s` ca
 - **Scientific phenomenon / Human body / Nature:** `40–75s`
 - **Space mystery / Technology explanation:** `45–90s`
 - **Complex scientific concept:** `60–120s`
-- **Target cadence:** `~140–165 WPM` with `~10%` breathing room for visual demonstrations (`~115–155` spoken words for `45–60s`).
+- **Target cadence:** `~140–165 WPM` with `~10%` breathing room for visual demonstrations (`~115–155` spoken words for `30–45s`).
 
 ## Mandatory 8-Question Brief (`project-brief.md`)
 Before drafting a single line of voiceover, answer all 8 questions:

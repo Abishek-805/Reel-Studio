@@ -1,49 +1,53 @@
 {
-  "voice": "am_liam",
+  "voice": "chatterbox_michael",
   "mood": "curiosity",
   "cues": [
     {
       "beat": "hook",
       "emotion": "enthusiastic curiosity",
       "purpose": "Connect everyday curiosity and launch the central mystery immediately.",
-      "emphasize": ["key word"],
+      "emphasize": [
+        "<contrast word>"
+      ],
       "rhythm": "warm conversational lift",
-      "visual_sync": "Immediate hero reveal / relatable comparison",
-      "text": "Opening conversational hook.",
-      "speed": 0.90,
+      "visual_sync": "<action on the stressed word>",
+      "text": "<spoken thought>",
       "pause_after": 0.24
     },
     {
-      "beat": "setup-analogy",
+      "beat": "prediction",
       "emotion": "warm, clear teaching",
-      "purpose": "Ground unfamiliar science in a familiar analogy with time to absorb.",
-      "emphasize": ["analogy word"],
+      "purpose": "Give the viewer a plausible explanation to test.",
+      "emphasize": [
+        "<contrast word>"
+      ],
       "rhythm": "steady approachable pace",
-      "visual_sync": "Side-by-side analogy visual",
-      "text": "Simple everyday picture explaining what is about to happen.",
-      "speed": 0.90,
+      "visual_sync": "<action on the stressed word>",
+      "text": "<spoken thought>",
       "pause_after": 0.28
     },
     {
       "beat": "discovery",
       "emotion": "controlled wonder",
       "purpose": "Deliver the surprising scientific mechanism clearly without rushing.",
-      "emphasize": ["mechanism word"],
+      "emphasize": [
+        "<contrast word>"
+      ],
       "rhythm": "clear pause right before reveal",
-      "visual_sync": "Magnifier lens / cutaway demonstration",
-      "text": "Here is what actually happens inside.",
-      "speed": 0.88,
+      "visual_sync": "<action on the stressed word>",
+      "text": "<spoken thought>",
       "pause_after": 0.34
     },
     {
       "beat": "payoff",
       "emotion": "satisfied awe",
       "purpose": "Tie the mechanism cleanly back to the opening hook.",
-      "emphasize": ["payoff word"],
+      "emphasize": [
+        "<contrast word>"
+      ],
       "rhythm": "settled, memorable close",
-      "visual_sync": "Resolution back in natural habitat",
-      "text": "Memorable closing payoff.",
-      "speed": 0.90,
+      "visual_sync": "<action on the stressed word>",
+      "text": "<spoken thought>",
       "pause_after": 0.0
     }
   ]

@@ -1,0 +1,102 @@
+{
+  "voice": "chatterbox_michael",
+  "mood": "wonder",
+  "cues": [
+    {
+      "text": "Watch this apple. Why doesn't it fall?",
+      "beat": "hook",
+      "emotion": "quiet challenge",
+      "purpose": "open glove",
+      "emphasize": [
+        "fall"
+      ],
+      "rhythm": "short invitation, lift the question",
+      "visual_sync": "open glove",
+      "pause_after": 0.34
+    },
+    {
+      "text": "Here's the surprise. It does. And so does the astronaut.",
+      "beat": "reversal",
+      "emotion": "delighted confidence",
+      "purpose": "reveal whole body",
+      "emphasize": [
+        "does"
+      ],
+      "rhythm": "land the answer, connect the rest",
+      "visual_sync": "reveal whole body",
+      "pause_after": 0.26
+    },
+    {
+      "text": "Earth's gravity is pulling on the apple, the astronaut, even the space station.",
+      "beat": "pull",
+      "emotion": "wonder",
+      "purpose": "trace pulls toward Earth",
+      "emphasize": [
+        "even"
+      ],
+      "rhythm": "build through the list",
+      "visual_sync": "trace pulls toward Earth",
+      "pause_after": 0.16
+    },
+    {
+      "text": "They're all falling together. So the floor never catches up to the apple.",
+      "beat": "relative motion",
+      "emotion": "warm clarity",
+      "purpose": "cutaway moves as one",
+      "emphasize": [
+        "together"
+      ],
+      "rhythm": "flow then ease",
+      "visual_sync": "cutaway moves as one",
+      "pause_after": 0.35
+    },
+    {
+      "text": "But wait. Why don't they crash into Earth?",
+      "beat": "turn",
+      "emotion": "genuine curiosity",
+      "purpose": "widen to globe",
+      "emphasize": [
+        "crash"
+      ],
+      "rhythm": "reset and lift",
+      "visual_sync": "widen to globe",
+      "pause_after": 0.28
+    },
+    {
+      "text": "The station is moving sideways so fast that as it falls, Earth's surface curves away beneath it.",
+      "beat": "orbit",
+      "emotion": "growing excitement",
+      "purpose": "bend path around Earth",
+      "emphasize": [
+        "sideways"
+      ],
+      "rhythm": "one connected sweep",
+      "visual_sync": "bend path around Earth",
+      "pause_after": 0.24
+    },
+    {
+      "text": "That's an orbit. They're falling all the way around Earth.",
+      "beat": "resolve",
+      "emotion": "satisfied wonder",
+      "purpose": "complete arc",
+      "emphasize": [
+        "around"
+      ],
+      "rhythm": "settle",
+      "visual_sync": "complete arc",
+      "pause_after": 0.28
+    },
+    {
+      "text": "And inside? It feels like floating.",
+      "beat": "return",
+      "emotion": "intimate smile",
+      "purpose": "catch apple",
+      "emphasize": [
+        "floating"
+      ],
+      "rhythm": "soft falling finish",
+      "visual_sync": "catch apple",
+      "pause_after": 0
+    }
+  ]
+}

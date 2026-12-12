@@ -5,6 +5,8 @@ description: Master studio coordinator for UnknownEnergy animated science Shorts
 
 # UnknownEnergy Studio — Master Coordinator
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 This master skill coordinates all specialist skills inside Viral Reel Studio without creating conflicting workflows, paid API dependencies, or duplicate pipelines. Follow `create-short` for the full 17-stage edutainment production checklist.
 
 ## Specialist Routing Map
@@ -61,8 +63,7 @@ Candidate 06, Chatterbox Turbo ONNX Michael with
 `assets/voice-samples/chatterbox_michael_ref.wav`, is the temporary baseline.
 Do not substitute Puck, Ryan or another narrator without user approval. Permanent
 narrator approval remains separate. Produce complete approximately 30–45s stories
-unless clarity benefits from another length. Project 006 is rejected. Finish and
-obtain approval of project 003 recovery before starting another project. Stop new
+unless clarity benefits from another length. Project 006 is rejected. Project 003 remains unapproved and does not block other productions. Stop new
 repository research, skill/model installations and long audition compilations.
 Preserve useful tools; use scores only as supplementary checks. Prefer rich cached
 ComfyUI environments plus polished articulated vectors, not empty gradients or

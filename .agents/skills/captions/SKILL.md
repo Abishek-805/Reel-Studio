@@ -5,6 +5,8 @@ description: Generate word-level caption timestamps using Whisper (faster-whispe
 
 # Captions & Script Reconciliation
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use this skill during Stage 7 (Captions) for both Remotion and HyperFrames.
 
 ## Workflow

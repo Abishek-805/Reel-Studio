@@ -1,0 +1,3 @@
+NASA Glenn explains shared free fall and orbital sideways motion. https://www.nasa.gov/centers-and-facilities/glenn/what-is-microgravity/
+NASA education https://www.nasa.gov/learning-resources/for-kids-and-students/what-is-microgravity-grades-k-4/
+Gravity remains. With no initial relative vertical velocity or significant disturbances, the apple stays off the floor. The station is moving sideways while gravity continuously bends its path. This is idealized local free fall. Scale and time compressed, spacecraft fictional.

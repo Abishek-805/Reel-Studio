@@ -34,4 +34,12 @@
 - Inspected extracted frames (`0%` to end across every scene): ...
 
 ## 5. Scientific Accuracy & Licensing
-- All claims verified in `claim-verification.md` and `assets-manifest.json`.
+- Pending. Verify claims and commercial asset permissions with sources.
+
+## Release review
+- Dry voice and encoded mix listening evidence or pending
+- First frame, muted cause and effect, contact frames and ending
+- Phone overlay and cover crop checks
+- Timestamped defects, fixes and rechecks
+- Technical report path and remaining blockers
+- Approval pending. Unpublished.

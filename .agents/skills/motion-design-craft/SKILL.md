@@ -5,6 +5,8 @@ description: Motion design rules for programmatic and edited video - durations, 
 
 # Motion Design Craft
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Good motion is invisible: it directs attention and gets out of the way.
 
 ## Durations (at 30 fps)
@@ -44,7 +46,7 @@ A 6 word title needs about 2.6 seconds. If the voiceover reads the text, show it
 
 ## Rhythm
 
-- Choose a beat (for example 0.5 s or one bar of the music) and align cuts and entrances to multiples of it. Misaligned motion feels sloppy even if viewers cannot say why.
+- Use measured narration and causal action as the clock. Sync music only where it supports them.
 - Vary scene length; identical durations feel mechanical.
 - Cut on action: begin the next shot while motion from the previous one is still happening.
 
@@ -78,4 +80,4 @@ Fixes: use the brand palette and real assets, vary motion by role, stagger meani
 - Can you pause any frame and see a clear subject?
 - Does anything move without a reason?
 - Is text readable at phone size?
-- Does the last 2 seconds hold still long enough to read the call to action?
+- Does the final action resolve the opening question clearly?

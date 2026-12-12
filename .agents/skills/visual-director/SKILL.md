@@ -5,6 +5,8 @@ description: Direct purposeful, intuitive 2D and 2.5D visual explanations, every
 
 # Visual Director (UnknownEnergy V4 · Clarity-Driven Edutainment)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use before building scenes in Remotion (`video-engine/`) or HyperFrames.
 
 ## Core V4 Philosophy: Teach With Eyes First

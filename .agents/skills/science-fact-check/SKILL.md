@@ -5,6 +5,8 @@ description: Research, fact-check, and safeguard educational analogies so Unknow
 
 # Science Fact-Check & Analogy Integrity (UnknownEnergy V4)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use during Stage 2 (Research) and Stage 16 (Quality Review).
 
 ## Authoritative Source Hierarchy

@@ -230,6 +230,7 @@ def mix_master_audio(
     total_duration_s: float,
     cues: list[dict[str, Any]],
     mood: str = "curiosity",
+    ambience: str = "none",
 ) -> Path:
     """Generate stems and mix them cleanly below narration via FFmpeg."""
     stems_dir = out_wav.parent / "_stems"
@@ -239,7 +240,9 @@ def mix_master_audio(
     amb_path = stems_dir / "ambience.wav"
     write_wav_mono(bgm_path, synth_ambient_bed(total_duration_s, mood=mood))
     amb_scale = np.float32(0.22 if mood in ("curiosity", "playful", "wonder") else 0.90)
-    write_wav_mono(amb_path, synth_water_ambience(total_duration_s) * amb_scale)
+    bed = (synth_water_ambience(total_duration_s) * amb_scale if ambience == "water"
+           else np.zeros(int(total_duration_s * SAMPLE_RATE), dtype=np.float32))
+    write_wav_mono(amb_path, bed)
 
     sfx_generators = {
         "whoosh": synth_whoosh(),
@@ -277,9 +280,12 @@ def mix_master_audio(
     for idx, cue in enumerate(cues):
         sfx_type = cue["type"]
         if sfx_type not in sfx_paths:
-            continue
-        in_idx = 3 + len(mix_labels) - 3
-        delay_ms = max(0, int(round(float(cue["time_s"]) * 1000)))
+            raise ValueError(f"Unknown effect {sfx_type}")
+        in_idx = len(mix_labels)
+        seconds = float(cue["frame"]) / 30 if "frame" in cue else float(cue["time_s"])
+        if not 0 <= seconds < total_duration_s:
+            raise ValueError(f"Effect {idx} outside the film")
+        delay_ms = round(seconds * 1000)
         vol = float(cue.get("volume", 0.28))
         inputs.extend(["-i", str(sfx_paths[sfx_type])])
         lbl = f"[sfx{idx}]"
@@ -319,12 +325,13 @@ def main() -> int:
     parser.add_argument("--cues", required=True, help="JSON file or inline JSON list of SFX cues")
     parser.add_argument("--duration", type=float, required=True, help="Total duration in seconds")
     parser.add_argument("--mood", default="curiosity", choices=["curiosity", "playful", "wonder", "mystery", "dramatic"], help="Background music mood preset")
+    parser.add_argument("--ambience", choices=["none", "water"], default="none")
     parser.add_argument("--out", required=True, help="Output mixed WAV path")
     args = parser.parse_args()
 
     cues_raw = Path(args.cues).read_text(encoding="utf-8") if Path(args.cues).exists() else args.cues
     cues = json.loads(cues_raw)
-    out = mix_master_audio(Path(args.narration), Path(args.out), args.duration, cues, mood=args.mood)
+    out = mix_master_audio(Path(args.narration), Path(args.out), args.duration, cues, mood=args.mood, ambience=args.ambience)
     print(f"Master audio: {out} ({args.duration:.3f}s)")
     return 0
 

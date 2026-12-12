@@ -1,3 +1,4 @@
+import {OrbitalFreeFall} from "./projects/008-orbital-free-fall/Film";
 import { Composition } from "remotion";
 import { CrocodileHiddenAbilities } from "./projects/001-crocodile-hidden-abilities/CrocodileHiddenAbilities";
 import { OctopusThreeHearts } from "./projects/002-octopus-three-hearts/OctopusThreeHearts";
@@ -17,6 +18,7 @@ import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="OrbitalFreeFall" component={OrbitalFreeFall} durationInFrames={948} fps={30} width={1080} height={1920} />
       <Composition
         id="CrocodileHiddenAbilities"
         component={CrocodileHiddenAbilities}

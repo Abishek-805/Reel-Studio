@@ -1,0 +1,118 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 65,
+    "accents": [
+      {
+        "word": "fall",
+        "frame": 56
+      }
+    ],
+    "measuredGap": 0.54,
+    "wpm": 194,
+    "action": "open glove"
+  },
+  {
+    "beat": "reversal",
+    "startFrame": 81,
+    "endFrame": 178,
+    "accents": [
+      {
+        "word": "does",
+        "frame": 123
+      },
+      {
+        "word": "does",
+        "frame": 154
+      }
+    ],
+    "measuredGap": 0.48,
+    "wpm": 186,
+    "action": "reveal whole body"
+  },
+  {
+    "beat": "pull",
+    "startFrame": 192,
+    "endFrame": 329,
+    "accents": [
+      {
+        "word": "even",
+        "frame": 293
+      }
+    ],
+    "measuredGap": 0.38,
+    "wpm": 171,
+    "action": "trace pulls toward Earth"
+  },
+  {
+    "beat": "relative motion",
+    "startFrame": 340,
+    "endFrame": 458,
+    "accents": [
+      {
+        "word": "together",
+        "frame": 365
+      }
+    ],
+    "measuredGap": 0.48,
+    "wpm": 200,
+    "action": "cutaway moves as one"
+  },
+  {
+    "beat": "turn",
+    "startFrame": 472,
+    "endFrame": 546,
+    "accents": [
+      {
+        "word": "crash",
+        "frame": 517
+      }
+    ],
+    "measuredGap": 0.36,
+    "wpm": 195,
+    "action": "widen to globe"
+  },
+  {
+    "beat": "orbit",
+    "startFrame": 556,
+    "endFrame": 733,
+    "accents": [
+      {
+        "word": "sideways",
+        "frame": 592
+      }
+    ],
+    "measuredGap": 0.2,
+    "wpm": 173,
+    "action": "bend path around Earth"
+  },
+  {
+    "beat": "resolve",
+    "startFrame": 739,
+    "endFrame": 830,
+    "accents": [
+      {
+        "word": "around",
+        "frame": 809
+      }
+    ],
+    "measuredGap": 0.0,
+    "wpm": 197,
+    "action": "complete arc"
+  },
+  {
+    "beat": "return",
+    "startFrame": 830,
+    "endFrame": 903,
+    "accents": [
+      {
+        "word": "floating",
+        "frame": 892
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 149,
+    "action": "catch apple"
+  }
+]

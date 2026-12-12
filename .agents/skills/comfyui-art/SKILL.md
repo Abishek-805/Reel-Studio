@@ -5,6 +5,8 @@ description: Generate lightweight SD 1.5 illustrations, LoRA style-consistent ar
 
 # ComfyUI Hybrid Art Pipeline (4 GB VRAM Optimized)
 
+Read [topic-to-post](../../../production/topic-to-post.md) and [direction guide](../../../references/short-form-direction.md) before production. These are the current defaults wherever older examples differ.
+
 Use this skill during Stage 6 (Animation Production) whenever bespoke painterly/illustrated backgrounds, textures, character reference sheets, or separated foreground/midground/background layers enrich a Remotion or HyperFrames Short.
 
 **Rule:** Use ComfyUI to elevate visual artwork quality — **never** to replace real animation. Every generated layer must still be animated in Remotion/HyperFrames (parallax camera movement, articulated SVG overlays, water ripples, lighting/caustics, cutaways, kinetic captions).
