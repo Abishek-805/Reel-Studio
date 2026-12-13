@@ -1,0 +1,44 @@
+{
+  "project_id": "010",
+  "topic": "Why does popcorn pop?",
+  "status": "Quality review",
+  "version": "v2",
+  "fps": 30,
+  "duration_s": 27,
+  "composition_id": "Popcorn",
+  "script_hash": "cd766ff32f12adc1adc15e1435c1670f68e6abb8dead9bf889d84f7f19dd5888",
+  "voice_profile_id": "inclusionAI/Ming-3.0-tts-0.5B",
+  "voice_hash": "8e6e006c27cd325c1a50ef802785981033c8fb4623adcc7bc28e827615801e29",
+  "cache_key": "7ce916172973f1468d3a98240cd0730fe7abca33b50a7c0bc106cd626842dc4b",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "artifact_paths": {
+    "mix": "video-engine\\public\\popcorn\\master.wav",
+    "dry": "projects\\010-popcorn\\audio\\dry.wav",
+    "raw": "projects\\010-popcorn\\audio\\raw.json",
+    "video": "projects/010-popcorn/renders/review-v2.mp4",
+    "cover": "projects\\010-popcorn\\renders\\cover.png",
+    "publishing": "projects\\010-popcorn\\publishing.md",
+    "captions": "projects\\010-popcorn\\captions\\popcorn.srt"
+  },
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/010-popcorn/storyboard.json",
+      "hash": "affe8833522f0cecd3722a00e900a6c275e7befdb11c191b576c2c7ab2efd2a1"
+    },
+    "render": {
+      "status": "pass",
+      "path": "projects/010-popcorn/renders/review-v2.mp4",
+      "hash": "2f33e0227ba454a6f289f3546bddc45f8bd3bbab3fceb4f9326da8b184b3e38e"
+    }
+  },
+  "warnings": [
+    "Voice rejected by user"
+  ],
+  "render_inputs": "20ce4f013866429f3fc932d331d72fac0a1a55b8a8defc8e3f70fcc39ae5ed18"
+}

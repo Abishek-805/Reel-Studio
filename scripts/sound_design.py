@@ -279,6 +279,16 @@ def mix_master_audio(
 
     for idx, cue in enumerate(cues):
         sfx_type = cue["type"]
+        if sfx_type.startswith("field."):
+            import hashlib
+            root = Path(__file__).resolve().parents[1] / "assets/sound-effects/field"
+            name = sfx_type[6:]
+            meta = json.loads((root / "index.json").read_text())[name]
+            path = root / (name + ".mp3")
+            if meta["license"] != "cc0" or hashlib.sha256(path.read_bytes()).hexdigest() != meta["sha256"]:
+                raise ValueError("Unverified recording " + name)
+            inputs.extend(["-ss", str(float(cue["offset"])), "-t", str(float(cue["length"]))])
+            sfx_paths[sfx_type] = path
         if sfx_type not in sfx_paths:
             raise ValueError(f"Unknown effect {sfx_type}")
         in_idx = len(mix_labels)
@@ -289,7 +299,7 @@ def mix_master_audio(
         vol = float(cue.get("volume", 0.28))
         inputs.extend(["-i", str(sfx_paths[sfx_type])])
         lbl = f"[sfx{idx}]"
-        filter_parts.append(f"[{in_idx}:a]adelay={delay_ms}|{delay_ms},volume={vol:.2f}{lbl}")
+        filter_parts.append(f"[{in_idx}:a]asetpts=PTS-STARTPTS,adelay={delay_ms}|{delay_ms},volume={vol:.2f}{lbl}")
         mix_labels.append(lbl)
 
     mix_inputs = "".join(mix_labels)

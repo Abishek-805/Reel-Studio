@@ -1,3 +1,5 @@
+import {PopcornV3} from "./projects/010-popcorn/Revoice";
+import {Popcorn} from "./projects/010-popcorn/Film";
 import {WaterBearV3} from "./projects/009-tardigrade-tun/v3/Film";
 import {WaterBear} from "./projects/009-tardigrade-tun/Film";
 import {OrbitalFreeFall} from "./projects/008-orbital-free-fall/Film";
@@ -20,6 +22,8 @@ import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="PopcornV3" component={PopcornV3} durationInFrames={900} fps={30} width={1080} height={1920} />
+      <Composition id="Popcorn" component={Popcorn} durationInFrames={810} fps={30} width={1080} height={1920} />
       <Composition id="WaterBearV3" component={WaterBearV3} durationInFrames={939} fps={30} width={1080} height={1920} />
       <Composition id="WaterBear" component={WaterBear} durationInFrames={1068} fps={30} width={1080} height={1920} />
       <Composition id="OrbitalFreeFall" component={OrbitalFreeFall} durationInFrames={948} fps={30} width={1080} height={1920} />

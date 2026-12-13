@@ -1,0 +1,1 @@
+Chosen question over a single airborne pop. Alternatives included a slow motion jump, a bowl to seed match cut, a pressure cooker comparison and a macro tour of the white pores. The paired question makes the white interior the payoff.

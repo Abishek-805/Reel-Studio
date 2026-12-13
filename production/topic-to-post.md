@@ -1,5 +1,8 @@
 # Topic to finished Short
 
+[Six-stage pilot and activation rule](production-workflow.md#2-six-stages-for-everyday-science). Official voice: `assets/voice-samples/studio-calibration/ming-match.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
+
+
 Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
 
 When asked to make a video about a topic, take responsibility for research, direction, production, revision and delivery. Default to English, UnknownEnergy, YouTube Shorts first with Reels and TikTok packaging. Choose routine creative details autonomously. Use [direction and timing examples](../references/short-form-direction.md) throughout and [production stages](production-workflow.md) for status changes. Project 003 remains unapproved and does not block other productions. Workflow maintenance and testing do not approve a film.
@@ -16,13 +19,13 @@ $p = "projects/NNN-topic-slug"
 $a = "video-engine/public/topic-slug-v1"
 ~~~
 
-Update queue and dates as stages advance. Verify the central claim, limitations and visual mechanism against credible sources. Complete the brief and hooks. Choose one question small enough to demonstrate. Start around 30–45 seconds and allow clarity to set length. Fill the entire scaffold, removing sample content. Use the same spoken words in script.txt and direction cues. Split at thought boundaries, normally under 22 words. Write exact emphasis words, performance changes, pause and on-screen action per cue. Review child, student and adult comprehension.
+Update queue and dates as stages advance. Verify the central claim, limitations and visual mechanism against credible sources. Complete the brief and hooks. Choose one question small enough to demonstrate. Start around 25–40 seconds and allow clarity to set length. Fill the entire scaffold, removing sample content. Use the same spoken words in script.txt and direction cues. Split at thought boundaries, normally under 22 words. Write exact emphasis words, performance changes, pause and on-screen action per cue. Review child, student and adult comprehension.
 
 Before artwork, complete visual-bible.md and compare two scripts. Record evidence and limits for every claim ID. Choose practical examples that keep the science. Use 009 as a file contract example, never as a mandatory visual or story template.
 
 ## Lock the performance before the edit
 
-Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 75–100 words in 30–45 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
 Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 

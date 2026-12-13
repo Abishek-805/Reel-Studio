@@ -63,8 +63,27 @@ def produce(folder):
                     args.append(str(value))
         with (cache / "production.lock").open("x") as lock:
             try:
-                subprocess.run(args, cwd=ROOT, check=True, env=dict(os.environ, HF_HUB_OFFLINE="1",
-                               TRANSFORMERS_OFFLINE="1", PYTHONUTF8="1"))
+                env = dict(os.environ, HF_HUB_OFFLINE="1", TRANSFORMERS_OFFLINE="1", PYTHONUTF8="1")
+                cues = direction["cues"]
+                starts = [i for i,c in enumerate(cues) if "passage_instruction" in c]
+                if not starts:
+                    subprocess.run(args, cwd=ROOT, check=True, env=env)
+                else:
+                    require(starts[0] == 0 and len(starts) <= 4, "Direct up to four complete passages from cue zero")
+                    parts = []
+                    for a,b in zip(starts, starts[1:] + [len(cues)]):
+                        note = cues[a]["passage_instruction"].strip()
+                        words = " ".join(c["text"] for c in cues[a:b])
+                        require(note and "<" not in note and len(tokens(words)) >= 10, "Use connected thoughts")
+                        part = Path(temp) / f"part{a}.wav"
+                        command = list(args)
+                        command[command.index("--output")+1] = part
+                        command[command.index("--text")+1] = words
+                        command[command.index("--instruction")+1] = direction["instruction"] + " " + note
+                        subprocess.run(command, cwd=ROOT, check=True, env=env)
+                        parts.extend(["-i", str(part)])
+                    subprocess.run(["ffmpeg", "-v", "error", *parts, "-filter_complex",
+                                    f"concat=n={len(starts)}:v=0:a=1", str(take)], check=True)
                 require(take.stat().st_size > 44, "Empty Ming output")
                 shutil.move(take, output)
                 record(receipt, dict(identity, voice_hash=digest(output)))

@@ -1,0 +1,180 @@
+{
+  "voice": "inclusionAI/Ming-3.0-tts-0.5B",
+  "instruction": "Speak directly to one friend in the same relaxed voice and unhurried rhythm as the recording. Let each thought flow into the next.",
+  "cues": [
+    {
+      "text": "Why does popcorn pop? And where does all that fluffy white stuff come from?",
+      "beat": "hook",
+      "intent": "hook",
+      "emotion": "bright question",
+      "energy": "bright question",
+      "emphasize": [
+        "fluffy"
+      ],
+      "purpose": "pop above pan",
+      "visual_sync": "pop above pan",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "bright question",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 0.0,
+      "end_s": 4.08,
+      "passage_instruction": "Ask warmly. Let the listener look inside the kernel with you."
+    },
+    {
+      "text": "Take a look inside one tiny kernel.",
+      "beat": "inspect",
+      "intent": "inspect",
+      "emotion": "inviting",
+      "energy": "inviting",
+      "emphasize": [
+        "inside"
+      ],
+      "purpose": "dolly into grain",
+      "visual_sync": "dolly into grain",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "inviting",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 4.5,
+      "end_s": 6.26
+    },
+    {
+      "text": "Most of what you see is starch. There's a little water in there, too.",
+      "beat": "identify",
+      "intent": "identify",
+      "emotion": "gentle discovery",
+      "energy": "gentle discovery",
+      "emphasize": [
+        "starch"
+      ],
+      "purpose": "reveal moisture",
+      "visual_sync": "reveal moisture",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "gentle discovery",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 6.766666666666667,
+      "end_s": 9.9
+    },
+    {
+      "text": "As the kernel heats up, some of that water turns to steam.",
+      "beat": "heat",
+      "intent": "heat",
+      "emotion": "confident",
+      "energy": "confident",
+      "emphasize": [
+        "steam"
+      ],
+      "purpose": "apply heat",
+      "visual_sync": "apply heat",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "confident",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 10.433333333333334,
+      "end_s": 13.38,
+      "passage_instruction": "Slow down and lean into the word pressure. Let soft land gently."
+    },
+    {
+      "text": "The hard shell traps the steam, so the pressure builds.",
+      "beat": "build",
+      "intent": "build",
+      "emotion": "growing interest",
+      "energy": "growing interest",
+      "emphasize": [
+        "pressure"
+      ],
+      "purpose": "push against shell",
+      "visual_sync": "push against shell",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "growing interest",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 13.833333333333334,
+      "end_s": 16.62
+    },
+    {
+      "text": "Meanwhile, the starch gets soft.",
+      "beat": "soften",
+      "intent": "soften",
+      "emotion": "soft",
+      "energy": "soft",
+      "emphasize": [
+        "soft"
+      ],
+      "purpose": "soften grain boundaries",
+      "visual_sync": "soften grain boundaries",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "soft",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 17.166666666666668,
+      "end_s": 18.82
+    },
+    {
+      "text": "Then the shell splits open.",
+      "beat": "break",
+      "intent": "break",
+      "emotion": "surprise",
+      "energy": "surprise",
+      "emphasize": [
+        "splits"
+      ],
+      "purpose": "fracture seam",
+      "visual_sync": "fracture seam",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "surprise",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 19.266666666666666,
+      "end_s": 20.64,
+      "passage_instruction": "A little surprise as it splits, then a quiet smile at the end."
+    },
+    {
+      "text": "The steam rushes out, and the soft starch puffs up like foam.",
+      "beat": "expand",
+      "intent": "expand",
+      "emotion": "delighted",
+      "energy": "delighted",
+      "emphasize": [
+        "foam"
+      ],
+      "purpose": "grow porous lobes",
+      "visual_sync": "grow porous lobes",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "delighted",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 21.033333333333335,
+      "end_s": 24.38
+    },
+    {
+      "text": "As it cools, that foam sets. That's the crunchy part you eat.",
+      "beat": "answer",
+      "intent": "answer",
+      "emotion": "warm resolution",
+      "energy": "warm resolution",
+      "emphasize": [
+        "crunchy"
+      ],
+      "purpose": "land in bowl",
+      "visual_sync": "land in bowl",
+      "connection": "connected thought",
+      "pace": "natural",
+      "rhythm": "warm resolution",
+      "pause_after": 0,
+      "pause_note": "preserve natural breaths",
+      "start_s": 24.666666666666668,
+      "end_s": 28.14
+    }
+  ]
+}

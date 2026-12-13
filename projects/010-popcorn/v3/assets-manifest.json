@@ -1,0 +1,38 @@
+{
+  "film": {
+    "path": "video-engine/src/projects/010-popcorn/Film.tsx",
+    "license": "Original studio illustration"
+  },
+  "motion": {
+    "path": "video-engine/src/components/filmMotion.ts",
+    "license": "Original"
+  },
+  "popcorn": {
+    "path": "assets/sound-effects/field/popcorn.mp3",
+    "title": "Popcorn Real.wav",
+    "creator": "Kevinflo",
+    "foreign_landing_url": "https://freesound.org/people/Kevinflo/sounds/91262",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/91/91262_727342-hq.mp3",
+    "id": "03c537f0-6a05-4967-a11f-88011ad82d61",
+    "credit_required": false,
+    "sha256": "b38998ea79f5a27b3c3a2c5e0b6ca4ec34bff36f62b4d9e173ef603ecfe6ee45"
+  },
+  "sweep": {
+    "path": "assets/sound-effects/field/sweep.mp3",
+    "title": "Swosh swoosh whoosh air sound, free, high quality",
+    "creator": "qubodup",
+    "foreign_landing_url": "https://freesound.org/people/qubodup/sounds/60026",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3",
+    "id": "f1dc6045-7965-41de-87f8-4731d2583fd2",
+    "credit_required": false,
+    "sha256": "2c634c18f58e97f8be4685708e5f9eb60bd10cd084436e978e9b319570ae42fb"
+  },
+  "phrases": {
+    "license": "Original",
+    "path": "video-engine/src/projects/010-popcorn/v3/lines.json"
+  }
+}

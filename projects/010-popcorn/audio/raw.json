@@ -1,0 +1,1789 @@
+{
+  "language": "en",
+  "duration": 26.2,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.96,
+      "text": "Why does popcorn pop? And",
+      "words": [
+        {
+          "word": "Why",
+          "start": 0.0,
+          "end": 0.4,
+          "probability": 0.9316
+        },
+        {
+          "word": "does",
+          "start": 0.4,
+          "end": 0.54,
+          "probability": 0.9897
+        },
+        {
+          "word": "popcorn",
+          "start": 0.54,
+          "end": 0.98,
+          "probability": 0.9907
+        },
+        {
+          "word": "pop?",
+          "start": 0.98,
+          "end": 1.34,
+          "probability": 0.9956
+        },
+        {
+          "word": "And",
+          "start": 1.82,
+          "end": 1.96,
+          "probability": 0.9692
+        }
+      ]
+    },
+    {
+      "start": 1.96,
+      "end": 3.06,
+      "text": "where does all that fluffy",
+      "words": [
+        {
+          "word": "where",
+          "start": 1.96,
+          "end": 2.2,
+          "probability": 0.9717
+        },
+        {
+          "word": "does",
+          "start": 2.2,
+          "end": 2.34,
+          "probability": 0.9829
+        },
+        {
+          "word": "all",
+          "start": 2.34,
+          "end": 2.5,
+          "probability": 0.9634
+        },
+        {
+          "word": "that",
+          "start": 2.5,
+          "end": 2.66,
+          "probability": 0.9175
+        },
+        {
+          "word": "fluffy",
+          "start": 2.66,
+          "end": 3.06,
+          "probability": 0.9941
+        }
+      ]
+    },
+    {
+      "start": 3.06,
+      "end": 4.6,
+      "text": "white stuff come from? Take",
+      "words": [
+        {
+          "word": "white",
+          "start": 3.06,
+          "end": 3.32,
+          "probability": 0.9541
+        },
+        {
+          "word": "stuff",
+          "start": 3.32,
+          "end": 3.56,
+          "probability": 0.9976
+        },
+        {
+          "word": "come",
+          "start": 3.56,
+          "end": 3.78,
+          "probability": 0.9956
+        },
+        {
+          "word": "from?",
+          "start": 3.78,
+          "end": 4.04,
+          "probability": 0.9985
+        },
+        {
+          "word": "Take",
+          "start": 4.46,
+          "end": 4.6,
+          "probability": 0.9893
+        }
+      ]
+    },
+    {
+      "start": 4.6,
+      "end": 5.98,
+      "text": "a look inside one tiny",
+      "words": [
+        {
+          "word": "a",
+          "start": 4.6,
+          "end": 4.76,
+          "probability": 0.998
+        },
+        {
+          "word": "look",
+          "start": 4.76,
+          "end": 4.86,
+          "probability": 0.9971
+        },
+        {
+          "word": "inside",
+          "start": 4.86,
+          "end": 5.18,
+          "probability": 0.9966
+        },
+        {
+          "word": "one",
+          "start": 5.18,
+          "end": 5.6,
+          "probability": 0.9497
+        },
+        {
+          "word": "tiny",
+          "start": 5.6,
+          "end": 5.98,
+          "probability": 0.9814
+        }
+      ]
+    },
+    {
+      "start": 5.98,
+      "end": 7.38,
+      "text": "kernel. Most of what you",
+      "words": [
+        {
+          "word": "kernel.",
+          "start": 5.98,
+          "end": 6.24,
+          "probability": 0.9663
+        },
+        {
+          "word": "Most",
+          "start": 6.8,
+          "end": 7.02,
+          "probability": 0.9961
+        },
+        {
+          "word": "of",
+          "start": 7.02,
+          "end": 7.16,
+          "probability": 0.998
+        },
+        {
+          "word": "what",
+          "start": 7.16,
+          "end": 7.26,
+          "probability": 0.9956
+        },
+        {
+          "word": "you",
+          "start": 7.26,
+          "end": 7.38,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 7.38,
+      "end": 8.72,
+      "text": "see is starch. There's a",
+      "words": [
+        {
+          "word": "see",
+          "start": 7.38,
+          "end": 7.54,
+          "probability": 0.9956
+        },
+        {
+          "word": "is",
+          "start": 7.54,
+          "end": 7.72,
+          "probability": 0.9922
+        },
+        {
+          "word": "starch.",
+          "start": 7.72,
+          "end": 7.98,
+          "probability": 0.9917
+        },
+        {
+          "word": "There's",
+          "start": 8.42,
+          "end": 8.66,
+          "probability": 0.9561
+        },
+        {
+          "word": "a",
+          "start": 8.66,
+          "end": 8.72,
+          "probability": 0.9795
+        }
+      ]
+    },
+    {
+      "start": 8.72,
+      "end": 9.72,
+      "text": "little water in there, too.",
+      "words": [
+        {
+          "word": "little",
+          "start": 8.72,
+          "end": 8.88,
+          "probability": 0.9961
+        },
+        {
+          "word": "water",
+          "start": 8.88,
+          "end": 9.16,
+          "probability": 0.9951
+        },
+        {
+          "word": "in",
+          "start": 9.16,
+          "end": 9.34,
+          "probability": 0.9937
+        },
+        {
+          "word": "there,",
+          "start": 9.34,
+          "end": 9.52,
+          "probability": 0.9922
+        },
+        {
+          "word": "too.",
+          "start": 9.52,
+          "end": 9.72,
+          "probability": 0.9863
+        }
+      ]
+    },
+    {
+      "start": 10.1,
+      "end": 11.12,
+      "text": "As the kernel heats up,",
+      "words": [
+        {
+          "word": "As",
+          "start": 10.1,
+          "end": 10.28,
+          "probability": 0.9976
+        },
+        {
+          "word": "the",
+          "start": 10.28,
+          "end": 10.42,
+          "probability": 0.9941
+        },
+        {
+          "word": "kernel",
+          "start": 10.42,
+          "end": 10.62,
+          "probability": 0.9893
+        },
+        {
+          "word": "heats",
+          "start": 10.62,
+          "end": 10.86,
+          "probability": 0.9985
+        },
+        {
+          "word": "up,",
+          "start": 10.86,
+          "end": 11.12,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 11.56,
+      "end": 12.48,
+      "text": "some of that water turns",
+      "words": [
+        {
+          "word": "some",
+          "start": 11.56,
+          "end": 11.76,
+          "probability": 0.9976
+        },
+        {
+          "word": "of",
+          "start": 11.76,
+          "end": 11.84,
+          "probability": 0.9976
+        },
+        {
+          "word": "that",
+          "start": 11.84,
+          "end": 11.98,
+          "probability": 0.936
+        },
+        {
+          "word": "water",
+          "start": 11.98,
+          "end": 12.26,
+          "probability": 0.9888
+        },
+        {
+          "word": "turns",
+          "start": 12.26,
+          "end": 12.48,
+          "probability": 0.9951
+        }
+      ]
+    },
+    {
+      "start": 12.48,
+      "end": 13.94,
+      "text": "to steam. The hard shell",
+      "words": [
+        {
+          "word": "to",
+          "start": 12.48,
+          "end": 12.68,
+          "probability": 0.9849
+        },
+        {
+          "word": "steam.",
+          "start": 12.68,
+          "end": 12.94,
+          "probability": 0.998
+        },
+        {
+          "word": "The",
+          "start": 13.32,
+          "end": 13.52,
+          "probability": 0.9946
+        },
+        {
+          "word": "hard",
+          "start": 13.52,
+          "end": 13.74,
+          "probability": 0.9946
+        },
+        {
+          "word": "shell",
+          "start": 13.74,
+          "end": 13.94,
+          "probability": 0.8706
+        }
+      ]
+    },
+    {
+      "start": 13.94,
+      "end": 15.3,
+      "text": "traps the steam, so the",
+      "words": [
+        {
+          "word": "traps",
+          "start": 13.94,
+          "end": 14.28,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 14.28,
+          "end": 14.46,
+          "probability": 0.9922
+        },
+        {
+          "word": "steam,",
+          "start": 14.46,
+          "end": 14.74,
+          "probability": 0.9985
+        },
+        {
+          "word": "so",
+          "start": 14.96,
+          "end": 15.18,
+          "probability": 0.9976
+        },
+        {
+          "word": "the",
+          "start": 15.18,
+          "end": 15.3,
+          "probability": 0.9946
+        }
+      ]
+    },
+    {
+      "start": 15.3,
+      "end": 17.1,
+      "text": "pressure builds. Meanwhile, the starch",
+      "words": [
+        {
+          "word": "pressure",
+          "start": 15.3,
+          "end": 15.52,
+          "probability": 0.999
+        },
+        {
+          "word": "builds.",
+          "start": 15.52,
+          "end": 15.82,
+          "probability": 0.9878
+        },
+        {
+          "word": "Meanwhile,",
+          "start": 16.36,
+          "end": 16.62,
+          "probability": 0.9937
+        },
+        {
+          "word": "the",
+          "start": 16.78,
+          "end": 16.86,
+          "probability": 0.9956
+        },
+        {
+          "word": "starch",
+          "start": 16.86,
+          "end": 17.1,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 17.1,
+      "end": 18.7,
+      "text": "gets soft. Then the shell",
+      "words": [
+        {
+          "word": "gets",
+          "start": 17.1,
+          "end": 17.3,
+          "probability": 0.9878
+        },
+        {
+          "word": "soft.",
+          "start": 17.3,
+          "end": 17.66,
+          "probability": 0.9946
+        },
+        {
+          "word": "Then",
+          "start": 18.18,
+          "end": 18.38,
+          "probability": 0.9785
+        },
+        {
+          "word": "the",
+          "start": 18.38,
+          "end": 18.52,
+          "probability": 0.9131
+        },
+        {
+          "word": "shell",
+          "start": 18.52,
+          "end": 18.7,
+          "probability": 0.9795
+        }
+      ]
+    },
+    {
+      "start": 18.7,
+      "end": 20.36,
+      "text": "splits open. The steam rushes",
+      "words": [
+        {
+          "word": "splits",
+          "start": 18.7,
+          "end": 18.98,
+          "probability": 0.9976
+        },
+        {
+          "word": "open.",
+          "start": 18.98,
+          "end": 19.28,
+          "probability": 0.9941
+        },
+        {
+          "word": "The",
+          "start": 19.64,
+          "end": 19.82,
+          "probability": 0.9937
+        },
+        {
+          "word": "steam",
+          "start": 19.82,
+          "end": 20.06,
+          "probability": 0.9966
+        },
+        {
+          "word": "rushes",
+          "start": 20.06,
+          "end": 20.36,
+          "probability": 0.9971
+        }
+      ]
+    },
+    {
+      "start": 20.36,
+      "end": 21.74,
+      "text": "out, and the soft starch",
+      "words": [
+        {
+          "word": "out,",
+          "start": 20.36,
+          "end": 20.68,
+          "probability": 0.998
+        },
+        {
+          "word": "and",
+          "start": 20.94,
+          "end": 21.04,
+          "probability": 0.9971
+        },
+        {
+          "word": "the",
+          "start": 21.04,
+          "end": 21.16,
+          "probability": 0.9873
+        },
+        {
+          "word": "soft",
+          "start": 21.16,
+          "end": 21.4,
+          "probability": 0.9966
+        },
+        {
+          "word": "starch",
+          "start": 21.4,
+          "end": 21.74,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 21.74,
+      "end": 22.78,
+      "text": "puffs up like foam. As",
+      "words": [
+        {
+          "word": "puffs",
+          "start": 21.74,
+          "end": 22.0,
+          "probability": 0.9954
+        },
+        {
+          "word": "up",
+          "start": 22.0,
+          "end": 22.16,
+          "probability": 0.9917
+        },
+        {
+          "word": "like",
+          "start": 22.16,
+          "end": 22.34,
+          "probability": 0.9814
+        },
+        {
+          "word": "foam.",
+          "start": 22.34,
+          "end": 22.6,
+          "probability": 0.9941
+        },
+        {
+          "word": "As",
+          "start": 22.6,
+          "end": 22.78,
+          "probability": 0.9775
+        }
+      ]
+    },
+    {
+      "start": 22.78,
+      "end": 24.06,
+      "text": "it cools, that foam sets.",
+      "words": [
+        {
+          "word": "it",
+          "start": 22.78,
+          "end": 22.88,
+          "probability": 0.9985
+        },
+        {
+          "word": "cools,",
+          "start": 22.88,
+          "end": 23.24,
+          "probability": 0.9985
+        },
+        {
+          "word": "that",
+          "start": 23.42,
+          "end": 23.54,
+          "probability": 0.9878
+        },
+        {
+          "word": "foam",
+          "start": 23.54,
+          "end": 23.8,
+          "probability": 0.9434
+        },
+        {
+          "word": "sets.",
+          "start": 23.8,
+          "end": 24.06,
+          "probability": 0.9741
+        }
+      ]
+    },
+    {
+      "start": 24.6,
+      "end": 25.64,
+      "text": "That's the crunchy part you",
+      "words": [
+        {
+          "word": "That's",
+          "start": 24.6,
+          "end": 24.86,
+          "probability": 0.9934
+        },
+        {
+          "word": "the",
+          "start": 24.86,
+          "end": 25.0,
+          "probability": 0.9976
+        },
+        {
+          "word": "crunchy",
+          "start": 25.0,
+          "end": 25.34,
+          "probability": 0.9968
+        },
+        {
+          "word": "part",
+          "start": 25.34,
+          "end": 25.46,
+          "probability": 0.9956
+        },
+        {
+          "word": "you",
+          "start": 25.46,
+          "end": 25.64,
+          "probability": 0.9722
+        }
+      ]
+    },
+    {
+      "start": 25.64,
+      "end": 25.8,
+      "text": "eat.",
+      "words": [
+        {
+          "word": "eat.",
+          "start": 25.64,
+          "end": 25.8,
+          "probability": 0.978
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.9316
+    },
+    {
+      "word": "does",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9897
+    },
+    {
+      "word": "popcorn",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.9907
+    },
+    {
+      "word": "pop?",
+      "start": 0.98,
+      "end": 1.34,
+      "probability": 0.9956
+    },
+    {
+      "word": "And",
+      "start": 1.82,
+      "end": 1.96,
+      "probability": 0.9692
+    },
+    {
+      "word": "where",
+      "start": 1.96,
+      "end": 2.2,
+      "probability": 0.9717
+    },
+    {
+      "word": "does",
+      "start": 2.2,
+      "end": 2.34,
+      "probability": 0.9829
+    },
+    {
+      "word": "all",
+      "start": 2.34,
+      "end": 2.5,
+      "probability": 0.9634
+    },
+    {
+      "word": "that",
+      "start": 2.5,
+      "end": 2.66,
+      "probability": 0.9175
+    },
+    {
+      "word": "fluffy",
+      "start": 2.66,
+      "end": 3.06,
+      "probability": 0.9941
+    },
+    {
+      "word": "white",
+      "start": 3.06,
+      "end": 3.32,
+      "probability": 0.9541
+    },
+    {
+      "word": "stuff",
+      "start": 3.32,
+      "end": 3.56,
+      "probability": 0.9976
+    },
+    {
+      "word": "come",
+      "start": 3.56,
+      "end": 3.78,
+      "probability": 0.9956
+    },
+    {
+      "word": "from?",
+      "start": 3.78,
+      "end": 4.04,
+      "probability": 0.9985
+    },
+    {
+      "word": "Take",
+      "start": 4.46,
+      "end": 4.6,
+      "probability": 0.9893
+    },
+    {
+      "word": "a",
+      "start": 4.6,
+      "end": 4.76,
+      "probability": 0.998
+    },
+    {
+      "word": "look",
+      "start": 4.76,
+      "end": 4.86,
+      "probability": 0.9971
+    },
+    {
+      "word": "inside",
+      "start": 4.86,
+      "end": 5.18,
+      "probability": 0.9966
+    },
+    {
+      "word": "one",
+      "start": 5.18,
+      "end": 5.6,
+      "probability": 0.9497
+    },
+    {
+      "word": "tiny",
+      "start": 5.6,
+      "end": 5.98,
+      "probability": 0.9814
+    },
+    {
+      "word": "kernel.",
+      "start": 5.98,
+      "end": 6.24,
+      "probability": 0.9663
+    },
+    {
+      "word": "Most",
+      "start": 6.8,
+      "end": 7.02,
+      "probability": 0.9961
+    },
+    {
+      "word": "of",
+      "start": 7.02,
+      "end": 7.16,
+      "probability": 0.998
+    },
+    {
+      "word": "what",
+      "start": 7.16,
+      "end": 7.26,
+      "probability": 0.9956
+    },
+    {
+      "word": "you",
+      "start": 7.26,
+      "end": 7.38,
+      "probability": 0.9966
+    },
+    {
+      "word": "see",
+      "start": 7.38,
+      "end": 7.54,
+      "probability": 0.9956
+    },
+    {
+      "word": "is",
+      "start": 7.54,
+      "end": 7.72,
+      "probability": 0.9922
+    },
+    {
+      "word": "starch.",
+      "start": 7.72,
+      "end": 7.98,
+      "probability": 0.9917
+    },
+    {
+      "word": "There's",
+      "start": 8.42,
+      "end": 8.66,
+      "probability": 0.9561
+    },
+    {
+      "word": "a",
+      "start": 8.66,
+      "end": 8.72,
+      "probability": 0.9795
+    },
+    {
+      "word": "little",
+      "start": 8.72,
+      "end": 8.88,
+      "probability": 0.9961
+    },
+    {
+      "word": "water",
+      "start": 8.88,
+      "end": 9.16,
+      "probability": 0.9951
+    },
+    {
+      "word": "in",
+      "start": 9.16,
+      "end": 9.34,
+      "probability": 0.9937
+    },
+    {
+      "word": "there,",
+      "start": 9.34,
+      "end": 9.52,
+      "probability": 0.9922
+    },
+    {
+      "word": "too.",
+      "start": 9.52,
+      "end": 9.72,
+      "probability": 0.9863
+    },
+    {
+      "word": "As",
+      "start": 10.1,
+      "end": 10.28,
+      "probability": 0.9976
+    },
+    {
+      "word": "the",
+      "start": 10.28,
+      "end": 10.42,
+      "probability": 0.9941
+    },
+    {
+      "word": "kernel",
+      "start": 10.42,
+      "end": 10.62,
+      "probability": 0.9893
+    },
+    {
+      "word": "heats",
+      "start": 10.62,
+      "end": 10.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "up,",
+      "start": 10.86,
+      "end": 11.12,
+      "probability": 0.998
+    },
+    {
+      "word": "some",
+      "start": 11.56,
+      "end": 11.76,
+      "probability": 0.9976
+    },
+    {
+      "word": "of",
+      "start": 11.76,
+      "end": 11.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "that",
+      "start": 11.84,
+      "end": 11.98,
+      "probability": 0.936
+    },
+    {
+      "word": "water",
+      "start": 11.98,
+      "end": 12.26,
+      "probability": 0.9888
+    },
+    {
+      "word": "turns",
+      "start": 12.26,
+      "end": 12.48,
+      "probability": 0.9951
+    },
+    {
+      "word": "to",
+      "start": 12.48,
+      "end": 12.68,
+      "probability": 0.9849
+    },
+    {
+      "word": "steam.",
+      "start": 12.68,
+      "end": 12.94,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 13.32,
+      "end": 13.52,
+      "probability": 0.9946
+    },
+    {
+      "word": "hard",
+      "start": 13.52,
+      "end": 13.74,
+      "probability": 0.9946
+    },
+    {
+      "word": "shell",
+      "start": 13.74,
+      "end": 13.94,
+      "probability": 0.8706
+    },
+    {
+      "word": "traps",
+      "start": 13.94,
+      "end": 14.28,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 14.28,
+      "end": 14.46,
+      "probability": 0.9922
+    },
+    {
+      "word": "steam,",
+      "start": 14.46,
+      "end": 14.74,
+      "probability": 0.9985
+    },
+    {
+      "word": "so",
+      "start": 14.96,
+      "end": 15.18,
+      "probability": 0.9976
+    },
+    {
+      "word": "the",
+      "start": 15.18,
+      "end": 15.3,
+      "probability": 0.9946
+    },
+    {
+      "word": "pressure",
+      "start": 15.3,
+      "end": 15.52,
+      "probability": 0.999
+    },
+    {
+      "word": "builds.",
+      "start": 15.52,
+      "end": 15.82,
+      "probability": 0.9878
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 16.36,
+      "end": 16.62,
+      "probability": 0.9937
+    },
+    {
+      "word": "the",
+      "start": 16.78,
+      "end": 16.86,
+      "probability": 0.9956
+    },
+    {
+      "word": "starch",
+      "start": 16.86,
+      "end": 17.1,
+      "probability": 0.9966
+    },
+    {
+      "word": "gets",
+      "start": 17.1,
+      "end": 17.3,
+      "probability": 0.9878
+    },
+    {
+      "word": "soft.",
+      "start": 17.3,
+      "end": 17.66,
+      "probability": 0.9946
+    },
+    {
+      "word": "Then",
+      "start": 18.18,
+      "end": 18.38,
+      "probability": 0.9785
+    },
+    {
+      "word": "the",
+      "start": 18.38,
+      "end": 18.52,
+      "probability": 0.9131
+    },
+    {
+      "word": "shell",
+      "start": 18.52,
+      "end": 18.7,
+      "probability": 0.9795
+    },
+    {
+      "word": "splits",
+      "start": 18.7,
+      "end": 18.98,
+      "probability": 0.9976
+    },
+    {
+      "word": "open.",
+      "start": 18.98,
+      "end": 19.28,
+      "probability": 0.9941
+    },
+    {
+      "word": "The",
+      "start": 19.64,
+      "end": 19.82,
+      "probability": 0.9937
+    },
+    {
+      "word": "steam",
+      "start": 19.82,
+      "end": 20.06,
+      "probability": 0.9966
+    },
+    {
+      "word": "rushes",
+      "start": 20.06,
+      "end": 20.36,
+      "probability": 0.9971
+    },
+    {
+      "word": "out,",
+      "start": 20.36,
+      "end": 20.68,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 20.94,
+      "end": 21.04,
+      "probability": 0.9971
+    },
+    {
+      "word": "the",
+      "start": 21.04,
+      "end": 21.16,
+      "probability": 0.9873
+    },
+    {
+      "word": "soft",
+      "start": 21.16,
+      "end": 21.4,
+      "probability": 0.9966
+    },
+    {
+      "word": "starch",
+      "start": 21.4,
+      "end": 21.74,
+      "probability": 0.9966
+    },
+    {
+      "word": "puffs",
+      "start": 21.74,
+      "end": 22.0,
+      "probability": 0.9954
+    },
+    {
+      "word": "up",
+      "start": 22.0,
+      "end": 22.16,
+      "probability": 0.9917
+    },
+    {
+      "word": "like",
+      "start": 22.16,
+      "end": 22.34,
+      "probability": 0.9814
+    },
+    {
+      "word": "foam.",
+      "start": 22.34,
+      "end": 22.6,
+      "probability": 0.9941
+    },
+    {
+      "word": "As",
+      "start": 22.6,
+      "end": 22.78,
+      "probability": 0.9775
+    },
+    {
+      "word": "it",
+      "start": 22.78,
+      "end": 22.88,
+      "probability": 0.9985
+    },
+    {
+      "word": "cools,",
+      "start": 22.88,
+      "end": 23.24,
+      "probability": 0.9985
+    },
+    {
+      "word": "that",
+      "start": 23.42,
+      "end": 23.54,
+      "probability": 0.9878
+    },
+    {
+      "word": "foam",
+      "start": 23.54,
+      "end": 23.8,
+      "probability": 0.9434
+    },
+    {
+      "word": "sets.",
+      "start": 23.8,
+      "end": 24.06,
+      "probability": 0.9741
+    },
+    {
+      "word": "That's",
+      "start": 24.6,
+      "end": 24.86,
+      "probability": 0.9934
+    },
+    {
+      "word": "the",
+      "start": 24.86,
+      "end": 25.0,
+      "probability": 0.9976
+    },
+    {
+      "word": "crunchy",
+      "start": 25.0,
+      "end": 25.34,
+      "probability": 0.9968
+    },
+    {
+      "word": "part",
+      "start": 25.34,
+      "end": 25.46,
+      "probability": 0.9956
+    },
+    {
+      "word": "you",
+      "start": 25.46,
+      "end": 25.64,
+      "probability": 0.9722
+    },
+    {
+      "word": "eat.",
+      "start": 25.64,
+      "end": 25.8,
+      "probability": 0.978
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.4,
+      "probability": 0.9316
+    },
+    {
+      "word": "does",
+      "start": 0.4,
+      "end": 0.54,
+      "probability": 0.9897
+    },
+    {
+      "word": "popcorn",
+      "start": 0.54,
+      "end": 0.98,
+      "probability": 0.9907
+    },
+    {
+      "word": "pop?",
+      "start": 0.98,
+      "end": 1.34,
+      "probability": 0.9956
+    },
+    {
+      "word": "And",
+      "start": 1.82,
+      "end": 1.96,
+      "probability": 0.9692
+    },
+    {
+      "word": "where",
+      "start": 1.96,
+      "end": 2.2,
+      "probability": 0.9717
+    },
+    {
+      "word": "does",
+      "start": 2.2,
+      "end": 2.34,
+      "probability": 0.9829
+    },
+    {
+      "word": "all",
+      "start": 2.34,
+      "end": 2.5,
+      "probability": 0.9634
+    },
+    {
+      "word": "that",
+      "start": 2.5,
+      "end": 2.66,
+      "probability": 0.9175
+    },
+    {
+      "word": "fluffy",
+      "start": 2.66,
+      "end": 3.06,
+      "probability": 0.9941
+    },
+    {
+      "word": "white",
+      "start": 3.06,
+      "end": 3.32,
+      "probability": 0.9541
+    },
+    {
+      "word": "stuff",
+      "start": 3.32,
+      "end": 3.56,
+      "probability": 0.9976
+    },
+    {
+      "word": "come",
+      "start": 3.56,
+      "end": 3.78,
+      "probability": 0.9956
+    },
+    {
+      "word": "from?",
+      "start": 3.78,
+      "end": 4.04,
+      "probability": 0.9985
+    },
+    {
+      "word": "Take",
+      "start": 4.46,
+      "end": 4.6,
+      "probability": 0.9893
+    },
+    {
+      "word": "a",
+      "start": 4.6,
+      "end": 4.76,
+      "probability": 0.998
+    },
+    {
+      "word": "look",
+      "start": 4.76,
+      "end": 4.86,
+      "probability": 0.9971
+    },
+    {
+      "word": "inside",
+      "start": 4.86,
+      "end": 5.18,
+      "probability": 0.9966
+    },
+    {
+      "word": "one",
+      "start": 5.18,
+      "end": 5.6,
+      "probability": 0.9497
+    },
+    {
+      "word": "tiny",
+      "start": 5.6,
+      "end": 5.98,
+      "probability": 0.9814
+    },
+    {
+      "word": "kernel.",
+      "start": 5.98,
+      "end": 6.24,
+      "probability": 0.9663
+    },
+    {
+      "word": "Most",
+      "start": 6.8,
+      "end": 7.02,
+      "probability": 0.9961
+    },
+    {
+      "word": "of",
+      "start": 7.02,
+      "end": 7.16,
+      "probability": 0.998
+    },
+    {
+      "word": "what",
+      "start": 7.16,
+      "end": 7.26,
+      "probability": 0.9956
+    },
+    {
+      "word": "you",
+      "start": 7.26,
+      "end": 7.38,
+      "probability": 0.9966
+    },
+    {
+      "word": "see",
+      "start": 7.38,
+      "end": 7.54,
+      "probability": 0.9956
+    },
+    {
+      "word": "is",
+      "start": 7.54,
+      "end": 7.72,
+      "probability": 0.9922
+    },
+    {
+      "word": "starch.",
+      "start": 7.72,
+      "end": 7.98,
+      "probability": 0.9917
+    },
+    {
+      "word": "There's",
+      "start": 8.42,
+      "end": 8.66,
+      "probability": 0.9561
+    },
+    {
+      "word": "a",
+      "start": 8.66,
+      "end": 8.72,
+      "probability": 0.9795
+    },
+    {
+      "word": "little",
+      "start": 8.72,
+      "end": 8.88,
+      "probability": 0.9961
+    },
+    {
+      "word": "water",
+      "start": 8.88,
+      "end": 9.16,
+      "probability": 0.9951
+    },
+    {
+      "word": "in",
+      "start": 9.16,
+      "end": 9.34,
+      "probability": 0.9937
+    },
+    {
+      "word": "there,",
+      "start": 9.34,
+      "end": 9.52,
+      "probability": 0.9922
+    },
+    {
+      "word": "too.",
+      "start": 9.52,
+      "end": 9.72,
+      "probability": 0.9863
+    },
+    {
+      "word": "As",
+      "start": 10.1,
+      "end": 10.28,
+      "probability": 0.9976
+    },
+    {
+      "word": "the",
+      "start": 10.28,
+      "end": 10.42,
+      "probability": 0.9941
+    },
+    {
+      "word": "kernel",
+      "start": 10.42,
+      "end": 10.62,
+      "probability": 0.9893
+    },
+    {
+      "word": "heats",
+      "start": 10.62,
+      "end": 10.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "up,",
+      "start": 10.86,
+      "end": 11.12,
+      "probability": 0.998
+    },
+    {
+      "word": "some",
+      "start": 11.56,
+      "end": 11.76,
+      "probability": 0.9976
+    },
+    {
+      "word": "of",
+      "start": 11.76,
+      "end": 11.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "that",
+      "start": 11.84,
+      "end": 11.98,
+      "probability": 0.936
+    },
+    {
+      "word": "water",
+      "start": 11.98,
+      "end": 12.26,
+      "probability": 0.9888
+    },
+    {
+      "word": "turns",
+      "start": 12.26,
+      "end": 12.48,
+      "probability": 0.9951
+    },
+    {
+      "word": "to",
+      "start": 12.48,
+      "end": 12.68,
+      "probability": 0.9849
+    },
+    {
+      "word": "steam.",
+      "start": 12.68,
+      "end": 12.94,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 13.32,
+      "end": 13.52,
+      "probability": 0.9946
+    },
+    {
+      "word": "hard",
+      "start": 13.52,
+      "end": 13.74,
+      "probability": 0.9946
+    },
+    {
+      "word": "shell",
+      "start": 13.74,
+      "end": 13.94,
+      "probability": 0.8706
+    },
+    {
+      "word": "traps",
+      "start": 13.94,
+      "end": 14.28,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 14.28,
+      "end": 14.46,
+      "probability": 0.9922
+    },
+    {
+      "word": "steam,",
+      "start": 14.46,
+      "end": 14.74,
+      "probability": 0.9985
+    },
+    {
+      "word": "so",
+      "start": 14.96,
+      "end": 15.18,
+      "probability": 0.9976
+    },
+    {
+      "word": "the",
+      "start": 15.18,
+      "end": 15.3,
+      "probability": 0.9946
+    },
+    {
+      "word": "pressure",
+      "start": 15.3,
+      "end": 15.52,
+      "probability": 0.999
+    },
+    {
+      "word": "builds.",
+      "start": 15.52,
+      "end": 15.82,
+      "probability": 0.9878
+    },
+    {
+      "word": "Meanwhile,",
+      "start": 16.36,
+      "end": 16.62,
+      "probability": 0.9937
+    },
+    {
+      "word": "the",
+      "start": 16.78,
+      "end": 16.86,
+      "probability": 0.9956
+    },
+    {
+      "word": "starch",
+      "start": 16.86,
+      "end": 17.1,
+      "probability": 0.9966
+    },
+    {
+      "word": "gets",
+      "start": 17.1,
+      "end": 17.3,
+      "probability": 0.9878
+    },
+    {
+      "word": "soft.",
+      "start": 17.3,
+      "end": 17.66,
+      "probability": 0.9946
+    },
+    {
+      "word": "Then",
+      "start": 18.18,
+      "end": 18.38,
+      "probability": 0.9785
+    },
+    {
+      "word": "the",
+      "start": 18.38,
+      "end": 18.52,
+      "probability": 0.9131
+    },
+    {
+      "word": "shell",
+      "start": 18.52,
+      "end": 18.7,
+      "probability": 0.9795
+    },
+    {
+      "word": "splits",
+      "start": 18.7,
+      "end": 18.98,
+      "probability": 0.9976
+    },
+    {
+      "word": "open.",
+      "start": 18.98,
+      "end": 19.28,
+      "probability": 0.9941
+    },
+    {
+      "word": "The",
+      "start": 19.64,
+      "end": 19.82,
+      "probability": 0.9937
+    },
+    {
+      "word": "steam",
+      "start": 19.82,
+      "end": 20.06,
+      "probability": 0.9966
+    },
+    {
+      "word": "rushes",
+      "start": 20.06,
+      "end": 20.36,
+      "probability": 0.9971
+    },
+    {
+      "word": "out,",
+      "start": 20.36,
+      "end": 20.68,
+      "probability": 0.998
+    },
+    {
+      "word": "and",
+      "start": 20.94,
+      "end": 21.04,
+      "probability": 0.9971
+    },
+    {
+      "word": "the",
+      "start": 21.04,
+      "end": 21.16,
+      "probability": 0.9873
+    },
+    {
+      "word": "soft",
+      "start": 21.16,
+      "end": 21.4,
+      "probability": 0.9966
+    },
+    {
+      "word": "starch",
+      "start": 21.4,
+      "end": 21.74,
+      "probability": 0.9966
+    },
+    {
+      "word": "puffs",
+      "start": 21.74,
+      "end": 22.0,
+      "probability": 0.9954
+    },
+    {
+      "word": "up",
+      "start": 22.0,
+      "end": 22.16,
+      "probability": 0.9917
+    },
+    {
+      "word": "like",
+      "start": 22.16,
+      "end": 22.34,
+      "probability": 0.9814
+    },
+    {
+      "word": "foam",
+      "start": 22.34,
+      "end": 22.6,
+      "probability": 0.9941
+    },
+    {
+      "word": "as",
+      "start": 22.6,
+      "end": 22.78,
+      "probability": 0.9775
+    },
+    {
+      "word": "it",
+      "start": 22.78,
+      "end": 22.88,
+      "probability": 0.9985
+    },
+    {
+      "word": "cools.",
+      "start": 22.88,
+      "end": 23.24,
+      "probability": 0.9985
+    },
+    {
+      "word": "That",
+      "start": 23.42,
+      "end": 23.54,
+      "probability": 0.9878
+    },
+    {
+      "word": "foam",
+      "start": 23.54,
+      "end": 23.8,
+      "probability": 0.9434
+    },
+    {
+      "word": "sets.",
+      "start": 23.8,
+      "end": 24.06,
+      "probability": 0.9741
+    },
+    {
+      "word": "That's",
+      "start": 24.6,
+      "end": 24.86,
+      "probability": 0.9934
+    },
+    {
+      "word": "the",
+      "start": 24.86,
+      "end": 25.0,
+      "probability": 0.9976
+    },
+    {
+      "word": "crunchy",
+      "start": 25.0,
+      "end": 25.34,
+      "probability": 0.9968
+    },
+    {
+      "word": "part",
+      "start": 25.34,
+      "end": 25.46,
+      "probability": 0.9956
+    },
+    {
+      "word": "you",
+      "start": 25.46,
+      "end": 25.64,
+      "probability": 0.9722
+    },
+    {
+      "word": "eat.",
+      "start": 25.64,
+      "end": 25.8,
+      "probability": 0.978
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 9.40982780000013,
+  "device": "cuda"
+}

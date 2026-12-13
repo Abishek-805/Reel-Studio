@@ -1,0 +1,1 @@
+Morning kitchen. Cool turquoise tiles, honey rim light from upper left, copper and dark iron pan. Pear-shaped grain with pale germ at base. Match center across macro cut. Cyan moisture and outward pressure marks are symbols. Split along a crooked seam. Ivory foam rises in lobes, lands in a red striped bowl. Keep captions below the action. See storyboard and frame cues.

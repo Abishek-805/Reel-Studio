@@ -1,0 +1,1 @@
+Where does the white part come from? Reveal a familiar snack inside its hard seed. Start at a pan. Compare expanding starch to foam. Name starch while showing it. Show heat, pressure and release. Speak like a friend. End on the crisp surface.

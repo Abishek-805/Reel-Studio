@@ -5,6 +5,9 @@ description: Mix voice-first narration (~-16 LUFS), topic-matched music moods (c
 
 # Sound Design & Topic-Matched Mood Mixing (UnknownEnergy V4)
 
+[Six-stage pilot and activation rule](../../../production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `assets/voice-samples/studio-calibration/ming-match.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
+
+
 Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
 
 Use during Stage 14 via `scripts/sound_design.py`.

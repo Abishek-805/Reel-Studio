@@ -14,7 +14,7 @@
     "Archived",
     "Rejected"
   ],
-  "nextProjectId": 10,
+  "nextProjectId": 11,
   "projects": [
     {
       "projectId": "001",
@@ -36,7 +36,7 @@
       "slug": "octopus-three-hearts",
       "folder": "projects/002-octopus-three-hearts",
       "compositionId": "OctopusThreeHearts",
-      "title": "This Animal Has Three Heartsâ€”and One Stops When It Swims",
+      "title": "This Animal Has Three Hearts\u00e2\u20ac\u201dand One Stops When It Swims",
       "status": "Awaiting approval",
       "currentVersion": "v3",
       "approvalStatus": "Awaiting user approval",
@@ -74,7 +74,7 @@
       "recoveryEdition": {
         "version": "recovery-v1",
         "status": "Awaiting approval",
-        "narrator": "Candidate 06 — Chatterbox Turbo Michael",
+        "narrator": "Candidate 06 \u2014 Chatterbox Turbo Michael",
         "reference": "assets/voice-samples/chatterbox_michael_ref.wav",
         "durationSeconds": 31.5,
         "previousRendersPreserved": true,
@@ -167,6 +167,21 @@
       "previewPath": "projects/009-tardigrade-tun/renders/review-v3.mp4",
       "publishingPackage": "projects/009-tardigrade-tun/v3/publishing.md",
       "reviewPackage": "projects/009-tardigrade-tun/v3/quality-report.md"
+    },
+    {
+      "projectId": "010",
+      "slug": "popcorn",
+      "title": "Why does popcorn pop?",
+      "status": "Awaiting approval",
+      "currentVersion": "v3",
+      "exportPath": null,
+      "publicationStatus": "Unpublished",
+      "folder": "projects/010-popcorn",
+      "durationSeconds": 30,
+      "approvalStatus": "V2 voice rejected. V3 listening and creative approval pending",
+      "previewPath": "projects/010-popcorn/renders/review-v3.mp4",
+      "publishingPackage": "projects/010-popcorn/publishing.md",
+      "reviewPackage": "projects/010-popcorn/quality-report.md"
     }
   ]
 }

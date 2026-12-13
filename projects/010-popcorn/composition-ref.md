@@ -1,0 +1,5 @@
+# Popcorn production sources
+
+Remotion `Popcorn` is the v2 edit, `PopcornV3` retimes Film.tsx from the original clock to the new measured voice in Revoice.tsx. Both live in `video-engine/src/projects/010-popcorn`. The compositions use separate local master WAVs. Source audio and renders stay on the production machine. The v3 storyboard uses exclusive frame ends. The shell crack and the bowl share the same old-to-new interpolation as the camera. Rebuild captions and clock if the voice changes.
+
+Motion review uses [iArt motion-skills](https://github.com/iart-ai/motion-skills/tree/eaa73411fc299ef205c89ada88f0d74f018378d1), motion-art-direction and animation-principles, MIT licenses retained in each skill. Hero: kernel, then starch. Support: steam and grounding shadow. Texture: stationary tiles and tools. Curved flight, ease on the push-in, spring only on soft lobes. V2 aligns the complementary hull masks, clears the ghost interior and reacts to lift with a smaller shadow. V3 follows the new read without time stretching audio.
