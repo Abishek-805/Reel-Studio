@@ -101,3 +101,75 @@ For each topic provide the following in a single brief. Use seconds as estimates
 7. Posting titles, descriptions, hashtags, pinned comment, disclosures, sources and credits.
 
 Measure actual batch start and completion, finished count, delays and rework in [batch timing](production/batch-timing.csv). Target two to three complete films a day only where sustainable. Never infer posting, views or retention from a render.
+
+## Mandatory thumbnail and cover delivery
+
+Owner approved and locked on 13 December 2026. Use the landscape thumbnail for YouTube browse, the independent portrait for Shorts and Reels, and the Instagram-safe portrait for tighter crops. Keep the layouts fixed during regular production. Change the hook, hero frame and focal point per topic. Include a mechanism or transformation cue when useful. The popcorn benchmark is closed.
+
+Include a thumbnail concept, two-line hook, cover direction and suggested focal frame in each daily package. The agent chooses any missing details from the finished story. Use one dominant object or face and one clear action or reveal in the actual film style. Keep the small gold and white UnknownEnergy wordmark, high contrast and uncluttered silhouette. Keep lettering off the subject. Prefer 2–4 words with an absolute maximum of five, a curiosity hook the story answers, no full sentences or technical labels.
+
+Choose one instantly recognizable subject and one moment of curiosity, visible mechanism or transformation. Prefer a mechanism with a hint of the coming change. Use a strong silhouette and a single action cue. Keep the question open without explaining the science or adding labels, extra objects, popup graphics, calls to action or small print.
+
+- Landscape uses a split composition with white and amber type on the left, a subtle upper-left wordmark and the hero on the right. Aim for roughly half the frame width for the hero and leave a visible gap before the lettering.
+- Portrait uses its own focal frame and scale. Centre the subtle wordmark 8–12% from the top. Aim for the hero centre at 38–48% of height and a silhouette 35–45% of frame height. Place the two-line hook directly below at roughly 58–75%. Keep breathing room below and avoid a large empty top band. Allow the environment to extend to the edges. Protect the subject and hook in centred square, 4:5 and 3:4 crops.
+- Each thumbnail.json records a zero-based frame, focus in source pixels, scale and reason per layout. Supply separate vertical settings, alternate_texts and crop_note even when no alternate PNG is needed. Choose a clean frame. Inspect the mask for source subtitles, logos and cut-off detail.
+
+~~~json
+{
+  "lines": [
+    "WHY IT",
+    "POPS"
+  ],
+  "frame": 363,
+  "focus": [
+    562,
+    737
+  ],
+  "scale": 1.02,
+  "reason": "The trapped moisture gives a visual clue to the pop before the film explains the pressure.",
+  "alternate": {
+    "frame": 688,
+    "focus": [
+      505,
+      680
+    ],
+    "scale": 1.16,
+    "lines": [
+      "INSIDE",
+      "THE POP"
+    ]
+  },
+  "vertical": {
+    "frame": 664,
+    "focus": [
+      490,
+      725
+    ],
+    "scale": 1,
+    "reason": "Steam bubbles press against the shell as the first crack runs through it. The title sits directly under the heat waves."
+  },
+  "alternate_texts": [
+    "INSIDE THE POP",
+    "READY TO BURST?"
+  ],
+  "crop_note": "Use the full landscape for YouTube browse and the portrait for 9:16. Use cover-instagram-safe.png for centred square or 3:4 crops. The title and crack remain readable at phone size. The small top wordmark sits outside tight crops.",
+  "instagram": {
+    "scale": 0.87,
+    "focus": [
+      490,
+      680
+    ]
+  }
+}
+~~~
+
+The contract.py --render workflow automatically calls scripts/studio_tools/thumbnails.py and video-engine/src/Thumbnail.tsx on fresh and cached renders. These operate separately from StudioMaster. Delivery includes the MP4, matching SRT, publishing.md, scientific references, credits and the following files alongside the movie.
+
+| File | Size | Policy |
+|---|---|---|
+| thumbnail-youtube.png | 1280 × 720 | Required landscape asset |
+| cover-vertical.png | 1080 × 1920 | Required portrait asset for Shorts and Reels |
+| cover-instagram-safe.png | 1080 × 1920 | Set instagram overrides if the default portrait loses meaning in grid crops |
+| thumbnail-alt.png | 1280 × 720 | Set alternate overrides for priority topics or owner choice |
+
+Check at small size (320 px landscape and 180 px portrait), plus centred 1:1, 4:5 and 3:4 crops. Confirm contrast, type legibility, subject clarity, correct brand, no duplicated overlays and safe spacing. Check app previews before posting. The publishing note records the hook, rationale, chosen frames and crop instructions. Only deliver variants listed in the current manifest. Copy all selected images into the approved package after owner approval. Never publish automatically.

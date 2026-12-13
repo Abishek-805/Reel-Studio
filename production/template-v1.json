@@ -12,6 +12,14 @@
     "scripts/sound_design.py": "634d8a9540d1bef51478f07dbbede8818f7d3faf23d2fa4371fe2daf0a9986c2",
     "templates/short-project-template/publishing.md": "83e0ea8d6403312941cbbe40713ca645ac98ab102b2375ae021f119863df5498",
     "assets/audio/studio/subscribe/script.txt": "e7cd75302b54b16ff5203db6f8a3e9671e956f0a3d3c40ffccffd5d56a3e6227",
-    "assets/audio/studio/subscribe/audio/aiden.json": "7bf6e65644d24b4d8ec9f287400f7cbc886d86e790de44c61f356eba5425c3a5"
+    "assets/audio/studio/subscribe/audio/aiden.json": "7bf6e65644d24b4d8ec9f287400f7cbc886d86e790de44c61f356eba5425c3a5",
+    "video-engine/src/Thumbnail.tsx": "766006150ef94d683d7fb5289b7296717411fe97c76c09e948989a5f7a557ae9",
+    "scripts/studio_tools/thumbnails.py": "8633981b4df958cd44974ab47576891c1526f320fc73b19d32c0931289edc9be",
+    "templates/short-project-template/thumbnail.json": "bd229b8f486e2b2f947fa4d1a46a7f7c8f0ba3673a888151a809952d8566753c"
+  },
+  "approved_covers": {
+    "thumbnail-youtube.png": "435722f7e3dc301bdc50679026eb7dbef5edcf71d4355c2f76ac5ff10368b4c1",
+    "cover-vertical.png": "43a43dd6f3265dd8323a3e78c9bed3672f9a2d93ca2f0d7bcd84a85745f2b4a9",
+    "cover-instagram-safe.png": "5f5636495ebfb52775710c66c39f815703adb10e4607c16998c5863a2988a50b"
   }
 }

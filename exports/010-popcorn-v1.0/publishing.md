@@ -27,3 +27,20 @@ Freeze the pop. What’s escaping, and what’s expanding? 🍿 #FoodScience #Ho
 [Popcorn Real, Kevinflo](https://freesound.org/people/Kevinflo/sounds/91262/) and [air sweep, qubodup](https://freesound.org/people/qubodup/sounds/60026/) via Openverse, CC0 1.0, courtesy credits. Original studio music bed and landing tap. No external footage. Review synthetic-media choices in platform previews before posting.
 
 Closing sounds also use [ratchet click by Rudmer_Rotteveel](https://freesound.org/people/Rudmer_Rotteveel/sounds/591524/) and [cave droplet by Selulance](https://freesound.org/people/Selulance/sounds/395259/), both CC0. The Follow version omits the droplet.
+
+<!-- studio-artwork -->
+## Thumbnail and cover
+
+WHY IT POPS — The trapped moisture gives a visual clue to the pop before the film explains the pressure.
+
+Vertical cover · WHY IT POPS — Steam bubbles press against the shell as the first crack runs through it. The title sits directly under the heat waves.
+
+Alternate hooks · INSIDE THE POP / READY TO BURST?
+
+Use the full landscape for YouTube browse and the portrait for 9:16. Use cover-instagram-safe.png for centred square or 3:4 crops. The title and crack remain readable at phone size. The small top wordmark sits outside tight crops.
+
+- thumbnail-youtube.png · WHY IT POPS · frame 363
+- cover-vertical.png · WHY IT POPS · frame 664
+- cover-instagram-safe.png · WHY IT POPS · frame 664
+- thumbnail-alt.png · INSIDE THE POP · frame 688
+<!-- /studio-artwork -->

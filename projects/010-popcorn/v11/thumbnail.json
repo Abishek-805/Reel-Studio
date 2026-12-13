@@ -1,0 +1,46 @@
+{
+  "lines": [
+    "WHY IT",
+    "POPS"
+  ],
+  "frame": 363,
+  "focus": [
+    562,
+    737
+  ],
+  "scale": 1.02,
+  "reason": "The trapped moisture gives a visual clue to the pop before the film explains the pressure.",
+  "alternate": {
+    "frame": 688,
+    "focus": [
+      505,
+      680
+    ],
+    "scale": 1.16,
+    "lines": [
+      "INSIDE",
+      "THE POP"
+    ]
+  },
+  "vertical": {
+    "frame": 664,
+    "focus": [
+      490,
+      725
+    ],
+    "scale": 1,
+    "reason": "Steam bubbles press against the shell as the first crack runs through it. The title sits directly under the heat waves."
+  },
+  "alternate_texts": [
+    "INSIDE THE POP",
+    "READY TO BURST?"
+  ],
+  "crop_note": "Use the full landscape for YouTube browse and the portrait for 9:16. Use cover-instagram-safe.png for centred square or 3:4 crops. The title and crack remain readable at phone size. The small top wordmark sits outside tight crops.",
+  "instagram": {
+    "scale": 0.87,
+    "focus": [
+      490,
+      680
+    ]
+  }
+}

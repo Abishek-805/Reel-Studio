@@ -150,3 +150,25 @@ if __name__=="__main__":
             updated=read(manifest)
             updated["render_inputs"]=fingerprint
             record(manifest,updated)
+        # Stills are independent of the movie fingerprint. Rebuild them on cached renders too.
+        from thumbnails import create
+        data=read(manifest)
+        paths=data["artifact_paths"]
+        publishing=ROOT/paths["publishing"] if paths.get("publishing") else folder.resolve()/"publishing.md"
+        def artwork():
+            files=create(folder,video,publishing,video.parent)
+            return files["thumbnail-youtube"]
+        stage(manifest,"artwork",artwork)
+        data=read(manifest)
+        paths=data["artifact_paths"]
+        paths["publishing"]=publishing.relative_to(ROOT).as_posix()
+        config=read(folder/"thumbnail.json")
+        for k,name,enabled in [
+            ("thumbnail","thumbnail-youtube",True),("cover","cover-vertical",True),
+            ("instagram_cover","cover-instagram-safe",config.get("instagram")),
+            ("alternate_thumbnail","thumbnail-alt",config.get("alternate"))]:
+            if enabled:
+                paths[k]=(video.parent/(name+".png")).relative_to(ROOT).as_posix()
+            else:
+                paths.pop(k,None)
+        record(manifest,data)
