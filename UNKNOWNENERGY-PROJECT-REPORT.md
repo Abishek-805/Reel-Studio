@@ -1,3 +1,5 @@
+> Historical development record. [V1.0 approved production contract](STUDIO-PRODUCTION-CONTRACT.md) supersedes earlier configuration and status.
+
 # UnknownEnergy · Viral Reel Studio project report
 
 **12 December 2026** · Engineering, production and editorial handover · [Repository at efd6fec](https://github.com/Abishek-805/Reel-Studio/tree/efd6fec0e60d55f4a32076cbffce1a5793fe0e80)

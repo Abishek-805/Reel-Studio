@@ -96,3 +96,28 @@ export const TemplateDemo=()=> <Edit demo/>;
 export const PopcornV11=()=> <Edit/>;
 export const PopcornFollow=()=> <Edit follow/>;
 export const PopcornCover=()=> <Cover title="Why does popcorn pop?"><Picture f={shot(300)}/></Cover>;
+
+// Internal approval reel only. Source picture and approved story audio remain unchanged.
+const excerpts=pages.filter(w=>w.startMs>=4500&&w.endMs<=9000||w.startMs>=27200).map(w=>{
+ const offset=w.startMs<9000?4500:22700;
+ return {...w,startMs:w.startMs-offset,endMs:w.endMs-offset};
+});
+export function FinalTemplate({follow=false}:{follow?:boolean}){
+ const f=useCurrentFrame(),t=f<135?f+135:f+681;
+ return <StudioMaster words={excerpts} platform={follow?'instagram':'youtube'}
+ audio={{mix:'studio/'+(follow?'follow':'subscribe')+'.wav'}}
+ labels={t>=218&&t<267?<Label text="Starch" x={852} y={421} toX={586} toY={610}/>:null}>
+ <Picture f={shot(t)}/>
+ </StudioMaster>
+}
+export const FinalFollow=()=> <FinalTemplate follow/>;
+
+export function PopcornRelease({follow=false}:{follow?:boolean}){
+ const t=useCurrentFrame();
+ return <StudioMaster words={pages} platform={follow?'instagram':'youtube'}
+ audio={{mix:'studio/popcorn-'+(follow?'follow':'youtube')+'.wav'}}
+ labels={t>=218&&t<267?<Label text="Starch" x={852} y={421} toX={586} toY={610}/>:null}>
+ <Picture f={shot(t)}/>
+ </StudioMaster>
+}
+export const PopcornReleaseFollow=()=> <PopcornRelease follow/>;

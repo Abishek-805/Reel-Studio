@@ -6,12 +6,14 @@ export interface KineticCaptionsProps {
   captions: Caption[];
   /** Bottom offset inside 1080x1920 safe zone */
   bottom?: number;
+  stable?: boolean;
   highlightColor?: string;
 }
 
 export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
   captions,
   bottom = 360,
+  stable = false,
   highlightColor = "#facc15",
 }) => {
   const frame = useCurrentFrame();
@@ -22,9 +24,9 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
     () =>
       createTikTokStyleCaptions({
         captions,
-        combineTokensWithinMilliseconds: 900,
+        combineTokensWithinMilliseconds: stable ? Infinity : 900,
       }),
-    [captions]
+    [captions, stable]
   );
 
   const activePage = useMemo(() => {
@@ -49,7 +51,9 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
         position: "absolute",
         left: 85,
         right: 145,
-        bottom,
+        bottom: stable ? undefined : bottom,
+        top: stable ? 1380 : undefined,
+        transform: stable ? "translateY(-50%)" : undefined,
         display: "flex",
         justifyContent: "center",
         pointerEvents: "none",
@@ -62,13 +66,15 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
           borderRadius: 18,
           padding: "14px 24px",
           boxShadow: "0 14px 32px rgba(0, 0, 0, 0.5)",
-          display: "flex",
+          display: stable ? "block" : "flex",
+          textWrap: stable ? "balance" : undefined,
+          textAlign: "center",
           flexWrap: "wrap",
           justifyContent: "center",
           alignItems: "baseline",
           gap: "6px 16px",
           lineHeight: 1.2,
-          maxWidth: 820,
+          maxWidth: stable ? 800 : 820,
         }}
       >
         {activePage.tokens.map((token, idx) => {
@@ -79,7 +85,7 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
             <span
               key={`${token.fromMs}-${idx}`}
               style={{
-                display: "inline-block",
+                display: "inline-block", marginInline: stable ? 8 : 0,
                 fontFamily: "system-ui, -apple-system, Segoe UI, sans-serif",
                 fontSize: 52,
                 fontWeight: 800,
@@ -96,3 +102,5 @@ export const KineticCaptions: React.FC<KineticCaptionsProps> = ({
     </div>
   );
 };
+
+

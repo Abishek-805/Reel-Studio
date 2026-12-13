@@ -1,8 +1,8 @@
 # Viral Reel Studio — Antigravity Animated Shorts Production Agent
 
-Follow [release baseline](production/release-baseline.md) for finalization. No new development cycle for routine topics. Use StudioMaster for all new films. Run scripts/studio_tools/check_template.py first. Preserve old cuts and keep the V1.0 release pending explicit owner approval.
+Production mode. Follow [approved V1.0 contract](STUDIO-PRODUCTION-CONTRACT.md) and [release baseline](production/release-baseline.md). No new development cycle for routine topics. Use StudioMaster for all new films. Run scripts/studio_tools/check_template.py first. Preserve old cuts. Both popcorn exports and V1.0 are owner approved. Execute daily creative packages without changes to shared components. No development or installations without explicit authorization. Never publish automatically.
 
-[Six-stage pilot and activation rule](production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
+[Six-stage production workflow](production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 
 Read [the permanent standard](UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.

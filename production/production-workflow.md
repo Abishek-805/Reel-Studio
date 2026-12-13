@@ -1,4 +1,4 @@
-# Production Workflow — UnknownEnergy (`Viral Reel Studio` everyday science pilot)
+# Production Workflow — UnknownEnergy (`Viral Reel Studio` V1.0 production)
 
 Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.
 
@@ -7,7 +7,7 @@ Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full b
 
 ## 2. Six stages for everyday science
 
-Pilot: 010. Use this route by default once the owner approves the benchmark. Until then the [previous checklist](legacy-production-checklist.md) remains available. Queue statuses track progress, not extra creative stages. Use [topic-to-post](topic-to-post.md) for commands. Load specialists only for the current task. Reuse existing evidence rather than repeating it in reports.
+Approved benchmark 010. Use this route for regular production. The previous checklist is historical. Queue statuses track progress, not extra creative stages. Use [topic-to-post](topic-to-post.md) for commands. Load specialists only for the current task. Reuse existing evidence rather than repeating it in reports.
 
 1. **Research and storytelling** — science-fact-check and scriptwriter. Pick one familiar question with a visible cause. Check claims against sources, compare two drafts and complete first-watch before speech. Prefer 65–100 words in 25–40 seconds when clear.
 2. **Expressive narration** — narration-direction and voice-production. Official anchor: `projects/010-popcorn/qwen-audition/aiden.wav`. Verify profile, direct the thought, compare with the actual reference at matched volume. A different or robotic read fails even with perfect transcription. Use one connected CustomVoice request. Revise the script if rushed. Keep the same voice. No routine speed-up. Align the winning dry take locally.

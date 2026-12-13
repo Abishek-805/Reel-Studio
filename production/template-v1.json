@@ -1,15 +1,17 @@
 {
-  "version": "V1.0 candidate 1",
+  "version": "unknownenergy-studio-v1.0",
   "files": {
-    "video-engine/src/components/StudioMaster.tsx": "5e5874632622e21993af6c135f986bd818701d119d58ef3218fae7e985bd0242",
-    "video-engine/src/components/Engagement.tsx": "49d5e2fc8dfa61c511fce508b764a757dcf54ce2f2ac8be22dcc4c0f35104634",
-    "video-engine/src/components/KineticCaptions.tsx": "057867fa4c8564a5f87d93bb6621d16e2dd0f9ba1e5b1c0d484e023cf70f50b2",
+    "video-engine/src/components/StudioMaster.tsx": "1bd29286e21c56edc6f29bb9e3770aae877aee7fa100e38a6272d3a4936795b0",
+    "video-engine/src/components/Engagement.tsx": "5c646bd5110e5839ac465406b41b2f646f481216943c3027748af861b47962cc",
+    "video-engine/src/components/KineticCaptions.tsx": "cece844fced079c0ace6403815d15f7c92b8017b360ad9946e9fa8c156c99e47",
     "video-engine/src/components/filmMotion.ts": "fe70bfe344b56827524d18aefb7635038a1e8103c273e7bded282af965bd23c4",
     "video-engine/remotion.config.ts": "d04534b545a158b7965ca940c8c7a3b2bd17357e00ea51a485c5b1afc8810179",
     "production/voice-profile.json": "4963aaceba8c99e1135dc1491a2d9907e4d7cf99494b74e0dcd0f2e0b6c48c48",
-    "scripts/studio_tools/engagement.py": "662f4384adc7bfe8a890dc7eb64b927558a9d744b3cae8d6eccf344096af9f80",
+    "scripts/studio_tools/engagement.py": "dd4e590dffb5263d6486922fc1f339ccec42184f9232c4106f07b58867c9d251",
     "assets/sound-effects/field/index.json": "396d3f703c0a25503e71648a9f1675a6f4eacd94e579e48a7a5678182034f78e",
     "scripts/sound_design.py": "634d8a9540d1bef51478f07dbbede8818f7d3faf23d2fa4371fe2daf0a9986c2",
-    "templates/short-project-template/publishing.md": "83e0ea8d6403312941cbbe40713ca645ac98ab102b2375ae021f119863df5498"
+    "templates/short-project-template/publishing.md": "83e0ea8d6403312941cbbe40713ca645ac98ab102b2375ae021f119863df5498",
+    "assets/audio/studio/subscribe/script.txt": "e7cd75302b54b16ff5203db6f8a3e9671e956f0a3d3c40ffccffd5d56a3e6227",
+    "assets/audio/studio/subscribe/audio/aiden.json": "7bf6e65644d24b4d8ec9f287400f7cbc886d86e790de44c61f356eba5425c3a5"
   }
 }

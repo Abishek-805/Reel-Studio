@@ -1,6 +1,6 @@
 # Topic to finished Short
 
-[Six-stage pilot and activation rule](production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
+[Six-stage production workflow](production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 
 Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.
@@ -50,11 +50,11 @@ Using the main venv run scripts/studio_tools/performance.py AUDIO RAW_ALIGNMENT 
 
 ## Animate the explanation
 
-Translate the beat map into storyboard scenes. Use consecutive startSec and exclusive endSec with no gaps. Include at least two ordered poses and an in-shot accentFrame per shot. For quiet shots identify the visual accent in accentWord. Record absolute frame keys, focal subject, staging, before and after, cause, reaction, easing, continuity, sound and science notes. Check every scene has a visible change the viewer can explain. Approve the opening and hardest key pose internally at phone size. Use rich cleared environments, rigged anatomy or mechanism-specific geometry. Do a stepped blocking pass before finishing. Check joints, silhouettes and screen direction. Use the poseTrack helper where appropriate. Preserve old compositions. Register the finished composition under video-engine/src/Root.tsx. Import vertical and StudioMaster from components/StudioMaster.tsx. Follow the [shared template contract](release-baseline.md#shared-template-candidate). Render the two-second closing card only after the final line. Keep clean masters free of engagement audio.
+Translate the beat map into storyboard scenes. Use consecutive startSec and exclusive endSec with no gaps. Include at least two ordered poses and an in-shot accentFrame per shot. For quiet shots identify the visual accent in accentWord. Record absolute frame keys, focal subject, staging, before and after, cause, reaction, easing, continuity, sound and science notes. Check every scene has a visible change the viewer can explain. Approve the opening and hardest key pose internally at phone size. Use rich cleared environments, rigged anatomy or mechanism-specific geometry. Do a stepped blocking pass before finishing. Check joints, silhouettes and screen direction. Use the poseTrack helper where appropriate. Preserve old compositions. Register the finished composition under video-engine/src/Root.tsx. Import vertical and StudioMaster from components/StudioMaster.tsx. Follow the [shared template contract](release-baseline.md#approved-shared-template). Render the 2.6-second closing card only after the final line. Keep clean masters free of engagement audio.
 
 Fill manifest.json with the version, paths relative to root, script and dry WAV SHA256, voice_profile_id and contract.key(profile,direction). Include local evidence paths. Link source IDs, asset licenses and cues. Inspect opening, mechanism and payoff at full size before rendering. contract.py records stage outcomes and skips an intact matching render. On changed inputs choose a new filename. Run node scripts/studio_tools/audit_studio_project.mjs --project PROJECT --comp-dir COMPOSITION_DIR --video MP4 and decode the final file. Compare motion with prior productions. Apply the standard section H weighted review. Include time-coded reasons and withhold any total when scores are unknown.
 
-Set $frames to the actual integer frame count including the final readable hold. Set $id to the registered composition. Select mood for the story. Use frame or time_s in sfx_cues.json with type and volume. Use --ambience water only for an appropriate environment. Allow space before a reveal. Inspect the first eight seconds and the hardest transition, fix internally and finish the whole story without pausing for a routine preview.
+Set $frames to the actual integer frame count including 78 frames after the last word for the invitation. See [studio contract](../STUDIO-PRODUCTION-CONTRACT.md). Use the default StudioMaster without liftAt. Set $id to the registered composition. Select mood for the story. Use frame or time_s in sfx_cues.json with type and volume. Use --ambience water only for an appropriate environment. Allow space before a reveal. Inspect the first eight seconds and the hardest transition, fix internally and finish the whole story without pausing for a routine preview.
 
 ~~~powershell
 & $py scripts/studio_tools/check_template.py
@@ -68,7 +68,10 @@ npm run lint
 npx remotion compositions
 Pop-Location
 & $py scripts/studio_tools/contract.py $p --render
-& $py $tool qc "$p/renders/review-v1.mp4" "$p/script.txt" ".cache/NNN-v1-qc"
+$story = Get-Content -Raw "$p/script.txt"
+$line = Get-Content -Raw "assets/audio/studio/subscribe/script.txt"
+Set-Content "$p/youtube-transcript.txt" ($story.Trim() + " " + $line.Trim()) -Encoding utf8
+& $py $tool qc "$p/renders/review-v1.mp4" "$p/youtube-transcript.txt" ".cache/NNN-v1-qc"
 ~~~
 
 Choose unused output names before rendering. QC uses the main venv with local Whisper CPU by default. Use --device cuda only when available and other GPU work has stopped. It writes stream data, detection log, one-second sheets including final frame, speech timings and report. Review black, still or silent intervals as possible intentional holds. Integrated target −16 ±1 LUFS, true peak ≤−1 dBTP. Adjust the mix when needed. Inspect full-resolution frames at each cut, contact and reveal in addition to the sheets. Play the complete render, including sound, if supported. Correct defects at source and re-run affected stages through final QC.

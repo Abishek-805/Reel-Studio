@@ -1,3 +1,5 @@
+> Historical development record. [V1.0 approved production contract](STUDIO-PRODUCTION-CONTRACT.md) supersedes earlier configuration and status.
+
 # Viral Reel Studio — Development Complete & Production Transition
 
 **Development Closed:** `2026-12-10` · **Baseline Approved:** `001-crocodile-hidden-abilities` (`review-v2.mp4`)

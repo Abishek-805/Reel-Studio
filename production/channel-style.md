@@ -39,5 +39,5 @@ pure SVG at the expense of art quality. No publishing without explicit approval.
 
 ## Release candidate: UnknownEnergy
 
-Extraordinary science. Everyday questions. Use KineticCaptions and the optional Engagement card as shown in PopcornV10. Deep navy #0B192C, amber #FFB52E, ivory #F5F4EF and cyan #36B8CB for channel elements only. Preserve environmental color and motivated lighting. Sentence-case system captions at weight 800, two lines at most with one amber accent. Keep the opening free of engagement prompts. A single optional like and subscribe or follow invitation may appear in the last two seconds after the answer. The animated press is illustrative only. Omit Engagement and its sounds from clean masters.
+Extraordinary science. Everyday questions. Use KineticCaptions and the optional Engagement card as shown in FinalTemplate. Deep navy #0B192C, amber #FFB52E, ivory #F5F4EF and cyan #36B8CB for channel elements only. Preserve environmental color and motivated lighting. Sentence-case system captions at weight 800, two lines at most with one amber accent. Keep the opening free of engagement prompts. A single optional like and subscribe or follow invitation may appear in the last 2.6 seconds after the answer. The animated press is illustrative only. Omit Engagement and its sounds from clean masters.
 

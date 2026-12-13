@@ -1,6 +1,10 @@
 # Setup & Recovery Guide — Viral Reel Studio
 
-## Approved Ming recovery
+## Approved V1.0 recovery
+
+Use [Aiden](AIDEN.md) and the [studio contract](../STUDIO-PRODUCTION-CONTRACT.md). Restore the local .cache/qvoice model and win runtime from trusted backup using the hashes in production/voice-profile.json. Check production/local-audio-sha256.json against the local backup. Preserve the local Aiden audition files, video-engine/public, projects, exports, original field recordings and ComfyUI model directories. Run scripts/studio_tools/check_template.py. The active Python environments are .venv and tools/ComfyUI/.venv. Experimental virtual environments and the retired Hugging Face audition cache are outside production.
+
+## Historical Ming recovery only
 
 Restore the original local .cache/ming-local folder including venv, weights and the pinned runtime, plus assets/voice-samples/studio-calibration/ming-match.wav from trusted local backup. Git excludes models and audio. Match production/voice-profile.json and its file hashes. The audition used a written prompt and seed. New takes add the approved WAV and transcript for speaker conditioning. No fixed speaker ID or exact acoustic match is implied.
 

@@ -1,0 +1,16 @@
+{
+  "technicalPass": true,
+  "rawDifferences": [],
+  "flags": [],
+  "loudness": "-15.70",
+  "peak": "-2.73",
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "creativeReview": "owner approved",
+  "listening": "owner approved complete export",
+  "rights": "See source credits in publishing.md and assets-manifest.json"
+}

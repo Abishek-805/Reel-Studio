@@ -13,3 +13,7 @@ for name, digest in lock['files'].items():
 if changed:
     raise SystemExit("Review changed template files before production: " + ", ".join(changed))
 print("Shared template matches " + lock['version'])
+voice = root/'assets/audio/studio/subscribe/audio'
+receipt = json.loads((voice/'aiden.json').read_text())
+if hashlib.sha256((voice/'dry.wav').read_bytes()).hexdigest() != receipt['voice_hash']:
+    raise SystemExit('Closing voice differs from the review recording')

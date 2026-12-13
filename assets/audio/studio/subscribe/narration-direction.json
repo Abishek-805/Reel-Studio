@@ -1,0 +1,18 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "Stay curious. Subscribe for more.",
+      "beat": "close",
+      "emotion": "warm",
+      "purpose": "invite subscription",
+      "rhythm": "two natural thoughts",
+      "visual_sync": "channel card",
+      "pause_after": 0,
+      "emphasize": [
+        "curious"
+      ]
+    }
+  ]
+}

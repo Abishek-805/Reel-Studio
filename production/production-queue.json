@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "channelName": "UnknownEnergy",
   "allowedStatuses": [
     "Idea",
@@ -172,17 +172,19 @@
       "projectId": "010",
       "slug": "popcorn",
       "title": "Why does popcorn pop?",
-      "status": "Quality review",
-      "currentVersion": "v10",
-      "exportPath": null,
+      "status": "Approved",
+      "currentVersion": "v11",
+      "exportPath": "exports/010-popcorn-v1.0/YouTube.mp4",
       "publicationStatus": "Unpublished",
       "folder": "projects/010-popcorn",
-      "durationSeconds": 33,
-      "approvalStatus": "Aiden approved. Film and release pending.",
-      "previewPath": "projects/010-popcorn/renders/popcorn-v10-review.mp4",
-      "publishingPackage": "projects\\010-popcorn\\v10\\publishing.md",
-      "reviewPackage": "projects\\010-popcorn\\v10\\quality-report.md",
-      "audioReview": "projects\\010-popcorn\\v10\\audio\\dry.wav"
+      "durationSeconds": 34.6,
+      "approvalStatus": "Owner approved both complete films and V1.0 on 2026-12-13",
+      "previewPath": "projects/010-popcorn/v11/delivery/YouTube.mp4",
+      "publishingPackage": "exports/010-popcorn-v1.0/publishing.md",
+      "reviewPackage": "exports/010-popcorn-v1.0/Review.md",
+      "audioReview": "projects\\010-popcorn\\v11\\audio\\dry.wav",
+      "followPreviewPath": "projects/010-popcorn/v11/delivery/Follow.mp4",
+      "followExportPath": "exports/010-popcorn-v1.0/Follow.mp4"
     }
   ]
 }

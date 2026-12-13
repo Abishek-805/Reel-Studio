@@ -1,0 +1,13 @@
+{
+  "assets/audio/studio/follow.wav": "9e0c3ec13d825fc0e6e4d78fb9994ddb508006f19cc136c8746dbcdb660aaa5a",
+  "assets/audio/studio/music.wav": "0832567605621ca63a3b250aec5f10b773336788b2cd4ff71716376713a037b5",
+  "assets/audio/studio/youtube.wav": "8dad850439a46a178f9260baa2cbaf562a5dce5f88b5b0a00ac36ba2437004be",
+  "assets/audio/studio/subscribe/audio/dry.wav": "65e25d48c9d4465ad0e46f601cb50eaa3c8ff3a0fb6464174452e7f7501a86e3",
+  "assets/audio/studio/subscribe/audio/native.wav": "92a4d4ab4799a4b3924b07b70560c4e25f76b1fea071fc949bf2b07974e5e901",
+  "projects/010-popcorn/qwen-audition/aiden.wav": "03850f2a0215186b7103af31ce0323739c4bda020fb52bfe0d631010c9c61685",
+  "video-engine/public/popcorn-v9/master.wav": "6b757f0c137b9d58f6c68b3986fc7017990738d82fd9af8cbdd201472de442ec",
+  "video-engine/public/studio/follow.wav": "6c9a3a5b6b18f3ee3dec9435df2e9a22489da8e4d3b7cc44aefa1c6f19771673",
+  "video-engine/public/studio/popcorn-follow.wav": "4b1c94369c770d4a1cf807ce9744ddaec474389d8047b26be62c79b930360c6a",
+  "video-engine/public/studio/popcorn-youtube.wav": "45505584c98a227a0ce333c2f0a9e883bc584cba247850c91d0d1712e31f423a",
+  "video-engine/public/studio/subscribe.wav": "c5f476f4f046a73f2ad665ee8673ea155a8bf0b5091112505020b7d53237b13a"
+}
