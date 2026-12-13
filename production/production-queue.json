@@ -14,7 +14,7 @@
     "Archived",
     "Rejected"
   ],
-  "nextProjectId": 11,
+  "nextProjectId": 12,
   "projects": [
     {
       "projectId": "001",
@@ -184,7 +184,120 @@
       "reviewPackage": "exports/010-popcorn-v1.0/Review.md",
       "audioReview": "projects\\010-popcorn\\v11\\audio\\dry.wav",
       "followPreviewPath": "projects/010-popcorn/v11/delivery/Follow.mp4",
-      "followExportPath": "exports/010-popcorn-v1.0/Follow.mp4"
+      "followExportPath": "exports/010-popcorn-v1.0/Follow.mp4",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "01",
+      "nextConfirmedTopic": "Why do onions make you cry?"
+    },
+    {
+      "projectId": "011",
+      "slug": "onion-tears",
+      "title": "Why Do Onions Make You Cry?",
+      "status": "Approved",
+      "currentVersion": "v3",
+      "exportPath": null,
+      "publicationStatus": "Unpublished",
+      "folder": "projects/011-onion-tears",
+      "episode": "004",
+      "durationSeconds": 35,
+      "previewPath": "projects/011-onion-tears/v3/renders/YouTube.mp4",
+      "followPreviewPath": "projects/011-onion-tears/v3/renders/Follow.mp4",
+      "reviewPackage": "projects/011-onion-tears/v3/renders",
+      "publishingPackage": "projects/011-onion-tears/v3/renders/publishing.md",
+      "approvalStatus": "Owner approved V3",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "02",
+      "nextConfirmedTopic": "Why doesn't chewing gum dissolve?"
+    },
+    {
+      "projectId": "012",
+      "slug": "gum",
+      "title": "Why Doesn't Chewing Gum Dissolve?",
+      "status": "Awaiting approval",
+      "currentVersion": "v2",
+      "publicationStatus": "Unpublished",
+      "folder": "projects/012-gum",
+      "episode": "005",
+      "durationSeconds": 36.0,
+      "previewPath": "projects/012-gum/v2/renders/YouTube.mp4",
+      "followPreviewPath": "projects/012-gum/v2/renders/Follow.mp4",
+      "reviewPackage": "projects/012-gum/v2/renders",
+      "publishingPackage": "projects/012-gum/v2/renders/publishing.md",
+      "approvalStatus": "Owner listening and visual review pending",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "03",
+      "nextConfirmedTopic": "Why do apples turn brown?",
+      "teaser": "Apple browning"
+    },
+    {
+      "projectId": "013",
+      "title": "Why do apples turn brown?",
+      "slug": "apple",
+      "status": "Awaiting approval",
+      "publicationStatus": "Unpublished",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "04",
+      "nextConfirmedTopic": "Why does soda fizz?",
+      "folder": "projects/013-apple",
+      "episode": "006",
+      "currentVersion": "v1",
+      "durationSeconds": 34.0,
+      "teaser": "Opening soda",
+      "previewPath": "projects/013-apple/renders/YouTube.mp4",
+      "followPreviewPath": "projects/013-apple/renders/Follow.mp4",
+      "reviewPackage": "projects/013-apple/renders",
+      "publishingPackage": "projects/013-apple/renders/publishing.md",
+      "approvalStatus": "Owner listening and visual review pending"
+    },
+    {
+      "projectId": "014",
+      "title": "Why does soda fizz?",
+      "slug": "soda",
+      "status": "Idea",
+      "publicationStatus": "Unpublished",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "05",
+      "nextConfirmedTopic": "Why does chocolate melt in your mouth?"
+    },
+    {
+      "projectId": "015",
+      "title": "Why does chocolate melt in your mouth?",
+      "slug": "chocolate",
+      "status": "Idea",
+      "publicationStatus": "Unpublished",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "06",
+      "nextConfirmedTopic": "Why does ice cream cause brain freeze?"
+    },
+    {
+      "projectId": "016",
+      "title": "Why does ice cream cause brain freeze?",
+      "slug": "brain-freeze",
+      "status": "Idea",
+      "publicationStatus": "Unpublished",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "07",
+      "nextConfirmedTopic": "Why does bread rise?"
+    },
+    {
+      "projectId": "017",
+      "title": "Why does bread rise?",
+      "slug": "bread",
+      "status": "Idea",
+      "publicationStatus": "Unpublished",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "08",
+      "nextConfirmedTopic": "Why does spicy food burn?"
+    },
+    {
+      "projectId": "018",
+      "title": "Why does spicy food burn?",
+      "slug": "spicy-food",
+      "status": "Idea",
+      "publicationStatus": "Unpublished",
+      "series": "The Secret Science of Food",
+      "seriesEpisode": "09",
+      "nextConfirmedTopic": null
     }
   ]
 }

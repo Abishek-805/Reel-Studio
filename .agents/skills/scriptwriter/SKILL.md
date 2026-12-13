@@ -51,3 +51,6 @@ Use `scripts/studio_tools/hookscore.py` and `scriptcheck.py` as offline lint aid
 Scores describe text heuristics; they do not predict retention or override science.
 Do not insert a number just to raise specificity, copy creator hooks, promise views,
 or inherit unsourced platform-algorithm claims from marketing skill packs.
+
+## Connected series
+Follow the connected series section of STUDIO-PRODUCTION-CONTRACT.md. Plan one immediate visual action and one hook. Budget time for the complete explanation, a conditional preview and the locked 2.6 s ending. Check the queue first. If a relevant episode is confirmed, write one curious Aiden question after the payoff, typically 6–12 words. Show one transformation without the next answer. Otherwise go directly to the ending. Exclude the recorded CTA from synthesis. Prefer real material deformation, contact shadows, purposeful changes of view and an uncluttered subject.

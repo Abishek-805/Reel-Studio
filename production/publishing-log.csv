@@ -1,2 +1,8 @@
-project_id,slug,version,platform,title,url,published_date,export_file,status
-001,crocodile-hidden-abilities,v2,pending_manual_upload,"3 Hidden Abilities That Make Crocodiles Unstoppable","",pending,exports/001-crocodile-hidden-abilities-v2.mp4,Approved
+project_id,slug,version,platform,title,url,published_date,export_file,status,published_at_with_zone,duration_s,hashtag_strategy,teaser_used,playlist,related_video
+001,crocodile-hidden-abilities,v2,pending_manual_upload,3 Hidden Abilities That Make Crocodiles Unstoppable,,pending,exports/001-crocodile-hidden-abilities-v2.mp4,Approved,,,,,,
+012,gum,v2,YouTube,Why doesn't chewing gum dissolve?,,,,Review pending,,36,Food week plus topic,yes,The Secret Science of Food,Apple once public
+012,gum,v2,Instagram,Why doesn't chewing gum dissolve?,,,,Review pending,,36,Food week plus topic,yes,The Secret Science of Food,Apple once public
+012,gum,v2,TikTok,Why doesn't chewing gum dissolve?,,,,Review pending,,36,Food week plus topic,yes,The Secret Science of Food,Apple once public
+013,apple,v1,YouTube,Why do apples turn brown?,,,,Review pending,,34,Food week plus topic,yes,The Secret Science of Food,Soda once public
+013,apple,v1,Instagram,Why do apples turn brown?,,,,Review pending,,34,Food week plus topic,yes,The Secret Science of Food,Soda once public
+013,apple,v1,TikTok,Why do apples turn brown?,,,,Review pending,,34,Food week plus topic,yes,The Secret Science of Food,Soda once public

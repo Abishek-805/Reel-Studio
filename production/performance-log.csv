@@ -1,1 +1,2 @@
-project_id,slug,platform,recorded_date,views,avg_view_duration_s,avg_percentage_viewed,likes,comments,shares,notes
+project_id,slug,platform,recorded_date,views,avg_view_duration_s,avg_percentage_viewed,likes,comments,shares,notes,version,elapsed_hours,engaged_views,stayed_to_watch_pct,subscribers_gained,subscribers_per_1000_engaged_views
+010,popcorn,YouTube,,,,,,,,Owner supplied early snapshot. Interval unknown.,,,,48.8,,"=IF(AND(ISNUMBER(N2),N2>0,ISNUMBER(P2)),1000*P2/N2,"""")"

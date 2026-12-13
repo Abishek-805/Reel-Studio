@@ -173,3 +173,10 @@ The contract.py --render workflow automatically calls scripts/studio_tools/thumb
 | thumbnail-alt.png | 1280 × 720 | Set alternate overrides for priority topics or owner choice |
 
 Check at small size (320 px landscape and 180 px portrait), plus centred 1:1, 4:5 and 3:4 crops. Confirm contrast, type legibility, subject clarity, correct brand, no duplicated overlays and safe spacing. Check app previews before posting. The publishing note records the hook, rationale, chosen frames and crop instructions. Only deliver variants listed in the current manifest. Copy all selected images into the approved package after owner approval. Never publish automatically.
+
+## Connected series · editorial policy after V1.0
+UnknownEnergy reveals the surprising science behind things people see, eat and use every day. Aim for a memorable discovery and a clear explanation that gives a general audience a reason to return. The first milestone is 100 genuine subscribers. Treat conversion as an experiment across multiple episodes.
+
+Use one recognizable subject doing something surprising within the first second. Ask one focused question. Show the hidden cause and its consequences, then answer fully. Only when a relevant next topic is confirmed in the queue, follow the payoff with one natural Aiden question about it. Aim for 6–12 words and 2–4 seconds. Keep natural speed, allow breathing room and omit speculative teasers. Never withhold today's answer or give away the next one.
+
+Use a clean cut or match cut to an original, reusable illustration of one transformation. Keep captions and branding unchanged. Avoid banners, countdowns, flashes, loud stings and repeated requests. Align speech to actual words, listen across any joins and check the last caption clears before the existing final 78 frames. Use engagement.py and the existing recording exactly once on YouTube. Follow keeps its silent voice ending without a bell. The series and episode numbers belong in metadata. Preserve the V1.0 lock. See production/topic-to-post.md for posting and measurement.
