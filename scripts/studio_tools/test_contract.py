@@ -46,7 +46,7 @@ class Gates(TestCase):
     def test_ming_lock_and_cache(self):
         from short import ROOT
         from unittest.mock import patch
-        profile = read(ROOT/"production/voice-profile.json")
+        profile = read(ROOT/"production/voice-ming-v3.json")
         direction = dict(voice=profile["id"], instruction="Warm", cues=[dict(text="Here")])
         with patch("contract.digest", side_effect=lambda path: profile["reference_sha256"]
                    if path==ROOT/profile["reference"] else profile["files"][path.relative_to(ROOT).as_posix()]):
@@ -81,7 +81,8 @@ class Gates(TestCase):
     def test_archived_voice(self):
         from short import profile_for,ROOT
         self.assertEqual(profile_for(ROOT/"projects/009-tardigrade-tun")["id"],"chatterbox_michael")
-        self.assertEqual(profile_for(self.root)["id"],"inclusionAI/Ming-3.0-tts-0.5B")
+        self.assertEqual(profile_for(ROOT/"projects/010-popcorn")["id"],"inclusionAI/Ming-3.0-tts-0.5B")
+        self.assertEqual(profile_for(self.root)["id"],"Qwen3-TTS-1.7B-Aiden")
 
     def test_license(self):
         from contract import check_asset

@@ -31,6 +31,7 @@ def review(folder):
 def produce(folder):
     folder = folder.resolve()
     profile = read(ROOT / "production/voice-profile.json")
+    require(profile["id"].startswith("inclusionAI/"),"Use the active Aiden command")
     direction = read(folder / "narration-direction.json")
     review(folder)
     plan(folder)

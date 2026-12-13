@@ -1,0 +1,16 @@
+{
+  "speaker": "aiden",
+  "selection": "Original Aiden, natural speed",
+  "status": "approved",
+  "model": "Qwen3-TTS-12Hz-1.7B-CustomVoice-Q5_K",
+  "runtime": "speech.cpp 0.18.0 Vulkan0",
+  "language": "en",
+  "seed": 1895,
+  "tempo": 1,
+  "reference_for_listening_only": "projects\\010-popcorn\\qwen-audition\\aiden.wav",
+  "sha256": "03850f2a0215186b7103af31ce0323739c4bda020fb52bfe0d631010c9c61685",
+  "instructions": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "second_story": "projects\\010-popcorn\\qwen-audition\\aiden-spoons.wav",
+  "balanced": "projects\\010-popcorn\\qwen-audition\\aiden-balanced.wav",
+  "cosine": 0.9223
+}

@@ -77,6 +77,8 @@ def profile_for(folder):
     manifest = folder / "manifest.json"
     if manifest.exists():
         m = read(manifest)
+        if m.get("voice_profile_id") == "inclusionAI/Ming-3.0-tts-0.5B" and m.get("voice_hash"):
+            return read(ROOT / "production/voice-ming-v3.json")
         if m.get("voice_profile_id") == "chatterbox_michael" and m.get("voice_hash"):
             return read(ROOT / "production/voice-michael-v1.json")
     return read(ROOT / "production/voice-profile.json")

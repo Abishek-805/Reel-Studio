@@ -172,16 +172,17 @@
       "projectId": "010",
       "slug": "popcorn",
       "title": "Why does popcorn pop?",
-      "status": "Awaiting approval",
-      "currentVersion": "v3",
+      "status": "Quality review",
+      "currentVersion": "v10",
       "exportPath": null,
       "publicationStatus": "Unpublished",
       "folder": "projects/010-popcorn",
-      "durationSeconds": 30,
-      "approvalStatus": "V2 voice rejected. V3 listening and creative approval pending",
-      "previewPath": "projects/010-popcorn/renders/review-v3.mp4",
-      "publishingPackage": "projects/010-popcorn/publishing.md",
-      "reviewPackage": "projects/010-popcorn/quality-report.md"
+      "durationSeconds": 33,
+      "approvalStatus": "Aiden approved. Film and release pending.",
+      "previewPath": "projects/010-popcorn/renders/popcorn-v10-review.mp4",
+      "publishingPackage": "projects\\010-popcorn\\v10\\publishing.md",
+      "reviewPackage": "projects\\010-popcorn\\v10\\quality-report.md",
+      "audioReview": "projects\\010-popcorn\\v10\\audio\\dry.wav"
     }
   ]
 }

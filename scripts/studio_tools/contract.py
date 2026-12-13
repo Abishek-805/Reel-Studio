@@ -13,7 +13,7 @@ def digest(file):
 
 
 def key(profile,direction):
-    if isinstance(profile,dict) and profile.get("runtime_revision"):
+    if isinstance(profile,dict) and (profile.get("runtime_revision") or profile.get("speaker")=="aiden"):
         direction = dict(direction, cues=[{k:v for k,v in c.items() if k not in ("start_s","end_s")}
                                           for c in direction["cues"]])
     return hashlib.sha256(json.dumps([profile,direction],sort_keys=True).encode()).hexdigest()
@@ -32,6 +32,11 @@ def check_voice(profile, direction, root=ROOT):
                 and "<" not in direction["instruction"],"Provide Ming direction without control overrides")
         for path, expected in profile["files"].items():
             require(digest(root/path)==expected,"Ming file changed: "+path)
+    if profile.get("speaker") == "aiden" or profile["id"] == "Qwen3-TTS-1.7B-Aiden":
+        require(hashlib.sha256(json.dumps(profile,sort_keys=True).encode()).hexdigest()=="f1fd5c857c5986f23621fbd510470f98601b8c432a1f7632de1678ffa2f947e8","Aiden profile changed")
+        require(direction["instruction"].strip() and set(direction)=={"voice","instruction","cues"},"Check Aiden direction")
+        for path, expected in profile["files"].items():
+            require(digest(root/path)==expected,"Aiden runtime or weights changed")
     if profile.get("revision_method"):
         fingerprint=hashlib.sha256()
         for file in sorted((root/"assets/models/chatterbox-turbo-onnx/onnx").glob("*quantized.onnx*")):
@@ -93,10 +98,10 @@ def preflight(folder):
     m=read(file)
     direction=read(folder/"narration-direction.json")
     profile=profile_for(folder)
-    if profile.get("runtime_revision"):
+    if profile.get("runtime_revision") or profile.get("speaker")=="aiden":
         from ming import review
         review(folder)
-        receipt=read(folder/"audio/ming.json")
+        receipt=read(folder/("audio/aiden.json" if profile.get("speaker")=="aiden" else "audio/ming.json"))
         require(all(m[field]==receipt[field] for field in ("cache_key","script_hash","voice_hash")),
                 "Ming take receipt mismatch")
     check_voice(profile,direction)

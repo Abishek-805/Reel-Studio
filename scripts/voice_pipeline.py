@@ -1,6 +1,6 @@
 """Voiceover, transcription, caption reconciliation, and audio-prep pipeline.
 
-Use ming PROJECT for production. Legacy tools include Piper, Edge,
+Use aiden PROJECT for production. Legacy tools include Piper, Edge,
 faster-whisper (word-level transcription), and FFmpeg (audio normalization &
 decoding). Outputs Remotion `@remotion/captions` JSON, SRT, VTT, and standard
 segment JSON for both Remotion and HyperFrames.
@@ -825,11 +825,19 @@ def build_parser() -> argparse.ArgumentParser:
     tr.add_argument("--out-dir", default=None, help="Output directory (defaults next to input)")
     tr.set_defaults(func=cmd_transcribe)
 
+    aiden = sub.add_parser("aiden",help="Render approved local Aiden narration")
+    aiden.add_argument("project",type=Path)
+    aiden.set_defaults(func=cmd_aiden)
     ming = sub.add_parser("ming", help="Render approved local Ming narration")
     ming.add_argument("project", type=Path)
     ming.set_defaults(func=cmd_ming)
     return parser
 
+
+def cmd_aiden(args):
+    sys.path.insert(0, str(Path(__file__).resolve().parent / "studio_tools"))
+    from aiden import produce
+    produce(args.project)
 
 def cmd_ming(args):
     sys.path.insert(0, str(Path(__file__).resolve().parent / "studio_tools"))

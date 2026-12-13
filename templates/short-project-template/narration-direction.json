@@ -1,5 +1,5 @@
 {
-  "voice": "inclusionAI/Ming-3.0-tts-0.5B",
+  "voice": "Qwen3-TTS-1.7B-Aiden",
   "instruction": "<Topic-specific connected performance direction>",
   "cues": [
     {

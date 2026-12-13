@@ -1,9 +1,9 @@
 # Topic to finished Short
 
-[Six-stage pilot and activation rule](production-workflow.md#2-six-stages-for-everyday-science). Official voice: `assets/voice-samples/studio-calibration/ming-match.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
+[Six-stage pilot and activation rule](production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 
-Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Ming profile. Complete the first-watch review before synthesis.
+Read [the permanent standard](../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.
 
 When asked to make a video about a topic, take responsibility for research, direction, production, revision and delivery. Default to English, UnknownEnergy, YouTube Shorts first with Reels and TikTok packaging. Choose routine creative details autonomously. Use [direction and timing examples](../references/short-form-direction.md) throughout and [production stages](production-workflow.md) for status changes. Project 003 remains unapproved and does not block other productions. Workflow maintenance and testing do not approve a film.
 
@@ -27,24 +27,24 @@ Before artwork, complete visual-bible.md and compare two scripts. Record evidenc
 
 Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
-Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
+Use approved local Aiden from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
 Save the winner in script.txt and the alternate plus decision in first-watch.json. Record script_hash using (Get-FileHash "$p/script.txt").Hash.ToLower(). Answer all seven checks from a newcomer’s perspective. Is the opening immediate? Is the subject clear? Does each sentence lead to the next? Are unfamiliar terms explained? Is there time to absorb each idea? Can someone follow without pausing? Does the ending answer the opening? Rewrite any failures before recording. Record evidence for each answer. The automated check only verifies documentation and freshness.
 
-Use one natural acting instruction in narration-direction.json. Cue annotations guide the edit. Finish other GPU work before Ming and wait for it to exit before Whisper or rendering.
+Use one natural acting instruction in narration-direction.json. Cue annotations guide the edit. Finish other GPU work before Aiden and wait for it to exit before Whisper or rendering.
 
 ~~~powershell
 $env:HF_HUB_OFFLINE="1"
 & $py $tool plan $p
-& $py scripts/voice_pipeline.py ming $p
-if ($LASTEXITCODE) { throw "Ming failed" }
+& $py scripts/voice_pipeline.py aiden $p
+if ($LASTEXITCODE) { throw "Aiden failed" }
 & $py scripts/experimental_whisper.py --device cuda --audio "$p/audio/dry.wav" --script "$p/script.txt" --out "$p/audio/raw.json"
 & $py $tool plan $p --alignment "$p/audio/raw.json" --out "$p/beats-v1.json"
 ~~~
 
-Stop dependent commands on error and fix the cause. Review raw_words against the script, including substitutions, names and numbers even at high coverage. Distinguish ASR errors from missing audio. Listen and repair weak delivery per direction guide. Keep Ming unless explicitly changed. The generated beats provide measured phrase rate, gap and candidate accent frames. Inspect repeated accents manually. A gap includes both speech timing and inserted silence. Use the actual wave and picture to refine. Version all outputs on revision.
+Stop dependent commands on error and fix the cause. Review raw_words against the script, including substitutions, names and numbers even at high coverage. Distinguish ASR errors from missing audio. Listen and repair weak delivery per direction guide. Keep Aiden unless explicitly changed. The generated beats provide measured phrase rate, gap and candidate accent frames. Inspect repeated accents manually. A gap includes both speech timing and inserted silence. Use the actual wave and picture to refine. Version all outputs on revision.
 
-Use production/voice-profile.json. Preserve dry.wav and audio/ming.json. Repeat alignment and timing on any edited take and use that take for the mix. Keep every raw output local. Preserve pre-edit voice and use a fresh folder on revision. Keep a script.homophones.json only for documented, individually checked same-sound spellings. Do not waive omitted words. Match normalized digits and percentages. Resolve detected mismatches before captioning.
+Use production/voice-profile.json. Preserve dry.wav and audio/aiden.json. Repeat alignment and timing on any edited take and use that take for the mix. Keep every raw output local. Preserve pre-edit voice and use a fresh folder on revision. Keep a script.homophones.json only for documented, individually checked same-sound spellings. Do not waive omitted words. Match normalized digits and percentages. Resolve detected mismatches before captioning.
 
 Using the main venv run scripts/studio_tools/performance.py AUDIO RAW_ALIGNMENT DIRECTION OUTPUT on the dry and encoded tracks after adding measured start_s and end_s to each cue. Use time-coded observations, the waveform and a local listener when available. Unknown subjective voice properties stay unverified. Limit corrections to two.
 

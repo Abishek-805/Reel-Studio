@@ -1,6 +1,6 @@
 # UnknownEnergy | Permanent topic-to-Short production standard
 
-[Six-stage pilot and activation rule](production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `assets/voice-samples/studio-calibration/ming-match.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
+[Six-stage pilot and activation rule](production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 **Version 1.0 • 12 December 2026 • Proposed integration specification**
 
@@ -19,7 +19,7 @@ This is the controlling creative and technical specification for the existing Vi
 
 Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
-Use approved local Ming from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
+Use approved local Aiden from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
 ## 3. Autonomous pipeline (every topic)
 
@@ -114,7 +114,7 @@ Resource orchestration: one large GPU stage at a time; release workers and Comfy
 
 1. Checkpoint existing Git state; never discard uncommitted user changes. Inspect active skills and existing runner/templates. Add a concise routing rule to the master skill and link this specification; update existing scriptwriter, narration-direction, voice-production, visual-director, animation-2d, sound/editing, quality-check and publishing skills as applicable. Use the current repository's actual names. Avoid installing more external skills.
 2. Make provider adapters expose actual supported capabilities and log model/voice/seed/settings. Use mock providers for deterministic unit tests, not as real generation evidence. Add tests for quota/credentials unavailable, OOM, invalid audio, wrong/missing words, voice change, cache invalidation, incomplete shot plan, caption safe area, missing asset/license, render failure, resume, and approval hold. Never silently fallback to a different voice or pretend the cloud reviewer ran. Verify no secrets in Git.
-3. Validate the locked Ming profile and run the first-watch gate for each new story. Preserve historical productions.
+3. Validate the locked Aiden profile and run the first-watch gate for each new story. Preserve historical productions.
 4. Inspect real final media, compare against earlier richer videos, complete source/rights and audio/visual QC reports. Deliver actual MP4 and publishing files; state remaining creative/audio verification limits. Do not claim acceptance until user sees/hears it. If successful, lock this version of the standard and produce two per batch sequentially when requested. Regression tests use representative projects from animals, anatomy and physics; avoid full re-renders unless relevant changes require them.
 5. Commit reviewed code/documentation only. Keep models, private recordings, secrets, venvs, generated media and large caches out of Git; follow existing ignore rules and attribution. Update recovery documentation. Do not publish automatically.
 

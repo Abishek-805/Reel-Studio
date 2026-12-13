@@ -1,3 +1,6 @@
+import {PopcornV10} from "./projects/010-popcorn/v10/Film";
+import {PopcornV9} from "./projects/010-popcorn/Revoice9";
+import {PopcornV4} from "./projects/010-popcorn/Revoice4";
 import {PopcornV3} from "./projects/010-popcorn/Revoice";
 import {Popcorn} from "./projects/010-popcorn/Film";
 import {WaterBearV3} from "./projects/009-tardigrade-tun/v3/Film";
@@ -22,6 +25,9 @@ import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="PopcornV10" component={PopcornV10} durationInFrames={990} fps={30} width={1080} height={1920} />
+      <Composition id="PopcornV9" component={PopcornV9} durationInFrames={990} fps={30} width={1080} height={1920} />
+      <Composition id="PopcornV4" component={PopcornV4} durationInFrames={990} fps={30} width={1080} height={1920} />
       <Composition id="PopcornV3" component={PopcornV3} durationInFrames={900} fps={30} width={1080} height={1920} />
       <Composition id="Popcorn" component={Popcorn} durationInFrames={810} fps={30} width={1080} height={1920} />
       <Composition id="WaterBearV3" component={WaterBearV3} durationInFrames={939} fps={30} width={1080} height={1920} />

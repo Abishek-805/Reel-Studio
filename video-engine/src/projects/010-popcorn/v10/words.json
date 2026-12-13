@@ -1,0 +1,639 @@
+[
+  {
+    "text": " Why",
+    "startMs": 0,
+    "endMs": 220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " does",
+    "startMs": 220,
+    "endMs": 380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " popcorn",
+    "startMs": 380,
+    "endMs": 860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pop?",
+    "startMs": 860,
+    "endMs": 1280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " And",
+    "startMs": 1860,
+    "endMs": 2060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " where",
+    "startMs": 2060,
+    "endMs": 2220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " does",
+    "startMs": 2220,
+    "endMs": 2340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " all",
+    "startMs": 2340,
+    "endMs": 2500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 2500,
+    "endMs": 2660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fluffy",
+    "startMs": 2660,
+    "endMs": 3040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " white",
+    "startMs": 3040,
+    "endMs": 3260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " stuff",
+    "startMs": 3260,
+    "endMs": 3520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " come",
+    "startMs": 3520,
+    "endMs": 3780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " from?",
+    "startMs": 3780,
+    "endMs": 4060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Take",
+    "startMs": 4560,
+    "endMs": 4760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 4760,
+    "endMs": 4920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " look",
+    "startMs": 4920,
+    "endMs": 5060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " inside",
+    "startMs": 5060,
+    "endMs": 5460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " one",
+    "startMs": 5460,
+    "endMs": 5840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiny",
+    "startMs": 5840,
+    "endMs": 6280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " kernel.",
+    "startMs": 6280,
+    "endMs": 6580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Most",
+    "startMs": 7160,
+    "endMs": 7400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 7400,
+    "endMs": 7580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " what",
+    "startMs": 7580,
+    "endMs": 7760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 7760,
+    "endMs": 7920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " see",
+    "startMs": 7920,
+    "endMs": 8160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " is",
+    "startMs": 8160,
+    "endMs": 8380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " starch.",
+    "startMs": 8380,
+    "endMs": 8640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " There's",
+    "startMs": 9160,
+    "endMs": 9360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 9360,
+    "endMs": 9460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " little",
+    "startMs": 9460,
+    "endMs": 9580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " water",
+    "startMs": 9580,
+    "endMs": 9880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " in",
+    "startMs": 9880,
+    "endMs": 10100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " there,",
+    "startMs": 10100,
+    "endMs": 10300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " too.",
+    "startMs": 10300,
+    "endMs": 10580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " As",
+    "startMs": 11380,
+    "endMs": 11520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 11520,
+    "endMs": 11680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " kernel",
+    "startMs": 11680,
+    "endMs": 11940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " heats",
+    "startMs": 11940,
+    "endMs": 12180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " up,",
+    "startMs": 12180,
+    "endMs": 12480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " some",
+    "startMs": 12860,
+    "endMs": 13140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 13140,
+    "endMs": 13280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 13280,
+    "endMs": 13420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " water",
+    "startMs": 13420,
+    "endMs": 13780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " turns",
+    "startMs": 13780,
+    "endMs": 14100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 14100,
+    "endMs": 14340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " steam.",
+    "startMs": 14340,
+    "endMs": 14640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 15200,
+    "endMs": 15440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hard",
+    "startMs": 15440,
+    "endMs": 15680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " shell",
+    "startMs": 15680,
+    "endMs": 16020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " traps",
+    "startMs": 16020,
+    "endMs": 16420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 16420,
+    "endMs": 16660,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " steam,",
+    "startMs": 16660,
+    "endMs": 17040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " so",
+    "startMs": 17200,
+    "endMs": 17480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 17480,
+    "endMs": 17600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pressure",
+    "startMs": 17600,
+    "endMs": 17880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " builds.",
+    "startMs": 17880,
+    "endMs": 18320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Meanwhile,",
+    "startMs": 18940,
+    "endMs": 19260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 19620,
+    "endMs": 19780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " starch",
+    "startMs": 19780,
+    "endMs": 20040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " gets",
+    "startMs": 20040,
+    "endMs": 20280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " soft.",
+    "startMs": 20280,
+    "endMs": 20700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Then",
+    "startMs": 21420,
+    "endMs": 21640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 21640,
+    "endMs": 21820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " shell",
+    "startMs": 21820,
+    "endMs": 22060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " splits",
+    "startMs": 22060,
+    "endMs": 22380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " open.",
+    "startMs": 22380,
+    "endMs": 22760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 23400,
+    "endMs": 23540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " steam",
+    "startMs": 23540,
+    "endMs": 23860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " rushes",
+    "startMs": 23860,
+    "endMs": 24180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " out,",
+    "startMs": 24180,
+    "endMs": 24560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 24820,
+    "endMs": 24980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 24980,
+    "endMs": 25120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " soft",
+    "startMs": 25120,
+    "endMs": 25360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " starch",
+    "startMs": 25360,
+    "endMs": 25760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " puffs",
+    "startMs": 25760,
+    "endMs": 26040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " up",
+    "startMs": 26040,
+    "endMs": 26220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " like",
+    "startMs": 26220,
+    "endMs": 26400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " foam.",
+    "startMs": 26400,
+    "endMs": 26780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " As",
+    "startMs": 27360,
+    "endMs": 27600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 27600,
+    "endMs": 27760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cools,",
+    "startMs": 27760,
+    "endMs": 28340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 28680,
+    "endMs": 28840,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " foam",
+    "startMs": 28840,
+    "endMs": 29140,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sets.",
+    "startMs": 29140,
+    "endMs": 29480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " That's",
+    "startMs": 30300,
+    "endMs": 30480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 30480,
+    "endMs": 30640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " crunchy",
+    "startMs": 30640,
+    "endMs": 31120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " part",
+    "startMs": 31120,
+    "endMs": 31240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 31240,
+    "endMs": 31480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " eat.",
+    "startMs": 31480,
+    "endMs": 31680,
+    "timestampMs": null,
+    "confidence": null
+  }
+]
