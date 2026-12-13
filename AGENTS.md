@@ -1,6 +1,6 @@
 # Viral Reel Studio — Antigravity Animated Shorts Production Agent
 
-Follow [release baseline](production/release-baseline.md) for finalization. No new development cycle for routine topics.
+Follow [release baseline](production/release-baseline.md) for finalization. No new development cycle for routine topics. Use StudioMaster for all new films. Run scripts/studio_tools/check_template.py first. Preserve old cuts and keep the V1.0 release pending explicit owner approval.
 
 [Six-stage pilot and activation rule](production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 

@@ -1,3 +1,5 @@
+import {vertical} from "./components/StudioMaster";
+import {TemplateDemo,PopcornV11,PopcornFollow,PopcornCover} from "./projects/010-popcorn/v11/Film";
 import {PopcornV10} from "./projects/010-popcorn/v10/Film";
 import {PopcornV9} from "./projects/010-popcorn/Revoice9";
 import {PopcornV4} from "./projects/010-popcorn/Revoice4";
@@ -25,6 +27,10 @@ import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="TemplateDemo" component={TemplateDemo} durationInFrames={255} {...vertical} />
+      <Composition id="PopcornV11" component={PopcornV11} durationInFrames={1020} {...vertical} />
+      <Composition id="PopcornFollow" component={PopcornFollow} durationInFrames={1020} {...vertical} />
+      <Composition id="PopcornCover" component={PopcornCover} durationInFrames={1} {...vertical} />
       <Composition id="PopcornV10" component={PopcornV10} durationInFrames={990} fps={30} width={1080} height={1920} />
       <Composition id="PopcornV9" component={PopcornV9} durationInFrames={990} fps={30} width={1080} height={1920} />
       <Composition id="PopcornV4" component={PopcornV4} durationInFrames={990} fps={30} width={1080} height={1920} />

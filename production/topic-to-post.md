@@ -50,15 +50,19 @@ Using the main venv run scripts/studio_tools/performance.py AUDIO RAW_ALIGNMENT 
 
 ## Animate the explanation
 
-Translate the beat map into storyboard scenes. Use consecutive startSec and exclusive endSec with no gaps. Include at least two ordered poses and an in-shot accentFrame per shot. For quiet shots identify the visual accent in accentWord. Record absolute frame keys, focal subject, staging, before and after, cause, reaction, easing, continuity, sound and science notes. Check every scene has a visible change the viewer can explain. Approve the opening and hardest key pose internally at phone size. Use rich cleared environments, rigged anatomy or mechanism-specific geometry. Do a stepped blocking pass before finishing. Check joints, silhouettes and screen direction. Use the poseTrack helper where appropriate. Preserve old compositions. Register the finished composition under video-engine/src/Root.tsx.
+Translate the beat map into storyboard scenes. Use consecutive startSec and exclusive endSec with no gaps. Include at least two ordered poses and an in-shot accentFrame per shot. For quiet shots identify the visual accent in accentWord. Record absolute frame keys, focal subject, staging, before and after, cause, reaction, easing, continuity, sound and science notes. Check every scene has a visible change the viewer can explain. Approve the opening and hardest key pose internally at phone size. Use rich cleared environments, rigged anatomy or mechanism-specific geometry. Do a stepped blocking pass before finishing. Check joints, silhouettes and screen direction. Use the poseTrack helper where appropriate. Preserve old compositions. Register the finished composition under video-engine/src/Root.tsx. Import vertical and StudioMaster from components/StudioMaster.tsx. Follow the [shared template contract](release-baseline.md#shared-template-candidate). Render the two-second closing card only after the final line. Keep clean masters free of engagement audio.
 
 Fill manifest.json with the version, paths relative to root, script and dry WAV SHA256, voice_profile_id and contract.key(profile,direction). Include local evidence paths. Link source IDs, asset licenses and cues. Inspect opening, mechanism and payoff at full size before rendering. contract.py records stage outcomes and skips an intact matching render. On changed inputs choose a new filename. Run node scripts/studio_tools/audit_studio_project.mjs --project PROJECT --comp-dir COMPOSITION_DIR --video MP4 and decode the final file. Compare motion with prior productions. Apply the standard section H weighted review. Include time-coded reasons and withhold any total when scores are unknown.
 
 Set $frames to the actual integer frame count including the final readable hold. Set $id to the registered composition. Select mood for the story. Use frame or time_s in sfx_cues.json with type and volume. Use --ambience water only for an appropriate environment. Allow space before a reveal. Inspect the first eight seconds and the hardest transition, fix internally and finish the whole story without pausing for a routine preview.
 
 ~~~powershell
+& $py scripts/studio_tools/check_template.py
+if ($LASTEXITCODE) { throw "Shared files changed" }
 & $py $tool board "$p/storyboard.json" $frames
-& $py scripts/sound_design.py --narration "$p/audio/dry.wav" --duration ($frames / 30) --mood curiosity --cues "$p/sfx_cues.json" --out "$a/master_audio.wav"
+& $py scripts/sound_design.py --narration "$p/audio/dry.wav" --duration ($frames / 30) --mood curiosity --cues "$p/sfx_cues.json" --out "$a/base.wav"
+& $py scripts/studio_tools/engagement.py "$a/base.wav" "$a/master_audio.wav" $frames
+& $py scripts/studio_tools/engagement.py "$a/base.wav" "$a/follow.wav" $frames --follow
 Push-Location video-engine
 npm run lint
 npx remotion compositions
