@@ -1,0 +1,120 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "Why do onions make you cry? And why does it only happen once you start chopping?",
+      "beat": "hook",
+      "intent": "hook",
+      "emotion": "intrigued",
+      "energy": "intrigued",
+      "pace": "natural",
+      "rhythm": "intrigued",
+      "emphasize": [
+        "cry"
+      ],
+      "purpose": "slice to blink",
+      "visual_sync": "slice to blink",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 4.64
+    },
+    {
+      "text": "Take a look inside one of these layers. It's packed with tiny cells. Each slice breaks some of them open.",
+      "beat": "damage",
+      "intent": "damage",
+      "emotion": "clear",
+      "energy": "clear",
+      "pace": "natural",
+      "rhythm": "clear",
+      "emphasize": [
+        "cells"
+      ],
+      "purpose": "part cell walls",
+      "visual_sync": "part cell walls",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 5.46,
+      "end_s": 11.52
+    },
+    {
+      "text": "That lets ingredients that were kept apart mix together. They react, and out comes a gas.",
+      "beat": "reaction",
+      "intent": "reaction",
+      "emotion": "building curiosity",
+      "energy": "building curiosity",
+      "pace": "natural",
+      "rhythm": "building curiosity",
+      "emphasize": [
+        "gas"
+      ],
+      "purpose": "merge reactants",
+      "visual_sync": "merge reactants",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 12.06,
+      "end_s": 17.66
+    },
+    {
+      "text": "You can't see it, but it drifts up to your eyes. That's what stings.",
+      "beat": "travel",
+      "intent": "travel",
+      "emotion": "sympathetic",
+      "energy": "sympathetic",
+      "pace": "natural",
+      "rhythm": "sympathetic",
+      "emphasize": [
+        "stings"
+      ],
+      "purpose": "air to eye",
+      "visual_sync": "air to eye",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 18.46,
+      "end_s": 22.72
+    },
+    {
+      "text": "Your eyes make extra tears, and each blink spreads them across the surface.",
+      "beat": "reflex",
+      "intent": "reflex",
+      "emotion": "reassuring",
+      "energy": "reassuring",
+      "pace": "natural",
+      "rhythm": "reassuring",
+      "emphasize": [
+        "tears"
+      ],
+      "purpose": "blink spreads tears",
+      "visual_sync": "blink spreads tears",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 23.44,
+      "end_s": 28.2
+    },
+    {
+      "text": "So those tears actually help rinse the gas away.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "warm realization",
+      "energy": "warm realization",
+      "pace": "natural",
+      "rhythm": "warm realization",
+      "emphasize": [
+        "rinse"
+      ],
+      "purpose": "clear iris",
+      "visual_sync": "clear iris",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 28.2,
+      "end_s": 31.96
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+A striped foil wrapper on a tiled candy counter. Pink gum carries amber sugar crystals. Switch to molars and a turquoise fluid cutaway. Draw flexible pink polymer strands. Finish with the stretched gum at the counter.

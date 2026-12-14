@@ -1,0 +1,173 @@
+{
+  "audio": "projects\\011-onion-tears\\audio\\dry.wav",
+  "duration_s": 35.2,
+  "f0_p10_50_90_hz": [
+    99.4,
+    124.0,
+    151.5
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 4.46,
+      "intent": "intrigued",
+      "median_hz": 122.1,
+      "voiced_end_change_semitones": 0.0,
+      "gap_s": 0.68,
+      "accents": [
+        {
+          "word": "cry",
+          "start": 1.66,
+          "hz": 118.5,
+          "relative_dB": -3.3
+        }
+      ],
+      "active_dBFS": -15.6
+    },
+    {
+      "start_s": 5.14,
+      "end_s": 9.7,
+      "intent": "clear",
+      "median_hz": 119.9,
+      "voiced_end_change_semitones": -0.7,
+      "gap_s": 1.0,
+      "accents": [
+        {
+          "word": "cells",
+          "start": 8.02,
+          "hz": 132.2,
+          "relative_dB": 1.5
+        }
+      ],
+      "active_dBFS": -15.3
+    },
+    {
+      "start_s": 10.7,
+      "end_s": 17.78,
+      "intent": "building curiosity",
+      "median_hz": 127.0,
+      "voiced_end_change_semitones": -1.4,
+      "gap_s": 0.76,
+      "accents": [
+        {
+          "word": "mix,",
+          "start": 13.26,
+          "hz": 120.3,
+          "relative_dB": 1.3
+        }
+      ],
+      "active_dBFS": -15.6
+    },
+    {
+      "start_s": 18.54,
+      "end_s": 23.26,
+      "intent": "sympathetic",
+      "median_hz": 127.0,
+      "voiced_end_change_semitones": 4.0,
+      "gap_s": 0.68,
+      "accents": [
+        {
+          "word": "stinging",
+          "start": 22.02,
+          "hz": 126.5,
+          "relative_dB": 0.4
+        }
+      ],
+      "active_dBFS": -15.6
+    },
+    {
+      "start_s": 23.94,
+      "end_s": 28.68,
+      "intent": "reassuring",
+      "median_hz": 117.6,
+      "voiced_end_change_semitones": 0.2,
+      "gap_s": 1.32,
+      "accents": [
+        {
+          "word": "tears",
+          "start": 26.22,
+          "hz": 115.1,
+          "relative_dB": 1.0
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 30.0,
+      "end_s": 34.8,
+      "intent": "warm realization",
+      "median_hz": 135.6,
+      "voiced_end_change_semitones": 2.3,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "protecting",
+          "start": 33.7,
+          "hz": 135.6,
+          "relative_dB": -5.4
+        }
+      ],
+      "active_dBFS": -14.3
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 4.46,
+      "observed": "Gap 0.68s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 5.14,
+      "end_s": 9.7,
+      "observed": "Gap 1.0s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 10.7,
+      "end_s": 17.78,
+      "observed": "Gap 0.76s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 18.54,
+      "end_s": 23.26,
+      "observed": "Gap 0.68s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 23.94,
+      "end_s": 28.68,
+      "observed": "Gap 1.32s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

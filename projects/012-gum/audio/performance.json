@@ -1,0 +1,146 @@
+{
+  "audio": "projects\\012-gum\\audio\\dry.wav",
+  "duration_s": 30.0,
+  "f0_p10_50_90_hz": [
+    103.9,
+    141.6,
+    202.5
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.48,
+      "intent": "curious",
+      "median_hz": 179.8,
+      "voiced_end_change_semitones": -0.5,
+      "gap_s": 0.6,
+      "accents": [
+        {
+          "word": "gum",
+          "start": 0.5,
+          "hz": 179.8,
+          "relative_dB": 0.5
+        }
+      ],
+      "active_dBFS": -14.9
+    },
+    {
+      "start_s": 4.08,
+      "end_s": 8.4,
+      "intent": "curious",
+      "median_hz": 153.8,
+      "voiced_end_change_semitones": -0.9,
+      "gap_s": 0.38,
+      "accents": [
+        {
+          "word": "sugar?",
+          "start": 8.12,
+          "hz": 155.3,
+          "relative_dB": 2.3
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 8.78,
+      "end_s": 13.56,
+      "intent": "curious",
+      "median_hz": 135.6,
+      "voiced_end_change_semitones": 3.1,
+      "gap_s": 0.46,
+      "accents": [
+        {
+          "word": "sweet.",
+          "start": 13.12,
+          "hz": 140.4,
+          "relative_dB": 1.2
+        }
+      ],
+      "active_dBFS": -16.2
+    },
+    {
+      "start_s": 14.02,
+      "end_s": 18.34,
+      "intent": "curious",
+      "median_hz": 145.5,
+      "voiced_end_change_semitones": 0.9,
+      "gap_s": 0.7,
+      "accents": [
+        {
+          "word": "base.",
+          "start": 16.08,
+          "hz": 140.4,
+          "relative_dB": 1.3
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 19.04,
+      "end_s": 25.8,
+      "intent": "curious",
+      "median_hz": 134.5,
+      "voiced_end_change_semitones": 0.0,
+      "gap_s": 0.0,
+      "accents": [
+        {
+          "word": "stretch",
+          "start": 22.92,
+          "hz": 153.8,
+          "relative_dB": 0.4
+        }
+      ],
+      "active_dBFS": -15.4
+    },
+    {
+      "start_s": 25.8,
+      "end_s": 29.72,
+      "intent": "satisfied",
+      "median_hz": 139.1,
+      "voiced_end_change_semitones": -1.2,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "gum",
+          "start": 28.84,
+          "hz": 142.9,
+          "relative_dB": 3.4
+        }
+      ],
+      "active_dBFS": -16.5
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.48,
+      "observed": "Gap 0.6s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 14.02,
+      "end_s": 18.34,
+      "observed": "Gap 0.7s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

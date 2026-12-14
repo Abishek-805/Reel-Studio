@@ -1,0 +1,4 @@
+Short 004 · reference sheet
+Owner sketch guides the plum silhouette, cream flesh and lifted vapour. Use warm window light from upper left, copper against teal ceramic tile, oak grain and a leafy herb pot. Tall pointed bulb, curling papery neck and basal roots. Polished skin splits to expose nested magenta arcs. A gold glint follows the irritant. The face has warm skin, a teal radial iris and wet lower lid. The upper lid spreads moisture over the eye, with excess rolling down. The cell view is schematic. Keep the boundary clear before pulling the two compartments apart.
+Shot list in frames
+0 blade and reveal · 52 iris and wet blink · 151 replay then dive · 230 cell walls · 321 separated contents · 398 mixing and product · 478 lift out of bulb · 552 travel into eye · 654 sting · 748 wet lid · 820 wash · 900 reflective eye · 1006 return to onion. Keep all gold paths away from captions.

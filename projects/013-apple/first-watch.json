@@ -1,0 +1,14 @@
+{
+  "script_hash": "1095dc585d85529465b2a11ef9b2836cbbdb41628c31390ec2c6bfbe4fb82656",
+  "alternate": "An apple changes color after a cut. Air reaches the damaged cells. An enzyme helps make compounds that form brown pigments.",
+  "decision": "Complete the answer before the question for the next confirmed food.",
+  "answers": {
+    "opening": "Why does a freshly sliced apple turn brown?",
+    "subject": "slice turns brown on screen",
+    "flow": "slice turns brown then blade opens cells then enzyme revealed then contents meet then oxygen enters then products link then return to slice then soda cap lifts",
+    "terms": "Define enzyme as a helper that speeds reactions",
+    "time": "Natural pace and one teaser beat",
+    "continuity": "Match the fruit in both episodes",
+    "answer": "That's the color you see spreading across the slice."
+  }
+}

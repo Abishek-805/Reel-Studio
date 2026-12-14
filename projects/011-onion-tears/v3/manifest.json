@@ -1,0 +1,53 @@
+{
+  "project_id": "011",
+  "topic": "Why Do Onions Make You Cry?",
+  "status": "Awaiting approval",
+  "version": "v3",
+  "fps": 30,
+  "duration_s": 35,
+  "composition_id": "OnionRev",
+  "script_hash": "ac0182fc6528d66afce8d78a1e9cd7967fab092f9a97f76bf8cd63fe7c819c12",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "262c190ced4c9aa141e6f2e7adc340127c5aa6e355dae3b6752fc2e9ff0263d1",
+  "cache_key": "f20daef652c2a0a3e10b733f91202fa8b707c33815c9e2248fd230f04b377ef5",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "artifact_paths": {
+    "mix": "video-engine/public/onion-v3/youtube.wav",
+    "dry": "projects/011-onion-tears/v3/audio/dry.wav",
+    "raw": "projects/011-onion-tears/v3/audio/raw.json",
+    "video": "projects/011-onion-tears/v3/renders/YouTube.mp4",
+    "captions": "projects/011-onion-tears/v3/renders/YouTube.srt",
+    "publishing": "projects/011-onion-tears/v3/renders/publishing.md",
+    "thumbnail": "projects/011-onion-tears/v3/renders/thumbnail-youtube.png",
+    "cover": "projects/011-onion-tears/v3/renders/cover-vertical.png",
+    "instagram_cover": "projects/011-onion-tears/v3/renders/cover-instagram-safe.png",
+    "follow": "projects/011-onion-tears/v3/renders/Follow.mp4",
+    "followCaptions": "projects/011-onion-tears/v3/renders/Follow.srt",
+    "review": "projects/011-onion-tears/v3/renders/quality-report.md"
+  },
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/011-onion-tears/v3/storyboard.json",
+      "hash": "7a0bc7cdcb987fcd3f7f885b2b27f7dda651930ee399d37c4a6500451a003037"
+    },
+    "render": {
+      "status": "pass",
+      "path": "projects/011-onion-tears/v3/renders/YouTube.mp4",
+      "hash": "3f1de9484ffe11b910f08764045cf163da432cc4b3e44d0e9d2e8efc80e5d4e7"
+    },
+    "artwork": {
+      "status": "pass",
+      "path": "C:/Users/ashek/Videos/Viral Reel Studio/projects/011-onion-tears/v3/renders/thumbnail-youtube.png",
+      "hash": "707d74b3b89febc9a8035c2dd5f765fa9f518cda921fb53c2c2e86c0d03fc27e"
+    }
+  },
+  "warnings": [],
+  "episode": "004",
+  "source_dir": "011-onion-v3",
+  "render_inputs": "75087e6848be009e07f43d6c6bd9b1c66de5dfe70613361ab9ec7d06a3fdb528"
+}

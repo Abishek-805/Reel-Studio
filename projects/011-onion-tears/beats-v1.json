@@ -1,0 +1,86 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 134,
+    "accents": [
+      {
+        "word": "cry",
+        "frame": 50
+      }
+    ],
+    "measuredGap": 0.68,
+    "wpm": 148,
+    "action": "slice to blink"
+  },
+  {
+    "beat": "damage",
+    "startFrame": 154,
+    "endFrame": 291,
+    "accents": [
+      {
+        "word": "cells",
+        "frame": 241
+      }
+    ],
+    "measuredGap": 1.0,
+    "wpm": 158,
+    "action": "part cell walls"
+  },
+  {
+    "beat": "reaction",
+    "startFrame": 321,
+    "endFrame": 534,
+    "accents": [
+      {
+        "word": "mix",
+        "frame": 398
+      }
+    ],
+    "measuredGap": 0.76,
+    "wpm": 144,
+    "action": "merge reactants"
+  },
+  {
+    "beat": "travel",
+    "startFrame": 556,
+    "endFrame": 698,
+    "accents": [
+      {
+        "word": "stinging",
+        "frame": 661
+      }
+    ],
+    "measuredGap": 0.68,
+    "wpm": 140,
+    "action": "air to eye"
+  },
+  {
+    "beat": "reflex",
+    "startFrame": 718,
+    "endFrame": 861,
+    "accents": [
+      {
+        "word": "tears",
+        "frame": 787
+      }
+    ],
+    "measuredGap": 1.32,
+    "wpm": 152,
+    "action": "blink spreads tears"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 900,
+    "endFrame": 1044,
+    "accents": [
+      {
+        "word": "protecting",
+        "frame": 1011
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 150,
+    "action": "clear iris"
+  }
+]

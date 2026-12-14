@@ -1,0 +1,602 @@
+[
+  {
+    "text": " This",
+    "startMs": 0,
+    "endMs": 320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " onion",
+    "startMs": 320,
+    "endMs": 780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " can",
+    "startMs": 780,
+    "endMs": 1140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " make",
+    "startMs": 1140,
+    "endMs": 1380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 1380,
+    "endMs": 1660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cry",
+    "startMs": 1660,
+    "endMs": 2200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " without",
+    "startMs": 2200,
+    "endMs": 2580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " ever",
+    "startMs": 2580,
+    "endMs": 3220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " touching",
+    "startMs": 3220,
+    "endMs": 3660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 3660,
+    "endMs": 4000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " eyes.",
+    "startMs": 4000,
+    "endMs": 4460,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " When",
+    "startMs": 5140,
+    "endMs": 5380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 5380,
+    "endMs": 5580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " slice",
+    "startMs": 5580,
+    "endMs": 5820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " it,",
+    "startMs": 5820,
+    "endMs": 6220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " you",
+    "startMs": 6460,
+    "endMs": 6680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " break",
+    "startMs": 6680,
+    "endMs": 7020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " open",
+    "startMs": 7020,
+    "endMs": 7560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " tiny",
+    "startMs": 7560,
+    "endMs": 8020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cells",
+    "startMs": 8020,
+    "endMs": 8640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " inside",
+    "startMs": 8640,
+    "endMs": 9120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 9120,
+    "endMs": 9360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " onion.",
+    "startMs": 9360,
+    "endMs": 9700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Substances",
+    "startMs": 10700,
+    "endMs": 11220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " that",
+    "startMs": 11220,
+    "endMs": 11560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " were",
+    "startMs": 11560,
+    "endMs": 11740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " kept",
+    "startMs": 11740,
+    "endMs": 11980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " apart",
+    "startMs": 11980,
+    "endMs": 12420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " can",
+    "startMs": 12420,
+    "endMs": 12940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " now",
+    "startMs": 12940,
+    "endMs": 13260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " mix,",
+    "startMs": 13260,
+    "endMs": 13680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " creating",
+    "startMs": 14140,
+    "endMs": 14560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " an",
+    "startMs": 14560,
+    "endMs": 14760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " invisible",
+    "startMs": 14760,
+    "endMs": 15220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " chemical",
+    "startMs": 15220,
+    "endMs": 15720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " that",
+    "startMs": 15720,
+    "endMs": 16480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " escapes",
+    "startMs": 16480,
+    "endMs": 16900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " into",
+    "startMs": 16900,
+    "endMs": 17260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 17260,
+    "endMs": 17460,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " air.",
+    "startMs": 17460,
+    "endMs": 17780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " When",
+    "startMs": 18540,
+    "endMs": 18740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " it",
+    "startMs": 18740,
+    "endMs": 18880,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " reaches",
+    "startMs": 18880,
+    "endMs": 19180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " your",
+    "startMs": 19180,
+    "endMs": 19440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " eyes,",
+    "startMs": 19440,
+    "endMs": 19900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " it",
+    "startMs": 20260,
+    "endMs": 20580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " causes",
+    "startMs": 20580,
+    "endMs": 21040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " that",
+    "startMs": 21040,
+    "endMs": 21420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " familiar",
+    "startMs": 21420,
+    "endMs": 22020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " stinging",
+    "startMs": 22020,
+    "endMs": 22700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " feeling.",
+    "startMs": 22700,
+    "endMs": 23260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Your",
+    "startMs": 23940,
+    "endMs": 24140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " body",
+    "startMs": 24140,
+    "endMs": 24400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " responds",
+    "startMs": 24400,
+    "endMs": 24920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " by",
+    "startMs": 24920,
+    "endMs": 25360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " making",
+    "startMs": 25360,
+    "endMs": 25740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " extra",
+    "startMs": 25740,
+    "endMs": 26220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " tears",
+    "startMs": 26220,
+    "endMs": 26740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " to",
+    "startMs": 26740,
+    "endMs": 27340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " wash",
+    "startMs": 27340,
+    "endMs": 27600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 27600,
+    "endMs": 27840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " irritant",
+    "startMs": 27840,
+    "endMs": 28300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " away.",
+    "startMs": 28300,
+    "endMs": 28680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " So",
+    "startMs": 30000,
+    "endMs": 30160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you're",
+    "startMs": 30160,
+    "endMs": 30380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " not",
+    "startMs": 30380,
+    "endMs": 30560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " crying",
+    "startMs": 30560,
+    "endMs": 31140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " because",
+    "startMs": 31140,
+    "endMs": 31560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you're",
+    "startMs": 31560,
+    "endMs": 31820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sad.",
+    "startMs": 31820,
+    "endMs": 32240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Your",
+    "startMs": 33080,
+    "endMs": 33180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " eyes",
+    "startMs": 33180,
+    "endMs": 33500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " are",
+    "startMs": 33500,
+    "endMs": 33700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " protecting",
+    "startMs": 33700,
+    "endMs": 34200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " themselves.",
+    "startMs": 34200,
+    "endMs": 34800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

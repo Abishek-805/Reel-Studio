@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "That's why the sweetness disappears, but the gum sticks around.",
+      "beat": "lead in",
+      "intent": "lead in",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "gum"
+      ],
+      "purpose": "lead in",
+      "visual_sync": "lead in",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Next, why do sliced apples turn brown?",
+      "beat": "teaser",
+      "intent": "teaser",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "brown"
+      ],
+      "purpose": "cut apple browns",
+      "visual_sync": "cut apple browns",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

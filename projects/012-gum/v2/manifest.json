@@ -1,0 +1,20 @@
+{
+  "projectId": "012",
+  "slug": "gum",
+  "title": "Why Doesn't Chewing Gum Dissolve?",
+  "status": "Awaiting approval",
+  "currentVersion": "v2",
+  "publicationStatus": "Unpublished",
+  "folder": "projects/012-gum",
+  "episode": "005",
+  "durationSeconds": 36.0,
+  "previewPath": "projects/012-gum/v2/renders/YouTube.mp4",
+  "followPreviewPath": "projects/012-gum/v2/renders/Follow.mp4",
+  "reviewPackage": "projects/012-gum/v2/renders",
+  "publishingPackage": "projects/012-gum/v2/renders/publishing.md",
+  "approvalStatus": "Owner listening and visual review pending",
+  "series": "The Secret Science of Food",
+  "seriesEpisode": "03",
+  "nextConfirmedTopic": "Why do apples turn brown?",
+  "teaser": "Apple browning"
+}

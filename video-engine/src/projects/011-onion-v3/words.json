@@ -1,0 +1,706 @@
+[
+  {
+    "text": " Why",
+    "startMs": 0,
+    "endMs": 220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " do",
+    "startMs": 220,
+    "endMs": 400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " onions",
+    "startMs": 400,
+    "endMs": 760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " make",
+    "startMs": 760,
+    "endMs": 1040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 1040,
+    "endMs": 1240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cry?",
+    "startMs": 1240,
+    "endMs": 1680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " And",
+    "startMs": 2340,
+    "endMs": 2460,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " why",
+    "startMs": 2460,
+    "endMs": 2660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " does",
+    "startMs": 2660,
+    "endMs": 2820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " it",
+    "startMs": 2820,
+    "endMs": 2960,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " only",
+    "startMs": 2960,
+    "endMs": 3180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " happen",
+    "startMs": 3180,
+    "endMs": 3520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " once",
+    "startMs": 3520,
+    "endMs": 3780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 3780,
+    "endMs": 3980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " start",
+    "startMs": 3980,
+    "endMs": 4200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chopping?",
+    "startMs": 4200,
+    "endMs": 4640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Take",
+    "startMs": 5460,
+    "endMs": 5640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " a",
+    "startMs": 5640,
+    "endMs": 5780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " look",
+    "startMs": 5780,
+    "endMs": 5900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " inside",
+    "startMs": 5900,
+    "endMs": 6260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " one",
+    "startMs": 6260,
+    "endMs": 6500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " of",
+    "startMs": 6500,
+    "endMs": 6640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " these",
+    "startMs": 6640,
+    "endMs": 6800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " layers.",
+    "startMs": 6800,
+    "endMs": 7100,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " It's",
+    "startMs": 7460,
+    "endMs": 7760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " packed",
+    "startMs": 7760,
+    "endMs": 8020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " with",
+    "startMs": 8020,
+    "endMs": 8300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " tiny",
+    "startMs": 8300,
+    "endMs": 8640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cells.",
+    "startMs": 8640,
+    "endMs": 9120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Each",
+    "startMs": 9700,
+    "endMs": 9920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " slice",
+    "startMs": 9920,
+    "endMs": 10300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " breaks",
+    "startMs": 10300,
+    "endMs": 10660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " some",
+    "startMs": 10660,
+    "endMs": 10940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " of",
+    "startMs": 10940,
+    "endMs": 11040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " them",
+    "startMs": 11040,
+    "endMs": 11180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " open.",
+    "startMs": 11180,
+    "endMs": 11520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That",
+    "startMs": 12060,
+    "endMs": 12380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " lets",
+    "startMs": 12380,
+    "endMs": 12620,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " ingredients",
+    "startMs": 12620,
+    "endMs": 13260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " that",
+    "startMs": 13260,
+    "endMs": 13560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " were",
+    "startMs": 13560,
+    "endMs": 13740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " kept",
+    "startMs": 13740,
+    "endMs": 13960,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " apart",
+    "startMs": 13960,
+    "endMs": 14300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mix",
+    "startMs": 14300,
+    "endMs": 14560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " together.",
+    "startMs": 14560,
+    "endMs": 14980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " They",
+    "startMs": 15400,
+    "endMs": 15740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " react,",
+    "startMs": 15740,
+    "endMs": 16140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 16140,
+    "endMs": 16580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " out",
+    "startMs": 16580,
+    "endMs": 16860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " comes",
+    "startMs": 16860,
+    "endMs": 17160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 17160,
+    "endMs": 17360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gas.",
+    "startMs": 17360,
+    "endMs": 17660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " You",
+    "startMs": 18460,
+    "endMs": 18660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " can't",
+    "startMs": 18660,
+    "endMs": 18960,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " see",
+    "startMs": 18960,
+    "endMs": 19180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " it,",
+    "startMs": 19180,
+    "endMs": 19400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " but",
+    "startMs": 19640,
+    "endMs": 19840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " it",
+    "startMs": 19840,
+    "endMs": 19980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " drifts",
+    "startMs": 19980,
+    "endMs": 20360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " up",
+    "startMs": 20360,
+    "endMs": 20580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " to",
+    "startMs": 20580,
+    "endMs": 20780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 20780,
+    "endMs": 20920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " eyes.",
+    "startMs": 20920,
+    "endMs": 21280,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 21580,
+    "endMs": 21940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " what",
+    "startMs": 21940,
+    "endMs": 22100,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " stings.",
+    "startMs": 22100,
+    "endMs": 22720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Your",
+    "startMs": 23440,
+    "endMs": 23620,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " eyes",
+    "startMs": 23620,
+    "endMs": 23980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " make",
+    "startMs": 23980,
+    "endMs": 24260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " extra",
+    "startMs": 24260,
+    "endMs": 24800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " tears,",
+    "startMs": 24800,
+    "endMs": 25140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 25140,
+    "endMs": 25640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " each",
+    "startMs": 25640,
+    "endMs": 26020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " blink",
+    "startMs": 26020,
+    "endMs": 26360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " spreads",
+    "startMs": 26360,
+    "endMs": 26940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " them",
+    "startMs": 26940,
+    "endMs": 27240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " across",
+    "startMs": 27240,
+    "endMs": 27580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 27580,
+    "endMs": 27860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " surface.",
+    "startMs": 27860,
+    "endMs": 28200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " So",
+    "startMs": 28200,
+    "endMs": 29260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " those",
+    "startMs": 29260,
+    "endMs": 29540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " tears",
+    "startMs": 29540,
+    "endMs": 29860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " actually",
+    "startMs": 29860,
+    "endMs": 30480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " help",
+    "startMs": 30480,
+    "endMs": 30840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " rinse",
+    "startMs": 30840,
+    "endMs": 31200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 31200,
+    "endMs": 31420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gas",
+    "startMs": 31420,
+    "endMs": 31660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " away.",
+    "startMs": 31660,
+    "endMs": 31960,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

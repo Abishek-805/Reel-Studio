@@ -1,0 +1,33 @@
+{
+  "lines": [
+    "WHY",
+    "BROWN?"
+  ],
+  "reason": "A familiar slice changes color before your eyes.",
+  "frame": 57,
+  "focus": [
+    490,
+    766
+  ],
+  "scale": 1,
+  "vertical": {
+    "frame": 57,
+    "focus": [
+      490,
+      766
+    ],
+    "scale": 1,
+    "reason": "Brown patches frame the seeds."
+  },
+  "alternate_texts": [
+    "APPLE MYSTERY"
+  ],
+  "crop_note": "Center the seeds and title.",
+  "instagram": {
+    "scale": 1.0,
+    "focus": [
+      490,
+      766
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "project_id": "012",
+  "topic": "Why Doesn't Chewing Gum Dissolve?",
+  "version": "v1",
+  "fps": 30,
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/012-gum/storyboard.json",
+      "hash": "83e7af2c93b1ec1fa0bd75a15d514adfb1ab63d353197499f133e577706c738d"
+    },
+    "render": {
+      "status": "pass",
+      "path": "projects/012-gum/renders/YouTube.mp4",
+      "hash": "179841a104b534c135fd764a7e2c79f272aa0976611b3dd575fbfbf80899772d"
+    },
+    "artwork": {
+      "status": "pass",
+      "path": "C:/Users/ashek/Videos/Viral Reel Studio/projects/012-gum/renders/thumbnail-youtube.png",
+      "hash": "c39eba4875ba43f8fbbf999f4442476090425862b49959177aba197115964e25"
+    }
+  },
+  "warnings": [],
+  "status": "Awaiting approval",
+  "voice_hash": "b489dbe95484cb64858b8d64896f3b4fcc455ef3717c6cdf954817a94bbd6ac7",
+  "script_hash": "f8febc85ca62ee627f330f914128f5e7e03bfba169f28819d96205c9228a0857",
+  "cache_key": "ceea4662f55cf4bdbff4098e5ce21e5e263ad37ba7949d24fdd89e17736d28e3",
+  "duration_s": 33,
+  "composition_id": "Gum005",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "artifact_paths": {
+    "mix": "video-engine/public/gum-v1/youtube.wav",
+    "dry": "projects/012-gum/audio/dry.wav",
+    "raw": "projects/012-gum/audio/raw.json",
+    "video": "projects/012-gum/renders/YouTube.mp4",
+    "captions": "projects/012-gum/renders/YouTube.srt",
+    "publishing": "projects/012-gum/renders/publishing.md",
+    "thumbnail": "projects/012-gum/renders/thumbnail-youtube.png",
+    "cover": "projects/012-gum/renders/cover-vertical.png",
+    "instagram_cover": "projects/012-gum/renders/cover-instagram-safe.png",
+    "follow": "projects/012-gum/renders/Follow.mp4",
+    "followCaptions": "projects/012-gum/renders/Follow.srt",
+    "review": "projects/012-gum/renders/quality-report.md"
+  },
+  "render_inputs": "853a65fbca1e7da323e53241e3261e6137eb7baf86956e34e3e3bc8928cc246f",
+  "episode": "005"
+}

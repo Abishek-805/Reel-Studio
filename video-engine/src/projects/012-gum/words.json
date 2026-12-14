@@ -1,0 +1,674 @@
+[
+  {
+    "text": " Why",
+    "startMs": 0,
+    "endMs": 200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " doesn't",
+    "startMs": 200,
+    "endMs": 500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gum",
+    "startMs": 500,
+    "endMs": 700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " dissolve?",
+    "startMs": 700,
+    "endMs": 1160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " And",
+    "startMs": 1840,
+    "endMs": 2020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " where",
+    "startMs": 2020,
+    "endMs": 2200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " does",
+    "startMs": 2200,
+    "endMs": 2380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " all",
+    "startMs": 2380,
+    "endMs": 2520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " that",
+    "startMs": 2520,
+    "endMs": 2700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sweetness",
+    "startMs": 2700,
+    "endMs": 3040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " go?",
+    "startMs": 3040,
+    "endMs": 3480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Take",
+    "startMs": 4080,
+    "endMs": 4240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " a",
+    "startMs": 4240,
+    "endMs": 4420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " look",
+    "startMs": 4420,
+    "endMs": 4540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " inside",
+    "startMs": 4540,
+    "endMs": 4860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " a",
+    "startMs": 4860,
+    "endMs": 5180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " piece",
+    "startMs": 5180,
+    "endMs": 5320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " of",
+    "startMs": 5320,
+    "endMs": 5560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sugary",
+    "startMs": 5560,
+    "endMs": 5860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gum.",
+    "startMs": 5860,
+    "endMs": 6280,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " See",
+    "startMs": 6880,
+    "endMs": 7080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " those",
+    "startMs": 7080,
+    "endMs": 7260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " little",
+    "startMs": 7260,
+    "endMs": 7540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " grains",
+    "startMs": 7540,
+    "endMs": 7860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " of",
+    "startMs": 7860,
+    "endMs": 8120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sugar?",
+    "startMs": 8120,
+    "endMs": 8400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " As",
+    "startMs": 8780,
+    "endMs": 8980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 8980,
+    "endMs": 9160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chew,",
+    "startMs": 9160,
+    "endMs": 9440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " your",
+    "startMs": 9800,
+    "endMs": 10000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " saliva",
+    "startMs": 10000,
+    "endMs": 10400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " dissolves",
+    "startMs": 10400,
+    "endMs": 11020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 11020,
+    "endMs": 11260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sugar.",
+    "startMs": 11260,
+    "endMs": 11560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 12100,
+    "endMs": 12400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " what",
+    "startMs": 12400,
+    "endMs": 12500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " makes",
+    "startMs": 12500,
+    "endMs": 12700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " it",
+    "startMs": 12700,
+    "endMs": 12900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " taste",
+    "startMs": 12900,
+    "endMs": 13120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sweet.",
+    "startMs": 13120,
+    "endMs": 13560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " But",
+    "startMs": 14020,
+    "endMs": 14200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 14200,
+    "endMs": 14340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chewy",
+    "startMs": 14340,
+    "endMs": 14600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " part",
+    "startMs": 14600,
+    "endMs": 14900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " is",
+    "startMs": 14900,
+    "endMs": 15120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " something",
+    "startMs": 15120,
+    "endMs": 15320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " called",
+    "startMs": 15320,
+    "endMs": 15680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " gum",
+    "startMs": 15680,
+    "endMs": 16080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " base.",
+    "startMs": 16080,
+    "endMs": 16400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " It",
+    "startMs": 17020,
+    "endMs": 17240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " doesn't",
+    "startMs": 17240,
+    "endMs": 17520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " dissolve",
+    "startMs": 17520,
+    "endMs": 17840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " in",
+    "startMs": 17840,
+    "endMs": 18060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " water.",
+    "startMs": 18060,
+    "endMs": 18340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Inside",
+    "startMs": 19040,
+    "endMs": 19440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " are",
+    "startMs": 19440,
+    "endMs": 19740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " long,",
+    "startMs": 19740,
+    "endMs": 20080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " tangled",
+    "startMs": 20080,
+    "endMs": 20560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chains",
+    "startMs": 20560,
+    "endMs": 21100,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " called",
+    "startMs": 21100,
+    "endMs": 21560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " polymers.",
+    "startMs": 21560,
+    "endMs": 22180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " They",
+    "startMs": 22700,
+    "endMs": 22920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " stretch",
+    "startMs": 22920,
+    "endMs": 23200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " as",
+    "startMs": 23200,
+    "endMs": 23400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 23400,
+    "endMs": 23540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " pull,",
+    "startMs": 23540,
+    "endMs": 23800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 23800,
+    "endMs": 24360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " curl",
+    "startMs": 24360,
+    "endMs": 24640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " back",
+    "startMs": 24640,
+    "endMs": 24860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " up",
+    "startMs": 24860,
+    "endMs": 25060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " when",
+    "startMs": 25060,
+    "endMs": 25220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 25220,
+    "endMs": 25360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " let",
+    "startMs": 25360,
+    "endMs": 25500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " go.",
+    "startMs": 25500,
+    "endMs": 25800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 25800,
+    "endMs": 26780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " why",
+    "startMs": 26780,
+    "endMs": 26920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 26920,
+    "endMs": 27060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sweetness",
+    "startMs": 27060,
+    "endMs": 27400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " disappears,",
+    "startMs": 27400,
+    "endMs": 28000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " but",
+    "startMs": 28600,
+    "endMs": 28720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 28720,
+    "endMs": 28840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gum",
+    "startMs": 28840,
+    "endMs": 29020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " sticks",
+    "startMs": 29020,
+    "endMs": 29320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " around.",
+    "startMs": 29320,
+    "endMs": 29720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

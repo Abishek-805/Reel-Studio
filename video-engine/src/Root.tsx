@@ -1,3 +1,8 @@
+import {OnionRev,OnionRevFollow} from "./projects/011-onion-v3/Film";
+import {Apple006,Apple006Follow} from "./projects/013-apple/Film";
+import {GumSeries,GumSeriesFollow} from "./projects/012-gum-v2/Film";
+import {Gum005,Gum005Follow} from "./projects/012-gum/Film";
+import {Onion004,Onion004Follow} from "./projects/011-onion-tears/Film";
 import {vertical} from "./components/StudioMaster";
 import {PopcornRelease,PopcornReleaseFollow,FinalTemplate,FinalFollow,TemplateDemo,PopcornV11,PopcornFollow,PopcornCover} from "./projects/010-popcorn/v11/Film";
 import {PopcornV10} from "./projects/010-popcorn/v10/Film";
@@ -27,6 +32,16 @@ import { ThreeDemoScene } from "./archive/ThreeDemoScene";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="OnionRev" component={OnionRev} durationInFrames={1050} {...vertical} />
+      <Composition id="Apple006" component={Apple006} durationInFrames={1020} {...vertical} />
+      <Composition id="GumSeries" component={GumSeries} durationInFrames={1080} {...vertical} />
+      <Composition id="Gum005" component={Gum005} durationInFrames={990} {...vertical} />
+      <Composition id="Onion004" component={Onion004} durationInFrames={1140} {...vertical} />
+      <Composition id="OnionRevFollow" component={OnionRevFollow} durationInFrames={1050} {...vertical} />
+      <Composition id="Apple006Follow" component={Apple006Follow} durationInFrames={1020} {...vertical} />
+      <Composition id="GumSeriesFollow" component={GumSeriesFollow} durationInFrames={1080} {...vertical} />
+      <Composition id="Gum005Follow" component={Gum005Follow} durationInFrames={990} {...vertical} />
+      <Composition id="Onion004Follow" component={Onion004Follow} durationInFrames={1140} {...vertical} />
       <Composition id="PopcornRelease" component={PopcornRelease} durationInFrames={1038} {...vertical} />
       <Composition id="PopcornReleaseFollow" component={PopcornReleaseFollow} durationInFrames={1038} {...vertical} />
       <Composition id="FinalTemplate" component={FinalTemplate} durationInFrames={357} {...vertical} />
@@ -158,4 +173,3 @@ export const RemotionRoot: React.FC = () => {
     </>
   );
 };
-

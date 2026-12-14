@@ -1,0 +1,38 @@
+[
+  {
+    "frame": 0,
+    "action": "browning"
+  },
+  {
+    "frame": 103,
+    "action": "cut"
+  },
+  {
+    "frame": 208,
+    "action": "enzyme"
+  },
+  {
+    "frame": 400,
+    "action": "contact"
+  },
+  {
+    "frame": 505,
+    "action": "oxygen"
+  },
+  {
+    "frame": 604,
+    "action": "reaction"
+  },
+  {
+    "frame": 737,
+    "action": "pigments"
+  },
+  {
+    "frame": 839,
+    "action": "soda"
+  },
+  {
+    "frame": 942,
+    "action": "engagement"
+  }
+]

@@ -1,0 +1,34 @@
+{
+  "lines": [
+    "STILL",
+    "CHEWY?"
+  ],
+  "reason": "The striped wrapper identifies the gum immediately. The question hints at why it outlasts the sugar.",
+  "frame": 6,
+  "focus": [
+    439,
+    842
+  ],
+  "scale": 1.09,
+  "vertical": {
+    "frame": 6,
+    "focus": [
+      439,
+      842
+    ],
+    "scale": 1.09,
+    "reason": "The uncovered stick sits directly above the two-word hook."
+  },
+  "alternate_texts": [
+    "WHY GUM STAYS",
+    "WHERE\u2019S THE SUGAR?"
+  ],
+  "crop_note": "Use the wide artwork for landscape placements. Center the stick and both words on Reels.",
+  "instagram": {
+    "scale": 1.0,
+    "focus": [
+      439,
+      842
+    ]
+  }
+}

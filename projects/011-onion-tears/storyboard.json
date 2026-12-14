@@ -1,0 +1,562 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 1.7333333333333334,
+      "startFrame": 0,
+      "endFrame": 52,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "onion",
+      "action": "blade meets board",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx0",
+        "fx1"
+      ],
+      "narration_word_range": [
+        0,
+        6
+      ],
+      "focalSubject": "onion",
+      "before": "whole bulb",
+      "after": "blade meets board",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "onion",
+      "accentFrame": 18,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "whole bulb",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 51,
+          "pose": "blade meets board"
+        }
+      ]
+    },
+    {
+      "startSec": 1.7333333333333334,
+      "endSec": 5.033333333333333,
+      "startFrame": 52,
+      "endFrame": 151,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "eye",
+      "action": "tear gathers",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        6,
+        11
+      ],
+      "focalSubject": "eye",
+      "before": "open iris",
+      "after": "tear gathers",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "eye",
+      "accentFrame": 120,
+      "keys": [
+        {
+          "frame": 52,
+          "pose": "open iris",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 150,
+          "pose": "tear gathers"
+        }
+      ]
+    },
+    {
+      "startSec": 5.033333333333333,
+      "endSec": 7.666666666666667,
+      "startFrame": 151,
+      "endFrame": 230,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "slice",
+      "action": "layers revealed",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx2",
+        "fx3"
+      ],
+      "narration_word_range": [
+        11,
+        19
+      ],
+      "focalSubject": "slice",
+      "before": "purple skin",
+      "after": "layers revealed",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "slice",
+      "accentFrame": 167,
+      "keys": [
+        {
+          "frame": 151,
+          "pose": "purple skin",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 229,
+          "pose": "layers revealed"
+        }
+      ]
+    },
+    {
+      "startSec": 7.666666666666667,
+      "endSec": 10.7,
+      "startFrame": 230,
+      "endFrame": 321,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "cells",
+      "action": "torn boundary",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx4"
+      ],
+      "narration_word_range": [
+        19,
+        23
+      ],
+      "focalSubject": "cells",
+      "before": "intact cells",
+      "after": "torn boundary",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "cells",
+      "accentFrame": 241,
+      "keys": [
+        {
+          "frame": 230,
+          "pose": "intact cells",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 320,
+          "pose": "torn boundary"
+        }
+      ]
+    },
+    {
+      "startSec": 10.7,
+      "endSec": 15.933333333333334,
+      "startFrame": 321,
+      "endFrame": 478,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "mix",
+      "action": "new gold traces",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx5",
+        "fx6"
+      ],
+      "narration_word_range": [
+        23,
+        36
+      ],
+      "focalSubject": "mix",
+      "before": "separate ingredients",
+      "after": "new gold traces",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "mix",
+      "accentFrame": 398,
+      "keys": [
+        {
+          "frame": 321,
+          "pose": "separate ingredients",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 477,
+          "pose": "new gold traces"
+        }
+      ]
+    },
+    {
+      "startSec": 15.933333333333334,
+      "endSec": 18.4,
+      "startFrame": 478,
+      "endFrame": 552,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "escapes",
+      "action": "airborne traces",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        36,
+        40
+      ],
+      "focalSubject": "escapes",
+      "before": "cut surface",
+      "after": "airborne traces",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "escapes",
+      "accentFrame": 494,
+      "keys": [
+        {
+          "frame": 478,
+          "pose": "cut surface",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 551,
+          "pose": "airborne traces"
+        }
+      ]
+    },
+    {
+      "startSec": 18.4,
+      "endSec": 21.8,
+      "startFrame": 552,
+      "endFrame": 654,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "eyes",
+      "action": "eye contact",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        40,
+        49
+      ],
+      "focalSubject": "eyes",
+      "before": "airborne path",
+      "after": "eye contact",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "eyes",
+      "accentFrame": 583,
+      "keys": [
+        {
+          "frame": 552,
+          "pose": "airborne path",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 653,
+          "pose": "eye contact"
+        }
+      ]
+    },
+    {
+      "startSec": 21.8,
+      "endSec": 24.933333333333334,
+      "startFrame": 654,
+      "endFrame": 748,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "stinging",
+      "action": "reflex squint",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx7"
+      ],
+      "narration_word_range": [
+        49,
+        54
+      ],
+      "focalSubject": "stinging",
+      "before": "open eye",
+      "after": "reflex squint",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "stinging",
+      "accentFrame": 661,
+      "keys": [
+        {
+          "frame": 654,
+          "pose": "open eye",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 747,
+          "pose": "reflex squint"
+        }
+      ]
+    },
+    {
+      "startSec": 24.933333333333334,
+      "endSec": 27.0,
+      "startFrame": 748,
+      "endFrame": 810,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "tears",
+      "action": "tear film rises",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        54,
+        59
+      ],
+      "focalSubject": "tears",
+      "before": "wet lid",
+      "after": "tear film rises",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "tears",
+      "accentFrame": 787,
+      "keys": [
+        {
+          "frame": 748,
+          "pose": "wet lid",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 809,
+          "pose": "tear film rises"
+        }
+      ]
+    },
+    {
+      "startSec": 27.0,
+      "endSec": 30.0,
+      "startFrame": 810,
+      "endFrame": 900,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "wash",
+      "action": "markers clear",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx8",
+        "fx9"
+      ],
+      "narration_word_range": [
+        59,
+        63
+      ],
+      "focalSubject": "wash",
+      "before": "blink",
+      "after": "markers clear",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "wash",
+      "accentFrame": 820,
+      "keys": [
+        {
+          "frame": 810,
+          "pose": "blink",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 899,
+          "pose": "markers clear"
+        }
+      ]
+    },
+    {
+      "startSec": 30.0,
+      "endSec": 33.333333333333336,
+      "startFrame": 900,
+      "endFrame": 1000,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "sad",
+      "action": "iris reopens",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        63,
+        72
+      ],
+      "focalSubject": "sad",
+      "before": "tear falls",
+      "after": "iris reopens",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "sad",
+      "accentFrame": 955,
+      "keys": [
+        {
+          "frame": 900,
+          "pose": "tear falls",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 999,
+          "pose": "iris reopens"
+        }
+      ]
+    },
+    {
+      "startSec": 33.333333333333336,
+      "endSec": 38.0,
+      "startFrame": 1000,
+      "endFrame": 1140,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "protecting",
+      "action": "return to kitchen and card",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx10"
+      ],
+      "narration_word_range": [
+        72,
+        75
+      ],
+      "focalSubject": "protecting",
+      "before": "wet eye",
+      "after": "return to kitchen and card",
+      "continuity": "violet rings and gold traces",
+      "accentWord": "protecting",
+      "accentFrame": 1011,
+      "keys": [
+        {
+          "frame": 1000,
+          "pose": "wet eye",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 1139,
+          "pose": "return to kitchen and card"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "Why does a freshly sliced apple turn brown?",
+      "beat": "slice turns brown",
+      "intent": "slice turns brown",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "brown"
+      ],
+      "purpose": "slice turns brown",
+      "visual_sync": "slice turns brown",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Look closely at the cut. The blade breaks open tiny cells.",
+      "beat": "blade opens cells",
+      "intent": "blade opens cells",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "cells"
+      ],
+      "purpose": "blade opens cells",
+      "visual_sync": "blade opens cells",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Inside, there's a little helper called an enzyme. Its job is to speed up a chemical reaction.",
+      "beat": "enzyme revealed",
+      "intent": "enzyme revealed",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "enzyme"
+      ],
+      "purpose": "enzyme revealed",
+      "visual_sync": "enzyme revealed",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Now it can reach substances that were kept apart from it.",
+      "beat": "contents meet",
+      "intent": "contents meet",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "apart"
+      ],
+      "purpose": "contents meet",
+      "visual_sync": "contents meet",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Add oxygen from the air, and the reaction begins.",
+      "beat": "oxygen enters",
+      "intent": "oxygen enters",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "oxygen"
+      ],
+      "purpose": "oxygen enters",
+      "visual_sync": "oxygen enters",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "It makes new molecules that join together to form brown pigments.",
+      "beat": "products link",
+      "intent": "products link",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "pigments"
+      ],
+      "purpose": "products link",
+      "visual_sync": "products link",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "That's the color you see spreading across the slice.",
+      "beat": "return to slice",
+      "intent": "return to slice",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "color"
+      ],
+      "purpose": "return to slice",
+      "visual_sync": "return to slice",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Next, why does soda fizz when you open it?",
+      "beat": "teaser",
+      "intent": "teaser",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "fizz"
+      ],
+      "purpose": "soda cap lifts",
+      "visual_sync": "soda cap lifts",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "lines": [
+    "WHY YOU",
+    "CRY"
+  ],
+  "reason": "A cut purple bulb and escaping gold traces hint at an invisible connection.",
+  "frame": 547,
+  "focus": [
+    490,
+    755
+  ],
+  "scale": 1.03,
+  "vertical": {
+    "frame": 555,
+    "focus": [
+      490,
+      750
+    ],
+    "scale": 1.03,
+    "reason": "The trail leads the eye upward from the exposed rings."
+  },
+  "alternate_texts": [
+    "ONION TEARS",
+    "THE TEAR TRICK"
+  ],
+  "crop_note": "Use landscape for wide placements. Centre the bulb and hook in the Reels profile crop.",
+  "instagram": {
+    "scale": 0.9,
+    "focus": [
+      490,
+      708
+    ]
+  }
+}

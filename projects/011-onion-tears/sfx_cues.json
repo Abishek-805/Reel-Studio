@@ -1,0 +1,68 @@
+[
+  {
+    "id": "fx0",
+    "frame": 18,
+    "type": "soft_tap",
+    "volume": 0.24
+  },
+  {
+    "id": "fx1",
+    "frame": 51,
+    "type": "whoosh",
+    "volume": 0.07
+  },
+  {
+    "id": "fx2",
+    "frame": 165,
+    "type": "soft_tap",
+    "volume": 0.15
+  },
+  {
+    "id": "fx3",
+    "frame": 204,
+    "type": "whoosh",
+    "volume": 0.07
+  },
+  {
+    "id": "fx4",
+    "frame": 245,
+    "type": "claw_snap",
+    "volume": 0.07
+  },
+  {
+    "id": "fx5",
+    "frame": 400,
+    "type": "spark_pop",
+    "volume": 0.1
+  },
+  {
+    "id": "fx6",
+    "frame": 477,
+    "type": "whoosh",
+    "volume": 0.07
+  },
+  {
+    "id": "fx7",
+    "frame": 660,
+    "type": "ripple_ping",
+    "volume": 0.06
+  },
+  {
+    "id": "fx8",
+    "frame": 817,
+    "type": "whoosh",
+    "volume": 0.04
+  },
+  {
+    "id": "fx9",
+    "frame": 858,
+    "type": "ripple_ping",
+    "volume": 0.1
+  },
+  {
+    "id": "fx10",
+    "frame": 1000,
+    "type": "whoosh",
+    "volume": 0.06
+  }
+]

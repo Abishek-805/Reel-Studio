@@ -1,0 +1,430 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 1.5333333333333334,
+      "startFrame": 0,
+      "endFrame": 46,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "gum",
+      "action": "stick slides out",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx0"
+      ],
+      "narration_word_range": [
+        0,
+        4
+      ],
+      "focalSubject": "gum",
+      "before": "wrapper",
+      "after": "stick slides out",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "gum",
+      "accentFrame": 15,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "wrapper",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 45,
+          "pose": "stick slides out"
+        }
+      ]
+    },
+    {
+      "startSec": 1.5333333333333334,
+      "endSec": 4.066666666666666,
+      "startFrame": 46,
+      "endFrame": 122,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "chew",
+      "action": "compress gum",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx1",
+        "fx2",
+        "fx3"
+      ],
+      "narration_word_range": [
+        4,
+        11
+      ],
+      "focalSubject": "chew",
+      "before": "open molars",
+      "after": "compress gum",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "chew",
+      "accentFrame": 65,
+      "keys": [
+        {
+          "frame": 46,
+          "pose": "open molars",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 121,
+          "pose": "compress gum"
+        }
+      ]
+    },
+    {
+      "startSec": 4.066666666666666,
+      "endSec": 8.733333333333333,
+      "startFrame": 122,
+      "endFrame": 262,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "sugar",
+      "action": "exposed crystals",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx4"
+      ],
+      "narration_word_range": [
+        11,
+        26
+      ],
+      "focalSubject": "sugar",
+      "before": "pink surface",
+      "after": "exposed crystals",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "sugar",
+      "accentFrame": 215,
+      "keys": [
+        {
+          "frame": 122,
+          "pose": "pink surface",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 261,
+          "pose": "exposed crystals"
+        }
+      ]
+    },
+    {
+      "startSec": 8.733333333333333,
+      "endSec": 14.033333333333333,
+      "startFrame": 262,
+      "endFrame": 421,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "saliva",
+      "action": " disperse into liquid",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx5",
+        "fx6",
+        "fx7"
+      ],
+      "narration_word_range": [
+        26,
+        40
+      ],
+      "focalSubject": "saliva",
+      "before": "grains",
+      "after": " disperse into liquid",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "saliva",
+      "accentFrame": 321,
+      "keys": [
+        {
+          "frame": 262,
+          "pose": "grains",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 420,
+          "pose": " disperse into liquid"
+        }
+      ]
+    },
+    {
+      "startSec": 14.033333333333333,
+      "endSec": 19.033333333333335,
+      "startFrame": 421,
+      "endFrame": 571,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "base",
+      "action": "intact gum",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        40,
+        54
+      ],
+      "focalSubject": "base",
+      "before": "sweetener gone",
+      "after": "intact gum",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "base",
+      "accentFrame": 475,
+      "keys": [
+        {
+          "frame": 421,
+          "pose": "sweetener gone",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 570,
+          "pose": "intact gum"
+        }
+      ]
+    },
+    {
+      "startSec": 19.033333333333335,
+      "endSec": 22.5,
+      "startFrame": 571,
+      "endFrame": 675,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "chains",
+      "action": "tangled strands",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx8"
+      ],
+      "narration_word_range": [
+        54,
+        61
+      ],
+      "focalSubject": "chains",
+      "before": "opaque piece",
+      "after": "tangled strands",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "chains",
+      "accentFrame": 620,
+      "keys": [
+        {
+          "frame": 571,
+          "pose": "opaque piece",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 674,
+          "pose": "tangled strands"
+        }
+      ]
+    },
+    {
+      "startSec": 22.5,
+      "endSec": 25.8,
+      "startFrame": 675,
+      "endFrame": 774,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "stretch",
+      "action": "elongate and recoil",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx9",
+        "fx10"
+      ],
+      "narration_word_range": [
+        61,
+        74
+      ],
+      "focalSubject": "stretch",
+      "before": "coils",
+      "after": "elongate and recoil",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "stretch",
+      "accentFrame": 705,
+      "keys": [
+        {
+          "frame": 675,
+          "pose": "coils",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 773,
+          "pose": "elongate and recoil"
+        }
+      ]
+    },
+    {
+      "startSec": 25.8,
+      "endSec": 28.5,
+      "startFrame": 774,
+      "endFrame": 855,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "chew",
+      "action": "gum compresses",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx11"
+      ],
+      "narration_word_range": [
+        74,
+        79
+      ],
+      "focalSubject": "chew",
+      "before": "teeth open",
+      "after": "gum compresses",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "chew",
+      "accentFrame": 805,
+      "keys": [
+        {
+          "frame": 774,
+          "pose": "teeth open",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 854,
+          "pose": "gum compresses"
+        }
+      ]
+    },
+    {
+      "startSec": 28.5,
+      "endSec": 33.0,
+      "startFrame": 855,
+      "endFrame": 990,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "gum",
+      "action": "elastic return",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "fx12"
+      ],
+      "narration_word_range": [
+        79,
+        84
+      ],
+      "focalSubject": "gum",
+      "before": "remaining base",
+      "after": "elastic return",
+      "continuity": "pink base and gold sugar",
+      "accentWord": "gum",
+      "accentFrame": 870,
+      "keys": [
+        {
+          "frame": 855,
+          "pose": "remaining base",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 989,
+          "pose": "elastic return"
+        }
+      ]
+    }
+  ]
+}

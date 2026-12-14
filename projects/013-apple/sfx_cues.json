@@ -1,0 +1,50 @@
+[
+  {
+    "id": "0",
+    "frame": 14,
+    "type": "soft_tap",
+    "volume": 0.09
+  },
+  {
+    "id": "1",
+    "frame": 105,
+    "type": "whoosh",
+    "volume": 0.09
+  },
+  {
+    "id": "2",
+    "frame": 151,
+    "type": "claw_snap",
+    "volume": 0.09
+  },
+  {
+    "id": "3",
+    "frame": 266,
+    "type": "spark_pop",
+    "volume": 0.09
+  },
+  {
+    "id": "4",
+    "frame": 510,
+    "type": "whoosh",
+    "volume": 0.09
+  },
+  {
+    "id": "5",
+    "frame": 638,
+    "type": "ripple_ping",
+    "volume": 0.09
+  },
+  {
+    "id": "6",
+    "frame": 733,
+    "type": "whoosh",
+    "volume": 0.09
+  },
+  {
+    "id": "7",
+    "frame": 861,
+    "type": "spark_pop",
+    "volume": 0.09
+  }
+]

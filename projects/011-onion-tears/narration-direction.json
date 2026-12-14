@@ -1,0 +1,120 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Sound intrigued by the distance between the onion and your eyes. Explain the mixing clearly, with a small lift on invisible. Sound sympathetic on stinging. End with a gentle smile on protecting themselves.",
+  "cues": [
+    {
+      "text": "This onion can make you cry without ever touching your eyes.",
+      "beat": "hook",
+      "intent": "hook",
+      "emotion": "intrigued",
+      "energy": "intrigued",
+      "pace": "natural",
+      "rhythm": "intrigued",
+      "emphasize": [
+        "cry"
+      ],
+      "purpose": "slice to blink",
+      "visual_sync": "slice to blink",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 4.46
+    },
+    {
+      "text": "When you slice it, you break open tiny cells inside the onion.",
+      "beat": "damage",
+      "intent": "damage",
+      "emotion": "clear",
+      "energy": "clear",
+      "pace": "natural",
+      "rhythm": "clear",
+      "emphasize": [
+        "cells"
+      ],
+      "purpose": "part cell walls",
+      "visual_sync": "part cell walls",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 5.14,
+      "end_s": 9.7
+    },
+    {
+      "text": "Substances that were kept apart can now mix, creating an invisible chemical that escapes into the air.",
+      "beat": "reaction",
+      "intent": "reaction",
+      "emotion": "building curiosity",
+      "energy": "building curiosity",
+      "pace": "natural",
+      "rhythm": "building curiosity",
+      "emphasize": [
+        "mix"
+      ],
+      "purpose": "merge reactants",
+      "visual_sync": "merge reactants",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 10.7,
+      "end_s": 17.78
+    },
+    {
+      "text": "When it reaches your eyes, it causes that familiar stinging feeling.",
+      "beat": "travel",
+      "intent": "travel",
+      "emotion": "sympathetic",
+      "energy": "sympathetic",
+      "pace": "natural",
+      "rhythm": "sympathetic",
+      "emphasize": [
+        "stinging"
+      ],
+      "purpose": "air to eye",
+      "visual_sync": "air to eye",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 18.54,
+      "end_s": 23.26
+    },
+    {
+      "text": "Your body responds by making extra tears to wash the irritant away.",
+      "beat": "reflex",
+      "intent": "reflex",
+      "emotion": "reassuring",
+      "energy": "reassuring",
+      "pace": "natural",
+      "rhythm": "reassuring",
+      "emphasize": [
+        "tears"
+      ],
+      "purpose": "blink spreads tears",
+      "visual_sync": "blink spreads tears",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 23.94,
+      "end_s": 28.68
+    },
+    {
+      "text": "So you're not crying because you're sad. Your eyes are protecting themselves.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "warm realization",
+      "energy": "warm realization",
+      "pace": "natural",
+      "rhythm": "warm realization",
+      "emphasize": [
+        "protecting"
+      ],
+      "purpose": "clear iris",
+      "visual_sync": "clear iris",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 30.0,
+      "end_s": 34.8
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "script_hash": "85e5f0a843021070046b88286bae0332700c52b43fcb7da528dde56665b81cf8",
+  "alternate": "What makes the inside of a cut apple change color so quickly?",
+  "decision": "Complete the answer before the question for the next confirmed food.",
+  "answers": {
+    "opening": "That's why the sweetness disappears, but the gum sticks around.",
+    "subject": "lead in on screen",
+    "flow": "lead in then cut apple browns",
+    "terms": "Plain language only",
+    "time": "Natural pace and one teaser beat",
+    "continuity": "Match the fruit in both episodes",
+    "answer": "That's why the sweetness disappears, but the gum sticks around."
+  }
+}

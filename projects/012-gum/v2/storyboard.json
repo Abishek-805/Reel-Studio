@@ -1,0 +1,42 @@
+[
+  {
+    "frame": 0,
+    "action": "unwrap"
+  },
+  {
+    "frame": 46,
+    "action": "chew"
+  },
+  {
+    "frame": 122,
+    "action": "sugar"
+  },
+  {
+    "frame": 262,
+    "action": "saliva"
+  },
+  {
+    "frame": 421,
+    "action": "base"
+  },
+  {
+    "frame": 571,
+    "action": "chains"
+  },
+  {
+    "frame": 675,
+    "action": "stretch"
+  },
+  {
+    "frame": 774,
+    "action": "answer"
+  },
+  {
+    "frame": 905,
+    "action": "apple"
+  },
+  {
+    "frame": 1002,
+    "action": "engagement"
+  }
+]

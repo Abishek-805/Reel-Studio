@@ -1,0 +1,1 @@
+Short 004. Use the popcorn delivery as the benchmark. Show why chopping opens cells, how an invisible irritant reaches the eyes and how a blink spreads protective tears. See script.txt and storyboard.json.

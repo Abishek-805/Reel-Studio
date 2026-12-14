@@ -1,0 +1,20 @@
+{
+  "projectId": "013",
+  "title": "Why do apples turn brown?",
+  "slug": "apple",
+  "status": "Awaiting approval",
+  "publicationStatus": "Unpublished",
+  "series": "The Secret Science of Food",
+  "seriesEpisode": "04",
+  "nextConfirmedTopic": "Why does soda fizz?",
+  "folder": "projects/013-apple",
+  "episode": "006",
+  "currentVersion": "v1",
+  "durationSeconds": 34.0,
+  "teaser": "Opening soda",
+  "previewPath": "projects/013-apple/renders/YouTube.mp4",
+  "followPreviewPath": "projects/013-apple/renders/Follow.mp4",
+  "reviewPackage": "projects/013-apple/renders",
+  "publishingPackage": "projects/013-apple/renders/publishing.md",
+  "approvalStatus": "Owner listening and visual review pending"
+}
