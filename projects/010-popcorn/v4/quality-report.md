@@ -1,0 +1,1 @@
+V4: selected sample 3 at 1x. First 10.8 seconds PCM matched. Original FREEFORM calibration instruction and seed 1895, no WAV conditioning. Three passages, no speed edits. 990 frames, 33s, technical audit passed, -15.65 LUFS, -3.49 dBTP. All 91 words matched. Inspected split frames 652-663. Listening pending for voice continuity and gaps up to 1.14s. Not approved for posting.

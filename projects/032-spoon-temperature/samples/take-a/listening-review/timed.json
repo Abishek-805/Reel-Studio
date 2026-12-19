@@ -1,0 +1,86 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell one curious friend a surprising kitchen puzzle in a warm, natural American voice. Open confidently on the myth-busting claim, pause slightly to let them doubt it, lean in with interest on how fingertips actually sense heat, and land the cooling contrast clearly.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "confident curiosity",
+      "purpose": "Test opening lift and clarity on 'isn't actually'.",
+      "emphasize": [
+        "isn't",
+        "colder"
+      ],
+      "rhythm": "crisp conversational opening lift",
+      "visual_sync": "Two spoons on kitchen counter; thermometer enters",
+      "text": "That metal spoon isn't actually colder than wood.",
+      "pause_after": 0.28,
+      "intent": "challenge belief",
+      "energy": "medium-high",
+      "connection": "opening line",
+      "pace": "natural brisk",
+      "pause_note": "brief beat after claim",
+      "start_s": 0.0,
+      "end_s": 2.86
+    },
+    {
+      "beat": "correction",
+      "emotion": "clear friendly teaching",
+      "purpose": "Test pronunciation of 'spoon's temperature directly'.",
+      "emphasize": [
+        "can't",
+        "directly"
+      ],
+      "rhythm": "clean plain statement",
+      "visual_sync": "Fingertip cutaway opens revealing skin layers",
+      "text": "Your skin can't read a spoon's temperature directly.",
+      "pause_after": 0.2,
+      "intent": "correct intuition",
+      "energy": "medium",
+      "connection": "follows hook challenge",
+      "pace": "natural",
+      "pause_note": "clean break before rule",
+      "start_s": 3.22,
+      "end_s": 5.94
+    },
+    {
+      "beat": "mechanism-sense",
+      "emotion": "illuminating discovery",
+      "purpose": "Test mid-take projection and steady energy on the explanation.",
+      "emphasize": [
+        "fast",
+        "leaves"
+      ],
+      "rhythm": "bright rise into key verb",
+      "visual_sync": "Amber heat pulses leave fingertip past nerve endings",
+      "text": "Instead, its nerves feel how fast heat leaves your hand.",
+      "pause_after": 0.26,
+      "intent": "reveal sensor rule",
+      "energy": "focused, alive",
+      "connection": "explains previous line",
+      "pace": "natural",
+      "pause_note": "short breath before metal",
+      "start_s": 6.8,
+      "end_s": 10.7
+    },
+    {
+      "beat": "contrast-metal",
+      "emotion": "crisp lively contrast",
+      "purpose": "Test final syllable 'down' and projection in final third.",
+      "emphasize": [
+        "fast",
+        "cools"
+      ],
+      "rhythm": "nimble forward momentum",
+      "visual_sync": "Steel lattice draws heat down handle; skin turns cool cyan",
+      "text": "Metal carries heat away fast, so your skin cools right down.",
+      "pause_after": 0.0,
+      "intent": "show conductor",
+      "energy": "bright finish",
+      "connection": "applies rule to metal spoon",
+      "pace": "natural brisk",
+      "pause_note": "end of sample",
+      "start_s": 11.4,
+      "end_s": 15.16
+    }
+  ]
+}

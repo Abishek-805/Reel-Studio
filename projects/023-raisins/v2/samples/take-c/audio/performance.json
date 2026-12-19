@@ -1,0 +1,232 @@
+{
+  "audio": "projects\\023-raisins\\v2\\samples\\take-c\\audio\\dry.wav",
+  "duration_s": 27.68,
+  "f0_p10_50_90_hz": [
+    101.3,
+    130.1,
+    161.6
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.8,
+      "intent": "curiosity",
+      "median_hz": 134.5,
+      "voiced_end_change_semitones": 0.6,
+      "gap_s": 0.767,
+      "accents": [
+        {
+          "word": "dancing.",
+          "start": 2.16,
+          "hz": 134.5,
+          "relative_dB": 2.3
+        }
+      ],
+      "active_dBFS": -14.7
+    },
+    {
+      "start_s": 3.567,
+      "end_s": 5.233,
+      "intent": "calm observation",
+      "median_hz": 136.8,
+      "voiced_end_change_semitones": 4.9,
+      "gap_s": 0.5,
+      "accents": [
+        {
+          "word": "sink,",
+          "start": 4.78,
+          "hz": 142.9,
+          "relative_dB": 2.8
+        }
+      ],
+      "active_dBFS": -13.9
+    },
+    {
+      "start_s": 5.733,
+      "end_s": 7.667,
+      "intent": "anticipation",
+      "median_hz": 106.7,
+      "voiced_end_change_semitones": null,
+      "gap_s": 0.633,
+      "accents": [
+        {
+          "word": "watch",
+          "start": 6.2,
+          "hz": 100.6,
+          "relative_dB": 3.3
+        },
+        {
+          "word": "next.",
+          "start": 6.98,
+          "hz": 100.6,
+          "relative_dB": -1.1
+        }
+      ],
+      "active_dBFS": -17.7
+    },
+    {
+      "start_s": 8.3,
+      "end_s": 15.233,
+      "intent": "wonder",
+      "median_hz": 122.1,
+      "voiced_end_change_semitones": -2.8,
+      "gap_s": 0.634,
+      "accents": [
+        {
+          "word": "carbon",
+          "start": 8.44,
+          "hz": 150.9,
+          "relative_dB": 4.2
+        },
+        {
+          "word": "dioxide",
+          "start": 8.82,
+          "hz": 129.0,
+          "relative_dB": 0.8
+        },
+        {
+          "word": "lifting",
+          "start": 12.78,
+          "hz": 180.8,
+          "relative_dB": 5.3
+        },
+        {
+          "word": "life",
+          "start": 14.34,
+          "hz": 121.2,
+          "relative_dB": -2.8
+        },
+        {
+          "word": "jackets.",
+          "start": 14.84,
+          "hz": 105.6,
+          "relative_dB": -6.7
+        }
+      ],
+      "active_dBFS": -15.5
+    },
+    {
+      "start_s": 15.867,
+      "end_s": 19.867,
+      "intent": "clarity",
+      "median_hz": 136.8,
+      "voiced_end_change_semitones": -0.1,
+      "gap_s": 0.866,
+      "accents": [
+        {
+          "word": "escape",
+          "start": 17.52,
+          "hz": 141.0,
+          "relative_dB": -0.0
+        },
+        {
+          "word": "sink",
+          "start": 19.08,
+          "hz": 134.5,
+          "relative_dB": 1.2
+        }
+      ],
+      "active_dBFS": -15.2
+    },
+    {
+      "start_s": 20.733,
+      "end_s": 22.267,
+      "intent": "surprise",
+      "median_hz": 144.1,
+      "voiced_end_change_semitones": 0.3,
+      "gap_s": 0.733,
+      "accents": [
+        {
+          "word": "repeats.",
+          "start": 21.74,
+          "hz": 148.1,
+          "relative_dB": 1.0
+        }
+      ],
+      "active_dBFS": -14.4
+    },
+    {
+      "start_s": 23.0,
+      "end_s": 27.467,
+      "intent": "warm awe",
+      "median_hz": 136.8,
+      "voiced_end_change_semitones": -1.9,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "underwater",
+          "start": 26.22,
+          "hz": 139.1,
+          "relative_dB": 1.6
+        },
+        {
+          "word": "elevator.",
+          "start": 26.84,
+          "hz": 120.3,
+          "relative_dB": -3.3
+        }
+      ],
+      "active_dBFS": -15.8
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.8,
+      "observed": "Gap 0.767s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 5.733,
+      "end_s": 7.667,
+      "observed": "Gap 0.633s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 8.3,
+      "end_s": 15.233,
+      "observed": "Gap 0.634s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 15.867,
+      "end_s": 19.867,
+      "observed": "Gap 0.866s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 20.733,
+      "end_s": 22.267,
+      "observed": "Gap 0.733s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

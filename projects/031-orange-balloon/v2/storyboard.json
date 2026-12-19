@@ -1,0 +1,361 @@
+{
+  "project": "031-orange-balloon",
+  "title": "Can an Orange Pop a Balloon?",
+  "resolution": "1080x1920",
+  "fps": 30,
+  "scenes": [
+    {
+      "sceneId": "scene-1-touch-free-burst",
+      "startSec": 0.0,
+      "endSec": 5.366666666666666,
+      "startFrame": 0,
+      "endFrame": 161,
+      "shot_size": "medium-close",
+      "camera": "Closer 3/4 kitchen framing keeping halved orange, flexing peel, open gap, and tethered cobalt balloon high above captions, tracking across gap on close.",
+      "subject": "Folded citrus peel flexing leftward-up beside halved navel orange, misting golden limonene droplets onto an upright tethered blue latex balloon.",
+      "focalSubject": "Curved textured orange peel spraying fine golden droplets across an open air gap to burst an inflated blue balloon.",
+      "action": "Bend, spray, pop at f55 and replay at f81.",
+      "before": "Halved orange and relaxed orange peel sit separated from tethered cobalt latex balloon across open oak tabletop.",
+      "after": "Replayed droplets reach the balloon.",
+      "transition": "Smooth macro match cut into curved orange peel oil glands.",
+      "continuity": "Morning amber window key, deep teal backdrop, oak table grain, peel pores, and walnut tether weight remain consistent across every shot.",
+      "accentWord": "pop",
+      "accentFrame": 55,
+      "claim_ids": [
+        "C1",
+        "C4"
+      ],
+      "asset_ids": [
+        "hero_assets",
+        "materials",
+        "environment",
+        "voice",
+        "sfx_wind",
+        "sfx_popcorn"
+      ],
+      "sfx_ids": [
+        "s1-peel-mist-spray",
+        "s1-droplet-contact",
+        "s1-balloon-pop-crack",
+        "s1-balloon-snap-transient",
+        "s1-air-release-puff"
+      ],
+      "narration_word_range": [
+        0,
+        15
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "Halved orange and orange peel face tethered cobalt balloon across open wood gap",
+          "easeToNext": "peel flex"
+        },
+        {
+          "frame": 35,
+          "pose": "Bent peel mists translucent golden oil spray toward blue balloon cheek",
+          "easeToNext": "droplet contact"
+        },
+        {
+          "frame": 60,
+          "pose": "Accent pop: seamless polar tear opens at wet impact point with zero sparks",
+          "easeToNext": "elastic settle"
+        },
+        {
+          "frame": 81,
+          "pose": "Replay spray across the same air gap",
+          "easeToNext": "slow replay"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-2-macro-glands",
+      "startSec": 5.366666666666666,
+      "endSec": 10.4,
+      "startFrame": 161,
+      "endFrame": 312,
+      "shot_size": "macro",
+      "camera": "Grazing backlit macro track along dimpled peel crest panning smoothly right with flying hero droplet toward defocused cobalt balloon.",
+      "subject": "1024x1024 cratered orange peel pores swelling with instanced translucent essential oil beads.",
+      "focalSubject": "Glistening golden oil pearls welling directly out of orange rind dimples and launching into shallow-DOF sunlit flight.",
+      "action": "As peel flexes gently in macro view, 18 oil beads swell out of pore pits and eject gracefully across backlit air while balloon wall enters frame-right.",
+      "before": "Dimpled navel orange rind flexing tightly in grazing warm window light.",
+      "after": "Hero golden droplet flies cleanly across blurred kitchen space toward curved cobalt balloon surface.",
+      "transition": "Continuous motion follow across air onto sunlit balloon curve.",
+      "continuity": "Exact same peel pore geometry and golden droplet shader lead cleanly into Shot 03 contact.",
+      "accentWord": "oil.",
+      "accentFrame": 280,
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "macro_assets",
+        "hero_assets",
+        "materials",
+        "sfx_wind",
+        "sfx_drop"
+      ],
+      "sfx_ids": [
+        "s2-macro-gland-mist",
+        "s2-pore-droplet-1",
+        "s2-pore-droplet-2"
+      ],
+      "narration_word_range": [
+        15,
+        30
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "keys": [
+        {
+          "frame": 179,
+          "pose": "Golden beads swell visibly out of recessed orange oil glands",
+          "easeToNext": "pore release"
+        },
+        {
+          "frame": 270,
+          "pose": "Accent droplets.: glistening oil spheres launch into shallow-DOF sunlit arcs",
+          "easeToNext": "approach wall"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-3-limonene-weakens",
+      "startSec": 10.4,
+      "endSec": 16.6,
+      "startFrame": 312,
+      "endFrame": 498,
+      "shot_size": "macro",
+      "camera": "Intimate close macro locked on curved backlit cobalt balloon flank with selective window reflection and shallow room bokeh.",
+      "subject": "Hero golden limonene droplet landing onto taut stretched blue rubber wall and locally softening the contact spot.",
+      "focalSubject": "Limonene-wetted spot spreading across stretched rubber wall with approved UnknownEnergy Limonene label callout.",
+      "action": "Hero oil drop lands at f292, flattens into glossy spreading solvent ring as Limonene label fades in cleanly (f330..442), and locally softens/dimples the stretched wall.",
+      "before": "Taut backlit cobalt rubber membrane awaiting approaching golden droplet.",
+      "after": "Spread solvent ring leaves a pale thinned, weakened blister spot yielding under tension.",
+      "transition": "Continuous camera widen along the same cobalt balloon surface into Shot 04.",
+      "continuity": "Preserves exact curved rubber shader, tension striations, and soft window key inside sunlit room.",
+      "accentWord": "limonene.",
+      "accentFrame": 387,
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "macro_assets",
+        "materials",
+        "voice",
+        "sfx_drop"
+      ],
+      "sfx_ids": [
+        "s3-solvent-land-drop",
+        "s3-limonene-shimmer",
+        "s3-rubber-soften-pulse"
+      ],
+      "narration_word_range": [
+        30,
+        47
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "keys": [
+        {
+          "frame": 335,
+          "pose": "Golden limonene droplet contacts stretched cobalt latex wall softly",
+          "easeToNext": "solvent spread"
+        },
+        {
+          "frame": 387,
+          "pose": "Accent limonene,: approved Limonene callout marks spreading solvent film",
+          "easeToNext": "local softening"
+        },
+        {
+          "frame": 459,
+          "pose": "Oiled blister zone swells, softens, and yields locally under internal pressure",
+          "easeToNext": "pullback"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-4-stretched-tear",
+      "startSec": 16.6,
+      "endSec": 22.5,
+      "startFrame": 498,
+      "endFrame": 675,
+      "shot_size": "macro",
+      "camera": "Controlled macro pullback emphasizing curved balloon tension lines, steady hold for slow-mo slit tear and snap burst.",
+      "subject": "Locally weakened balloon spot trembling under internal tension before unzipping cleanly in slow motion and bursting off-frame.",
+      "focalSubject": "Rapid slow-motion pinhole-to-rolled-lip elastic tear splitting open at weakened rubber failure zone.",
+      "action": "Membrane pulses subtly on stretched tight (f508..535), pinches open tiny tear on f559, unzips ragged rolled lip cleanly, and snaps violently wide at f599 on burst.",
+      "before": "Stretched tense cobalt rubber membrane vibrating around weakened limonene spot.",
+      "after": "Curled torn latex rim recoils cleanly out of frame releasing internal tension.",
+      "transition": "Crisp cut back to original sunlit tabletop composition.",
+      "continuity": "Same balloon lighting, weakened location, and cobalt latex tone hold seamlessly across Shot 03->04->05.",
+      "accentWord": "bursts.",
+      "accentFrame": 654,
+      "claim_ids": [
+        "C3",
+        "C4"
+      ],
+      "asset_ids": [
+        "macro_assets",
+        "materials",
+        "voice",
+        "sfx_popcorn"
+      ],
+      "sfx_ids": [
+        "s4-elastic-tension-creak",
+        "s4-slowmo-pinhole-tear",
+        "s4-elastic-snap-burst",
+        "s4-elastic-snap-core"
+      ],
+      "narration_word_range": [
+        47,
+        62
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "keys": [
+        {
+          "frame": 563,
+          "pose": "Stretched circumferential tension striations tremble around pale oiled spot",
+          "easeToNext": "pinhole fail"
+        },
+        {
+          "frame": 618,
+          "pose": "Slow-mo elliptical pinhole split nucleates directly inside softened zone",
+          "easeToNext": "rapid unzip"
+        },
+        {
+          "frame": 655,
+          "pose": "Accent burst.: rolled elastic tear lip recoils open violently without sparks",
+          "easeToNext": "tabletop return"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-5-touch-free-payoff",
+      "startSec": 22.5,
+      "endSec": 26.333333333333332,
+      "startFrame": 675,
+      "endFrame": 790,
+      "shot_size": "medium-close",
+      "camera": "Sunlit 3/4 kitchen tabletop framing mirroring Shot 01 with slow forward nudge highlighting peel oil sheen and clear table gap.",
+      "subject": "Intact folded peel beside halved orange, unmistakably empty wood gap, walnut puck weight, slack string, and limp settled latex ribbons.",
+      "focalSubject": "Visible empty tabletop distance between intact orange peel and settled popped blue balloon scraps.",
+      "action": "Camera sweeps subtly forward across untouched gap as warm amber window highlight kisses oily peel surface during Its oil did all the work!",
+      "before": "Full tabletop layout showing untouched orange peel left and deflated blue rubber right.",
+      "after": "Final word captions clear completely at f756 leaving 6 clean settle frames prior to Engagement.",
+      "transition": "Lifts cleanly into untouched 78-frame StudioMaster Engagement card.",
+      "continuity": "Matches Shot 01 exact props, placement, lighting, and oak bounce reflection.",
+      "accentWord": "oil",
+      "accentFrame": 745,
+      "claim_ids": [
+        "C1",
+        "C2",
+        "C4"
+      ],
+      "asset_ids": [
+        "hero_assets",
+        "materials",
+        "environment",
+        "voice",
+        "sfx_sweep"
+      ],
+      "sfx_ids": [
+        "s5-tabletop-return-sweep",
+        "s5-oil-sheen-payoff"
+      ],
+      "narration_word_range": [
+        62,
+        71
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "keys": [
+        {
+          "frame": 689,
+          "pose": "Tabletop wide confirms peel left never crossed gap toward settled rubber scraps",
+          "easeToNext": "glint nudge"
+        },
+        {
+          "frame": 745,
+          "pose": "Accent oil: morning sunlight highlights peel pores as explanation lands cleanly",
+          "easeToNext": "settle"
+        },
+        {
+          "frame": 787,
+          "pose": "Clean caption-free oak tabletop settle before Engagement card rises",
+          "easeToNext": "engagement"
+        }
+      ]
+    },
+    {
+      "sceneId": "scene-6-engagement",
+      "startSec": 26.333333333333332,
+      "endSec": 28.933333333333334,
+      "startFrame": 790,
+      "endFrame": 868,
+      "shot_size": "medium-close",
+      "camera": "Calm sunlit tabletop hold with gentle slow ambient camera drift behind StudioMaster Engagement overlay.",
+      "subject": "Untouched 78-frame UnknownEnergy Engagement card overlaid cleanly below the rested orange peel and popped scraps.",
+      "focalSubject": "Subscribe/Follow UI card (y=1210..1458) over calm kitchen tabletop finale.",
+      "action": "Hold the ending. Subscribe is spoken on YouTube only. Follow is a visual cue.",
+      "before": "Calm resting tabletop contrast between intact peel and limp rubber.",
+      "after": "Final frame holds complete legible card and tabletop scene.",
+      "transition": "End of Short.",
+      "continuity": "Preserves exact studio Wordmark, untouched Engagement component, and lighting.",
+      "accentWord": "Subscribe",
+      "accentFrame": 819,
+      "claim_ids": [
+        "C4"
+      ],
+      "asset_ids": [
+        "environment",
+        "ending_voice"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        68,
+        71
+      ],
+      "caption_zone": [
+        80,
+        1250,
+        900,
+        1490
+      ],
+      "keys": [
+        {
+          "frame": 790,
+          "pose": "Engagement card begins crisp entry below resting peel and scraps",
+          "easeToNext": "card hold"
+        },
+        {
+          "frame": 867,
+          "pose": "Final frame holds clean readable card over warm tabletop shimmer",
+          "easeToNext": "end"
+        }
+      ]
+    }
+  ]
+}

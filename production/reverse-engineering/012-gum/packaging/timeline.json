@@ -1,0 +1,171 @@
+{
+  "text": [],
+  "stickers": [
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 0.7,
+      "t1": 1.4,
+      "bbox": [
+        0.25,
+        0.714,
+        0.45,
+        0.057
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 1.0,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_01",
+      "image": "packaging/sticker_01.jpg",
+      "confirmed": true,
+      "what": "KineticCaptions dark pill or Engagement card"
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 34.8,
+      "t1": 35.9,
+      "bbox": [
+        0.3,
+        0.686,
+        0.3,
+        0.086
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.9,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_04",
+      "image": "packaging/sticker_04.jpg",
+      "confirmed": true,
+      "what": "KineticCaptions dark pill or Engagement card"
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.522,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": 0.178,
+        "ref": "sticker_01"
+      }
+    },
+    {
+      "t": 0.766,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": -0.066,
+        "ref": "sticker_01"
+      }
+    },
+    {
+      "t": 8.858,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 20.19,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 27.783,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "cut",
+        "what": "cut",
+        "dt": -0.016,
+        "ref": null
+      }
+    },
+    {
+      "t": 28.839,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 29.222,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 30.534,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 30.824,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 31.672,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 34.714,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": 0.086,
+        "ref": "sticker_04"
+      }
+    },
+    {
+      "t": 35.538,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-2.17",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Segmented 6-square cocoa bar poses snap-vs-melt puzzle.",
+      "narrative": {
+        "role": "hook",
+        "point": "Segmented 6-square cocoa bar poses snap-vs-melt puzzle."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Segmented 6-square cocoa bar poses snap-vs-melt puzzle.",
+        "video_prompt": "Segmented 6-square cocoa bar poses snap-vs-melt puzzle.",
+        "video_prompt_en": "Segmented 6-square cocoa bar poses snap-vs-melt puzzle.",
+        "motion_prompt": "Segmented 6-square cocoa bar poses snap-vs-melt puzzle.",
+        "motion_prompt_en": "Segmented 6-square cocoa bar poses snap-vs-melt puzzle."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "2.17-3.93",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Single chocolate square sits squarely on pink tongue inside open lips.",
+      "narrative": {
+        "role": "context",
+        "point": "Single chocolate square sits squarely on pink tongue inside open lips."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Single chocolate square sits squarely on pink tongue inside open lips.",
+        "video_prompt": "Single chocolate square sits squarely on pink tongue inside open lips.",
+        "video_prompt_en": "Single chocolate square sits squarely on pink tongue inside open lips.",
+        "motion_prompt": "Single chocolate square sits squarely on pink tongue inside open lips.",
+        "motion_prompt_en": "Single chocolate square sits squarely on pink tongue inside open lips."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "3.93-8.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Split cocoa bean reveals fat source behind texture.",
+      "narrative": {
+        "role": "info",
+        "point": "Split cocoa bean reveals fat source behind texture."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Split cocoa bean reveals fat source behind texture.",
+        "video_prompt": "Split cocoa bean reveals fat source behind texture.",
+        "video_prompt_en": "Split cocoa bean reveals fat source behind texture.",
+        "motion_prompt": "Split cocoa bean reveals fat source behind texture.",
+        "motion_prompt_en": "Split cocoa bean reveals fat source behind texture."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "8.43-21.47",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_004: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid.",
+      "narrative": {
+        "role": "proof",
+        "point": "Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid.",
+        "video_prompt": "Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid.",
+        "video_prompt_en": "Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid.",
+        "motion_prompt": "Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid.",
+        "motion_prompt_en": "Disordered cocoa fat blocks organize under controlled thermometer heat into rigid crystal grid."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "21.47-24.03",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_005: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Aligned crystal bar cracks firmly to demonstrate snap strength.",
+      "narrative": {
+        "role": "info",
+        "point": "Aligned crystal bar cracks firmly to demonstrate snap strength."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Aligned crystal bar cracks firmly to demonstrate snap strength.",
+        "video_prompt": "Aligned crystal bar cracks firmly to demonstrate snap strength.",
+        "video_prompt_en": "Aligned crystal bar cracks firmly to demonstrate snap strength.",
+        "motion_prompt": "Aligned crystal bar cracks firmly to demonstrate snap strength.",
+        "motion_prompt_en": "Aligned crystal bar cracks firmly to demonstrate snap strength."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "24.03-26.67",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_006: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Back inside warm mouth, ordered fat crystal structure warms toward melt.",
+      "narrative": {
+        "role": "info",
+        "point": "Back inside warm mouth, ordered fat crystal structure warms toward melt."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Back inside warm mouth, ordered fat crystal structure warms toward melt.",
+        "video_prompt": "Back inside warm mouth, ordered fat crystal structure warms toward melt.",
+        "video_prompt_en": "Back inside warm mouth, ordered fat crystal structure warms toward melt.",
+        "motion_prompt": "Back inside warm mouth, ordered fat crystal structure warms toward melt.",
+        "motion_prompt_en": "Back inside warm mouth, ordered fat crystal structure warms toward melt."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_007",
+      "time": "26.67-31.07",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_007: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle.",
+        "video_prompt": "Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle.",
+        "video_prompt_en": "Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle.",
+        "motion_prompt": "Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle.",
+        "motion_prompt_en": "Silver spoon pours smooth silky liquid chocolate ribbon onto dark puddle."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_008",
+      "time": "31.07-38.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 015-chocolate shot_008: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/015-chocolate/Film.tsx."
+      ],
+      "description": "Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA.",
+      "narrative": {
+        "role": "cta",
+        "point": "Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 015-chocolate: Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA.",
+        "video_prompt": "Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA.",
+        "video_prompt_en": "Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA.",
+        "motion_prompt": "Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA.",
+        "motion_prompt_en": "Strawberry waffle cone appears cleanly ('Next, why does ice cream give you brain freeze?') + Subscribe CTA."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/015-chocolate/Film.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Explains chocolate tempering: careful cooling aligns cocoa butter crystals so the bar snaps at room temperature yet melts cleanly at mouth warmth."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Explains chocolate tempering: careful cooling aligns cocoa butter crystals so the bar snaps at room temperature yet melts cleanly at mouth warmth.",
+    "hook": "0.0-3.9s contrasts a crisp segmented chocolate bar snapping at room air then softening on an open warm tongue.",
+    "highlights": [
+      "Disordered vs tempered crystal lattice (8.4-21.5s): scrambled diamond crystals re-align neatly into orderly golden blocks after temperature control cue.",
+      "Tactile melt contrast + Boy bridge (26.7-38.0s): glossy chocolate drips down silver spoon followed by pink ice-cream cone teaser."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Teal bench backdrop, oral cavity & crystal tray",
+        "when": "Full film",
+        "look": "Deep teal atmospheric lab backdrop pairing rich dark espresso chocolate tones with coral mouth warmth.",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Segmented bar, crystal grid tray & strawberry cone",
+        "note": "Clean transition from 014 lab table into 016 cone bridge.",
+        "shots": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": false,
+        "what": "Chocolate/ice-cream prop edge inside base scene"
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": false,
+        "what": "Chocolate/ice-cream prop edge inside base scene"
+      },
+      {
+        "id": "sticker_05",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

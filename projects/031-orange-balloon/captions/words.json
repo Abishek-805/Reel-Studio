@@ -1,0 +1,408 @@
+[
+  {
+    "text": "This",
+    "startMs": 0,
+    "endMs": 340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " orange",
+    "startMs": 340,
+    "endMs": 1000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " peel",
+    "startMs": 1000,
+    "endMs": 1460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 1460,
+    "endMs": 1820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " pop",
+    "startMs": 1820,
+    "endMs": 2180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 2180,
+    "endMs": 2420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " balloon",
+    "startMs": 2420,
+    "endMs": 2800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " without",
+    "startMs": 2800,
+    "endMs": 3280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " even",
+    "startMs": 3280,
+    "endMs": 3720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " touching",
+    "startMs": 3720,
+    "endMs": 4120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it!",
+    "startMs": 4120,
+    "endMs": 4640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 5200,
+    "endMs": 5420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " secret",
+    "startMs": 5420,
+    "endMs": 5760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " is",
+    "startMs": 5760,
+    "endMs": 6060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hidden",
+    "startMs": 6060,
+    "endMs": 6340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " inside",
+    "startMs": 6340,
+    "endMs": 7000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " those",
+    "startMs": 7000,
+    "endMs": 7420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiny",
+    "startMs": 7420,
+    "endMs": 7860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " droplets.",
+    "startMs": 7860,
+    "endMs": 8520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " They",
+    "startMs": 9560,
+    "endMs": 9820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " contain",
+    "startMs": 9820,
+    "endMs": 10240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " an",
+    "startMs": 10240,
+    "endMs": 10480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " oil",
+    "startMs": 10480,
+    "endMs": 10920,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " called",
+    "startMs": 10920,
+    "endMs": 11420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " limonene,",
+    "startMs": 11420,
+    "endMs": 12160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " which",
+    "startMs": 12780,
+    "endMs": 12980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " weakens",
+    "startMs": 12980,
+    "endMs": 13520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 13520,
+    "endMs": 13700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " balloon's",
+    "startMs": 13700,
+    "endMs": 14240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " rubber.",
+    "startMs": 14240,
+    "endMs": 14580,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " And",
+    "startMs": 15240,
+    "endMs": 15380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " because",
+    "startMs": 15380,
+    "endMs": 15640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 15640,
+    "endMs": 15860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " rubber",
+    "startMs": 15860,
+    "endMs": 16120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " is",
+    "startMs": 16120,
+    "endMs": 16400,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " already",
+    "startMs": 16400,
+    "endMs": 16900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " stretched",
+    "startMs": 16900,
+    "endMs": 17320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tight,",
+    "startMs": 17320,
+    "endMs": 17820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " even",
+    "startMs": 18240,
+    "endMs": 18440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 18440,
+    "endMs": 18640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiny",
+    "startMs": 18640,
+    "endMs": 18960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tear",
+    "startMs": 18960,
+    "endMs": 19320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 19320,
+    "endMs": 19560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " make",
+    "startMs": 19560,
+    "endMs": 19760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " it",
+    "startMs": 19760,
+    "endMs": 19960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " burst.",
+    "startMs": 19960,
+    "endMs": 20180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " The",
+    "startMs": 21060,
+    "endMs": 21280,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " peel",
+    "startMs": 21280,
+    "endMs": 21560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " never",
+    "startMs": 21560,
+    "endMs": 21880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " touched",
+    "startMs": 21880,
+    "endMs": 22240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 22240,
+    "endMs": 22460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " balloon.",
+    "startMs": 22460,
+    "endMs": 22820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Its",
+    "startMs": 23380,
+    "endMs": 23540,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " oil",
+    "startMs": 23540,
+    "endMs": 23880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " did",
+    "startMs": 23880,
+    "endMs": 24120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " all",
+    "startMs": 24120,
+    "endMs": 24440,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 24440,
+    "endMs": 24620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " work!",
+    "startMs": 24620,
+    "endMs": 24900,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

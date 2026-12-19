@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Sound fascinated and conversational. Lift your energy on alive and grow. Smile at the reveal. Use natural American English, connected phrasing and short pauses. Articulate carbon dioxide and gluten clearly. Finish with renewed curiosity.",
+  "cues": [
+    {
+      "text": "This dough is being inflated by something alive.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "alive"
+      ],
+      "purpose": "curiosity",
+      "visual_sync": "curiosity",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Deep inside, tiny yeast cells feed on sugars and release carbon dioxide.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "yeast"
+      ],
+      "purpose": "discovery",
+      "visual_sync": "discovery",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "But the gas gets trapped inside a stretchy network called gluten.",
+      "beat": "suspense",
+      "intent": "suspense",
+      "emotion": "suspense",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "trapped"
+      ],
+      "purpose": "suspense",
+      "visual_sync": "suspense",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "As the bubbles grow, the dough rises.",
+      "beat": "wonder",
+      "intent": "wonder",
+      "emotion": "wonder",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "grow"
+      ],
+      "purpose": "wonder",
+      "visual_sync": "wonder",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "In the oven, that airy structure sets.",
+      "beat": "calm",
+      "intent": "calm",
+      "emotion": "calm",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "sets"
+      ],
+      "purpose": "calm",
+      "visual_sync": "calm",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Those holes in your bread? That's the structure those bubbles left behind.",
+      "beat": "resolution",
+      "intent": "resolution",
+      "emotion": "resolution",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "holes"
+      ],
+      "purpose": "resolution",
+      "visual_sync": "resolution",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Next, how chillies trick your brain.",
+      "beat": "invitation",
+      "intent": "invitation",
+      "emotion": "invitation",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "chillies"
+      ],
+      "purpose": "invitation",
+      "visual_sync": "invitation",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

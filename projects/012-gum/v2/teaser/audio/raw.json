@@ -1,0 +1,352 @@
+{
+  "language": "en",
+  "duration": 6.72,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.54,
+      "text": "That's why the sweetness disappears,",
+      "words": [
+        {
+          "word": "That's",
+          "start": 0.0,
+          "end": 0.26,
+          "probability": 0.9543
+        },
+        {
+          "word": "why",
+          "start": 0.26,
+          "end": 0.38,
+          "probability": 0.9971
+        },
+        {
+          "word": "the",
+          "start": 0.38,
+          "end": 0.54,
+          "probability": 0.9702
+        },
+        {
+          "word": "sweetness",
+          "start": 0.54,
+          "end": 0.9,
+          "probability": 0.9976
+        },
+        {
+          "word": "disappears,",
+          "start": 0.9,
+          "end": 1.54,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 2.08,
+      "end": 3.3,
+      "text": "but the gum sticks around.",
+      "words": [
+        {
+          "word": "but",
+          "start": 2.08,
+          "end": 2.2,
+          "probability": 0.9946
+        },
+        {
+          "word": "the",
+          "start": 2.2,
+          "end": 2.32,
+          "probability": 0.9858
+        },
+        {
+          "word": "gum",
+          "start": 2.32,
+          "end": 2.56,
+          "probability": 0.9956
+        },
+        {
+          "word": "sticks",
+          "start": 2.56,
+          "end": 2.88,
+          "probability": 0.998
+        },
+        {
+          "word": "around.",
+          "start": 2.88,
+          "end": 3.3,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 4.06,
+      "end": 5.8,
+      "text": "Next, why do sliced apples",
+      "words": [
+        {
+          "word": "Next,",
+          "start": 4.06,
+          "end": 4.28,
+          "probability": 0.9722
+        },
+        {
+          "word": "why",
+          "start": 4.74,
+          "end": 4.84,
+          "probability": 0.9541
+        },
+        {
+          "word": "do",
+          "start": 4.84,
+          "end": 5.04,
+          "probability": 0.998
+        },
+        {
+          "word": "sliced",
+          "start": 5.04,
+          "end": 5.36,
+          "probability": 0.9937
+        },
+        {
+          "word": "apples",
+          "start": 5.36,
+          "end": 5.8,
+          "probability": 0.9819
+        }
+      ]
+    },
+    {
+      "start": 5.8,
+      "end": 6.46,
+      "text": "turn brown?",
+      "words": [
+        {
+          "word": "turn",
+          "start": 5.8,
+          "end": 6.14,
+          "probability": 0.9971
+        },
+        {
+          "word": "brown?",
+          "start": 6.14,
+          "end": 6.46,
+          "probability": 0.9771
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "That's",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.9543
+    },
+    {
+      "word": "why",
+      "start": 0.26,
+      "end": 0.38,
+      "probability": 0.9971
+    },
+    {
+      "word": "the",
+      "start": 0.38,
+      "end": 0.54,
+      "probability": 0.9702
+    },
+    {
+      "word": "sweetness",
+      "start": 0.54,
+      "end": 0.9,
+      "probability": 0.9976
+    },
+    {
+      "word": "disappears,",
+      "start": 0.9,
+      "end": 1.54,
+      "probability": 0.9966
+    },
+    {
+      "word": "but",
+      "start": 2.08,
+      "end": 2.2,
+      "probability": 0.9946
+    },
+    {
+      "word": "the",
+      "start": 2.2,
+      "end": 2.32,
+      "probability": 0.9858
+    },
+    {
+      "word": "gum",
+      "start": 2.32,
+      "end": 2.56,
+      "probability": 0.9956
+    },
+    {
+      "word": "sticks",
+      "start": 2.56,
+      "end": 2.88,
+      "probability": 0.998
+    },
+    {
+      "word": "around.",
+      "start": 2.88,
+      "end": 3.3,
+      "probability": 0.9985
+    },
+    {
+      "word": "Next,",
+      "start": 4.06,
+      "end": 4.28,
+      "probability": 0.9722
+    },
+    {
+      "word": "why",
+      "start": 4.74,
+      "end": 4.84,
+      "probability": 0.9541
+    },
+    {
+      "word": "do",
+      "start": 4.84,
+      "end": 5.04,
+      "probability": 0.998
+    },
+    {
+      "word": "sliced",
+      "start": 5.04,
+      "end": 5.36,
+      "probability": 0.9937
+    },
+    {
+      "word": "apples",
+      "start": 5.36,
+      "end": 5.8,
+      "probability": 0.9819
+    },
+    {
+      "word": "turn",
+      "start": 5.8,
+      "end": 6.14,
+      "probability": 0.9971
+    },
+    {
+      "word": "brown?",
+      "start": 6.14,
+      "end": 6.46,
+      "probability": 0.9771
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "That's",
+      "start": 0.0,
+      "end": 0.26,
+      "probability": 0.9543
+    },
+    {
+      "word": "why",
+      "start": 0.26,
+      "end": 0.38,
+      "probability": 0.9971
+    },
+    {
+      "word": "the",
+      "start": 0.38,
+      "end": 0.54,
+      "probability": 0.9702
+    },
+    {
+      "word": "sweetness",
+      "start": 0.54,
+      "end": 0.9,
+      "probability": 0.9976
+    },
+    {
+      "word": "disappears,",
+      "start": 0.9,
+      "end": 1.54,
+      "probability": 0.9966
+    },
+    {
+      "word": "but",
+      "start": 2.08,
+      "end": 2.2,
+      "probability": 0.9946
+    },
+    {
+      "word": "the",
+      "start": 2.2,
+      "end": 2.32,
+      "probability": 0.9858
+    },
+    {
+      "word": "gum",
+      "start": 2.32,
+      "end": 2.56,
+      "probability": 0.9956
+    },
+    {
+      "word": "sticks",
+      "start": 2.56,
+      "end": 2.88,
+      "probability": 0.998
+    },
+    {
+      "word": "around.",
+      "start": 2.88,
+      "end": 3.3,
+      "probability": 0.9985
+    },
+    {
+      "word": "Next,",
+      "start": 4.06,
+      "end": 4.28,
+      "probability": 0.9722
+    },
+    {
+      "word": "why",
+      "start": 4.74,
+      "end": 4.84,
+      "probability": 0.9541
+    },
+    {
+      "word": "do",
+      "start": 4.84,
+      "end": 5.04,
+      "probability": 0.998
+    },
+    {
+      "word": "sliced",
+      "start": 5.04,
+      "end": 5.36,
+      "probability": 0.9937
+    },
+    {
+      "word": "apples",
+      "start": 5.36,
+      "end": 5.8,
+      "probability": 0.9819
+    },
+    {
+      "word": "turn",
+      "start": 5.8,
+      "end": 6.14,
+      "probability": 0.9971
+    },
+    {
+      "word": "brown?",
+      "start": 6.14,
+      "end": 6.46,
+      "probability": 0.9771
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 3.8669801999985793,
+  "device": "cuda"
+}

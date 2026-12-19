@@ -1,0 +1,116 @@
+{
+  "audio": "projects\\019-chilli-illusion\\samples\\v4\\audio\\dry.wav",
+  "duration_s": 12.64,
+  "f0_p10_50_90_hz": [
+    95.5,
+    142.9,
+    228.6
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.66,
+      "intent": "calm intrigue -> sudden curiosity",
+      "median_hz": 155.3,
+      "voiced_end_change_semitones": 3.8,
+      "gap_s": 0.38,
+      "accents": [
+        {
+          "word": "cold,",
+          "start": 0.92,
+          "hz": 144.2,
+          "relative_dB": 0.3
+        },
+        {
+          "word": "burn?",
+          "start": 2.38,
+          "hz": 235.3,
+          "relative_dB": 3.1
+        }
+      ],
+      "active_dBFS": -15.9
+    },
+    {
+      "start_s": 3.04,
+      "end_s": 8.8,
+      "intent": "warm discovery",
+      "median_hz": 139.1,
+      "voiced_end_change_semitones": 3.5,
+      "gap_s": 0.56,
+      "accents": [
+        {
+          "word": "capsaicin",
+          "start": 4.56,
+          "hz": 130.1,
+          "relative_dB": -3.8
+        },
+        {
+          "word": "mouth.",
+          "start": 8.5,
+          "hz": 103.2,
+          "relative_dB": -0.6
+        }
+      ],
+      "active_dBFS": -16.3
+    },
+    {
+      "start_s": 9.36,
+      "end_s": 10.22,
+      "intent": "serious grounded truth",
+      "median_hz": 161.6,
+      "voiced_end_change_semitones": 8.1,
+      "gap_s": 0.38,
+      "accents": [
+        {
+          "word": "real.",
+          "start": 9.94,
+          "hz": 155.4,
+          "relative_dB": 1.2
+        }
+      ],
+      "active_dBFS": -11.1
+    },
+    {
+      "start_s": 10.6,
+      "end_s": 12.42,
+      "intent": "warm amazed closure",
+      "median_hz": 148.1,
+      "voiced_end_change_semitones": -13.1,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "heat",
+          "start": 11.9,
+          "hz": 200.0,
+          "relative_dB": -2.1
+        },
+        {
+          "word": "alarm.",
+          "start": 12.1,
+          "hz": 111.9,
+          "relative_dB": 2.1
+        }
+      ],
+      "active_dBFS": -15.5
+    }
+  ],
+  "observations": [],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ],
+  "reference_f0_p10_50_90_hz": [
+    127.0,
+    190.5,
+    258.1
+  ]
+}

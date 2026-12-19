@@ -1,5 +1,10 @@
 # UnknownEnergy Studio
 
+Prefer 26–30 seconds total per platform, including the locked 78-frame ending (2.6 seconds at 30 fps). Plan 23.4–27.4 seconds before the ending. Explain the cause, show its effect and finish with a plain-language answer to the hook. Let the answer land before the CTA. Keep natural Aiden speed. Never pad a complete explanation or cut the reason to hit a time. Verify both final MP4 durations with ffprobe.
+
+For every new Short apply the [V2.0 production workflow](production/academy/V2.md) with three hook alternatives, two drafts, explicit full-take listening selection and existing V1.0 locks. Never publish automatically.
+
+
 **V1.0 approved · Regular production · Manual publishing only**
 
 UnknownEnergy explains the science behind things people see, eat and use every day. This repository holds the Remotion projects, production rules and review records for vertical Shorts and Reels.

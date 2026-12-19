@@ -1,0 +1,115 @@
+{
+  "language": "en",
+  "duration": 2.88,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.66,
+      "text": "Stay curious. Subscribe for more.",
+      "words": [
+        {
+          "word": "Stay",
+          "start": 0.0,
+          "end": 0.36,
+          "probability": 0.8174
+        },
+        {
+          "word": "curious.",
+          "start": 0.36,
+          "end": 0.94,
+          "probability": 0.9702
+        },
+        {
+          "word": "Subscribe",
+          "start": 1.56,
+          "end": 1.98,
+          "probability": 0.9014
+        },
+        {
+          "word": "for",
+          "start": 1.98,
+          "end": 2.34,
+          "probability": 0.998
+        },
+        {
+          "word": "more.",
+          "start": 2.34,
+          "end": 2.66,
+          "probability": 0.999
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Stay",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.8174
+    },
+    {
+      "word": "curious.",
+      "start": 0.36,
+      "end": 0.94,
+      "probability": 0.9702
+    },
+    {
+      "word": "Subscribe",
+      "start": 1.56,
+      "end": 1.98,
+      "probability": 0.9014
+    },
+    {
+      "word": "for",
+      "start": 1.98,
+      "end": 2.34,
+      "probability": 0.998
+    },
+    {
+      "word": "more.",
+      "start": 2.34,
+      "end": 2.66,
+      "probability": 0.999
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "Stay",
+      "start": 0.0,
+      "end": 0.36,
+      "probability": 0.8174
+    },
+    {
+      "word": "curious,",
+      "start": 0.36,
+      "end": 0.94,
+      "probability": 0.9702
+    },
+    {
+      "word": "subscribe",
+      "start": 1.56,
+      "end": 1.98,
+      "probability": 0.9014
+    },
+    {
+      "word": "for",
+      "start": 1.98,
+      "end": 2.34,
+      "probability": 0.998
+    },
+    {
+      "word": "more!",
+      "start": 2.34,
+      "end": 2.66,
+      "probability": 0.999
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 8.40159540000002,
+  "device": "cuda"
+}

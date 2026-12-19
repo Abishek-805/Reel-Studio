@@ -1,0 +1,374 @@
+{
+  "take-a": {
+    "label": "Popcorn-Bright Storyteller (Recommended)",
+    "native": {
+      "dur": 22.96,
+      "rms_dbfs": -23.33,
+      "act_rms_dbfs": -21.75,
+      "peak_dbfs": -4.0,
+      "bands": [
+        18.0,
+        13.2,
+        -1.1,
+        -15.4
+      ],
+      "pres_minus_air": 14.3
+    },
+    "dry": {
+      "dur": 22.96,
+      "rms_dbfs": -18.36,
+      "act_rms_dbfs": -17.21,
+      "peak_dbfs": -1.31,
+      "bands": [
+        23.1,
+        17.3,
+        2.7,
+        -9.9
+      ],
+      "pres_minus_air": 12.6
+    },
+    "f0_p10_50_90_hz": [
+      144.1,
+      207.8,
+      262.3
+    ],
+    "beats_f0_db": [
+      {
+        "beat": "bright amazement",
+        "start": 0.0,
+        "end": 4.02,
+        "hz": 250.0,
+        "db": -15.2
+      },
+      {
+        "beat": "intrigued reveal",
+        "start": 4.44,
+        "end": 7.26,
+        "hz": 219.2,
+        "db": -16.9
+      },
+      {
+        "beat": "clear discovery",
+        "start": 7.78,
+        "end": 12.2,
+        "hz": 177.8,
+        "db": -15.2
+      },
+      {
+        "beat": "rising anticipation",
+        "start": 12.94,
+        "end": 17.94,
+        "hz": 177.8,
+        "db": -15.3
+      },
+      {
+        "beat": "grounded proof",
+        "start": 18.62,
+        "end": 20.78,
+        "hz": 210.5,
+        "db": -16.9
+      },
+      {
+        "beat": "warm playful confidence",
+        "start": 21.26,
+        "end": 22.76,
+        "hz": 266.7,
+        "db": -11.7
+      }
+    ],
+    "observations": [
+      {
+        "start_s": 7.78,
+        "end_s": 12.2,
+        "observed": "Gap 0.74s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      },
+      {
+        "start_s": 12.94,
+        "end_s": 17.94,
+        "observed": "Gap 0.68s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      }
+    ],
+    "completeness": {
+      "coverage": 1.0,
+      "missing_runs": [],
+      "max_missing_run": 0,
+      "repeated_words": []
+    },
+    "limonene_raw": {
+      "word": "limonene,",
+      "start": 9.42,
+      "end": 10.12,
+      "probability": 0.9229
+    },
+    "opening_clip": {
+      "path": "projects/031-orange-balloon/voice-audition/clips/take-a-opening.wav",
+      "dur": 7.4
+    },
+    "payoff_subscribe_clip": {
+      "path": "projects/031-orange-balloon/voice-audition/clips/take-a-payoff-to-subscribe.wav",
+      "dur": 7.267
+    }
+  },
+  "take-b": {
+    "label": "Chilli-Pace Punchy Discovery",
+    "native": {
+      "dur": 20.16,
+      "rms_dbfs": -19.91,
+      "act_rms_dbfs": -18.58,
+      "peak_dbfs": -1.33,
+      "bands": [
+        20.5,
+        17.0,
+        0.3,
+        -13.2
+      ],
+      "pres_minus_air": 13.5
+    },
+    "dry": {
+      "dur": 20.16,
+      "rms_dbfs": -18.65,
+      "act_rms_dbfs": -17.47,
+      "peak_dbfs": -1.5,
+      "bands": [
+        22.6,
+        17.4,
+        0.7,
+        -10.5
+      ],
+      "pres_minus_air": 11.2
+    },
+    "f0_p10_50_90_hz": [
+      111.1,
+      164.9,
+      210.5
+    ],
+    "beats_f0_db": [
+      {
+        "beat": "bright amazement",
+        "start": 0.0,
+        "end": 3.52,
+        "hz": 142.9,
+        "db": -16.2
+      },
+      {
+        "beat": "intrigued reveal",
+        "start": 4.02,
+        "end": 6.56,
+        "hz": 145.5,
+        "db": -16.5
+      },
+      {
+        "beat": "clear discovery",
+        "start": 7.26,
+        "end": 11.2,
+        "hz": 142.9,
+        "db": -15.8
+      },
+      {
+        "beat": "rising anticipation",
+        "start": 11.7,
+        "end": 15.96,
+        "hz": 183.9,
+        "db": -15.3
+      },
+      {
+        "beat": "grounded proof",
+        "start": 16.68,
+        "end": 18.26,
+        "hz": 185.0,
+        "db": -16.5
+      },
+      {
+        "beat": "warm playful confidence",
+        "start": 18.7,
+        "end": 19.96,
+        "hz": 210.5,
+        "db": -12.0
+      }
+    ],
+    "observations": [
+      {
+        "start_s": 4.02,
+        "end_s": 6.56,
+        "observed": "Gap 0.7s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      },
+      {
+        "start_s": 11.7,
+        "end_s": 15.96,
+        "observed": "Gap 0.72s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      }
+    ],
+    "completeness": {
+      "coverage": 1.0,
+      "missing_runs": [],
+      "max_missing_run": 0,
+      "repeated_words": []
+    },
+    "limonene_raw": {
+      "word": "limonene,",
+      "start": 8.68,
+      "end": 9.28,
+      "probability": 0.9431
+    },
+    "opening_clip": {
+      "path": "projects/031-orange-balloon/voice-audition/clips/take-b-opening.wav",
+      "dur": 6.7
+    },
+    "payoff_subscribe_clip": {
+      "path": "projects/031-orange-balloon/voice-audition/clips/take-b-payoff-to-subscribe.wav",
+      "dur": 6.433
+    }
+  },
+  "take-c": {
+    "label": "Warm Balanced Science Educator",
+    "native": {
+      "dur": 22.4,
+      "rms_dbfs": -21.15,
+      "act_rms_dbfs": -19.83,
+      "peak_dbfs": -1.54,
+      "bands": [
+        21.2,
+        13.6,
+        -2.7,
+        -9.7
+      ],
+      "pres_minus_air": 7.0
+    },
+    "dry": {
+      "dur": 22.4,
+      "rms_dbfs": -18.31,
+      "act_rms_dbfs": -17.18,
+      "peak_dbfs": -1.31,
+      "bands": [
+        24.0,
+        16.0,
+        0.2,
+        -7.0
+      ],
+      "pres_minus_air": 7.2
+    },
+    "f0_p10_50_90_hz": [
+      125.0,
+      161.6,
+      205.1
+    ],
+    "beats_f0_db": [
+      {
+        "beat": "bright amazement",
+        "start": 0.0,
+        "end": 4.1,
+        "hz": 168.4,
+        "db": -14.9
+      },
+      {
+        "beat": "intrigued reveal",
+        "start": 4.56,
+        "end": 7.28,
+        "hz": 161.6,
+        "db": -16.3
+      },
+      {
+        "beat": "clear discovery",
+        "start": 8.0,
+        "end": 12.4,
+        "hz": 158.4,
+        "db": -15.0
+      },
+      {
+        "beat": "rising anticipation",
+        "start": 13.1,
+        "end": 17.68,
+        "hz": 152.4,
+        "db": -15.4
+      },
+      {
+        "beat": "grounded proof",
+        "start": 18.5,
+        "end": 20.3,
+        "hz": 158.4,
+        "db": -16.7
+      },
+      {
+        "beat": "warm playful confidence",
+        "start": 20.88,
+        "end": 22.28,
+        "hz": 182.9,
+        "db": -13.0
+      }
+    ],
+    "observations": [
+      {
+        "start_s": 4.56,
+        "end_s": 7.28,
+        "observed": "Gap 0.72s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      },
+      {
+        "start_s": 8.0,
+        "end_s": 12.4,
+        "observed": "Gap 0.7s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      },
+      {
+        "start_s": 13.1,
+        "end_s": 17.68,
+        "observed": "Gap 0.82s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      },
+      {
+        "start_s": 18.5,
+        "end_s": 20.3,
+        "observed": "Gap 0.58s",
+        "desired": "Connected delivery",
+        "severity": "review",
+        "confidence": "acoustic proxy",
+        "fix": "Inspect join and shorten added silence if audible"
+      }
+    ],
+    "completeness": {
+      "coverage": 1.0,
+      "missing_runs": [],
+      "max_missing_run": 0,
+      "repeated_words": []
+    },
+    "limonene_raw": {
+      "word": "limonene,",
+      "start": 9.62,
+      "end": 10.28,
+      "probability": 0.9186
+    },
+    "opening_clip": {
+      "path": "projects/031-orange-balloon/voice-audition/clips/take-c-opening.wav",
+      "dur": 7.42
+    },
+    "payoff_subscribe_clip": {
+      "path": "projects/031-orange-balloon/voice-audition/clips/take-c-payoff-to-subscribe.wav",
+      "dur": 6.833
+    }
+  }
+}

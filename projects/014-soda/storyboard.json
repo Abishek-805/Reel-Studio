@@ -1,0 +1,477 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.433333333333333,
+      "startFrame": 0,
+      "endFrame": 73,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "soda",
+      "action": "burst",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s0",
+        "s1"
+      ],
+      "narration_word_range": [
+        0,
+        9
+      ],
+      "focalSubject": "soda",
+      "before": "sealed",
+      "after": "burst",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "soda",
+      "accentFrame": 13,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "sealed",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 72,
+          "pose": "burst"
+        }
+      ]
+    },
+    {
+      "startSec": 2.433333333333333,
+      "endSec": 7.333333333333333,
+      "startFrame": 73,
+      "endFrame": 220,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "gas",
+      "action": "molecular detail",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s2",
+        "s3"
+      ],
+      "narration_word_range": [
+        9,
+        23
+      ],
+      "focalSubject": "gas",
+      "before": "closed bottle",
+      "after": "molecular detail",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "gas",
+      "accentFrame": 161,
+      "keys": [
+        {
+          "frame": 73,
+          "pose": "closed bottle",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 219,
+          "pose": "molecular detail"
+        }
+      ]
+    },
+    {
+      "startSec": 7.333333333333333,
+      "endSec": 12.566666666666666,
+      "startFrame": 220,
+      "endFrame": 377,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "pressure",
+      "action": "gas dissolved",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        23,
+        37
+      ],
+      "focalSubject": "pressure",
+      "before": "headspace",
+      "after": "gas dissolved",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "pressure",
+      "accentFrame": 281,
+      "keys": [
+        {
+          "frame": 220,
+          "pose": "headspace",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 376,
+          "pose": "gas dissolved"
+        }
+      ]
+    },
+    {
+      "startSec": 12.566666666666666,
+      "endSec": 15.233333333333333,
+      "startFrame": 377,
+      "endFrame": 457,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "cap",
+      "action": "vented",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s4",
+        "s5"
+      ],
+      "narration_word_range": [
+        37,
+        45
+      ],
+      "focalSubject": "cap",
+      "before": "sealed",
+      "after": "vented",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "cap",
+      "accentFrame": 398,
+      "keys": [
+        {
+          "frame": 377,
+          "pose": "sealed",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 456,
+          "pose": "vented"
+        }
+      ]
+    },
+    {
+      "startSec": 15.233333333333333,
+      "endSec": 19.6,
+      "startFrame": 457,
+      "endFrame": 588,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "pocket",
+      "action": "trapped gas",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s6"
+      ],
+      "narration_word_range": [
+        45,
+        58
+      ],
+      "focalSubject": "pocket",
+      "before": "wall",
+      "after": "trapped gas",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "pocket",
+      "accentFrame": 503,
+      "keys": [
+        {
+          "frame": 457,
+          "pose": "wall",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 587,
+          "pose": "trapped gas"
+        }
+      ]
+    },
+    {
+      "startSec": 19.6,
+      "endSec": 23.2,
+      "startFrame": 588,
+      "endFrame": 696,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "grow",
+      "action": "swelling bubble",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s7"
+      ],
+      "narration_word_range": [
+        58,
+        67
+      ],
+      "focalSubject": "grow",
+      "before": "molecules",
+      "after": "swelling bubble",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "grow",
+      "accentFrame": 670,
+      "keys": [
+        {
+          "frame": 588,
+          "pose": "molecules",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 695,
+          "pose": "swelling bubble"
+        }
+      ]
+    },
+    {
+      "startSec": 23.2,
+      "endSec": 25.166666666666668,
+      "startFrame": 696,
+      "endFrame": 755,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "free",
+      "action": "floating",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s8"
+      ],
+      "narration_word_range": [
+        67,
+        73
+      ],
+      "focalSubject": "free",
+      "before": "attached",
+      "after": "floating",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "free",
+      "accentFrame": 717,
+      "keys": [
+        {
+          "frame": 696,
+          "pose": "attached",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 754,
+          "pose": "floating"
+        }
+      ]
+    },
+    {
+      "startSec": 25.166666666666668,
+      "endSec": 26.733333333333334,
+      "startFrame": 755,
+      "endFrame": 802,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "pops",
+      "action": "crown",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s9"
+      ],
+      "narration_word_range": [
+        73,
+        75
+      ],
+      "focalSubject": "pops",
+      "before": "surface dome",
+      "after": "crown",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "pops",
+      "accentFrame": 770,
+      "keys": [
+        {
+          "frame": 755,
+          "pose": "surface dome",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 801,
+          "pose": "crown"
+        }
+      ]
+    },
+    {
+      "startSec": 26.733333333333334,
+      "endSec": 29.766666666666666,
+      "startFrame": 802,
+      "endFrame": 893,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "fizz",
+      "action": "many",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "narration_word_range": [
+        75,
+        83
+      ],
+      "focalSubject": "fizz",
+      "before": "one bubble",
+      "after": "many",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "fizz",
+      "accentFrame": 866,
+      "keys": [
+        {
+          "frame": 802,
+          "pose": "one bubble",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 892,
+          "pose": "many"
+        }
+      ]
+    },
+    {
+      "startSec": 29.766666666666666,
+      "endSec": 35.0,
+      "startFrame": 893,
+      "endFrame": 1050,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "chocolate",
+      "action": "melting",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "s13"
+      ],
+      "narration_word_range": [
+        83,
+        91
+      ],
+      "focalSubject": "chocolate",
+      "before": "solid",
+      "after": "melting",
+      "continuity": "gold cap and amber liquid",
+      "accentWord": "chocolate",
+      "accentFrame": 936,
+      "keys": [
+        {
+          "frame": 893,
+          "pose": "solid",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 1049,
+          "pose": "melting"
+        }
+      ]
+    }
+  ]
+}

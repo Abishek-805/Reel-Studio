@@ -1,0 +1,14 @@
+{
+  "script_hash": "1b3b13b1a5291f14546159327bd8301da927fdff4bfe9ab9909603ccde6c013d",
+  "alternate": "What makes floating pepper scatter? A drop of soap lowers surface tension where it lands. The surrounding surface pulls harder, so water flows outwards. Floating grains travel with that current until the difference fades.",
+  "decision": "Use two identical dishes to isolate the effect of soap.",
+  "answers": {
+    "opening": "One touch, and the pepper bolts.",
+    "subject": "Why Does Pepper Run Away from Soap?",
+    "flow": "What makes floating pepper scatter? A drop of soap lowers surface tension where it lands. The surrounding surface pulls harder, so water flows outwards. Floating grains travel with that current until the difference fades.",
+    "terms": "Right where the soap touches, it weakens the pull across the water's surface. Soap lowers local surface tension. The surface flows toward greater tension and carries floating pepper. Show a transient flow with no contact force from the finger on the grains.",
+    "time": "Allow about 24.4 seconds before the card. Hold the mechanism through the next clause.",
+    "continuity": "Replay the opening with one grain outlined. Fade the outline as it settles among its neighbours.",
+    "answer": "The soap moved the water. The pepper just went along for the ride."
+  }
+}

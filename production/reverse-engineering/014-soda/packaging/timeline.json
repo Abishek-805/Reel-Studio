@@ -1,0 +1,101 @@
+{
+  "text": [],
+  "stickers": [
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 5.1,
+      "t1": 6.5,
+      "bbox": [
+        0.5,
+        0.543,
+        0.15,
+        0.114
+      ],
+      "animated": true,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 3.0,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "evidence": "the picture around it moves while this block holds still with a clean edge",
+      "id": "sticker_01",
+      "image": "packaging/sticker_01.jpg",
+      "confirmed": true,
+      "what": "KineticCaptions dark pill overlay"
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 33.8,
+      "t1": 34.9,
+      "bbox": [
+        0.3,
+        0.686,
+        0.3,
+        0.086
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.9,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_02",
+      "image": "packaging/sticker_02.jpg",
+      "confirmed": true,
+      "what": "End-screen UnknownEnergy Subscribe CTA white card"
+    }
+  ],
+  "sfx": [
+    {
+      "t": 0.07,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 4.098,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 5.387,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 18.762,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 33.715,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": 0.085,
+        "ref": "sticker_02"
+      }
+    }
+  ]
+}

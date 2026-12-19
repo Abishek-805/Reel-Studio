@@ -1,0 +1,158 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 95,
+    "accents": [
+      {
+        "word": "isn't",
+        "frame": 32
+      },
+      {
+        "word": "colder",
+        "frame": 65
+      }
+    ],
+    "measuredGap": 0.56,
+    "wpm": 152,
+    "action": "Steel and wood spoons on sunlit kitchen counter; thermometer enters"
+  },
+  {
+    "beat": "setup",
+    "startFrame": 112,
+    "endFrame": 223,
+    "accents": [
+      {
+        "word": "same",
+        "frame": 141
+      },
+      {
+        "word": "same",
+        "frame": 195
+      },
+      {
+        "word": "temperature",
+        "frame": 206
+      }
+    ],
+    "measuredGap": 0.4,
+    "wpm": 195,
+    "action": "Probe thermometer sweeps wood (22°C) to steel (22°C)"
+  },
+  {
+    "beat": "pivot",
+    "startFrame": 235,
+    "endFrame": 285,
+    "accents": [
+      {
+        "word": "fingertips",
+        "frame": 270
+      }
+    ],
+    "measuredGap": 0.54,
+    "wpm": 214,
+    "action": "Camera pushes smoothly onto human fingertip above spoon"
+  },
+  {
+    "beat": "mechanism-sense",
+    "startFrame": 301,
+    "endFrame": 442,
+    "accents": [
+      {
+        "word": "warm",
+        "frame": 340
+      },
+      {
+        "word": "cool",
+        "frame": 364
+      },
+      {
+        "word": "skin",
+        "frame": 384
+      }
+    ],
+    "measuredGap": 0.66,
+    "wpm": 167,
+    "action": "Refined fingertip cutaway showing tissue layers and thermoreceptors sensing skin temperature"
+  },
+  {
+    "beat": "gradient",
+    "startFrame": 461,
+    "endFrame": 598,
+    "accents": [
+      {
+        "word": "warmer",
+        "frame": 496
+      },
+      {
+        "word": "both",
+        "frame": 573
+      }
+    ],
+    "measuredGap": 0.44,
+    "wpm": 185,
+    "action": "Twin fingers press gently with skin deformation; amber heat exits into both surfaces"
+  },
+  {
+    "beat": "contrast-metal",
+    "startFrame": 611,
+    "endFrame": 761,
+    "accents": [
+      {
+        "word": "fast",
+        "frame": 648
+      },
+      {
+        "word": "cools",
+        "frame": 700
+      },
+      {
+        "word": "cold",
+        "frame": 745
+      }
+    ],
+    "measuredGap": 0.0,
+    "wpm": 157,
+    "action": "Steel lattice carries heat pulses rapidly down handle; skin cools cyan and nerves fire"
+  },
+  {
+    "beat": "contrast-wood",
+    "startFrame": 760,
+    "endFrame": 911,
+    "accents": [
+      {
+        "word": "slows",
+        "frame": 776
+      },
+      {
+        "word": "warmer",
+        "frame": 895
+      }
+    ],
+    "measuredGap": 0.72,
+    "wpm": 143,
+    "action": "Wood fibers hold heat pulses clustered near contact surface; fingertip stays warm"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 932,
+    "endFrame": 1118,
+    "accents": [
+      {
+        "word": "warm",
+        "frame": 932
+      },
+      {
+        "word": "in",
+        "frame": 1030
+      },
+      {
+        "word": "hotter",
+        "frame": 1108
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 146,
+    "action": "Golden sunlit warmth transition back to kitchen counter; heat flows upward into fingers, metal feels hotter"
+  }
+]

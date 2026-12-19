@@ -1,0 +1,96 @@
+[
+  {
+    "id": "cue0-0",
+    "frame": 3,
+    "type": "soft_tap",
+    "volume": 0.078
+  },
+  {
+    "id": "cue0-1",
+    "frame": 53,
+    "type": "ripple_ping",
+    "volume": 0.078
+  },
+  {
+    "id": "cue1-0",
+    "frame": 108,
+    "type": "soft_tap",
+    "volume": 0.078
+  },
+  {
+    "id": "cue2-0",
+    "frame": 209,
+    "type": "whoosh",
+    "volume": 0.064
+  },
+  {
+    "id": "cue2-1",
+    "frame": 251,
+    "type": "ripple_ping",
+    "volume": 0.078
+  },
+  {
+    "id": "cue3-0",
+    "frame": 321,
+    "type": "soft_tap",
+    "volume": 0.078
+  },
+  {
+    "id": "cue3-1",
+    "frame": 392,
+    "type": "ripple_ping",
+    "volume": 0.078
+  },
+  {
+    "id": "cue4-0",
+    "frame": 481,
+    "type": "soft_tap",
+    "volume": 0.078
+  },
+  {
+    "id": "cue4-1",
+    "frame": 520,
+    "type": "ripple_ping",
+    "volume": 0.078
+  },
+  {
+    "id": "cue5-0",
+    "frame": 585,
+    "type": "whoosh",
+    "volume": 0.064
+  },
+  {
+    "id": "cue5-1",
+    "frame": 662,
+    "type": "ripple_ping",
+    "volume": 0.078
+  },
+  {
+    "id": "cue6-0",
+    "frame": 692,
+    "type": "soft_tap",
+    "volume": 0.078
+  },
+  {
+    "id": "cue6-1",
+    "frame": 774,
+    "type": "ripple_ping",
+    "volume": 0.078
+  },
+  {
+    "id": "field0",
+    "frame": 6,
+    "type": "field.drop",
+    "volume": 0.12,
+    "offset": 0,
+    "length": 0.48
+  },
+  {
+    "id": "field4",
+    "frame": 484,
+    "type": "field.splash",
+    "volume": 0.12,
+    "offset": 0,
+    "length": 0.48
+  }
+]

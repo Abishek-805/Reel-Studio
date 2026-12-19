@@ -1,0 +1,53 @@
+{
+  "project_id": "030",
+  "topic": "Why Does Pineapple Destroy Jelly?",
+  "status": "Awaiting approval",
+  "version": "v2",
+  "source_dir": "030-pineapple-v2",
+  "fps": 30,
+  "duration_s": 27.4,
+  "composition_id": "PineappleV2YouTube",
+  "script_hash": "1cbb1b81a6d7ae14ab148bb08205e3dffec9eedcb1bd4e25b818ad593d7fe09d",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "4517ec060092e0267994fe857ad693cb0523f68399b9ed91f16016b5ffaa0ebf",
+  "cache_key": "933e5f350600169653112ff6286cab2213787521b90a615d34c5cca4aabadf72",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "artifact_paths": {
+    "mix": "projects/030-pineapple/v2/audio/mix.wav",
+    "dry": "projects/030-pineapple/v2/audio/dry.wav",
+    "captions": "projects/030-pineapple/v2/captions/words.json",
+    "raw": "projects/030-pineapple/v2/audio/raw.json",
+    "video": "projects/030-pineapple/v2/renders/YouTube.mp4",
+    "follow": "projects/030-pineapple/v2/renders/Follow.mp4",
+    "youtube_srt": "projects/030-pineapple/v2/renders/YouTube.srt",
+    "follow_srt": "projects/030-pineapple/v2/renders/Follow.srt",
+    "thumbnail": "projects/030-pineapple/v2/renders/thumbnail-youtube.png",
+    "cover": "projects/030-pineapple/v2/renders/cover-vertical.png",
+    "instagram_cover": "projects/030-pineapple/v2/renders/cover-instagram-safe.png",
+    "alternate_thumbnail": "projects/030-pineapple/v2/renders/thumbnail-alt.png",
+    "publishing": "projects/030-pineapple/v2/renders/publishing.md",
+    "quality_report": "projects/030-pineapple/v2/renders/quality-report.md"
+  },
+  "stage_status": {
+    "research": "done",
+    "scripting": "done",
+    "voice_gate": "approved",
+    "early_visual_gate": "approved",
+    "production": "done",
+    "quality_review": "done",
+    "preflight": {
+      "status": "pass",
+      "path": "projects/030-pineapple/v2/storyboard.json",
+      "hash": "5e066c26ae8818f6e76df71c656d900390c9e4ba7ab64547fd9a887494a54e41"
+    }
+  },
+  "warnings": [
+    "Applies strictly to protein-based gelatin desserts; enzyme hydrolysis and thermal denaturation timescales compressed for clear 27.4s Short visual explanation."
+  ]
+}

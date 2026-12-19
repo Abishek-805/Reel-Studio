@@ -1,0 +1,134 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 140,
+    "accents": [
+      {
+        "word": "orange",
+        "frame": 10
+      },
+      {
+        "word": "peel",
+        "frame": 30
+      },
+      {
+        "word": "pop",
+        "frame": 55
+      },
+      {
+        "word": "without",
+        "frame": 84
+      },
+      {
+        "word": "touching",
+        "frame": 112
+      }
+    ],
+    "measuredGap": 0.56,
+    "wpm": 142,
+    "action": "Orange peel flexes, sprays golden oil pearls, and blue balloon bursts mid-air across open gap."
+  },
+  {
+    "beat": "discovery-clue",
+    "startFrame": 156,
+    "endFrame": 256,
+    "accents": [
+      {
+        "word": "secret",
+        "frame": 163
+      },
+      {
+        "word": "droplets",
+        "frame": 236
+      }
+    ],
+    "measuredGap": 1.04,
+    "wpm": 145,
+    "action": "Macro transition onto pitted orange skin ejecting glistening oil beads."
+  },
+  {
+    "beat": "mechanism-solvent",
+    "startFrame": 287,
+    "endFrame": 438,
+    "accents": [
+      {
+        "word": "limonene",
+        "frame": 343
+      },
+      {
+        "word": "weakens",
+        "frame": 389
+      },
+      {
+        "word": "rubber",
+        "frame": 427
+      }
+    ],
+    "measuredGap": 0.66,
+    "wpm": 131,
+    "action": "Droplet settles on simplified blue rubber surface, labeled Limonene softening one spot."
+  },
+  {
+    "beat": "mechanism-burst",
+    "startFrame": 457,
+    "endFrame": 606,
+    "accents": [
+      {
+        "word": "stretched",
+        "frame": 507
+      },
+      {
+        "word": "tight",
+        "frame": 520
+      },
+      {
+        "word": "tear",
+        "frame": 569
+      },
+      {
+        "word": "burst",
+        "frame": 599
+      }
+    ],
+    "measuredGap": 0.88,
+    "wpm": 194,
+    "action": "Local weakened slit stretches and snaps outward into peeling rubber flaps."
+  },
+  {
+    "beat": "payoff-setup",
+    "startFrame": 632,
+    "endFrame": 685,
+    "accents": [
+      {
+        "word": "never",
+        "frame": 647
+      },
+      {
+        "word": "touched",
+        "frame": 656
+      }
+    ],
+    "measuredGap": 0.56,
+    "wpm": 205,
+    "action": "Return to kitchen table framing empty gap between peel and burst balloon scraps."
+  },
+  {
+    "beat": "payoff-punchline",
+    "startFrame": 701,
+    "endFrame": 747,
+    "accents": [
+      {
+        "word": "oil",
+        "frame": 706
+      },
+      {
+        "word": "work",
+        "frame": 739
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 237,
+    "action": "Golden droplet sheen catches morning sunlight beside popped cobalt balloon scraps."
+  }
+]

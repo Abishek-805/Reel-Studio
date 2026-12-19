@@ -1,0 +1,34 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Share a surprising discovery in a natural American documentary voice. Make the contrast vivid, intimate and playful. State cold calmly, take a short beat, then ask why with genuine surprise on burn.",
+  "cues": [
+    {
+      "text": "This chilli is cold.",
+      "beat": "calm observation",
+      "emotion": "calm observation",
+      "purpose": "lift from ice",
+      "visual_sync": "lift from ice",
+      "emphasize": [
+        "cold"
+      ],
+      "pause_after": 0.2,
+      "rhythm": "calm observation",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "So why does it burn?",
+      "beat": "rising curiosity",
+      "emotion": "rising curiosity",
+      "purpose": "bite and brow lift",
+      "visual_sync": "bite and brow lift",
+      "emphasize": [
+        "burn"
+      ],
+      "pause_after": 0.25,
+      "rhythm": "rising curiosity",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    }
+  ]
+}

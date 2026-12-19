@@ -1,0 +1,118 @@
+[
+  {
+    "id": "s1-peel-mist-spray",
+    "frame": 12,
+    "type": "field.wind",
+    "offset": 1.55,
+    "length": 0.55,
+    "volume": 0.24
+  },
+  {
+    "id": "s1-droplet-contact",
+    "frame": 44,
+    "type": "soft_tap",
+    "volume": 0.11
+  },
+  {
+    "id": "s1-balloon-pop-crack",
+    "frame": 55,
+    "type": "field.popcorn",
+    "offset": 5.49,
+    "length": 0.24,
+    "volume": 0.26
+  },
+  {
+    "id": "s1-balloon-snap-transient",
+    "frame": 55,
+    "type": "claw_snap",
+    "volume": 0.14
+  },
+  {
+    "id": "s1-air-release-puff",
+    "frame": 57,
+    "type": "whoosh",
+    "volume": 0.08
+  },
+  {
+    "id": "s2-macro-gland-mist",
+    "frame": 190,
+    "type": "field.wind",
+    "offset": 2.0,
+    "length": 0.65,
+    "volume": 0.20
+  },
+  {
+    "id": "s2-pore-droplet-1",
+    "frame": 226,
+    "type": "ripple_ping",
+    "volume": 0.11
+  },
+  {
+    "id": "s2-pore-droplet-2",
+    "frame": 244,
+    "type": "field.drop",
+    "offset": 0.04,
+    "length": 0.28,
+    "volume": 0.30
+  },
+  {
+    "id": "s3-solvent-land-drop",
+    "frame": 292,
+    "type": "field.drop",
+    "offset": 0.04,
+    "length": 0.32,
+    "volume": 0.32
+  },
+  {
+    "id": "s3-limonene-shimmer",
+    "frame": 343,
+    "type": "spark_pop",
+    "volume": 0.12
+  },
+  {
+    "id": "s3-rubber-soften-pulse",
+    "frame": 392,
+    "type": "ripple_ping",
+    "volume": 0.10
+  },
+  {
+    "id": "s4-elastic-tension-creak",
+    "frame": 508,
+    "type": "whoosh",
+    "volume": 0.09
+  },
+  {
+    "id": "s4-slowmo-pinhole-tear",
+    "frame": 564,
+    "type": "ice_crack",
+    "volume": 0.11
+  },
+  {
+    "id": "s4-elastic-snap-burst",
+    "frame": 599,
+    "type": "field.popcorn",
+    "offset": 2.7,
+    "length": 0.26,
+    "volume": 0.24
+  },
+  {
+    "id": "s4-elastic-snap-core",
+    "frame": 599,
+    "type": "claw_snap",
+    "volume": 0.13
+  },
+  {
+    "id": "s5-tabletop-return-sweep",
+    "frame": 618,
+    "type": "field.sweep",
+    "offset": 0.02,
+    "length": 0.35,
+    "volume": 0.11
+  },
+  {
+    "id": "s5-oil-sheen-payoff",
+    "frame": 706,
+    "type": "tooth_chime",
+    "volume": 0.11
+  }
+]

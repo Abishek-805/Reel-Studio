@@ -1,0 +1,58 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak as a poised, curious science storyteller sharing a surprising kitchen discovery with one thoughtful viewer. State cold calmly, lift gently on So why does it burn, explain capsaicin and heat-sensitive receptors warmly and clearly without textbook stiffness, pause cleanly before The burning is real, contrast doesn't need crisp and grounded, and land heat alarm with warm amazement.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "calm intrigue -> sudden curiosity",
+      "purpose": "Establish the chilled contradiction immediately and raise the central question.",
+      "emphasize": [
+        "cold",
+        "burn"
+      ],
+      "rhythm": "measured understated start, crisp upward lift on the question",
+      "visual_sync": "Chilled glossy red chilli lifted off faceted ice; condensation droplet slides and drops.",
+      "text": "This chilli is cold. So why does it burn?",
+      "pause_after": 0.32
+    },
+    {
+      "beat": "bite-and-molecule",
+      "emotion": "warm discovery",
+      "purpose": "Name capsaicin simply and show where it binds in the mouth.",
+      "emphasize": [
+        "capsaicin",
+        "heat-sensitive",
+        "mouth"
+      ],
+      "rhythm": "conversational, unhurried pronunciation of capsaicin",
+      "visual_sync": "Bite contact on crunchy red pepper -> micro push-in through tongue surface into TRPV1 bilayer.",
+      "text": "A chemical inside it, called capsaicin, activates heat-sensitive receptors in your mouth.",
+      "pause_after": 0.24
+    },
+    {
+      "beat": "validation",
+      "emotion": "serious grounded truth",
+      "purpose": "Confirm the sensation is real pain, not imagination.",
+      "emphasize": [
+        "real"
+      ],
+      "rhythm": "short, settled, emphatic statement",
+      "visual_sync": "Character squints and fans air near open mouth while ice still sits unmelted nearby.",
+      "text": "The burning is real.",
+      "pause_after": 0.28
+    },
+    {
+      "beat": "payoff",
+      "emotion": "warm amazed closure",
+      "purpose": "Lock the full mechanism into one memorable everyday image.",
+      "emphasize": [
+        "heat",
+        "alarm"
+      ],
+      "rhythm": "warm, resolved finish with open confidence",
+      "visual_sync": "Character expression clears into wide-eyed understanding as pulsing TRPV1 alarm resolves cleanly.",
+      "text": "It sets off your body's heat alarm!",
+      "pause_after": 0.0
+    }
+  ]
+}

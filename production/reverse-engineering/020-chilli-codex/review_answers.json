@@ -1,0 +1,356 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-5.30",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_001.jpg: crisp SVG vector scoop, chrome spoon gradients, rotating snowflake primitives, and curved red chilli on a flat deep-navy procedural gradient.",
+        "Confirmed directly in video-engine/src/projects/020-chilli-codex/Film.tsx (Dessert component lines 6-15): pure Remotion TSX + SVG procedural shapes, linear/radial gradients, and deterministic frame interpolation."
+      ],
+      "description": "Opening hook showing a vanilla ice cream scoop resting in a metallic silver spoon over a dark blue radial backdrop with drifting vector snowflakes. Around 01:33s heat shimmer paths briefly pulse behind the scoop, then a red chilli arcs down onto the top of the scoop (03:13s) and red-orange chilli flecks settle across its surface.",
+      "narrative": {
+        "role": "hook",
+        "point": "Pose an immediate sensory paradox: how can freezing cold ice cream burn your tongue once chilli flakes are added?"
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector procedural illustration on deep navy background (#04101f), glossy cream ice cream scoop speckled with chilli flakes resting on a metallic chrome spoon, stylized drifting snowflakes, clean flat-plus-gradient dimensional vector style.",
+        "video_prompt": "Smooth programmatic Remotion vector animation: spoon slides in from left, red chilli curves downward onto scoop top while chilli flecks appear and heat shimmer waves pulse.",
+        "video_prompt_en": "Smooth programmatic Remotion vector animation: spoon slides in from left, red chilli curves downward onto scoop top while chilli flecks appear and heat shimmer waves pulse.",
+        "motion_prompt": "Spoon enters from left, wavy heat ribbons pulse upward, red chilli drops onto scoop top, flakes fade in.",
+        "motion_prompt_en": "Spoon enters from left, wavy heat ribbons pulse upward, red chilli drops onto scoop top, flakes fade in."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "5.30-9.77",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_002.jpg: stylized 2D vector cartoon boy with smooth multi-stop radial skin gradients, uniform stroke lashes/brows, geometric ice-cream shop background, and clean clip-masked spoon interaction.",
+        "Detectors misread radial face shading + motion as ai_video(73%), but source code (Film.tsx Shop lines 16-31 & Kid lines 32-60) confirms 100% deterministic Remotion TSX + SVG vector geometry with native 30fps easing."
+      ],
+      "description": "Boy character in orange shirt seated inside an ice-cream shop (striped awning, pendant lights, pastel scoops behind). The silver spoon loaded with chilli ice cream moves right to his open mouth (06:06s), empties into the bite and pulls away (06:56s). After a brief chew/pause (~0.7s), his eyebrows snap downward, eyes squeeze shut into curved lids, warm red-orange radial glow blooms over his lower face, mouth pulls into an arched grimace, and a glossy cyan tear swells on his cheek before camera zooms 4.5x toward his mouth.",
+      "narrative": {
+        "role": "context",
+        "point": "Demonstrate the immediate human sting and delayed painful shock from one cold bite, physically connecting mouth reaction to internal zooming transition."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Stylized 2D vector cartoon young boy in bright orange shirt inside cozy ice-cream shop, soft radial warm skin shading, freckles, curly brown hair, raising a spoon of ice cream.",
+        "video_prompt": "Boy tracks spoon with pupils toward lower-left, opens mouth for spoon contact, retracts spoon empty, holds brief swallow, then sharply winces with angled brows, squeezed-shut eyelids, downturned mouth, cheek heat bloom, tear drop, and rapid 4.5x zoom into mouth.",
+        "video_prompt_en": "Boy tracks spoon with pupils toward lower-left, opens mouth for spoon contact, retracts spoon empty, holds brief swallow, then sharply winces with angled brows, squeezed-shut eyelids, downturned mouth, cheek heat bloom, tear drop, and rapid 4.5x zoom into mouth.",
+        "motion_prompt": "Spoon approaches mouth, unloads scoop and pulls away; after brief hold, brows drop inward, eyes squeeze shut, mouth frowns, orange heat halo and tear scale up, followed by fast 4.5x mouth zoom.",
+        "motion_prompt_en": "Spoon approaches mouth, unloads scoop and pulls away; after brief hold, brows drop inward, eyes squeeze shut, mouth frowns, orange heat halo and tear scale up, followed by fast 4.5x mouth zoom."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Surprise turning to pain",
+        "intensity": "high",
+        "face": "Pupils follow incoming spoon toward mouth, mouth opens round for contact, swallows calmly, then brows snap sharply inward, eyelids clamp shut, lower face flushes fiery orange, mouth arches down, tear droplet appears on right cheek.",
+        "body": "Right hand brings silver spoon to mouth and pulls back down-left; subtle head/hair bounce on sting impact.",
+        "arc": [
+          {
+            "t": 0.0,
+            "state": "Eyes open watching spoon enter from lower-left with relaxed smile"
+          },
+          {
+            "t": 0.77,
+            "state": "Mouth open receiving chilli ice-cream bite on spoon"
+          },
+          {
+            "t": 1.93,
+            "state": "Spoon retracted; calm neutral chew just before sting"
+          },
+          {
+            "t": 2.6,
+            "state": "Peak wince: brows sharply angled, eyes clamped shut, downturned mouth, fiery orange lower-face glow and tear droplet"
+          },
+          {
+            "t": 4.4,
+            "state": "4.5x camera push straight into mouth"
+          }
+        ],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "9.77-14.50",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_003.jpg: clean stylized vector phospholipid bilayer curve dotted with golden heads, teal transmembrane TRPV1 channel halves sliding apart smoothly, wavy orange heat-wave paths, and orange radial glow beneath.",
+        "Detectors gave cg_3d(33%) / ai_video(32%) due to smooth cylindrical shading, but Film.tsx Sensor component (lines 61-99) proves 100% programmatic SVG vector layers."
+      ],
+      "description": "Microscopic membrane cross-section zooms from nerve forks into a symmetrical teal transmembrane TRPV1 channel sitting inside a curved peach phospholipid bilayer. As wavy orange heat lines appear above (12:00s), the channel halves separate outward (13:00s), opening a bright central pore through which plus-charged orange ions rush downward into an intracellular orange glow.",
+      "narrative": {
+        "role": "info",
+        "point": "Establish how a heat-sensitive receptor in the mouth normally detects real high temperature by opening an ion channel."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Clean dimensional 2D SVG biology illustration: curved peach lipid bilayer dotted with gold spheres embedding a symmetrical teal protein channel receptor on dark teal-to-plum background.",
+        "video_prompt": "Camera settles onto transmembrane receptor; wavy orange heat ribbons appear above as protein halves glide open and glowing gold + ions flow downward through the pore into a warm intracellular glow.",
+        "video_prompt_en": "Camera settles onto transmembrane receptor; wavy orange heat ribbons appear above as protein halves glide open and glowing gold + ions flow downward through the pore into a warm intracellular glow.",
+        "motion_prompt": "Heat waves draw above channel, left and right channel subunits slide apart, positive ions stream down through the open pore and diffuse below membrane.",
+        "motion_prompt_en": "Heat waves draw above channel, left and right channel subunits slide apart, positive ions stream down through the open pore and diffuse below membrane."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "14.50-16.73",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_004.jpg: vector red chilli pepper splits open along a clean SVG clipPath cutaway ellipse revealing seeds, while a ball-and-stick vector molecule ring and label 'Capsaicin' emerge upward.",
+        "Confirmed in Film.tsx Chemical component (lines 100-114)."
+      ],
+      "description": "Large red chilli on deep navy particle backdrop slices open cleanly via animated cross-section mask to reveal light cream pith and pale oval seeds. Above the slice, a stylized gold-and-red ring molecule with label 'Capsaicin' rises into focus.",
+      "narrative": {
+        "role": "info",
+        "point": "Introduce capsaicin from inside the chilli as the hidden chemical trigger before connecting it back to the receptor."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector scientific illustration on deep navy dotted background: glossy curved crimson chilli pepper sliced longitudinally to show pale inner wall and seeds, with a clean gold-and-red capsaicin chemical motif labeled Capsaicin floating above.",
+        "video_prompt": "Chilli cutaway mask expands to expose seeds while Capsaicin chemical motif and crisp header fade upward into view.",
+        "video_prompt_en": "Chilli cutaway mask expands to expose seeds while Capsaicin chemical motif and crisp header fade upward into view.",
+        "motion_prompt": "Cross-section reveal expands across chilli body as capsaicin ring motif rises above.",
+        "motion_prompt_en": "Cross-section reveal expands across chilli body as capsaicin ring motif rises above."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "16.73-20.37",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_005.jpg: reuses exact same procedural SVG bilayer and teal receptor as shot_003, now docked at upper-left groove by the stylized Capsaicin ring molecule without real heat waves.",
+        "Detectors misread smooth ion motion + radial gradients as ai_video(33%), refuted by direct source inspection of Film.tsx lines 61-99 (same Sensor component with ch=1)."
+      ],
+      "description": "Returns to the transmembrane receptor in the lipid bilayer, this time without any heat waves. Instead, the gold-and-red capsaicin molecule flies in from top-left and docks onto the left receptor subunit (17:26-17:76s), mechanically pulling the channel open (18:26s+) so glowing orange + ions flood downward in a chemical false-alarm firing.",
+      "narrative": {
+        "role": "proof",
+        "point": "Prove visually that capsaicin binds the exact same heat receptor to switch it on mechanically even though nothing is physically hot."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Dimensional 2D SVG molecular diagram of teal protein receptor in peach lipid bilayer being unlocked by a docked gold-and-red capsaicin molecule on dark teal-plum background.",
+        "video_prompt": "Capsaicin molecule arcs down onto left lobe of closed TRPV1 receptor; channel subunits slide open and orange + ions rush through the open pore into the lower glow.",
+        "video_prompt_en": "Capsaicin molecule arcs down onto left lobe of closed TRPV1 receptor; channel subunits slide open and orange + ions rush through the open pore into the lower glow.",
+        "motion_prompt": "Capsaicin docks on left receptor lobe, gate slides open, positive ions pour downward through channel.",
+        "motion_prompt_en": "Capsaicin docks on left receptor lobe, gate slides open, positive ions pour downward through channel."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "20.37-23.03",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_006.jpg: crisp procedural SVG profile silhouette with single electric-blue contour, gradient brain folds, and glowing golden spline path tracing an action potential dot from lip to cortex.",
+        "Confirmed directly in Film.tsx Signal component (lines 115-133)."
+      ],
+      "description": "Cyan-outlined human head profile containing a pink-crimson folded brain. A white-gold electrical pulse races from the glowing tongue/lip area along a curved golden nerve fiber up the jaw and into the brain (20:36-22:13s), igniting an expanding warm orange starburst warning inside the somatosensory area (22:76s).",
+      "narrative": {
+        "role": "info",
+        "point": "Complete the neural pathway showing the brain receiving a burning emergency warning straight from the tongue."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Clean 2D vector medical cutaway of human head side profile outlined in luminous cyan over deep navy background, showing salmon-crimson folded brain and glowing golden nerve tract leading from tongue to brain.",
+        "video_prompt": "Bright electrical pulse travels rapidly along golden nerve curve from mouth to brain cortex, triggering a glowing orange starburst warning pulse upon arrival.",
+        "video_prompt_en": "Bright electrical pulse travels rapidly along golden nerve curve from mouth to brain cortex, triggering a glowing orange starburst warning pulse upon arrival.",
+        "motion_prompt": "Glowing impulse sphere travels up nerve path into brain and blooms into an orange starburst flash.",
+        "motion_prompt_en": "Glowing impulse sphere travels up nerve path into brain and blooms into an orange starburst flash."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_007",
+      "time": "23.03-30.60",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_007.jpg: direct programmatic continuation/variation of shot_001 Dessert vector rig (spoon, chili-flecked scoop, red chilli landing, wavy heat ribbons juxtaposed with snowflakes, and StudioMaster Engagement card).",
+        "Detectors misclassified subtle slow motion as still_motion(77%), actually live Remotion TSX Dessert (Film.tsx lines 6-15) plus StudioMaster Engagement overlay."
+      ],
+      "description": "Returns cleanly to the exact hero silver spoon and chilli-flecked scoop from shot 1, now visually synthesizing both contradictory stimuli at once: snowflakes drift around the scoop while warm orange radial heat bloom and rising wavy heat lines radiate from the resting chilli (26:66s+), followed by the UnknownEnergy white Like/Subscribe/Bell engagement card appearing cleanly below (28:26s+).",
+      "narrative": {
+        "role": "payoff",
+        "point": "Return to the opening spoon-and-chilli icon with both snowflakes and heat waves visible simultaneously to cement the paradox answer, ending with subscribe prompt."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": 1,
+      "replication": {
+        "image_prompt": "2D vector hero composition matching shot 1 on dark navy backdrop: vanilla scoop speckled with chilli in chrome spoon topped by red chilli, ringed by both cool snowflakes and warm orange radial heat glow + wavy heat ribbons, with clean white Subscribe pill card below.",
+        "video_prompt": "Spoon enters from left with chilli descending onto scoop; orange thermal halo and rising heat waves bloom simultaneously alongside snowflakes before engagement pill card animates in at bottom.",
+        "video_prompt_en": "Spoon enters from left with chilli descending onto scoop; orange thermal halo and rising heat waves bloom simultaneously alongside snowflakes before engagement pill card animates in at bottom.",
+        "motion_prompt": "Chilli settles on cold flecked scoop as heat bloom + waves and snowflakes coexist, then Subscribe engagement card pops in.",
+        "motion_prompt_en": "Chilli settles on cold flecked scoop as heat bloom + waves and snowflakes coexist, then Subscribe engagement card pops in."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D vector SVG canvas (1080x1920 vertical) with targeted programmatic zoom transforms anchored at the mouth bite coordinate (508, 945).",
+      "gear_guess": "Remotion 4.0 programmatic React/TSX vector renderer (zero camera lens / live sensor)."
+    },
+    "lighting": {
+      "lighting_overall": "Simulated multi-stop radial and linear SVG glow gradients (warm ambient diner lamps behind boy; bioluminescent cyan/gold accents in dark microscopic cavity)."
+    },
+    "grade": {
+      "grade_overall": "Rich stylized edutainment contrast: deep abyssal teal-navy backgrounds (#04101f to #07192d) paired with saturated warm coral, orange shirt, crimson chilli, and luminous amber highlights."
+    },
+    "editing": {
+      "editing": "Purpose-driven 7-shot escalation in 30.60s: Hook (0-5.3s) -> Character bite & 4.5s speech-free reaction zoom (5.3-9.8s) -> TRPV1 heat mechanism (9.8-14.5s) -> Capsaicin reveal (14.5-16.7s) -> Capsaicin false trigger (16.7-20.4s) -> Nerve signal to brain (20.4-23.0s) -> Cold+Hot visual synthesis payoff + CTA (23.0-30.6s)."
+    },
+    "format": {
+      "format": "Vertical 1080x1920 30fps Remotion vector edutainment Short with centered bottom KineticCaptions pill and end Engagement card."
+    }
+  },
+  "story": {
+    "summary": "Explains why chilli-infused ice cream still burns your mouth even straight from the freezer: capsaicin tricks heat-sensing TRPV1 channels into firing a burning signal to your brain.",
+    "hook": "0.0-5.3s poses a physical contradiction ('How can a spoonful of ice cream burn your tongue?') while snowflakes surround a spoonful of ice cream as a red chilli lands on top.",
+    "highlights": [
+      "4s speech-free performance beat (5.3-9.7s): spoon bites, pulls back, boy pauses briefly before snapping into an intense grimace with lower-face red glow and tear, then zooms 4.5x right into his mouth.",
+      "Side-by-side functional proof (9.8-14.5s vs 16.7-20.4s): reuses the exact same TRPV1 channel geometry to contrast heat opening the gate vs capsaicin chemically unlocking it.",
+      "Visual symmetry payoff (23.0-30.6s): returns to the opening scoop-and-chilli object displaying drifting snowflakes and orange heat waves together to answer the initial paradox visually."
+    ]
+  },
+  "cast": {
+    "style": "Dimensional 2D SVG vector illustration matching UnknownEnergy house style: crisp stroke-free layered fills, multi-stop radial/linear surface gradients, soft specular rims, dark marine scientific depth gradients, and kinetic amber-on-dark word-highlight subtitles.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "Boy (Chilli Taster)",
+        "kind": "cartoon",
+        "look": "Stylized round-headed young boy (~610px head width centered at x=508, y=785) with fluffy dark scalloped hair curls, warm peach-to-terracotta radial face shading, nose freckles, bold dark arch eyebrows, wide expressive almond eyes with dark pupils, curved nose U-stroke, and coral-orange short-sleeve shirt with cream collar.",
+        "role": "Human experiencer whose anticipation, calm swallow, and delayed painful wince ground the invisible receptor science.",
+        "voice": "Off-screen Aiden narrator (~141 WPM average with 4s dramatic reaction gap)",
+        "shots": [
+          2
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Abstract cold-vs-hot void",
+        "when": "Hook & Payoff",
+        "look": "Deep navy vertical gradient (#04101f-#07192d) with gentle bokeh dots and drifting white vector snowflakes.",
+        "shots": [
+          1,
+          7
+        ]
+      },
+      {
+        "id": "S2",
+        "where": "Ice-cream parlor",
+        "when": "Day / warm interior",
+        "look": "Cream-and-crimson striped canopy awning above glowing pendant lamps and three pastel ice-cream cones on deep slate backdrop.",
+        "shots": [
+          2
+        ]
+      },
+      {
+        "id": "S3",
+        "where": "Cell membrane & nerve/chilli microspace",
+        "when": "Scientific interior cutaway",
+        "look": "Deep teal-to-plum gradient background holding curved peach phospholipid bilayer with gold beads (shots 3, 5), chilli cross-section (shot 4), or cyan head profile cutaway (shot 6).",
+        "shots": [
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Chrome spoon & chilli ice cream scoop",
+        "note": "Recurrent anchor prop bridging Hook (shot 1), Boy bite (shot 2), and cold+hot synthesis Payoff (shot 7).",
+        "shots": [
+          1,
+          2,
+          7
+        ]
+      },
+      {
+        "name": "Red chilli & capsaicin motif",
+        "note": "Glossy curved crimson pepper with green stem slices open in shot 4 to release the orange-red capsaicin ring that unlocks TRPV1 in shot 5.",
+        "shots": [
+          1,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "name": "TRPV1 channel complex",
+        "note": "Symmetrical two-lobed teal protein pore embedded in lipid bilayer.",
+        "shots": [
+          3,
+          5
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "Bottom dark KineticCaptions subtitle pill showing active orange word highlight ('your brain.')"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": true,
+        "what": "End-screen UnknownEnergy Subscribe/Like/Bell engagement white card overlay"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

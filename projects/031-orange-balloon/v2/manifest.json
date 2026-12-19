@@ -1,0 +1,51 @@
+{
+  "project_id": "031",
+  "topic": "Can an Orange Pop a Balloon?",
+  "status": "Awaiting approval",
+  "version": "v2",
+  "source_dir": "031-orange-balloon-v2",
+  "fps": 30,
+  "duration_s": 28.933333333333334,
+  "composition_id": "OrangeD",
+  "script_hash": "158ef21e16e4b4dde743c18d5bfe1eba169fa9e72392953d0b202df6253eec36",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "e0fccb5b08c05d6041c7b8fbe29d2886d688297bda1096fd763b30defebcb6d2",
+  "cache_key": "a673ddbbe32dd8d40598795920f778dfdceb943e68c2d46d58ddfec437cd43f9",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "artifact_paths": {
+    "mix": "projects/031-orange-balloon/v2/audio/mix.wav",
+    "dry": "projects/031-orange-balloon/v2/audio/dry.wav",
+    "captions": "projects/031-orange-balloon/v2/captions/words.json",
+    "raw": "projects/031-orange-balloon/v2/audio/raw.json",
+    "video": "projects/031-orange-balloon/v2/renders/YouTube.mp4",
+    "follow": "projects/031-orange-balloon/v2/renders/Follow.mp4",
+    "youtube_srt": "projects/031-orange-balloon/v2/renders/YouTube.srt",
+    "follow_srt": "projects/031-orange-balloon/v2/renders/Follow.srt",
+    "publishing": "projects/031-orange-balloon/v2/renders/publishing.md",
+    "thumbnail_youtube": "projects/031-orange-balloon/v2/renders/thumbnail-youtube.png",
+    "cover_vertical": "projects/031-orange-balloon/v2/renders/cover-vertical.png",
+    "cover_instagram_safe": "projects/031-orange-balloon/v2/renders/cover-instagram-safe.png",
+    "thumbnail_alt": "projects/031-orange-balloon/v2/renders/thumbnail-alt.png"
+  },
+  "stage_status": {
+    "research": "done",
+    "scripting": "done",
+    "voice_generation": "done",
+    "voice_selection": "Owner selected Take D",
+    "final_approval": "pending",
+    "preflight": {
+      "status": "pass",
+      "path": "projects/031-orange-balloon/v2/storyboard.json",
+      "hash": "9013be4f0221113afbf725cb79b9c4054c4b58c80511e204ca6b56bb60ee8c15"
+    }
+  },
+  "warnings": [
+    "Compressed timing and slow-motion macro burst for clarity; limonene acts specifically on susceptible stretched natural latex rubber."
+  ],
+  "follow_composition_id": "OrangeFollowD"
+}

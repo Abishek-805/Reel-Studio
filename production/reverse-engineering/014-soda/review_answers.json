@@ -1,0 +1,267 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-2.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_001.jpg: procedural vector glass soda bottle with linear amber liquid gradients, cyan glass rim strokes, floating bubbles, and animated gold corrugated cap on a dark teal coordinate-grid bokeh background.",
+        "Confirmed directly in video-engine/src/projects/014-soda/Film.tsx: 100% deterministic Remotion TSX + SVG vector geometry (tool misclassified smooth amber liquid shading as ai_video 61%)."
+      ],
+      "description": "Tilted glass soda bottle filled with warm amber carbonated liquid on a dark teal grid backdrop. Gold ribbed bottle cap pops upward off the glass neck while fizzing bubbles stream inside and out of the opening during the hook question 'Why does soda fizz the second you open it?'",
+      "narrative": {
+        "role": "hook",
+        "point": "Open directly with the familiar visual event: popping a soda cap immediately triggers explosive fizzing bubbles."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector scientific illustration on dark teal grid bokeh backdrop: tilted amber glass soda bottle with metallic corrugated gold cap and crisp cyan specular rims.",
+        "video_prompt": "Bottle sits tilted while gold cap unseals upward and amber fizz bubbles erupt inside and float above bottle neck.",
+        "video_prompt_en": "Bottle sits tilted while gold cap unseals upward and amber fizz bubbles erupt inside and float above bottle neck.",
+        "motion_prompt": "Gold cap pops open upward; dense bubbles surge upward inside amber liquid.",
+        "motion_prompt_en": "Gold cap pops open upward; dense bubbles surge upward inside amber liquid."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "2.43-15.23",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_002.jpg: sealed upright SVG bottle zooms smoothly inward and populates with tiny blue-and-black triatomic CO2 gas molecules under high pressure before unsealing.",
+        "Confirmed directly in video-engine/src/projects/014-soda/Film.tsx: procedural SVG molecular symbols and scale transform (not ai_video)."
+      ],
+      "description": "Upright sealed soda bottle scales up symmetrically as linear triatomic carbon dioxide molecules tumble and circulate inside the liquid under pressure, then settles back to normal scale as the cap flies off again to bridge into the microscopic wall cutaway.",
+      "narrative": {
+        "role": "info",
+        "point": "Reveal that dissolved gas molecules were already packed inside the sealed high-pressure bottle before it ever opened."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Clean 2D vector upright amber glass bottle with sealed gold cap filled with tiny black-and-cyan linear triatomic molecules.",
+        "video_prompt": "Camera smoothly scales in on sealed bottle while dissolved molecules oscillate under pressure, then pulls back as cap lifts off.",
+        "video_prompt_en": "Camera smoothly scales in on sealed bottle while dissolved molecules oscillate under pressure, then pulls back as cap lifts off.",
+        "motion_prompt": "Zoom in on bottle body, gas molecules drift under pressure, zoom out and pop cap open.",
+        "motion_prompt_en": "Zoom in on bottle body, gas molecules drift under pressure, zoom out and pop cap open."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "15.23-23.87",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_003.jpg: ultra-clean microscopic SVG cross-section of cyan bottle wall containing a sharp triangular wall scratch pocket where tiny CO2 molecules converge and inflate a spherical amber bubble.",
+        "Confirmed in Film.tsx: vector gradient bottle wall and circle bubble growth."
+      ],
+      "description": "Microscopic side view of the cyan glass bottle inner wall showing a tiny triangular surface scratch on the left. Surrounding carbon dioxide molecules stream toward the pocket and diffuse across its interface, steadily inflating a translucent golden gas bubble until a pinched neck forms as it breaks free.",
+      "narrative": {
+        "role": "proof",
+        "point": "Show the microscopic nucleation mechanism: tiny scratches trap gas pockets that grow by absorbing dissolved CO2 until buoyancy detaches them."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Macro 2D vector cutaway: vertical cyan glass wall with small V-shaped scratch on left bordering glowing amber liquid dotted with linear triatomic gas molecules.",
+        "video_prompt": "Gas molecules drift into the wall scratch pocket, swelling a spherical highlighted bubble until a surface tension neck pinches off.",
+        "video_prompt_en": "Gas molecules drift into the wall scratch pocket, swelling a spherical highlighted bubble until a surface tension neck pinches off.",
+        "motion_prompt": "Molecules enter wall pit, bubble radius expands rapidly, neck detaches from cyan glass wall.",
+        "motion_prompt_en": "Molecules enter wall pit, bubble radius expands rapidly, neck detaches from cyan glass wall."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "23.87-26.73",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_004.jpg: vector meniscus wave surface at top of liquid, rising spherical SVG bubble pinching cleanly off the wall, then popping into radial droplets."
+      ],
+      "description": "Detached amber gas bubble pinches away cleanly from the wall scratch, floats upward through the amber column toward the gently undulating liquid surface meniscus, and pops upon reaching the top into a burst of golden micro-droplets.",
+      "narrative": {
+        "role": "info",
+        "point": "Trace the detached bubble rising rapidly to the liquid meniscus and bursting to release gas."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector liquid column cutaway showing glowing round bubble beneath an undulating surface meniscus against a dark navy headspace.",
+        "video_prompt": "Bubble pinches off wall, glides upward to the wavy meniscus surface, and bursts into crisp circular droplets.",
+        "video_prompt_en": "Bubble pinches off wall, glides upward to the wavy meniscus surface, and bursts into crisp circular droplets.",
+        "motion_prompt": "Neck snaps free, bubble ascends to top liquid line, pops into scatter dots.",
+        "motion_prompt_en": "Neck snaps free, bubble ascends to top liquid line, pops into scatter dots."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "26.73-29.77",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_005.jpg: wide return to the exact SVG bottle rig from shot_001 with denser rising bubble streams and hovering gold cap."
+      ],
+      "description": "Cuts back out to the upright opened soda bottle with hundreds of vector bubbles scaling upward from dozens of wall nucleation points simultaneously and spraying above the open rim to explain 'Multiply that by thousands, and you get your fizz.'",
+      "narrative": {
+        "role": "payoff",
+        "point": "Scale the single microscopic nucleation site back to the whole bottle to explain the massive fizz stream."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector open amber soda bottle packed with dense rising translucent bubbles and floating gold cap above neck on dark teal grid backdrop.",
+        "video_prompt": "Dense columns of bubbles rise rapidly throughout the open bottle and stream out of the top rim.",
+        "video_prompt_en": "Dense columns of bubbles rise rapidly throughout the open bottle and stream out of the top rim.",
+        "motion_prompt": "Multiple bubble columns stream upward continuously out of open bottle mouth.",
+        "motion_prompt_en": "Multiple bubble columns stream upward continuously out of open bottle mouth."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "29.77-35.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_006.jpg: procedural 6-square vector chocolate bar tilting with animated rounded drip lobes melting downward + StudioMaster Engagement Subscribe overlay card."
+      ],
+      "description": "Transition teaser to the next episode showing a tilted six-square milk chocolate bar melting smoothly at its lower edge over an elliptical puddle while the white UnknownEnergy Like/Subscribe/Bell engagement pill animates in below during 'Next, why does chocolate melt in your mouth?'",
+      "narrative": {
+        "role": "cta",
+        "point": "Prompt channel subscription while previewing the next everyday science topic (chocolate melting temperature)."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector tilted glossy milk chocolate bar melting into smooth rounded droplets on dark teal grid backdrop above white Subscribe card.",
+        "video_prompt": "Lower chocolate squares soften into rounded drip lobes over a spreading shadow puddle as white Subscribe card appears.",
+        "video_prompt_en": "Lower chocolate squares soften into rounded drip lobes over a spreading shadow puddle as white Subscribe card appears.",
+        "motion_prompt": "Chocolate drip lobes swell downward over puddle; engagement pill pops up.",
+        "motion_prompt_en": "Chocolate drip lobes swell downward over puddle; engagement pill pops up."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D vector canvas (1080x1920) stepping between macro bottle scale, pressurized interior, wall-scratch micro-view, and return bottle payoff.",
+      "gear_guess": "Remotion programmatic React/SVG engine (Film.tsx)."
+    },
+    "lighting": {
+      "lighting_overall": "Illuminated amber core gradient inside dark glass container contrasting cool teal coordinate-grid studio atmosphere."
+    },
+    "grade": {
+      "grade_overall": "Warm honey-amber carbonation glowing against deep cyan-slate lab backdrops."
+    },
+    "editing": {
+      "editing": "Cause-and-effect escalation from pop hook -> pressurized trapped gas -> wall scratch nucleation -> bubble detachment/rise -> multiplied whole-bottle fizz -> next-episode chocolate bridge."
+    },
+    "format": {
+      "format": "Vertical 1080x1920 30fps Remotion edutainment Short."
+    }
+  },
+  "story": {
+    "summary": "Explains how cracking a soda cap drops pressure so invisible carbon dioxide rushes into microscopic glass scratches, pinching off thousands of rising bubbles.",
+    "hook": "0.0-2.4s opens immediately with a tilting soda bottle popping its ribbed gold cap as amber fizz erupts before finishing 'Why does soda fizz the second you open it?'",
+    "highlights": [
+      "Seamless scale bridge (15.2-26.7s): zooms right onto one microscopic triangular bottle-wall scratch to make gas diffusion and surface-tension neck pinch-off crystal clear.",
+      "Single-site to whole-bottle payoff (26.7-29.8s): returns immediately to the exact same bottle rig with thousands of rising bubbles so the viewer maps micro physics back to everyday reality."
+    ]
+  },
+  "cast": {
+    "style": "Dimensional 2D SVG vector studio style: crisp rounded glass rim strokes, warm central subsurface amber gradients, spherical radial highlight bubbles, and kinetic amber-highlight caption pills.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Dark teal coordinate lab backdrop",
+        "when": "Macro bottle & bridge",
+        "look": "Subtle teal bokeh circles and faint geometric coordinate grid lines over deep marine gradient with horizontal shelf line.",
+        "shots": [
+          1,
+          2,
+          5,
+          6
+        ]
+      },
+      {
+        "id": "S2",
+        "where": "Microscopic glass wall boundary",
+        "when": "Nucleation cutaway",
+        "look": "Vertical cyan glass wall with single sharp triangular scratch adjacent to warm amber carbonated liquid.",
+        "shots": [
+          3,
+          4
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Amber soda bottle & ribbed gold cap",
+        "note": "Primary macro container prop establishing sealed vs unsealed pressure and multiplied fizz.",
+        "shots": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "name": "CO2 triatomic molecules & nucleation bubble",
+        "note": "Tiny black-and-blue linear 3-sphere molecules converging into a shiny golden spherical bubble on a wall scratch.",
+        "shots": [
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "Melting chocolate bar teaser",
+        "note": "6-square segmented chocolate prop bridging into episode 015.",
+        "shots": [
+          6
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill overlay"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": true,
+        "what": "End-screen UnknownEnergy Subscribe CTA white card"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

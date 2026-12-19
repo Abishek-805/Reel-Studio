@@ -1,0 +1,100 @@
+[
+  {
+    "action": "An ice cube tilts in ruby tea. Rack focus to one colourless bead bending a stripe of window light on the outside.",
+    "accentFrame": 85,
+    "accentWord": "clear",
+    "alignedFrames": [
+      0,
+      116
+    ],
+    "words": [
+      0,
+      11
+    ],
+    "sound": "ice clink."
+  },
+  {
+    "action": "A folded towel drags the beads sideways. Leave a clean crescent beside the lemon slice.",
+    "accentFrame": 142,
+    "accentWord": "wipe",
+    "alignedFrames": [
+      116,
+      188
+    ],
+    "words": [
+      11,
+      20
+    ],
+    "sound": "cloth swipe."
+  },
+  {
+    "action": "Time lapse. A moving window shadow marks elapsed time as pinpricks grow in that same crescent.",
+    "accentFrame": 222,
+    "accentWord": "back",
+    "alignedFrames": [
+      188,
+      249
+    ],
+    "words": [
+      20,
+      26
+    ],
+    "sound": "two soft ticks."
+  },
+  {
+    "action": "Orbit to a side view. Keep the glass edge continuous and follow three gold markers from the room side.",
+    "accentFrame": 275,
+    "accentWord": "air",
+    "alignedFrames": [
+      249,
+      298
+    ],
+    "words": [
+      26,
+      32
+    ],
+    "sound": "light sweep."
+  },
+  {
+    "action": "Push toward one marker until the outside wall fills the left of frame. The remaining markers drift freely on the right.",
+    "accentFrame": 304,
+    "accentWord": "invisible",
+    "alignedFrames": [
+      298,
+      392
+    ],
+    "words": [
+      32,
+      39
+    ],
+    "sound": "quiet room."
+  },
+  {
+    "action": "The markers bunch against the outer wall and resolve into a rounded droplet. Pull back to restore the red drink behind it.",
+    "accentFrame": 524,
+    "accentWord": "liquid",
+    "alignedFrames": [
+      392,
+      553
+    ],
+    "words": [
+      39,
+      58
+    ],
+    "sound": "delicate ping."
+  },
+  {
+    "action": "Two drops touch, snap into one, stretch under gravity and slide past the lemon to the coaster.",
+    "accentFrame": 560,
+    "accentWord": "condensation",
+    "alignedFrames": [
+      553,
+      713
+    ],
+    "words": [
+      58,
+      72
+    ],
+    "sound": "one soft drip."
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Macro on a glistening tongue. A red crystal jolts. Hold the jaw still and let a tiny chip rotate away.",
+    "accentFrame": 47,
+    "accentWord": "pop",
+    "alignedFrames": [
+      0,
+      109
+    ],
+    "words": [
+      0,
+      9
+    ],
+    "sound": "one crisp pop just after Listen."
+  },
+  {
+    "action": "Move into a faceted shard. Peel away the front facet as an illustrative cutaway to reveal three unequal pockets.",
+    "accentFrame": 175,
+    "accentWord": "pockets",
+    "alignedFrames": [
+      109,
+      257
+    ],
+    "words": [
+      9,
+      22
+    ],
+    "sound": "glass shimmer."
+  },
+  {
+    "action": "Close on the middle pocket. Show confined dots bouncing within its amber rim.",
+    "accentFrame": 344,
+    "accentWord": "pressure",
+    "alignedFrames": [
+      257,
+      364
+    ],
+    "words": [
+      22,
+      29
+    ],
+    "sound": "low pluck."
+  },
+  {
+    "action": "A wet edge creeps inward. Shrink the sugar wall continuously and leave the pockets in place.",
+    "accentFrame": 464,
+    "accentWord": "dissolves",
+    "alignedFrames": [
+      364,
+      556
+    ],
+    "words": [
+      29,
+      44
+    ],
+    "sound": "wet tick."
+  },
+  {
+    "action": "Stretch the thinnest wall, split it and release particles through the opening. Kick the shard back.",
+    "accentFrame": 633,
+    "accentWord": "bursts",
+    "alignedFrames": [
+      556,
+      673
+    ],
+    "words": [
+      44,
+      54
+    ],
+    "sound": "dry snap."
+  },
+  {
+    "action": "Widen. Rupture the remaining two pockets at separate times. Give the second a smaller recoil.",
+    "accentFrame": 721,
+    "accentWord": "another",
+    "alignedFrames": [
+      673,
+      751
+    ],
+    "words": [
+      54,
+      59
+    ],
+    "sound": "two staggered pops."
+  },
+  {
+    "action": "Return to the tongue. Let the last tiny shard rock to rest as the sound dies away.",
+    "accentFrame": 852,
+    "accentWord": "escape",
+    "alignedFrames": [
+      751,
+      876
+    ],
+    "words": [
+      59,
+      68
+    ],
+    "sound": "short crackle."
+  }
+]

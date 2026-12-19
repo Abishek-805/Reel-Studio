@@ -1,0 +1,5 @@
+# 021-mint revision 2 | Owner review pending
+
+Frames 36 and 124 use a detailed serrated silhouette, warm directional kitchen light, a layered pot and a green vein reflection. Compared with 016 the same youthful head, hair, cheek shading and collar now appear at frame 162. The arm moves the stem from the fingers to the lip at 184. At 190 the tip is missing and by 212 the hand has withdrawn. The sequence uses a symbolic menthol marker and the same TRPM8 schematic for cooling and menthol, distinct from the chilli mechanism. It is not molecular geometry. Frame 695 returns to the boy and 770 to the leaf. The bite edge is clipped in one step. See the artwork experiment under art. The centre crops retain the title and blade.
+
+Proof stills and aligned frame samples are in compare.jpg and motion.jpg. motion.mp4 pairs the reference on the left with the revision on the right. The original AAC payloads match exactly. Look in the two QC records for the measurements. Listening, voice acting and final creative approval remain with the owner. No publication.

@@ -1,0 +1,14 @@
+{
+  "script_hash": "c602ee20ac1a221d9629f28e78a6a18f3924408b2cee14f5b5b81fda6a94a88a",
+  "alternate": "How can gum lose its taste without disappearing? Sugar washes out in your saliva. The chewy base stays together. Its stretchy polymers give you something to chew long after the sweetness fades.",
+  "decision": "Show two ingredients behaving differently and test the base by pulling it.",
+  "answers": {
+    "opening": "Why does gum lose its flavor? And why doesn't the gum itself disappear?",
+    "subject": "Pink stick of chewing gum",
+    "flow": "Chew, dissolve, stretch, recoil",
+    "terms": "Polymer means a long molecular chain",
+    "time": "One full stretch and release",
+    "continuity": "Amber sugar, pink base",
+    "answer": "Water leaves the base intact"
+  }
+}

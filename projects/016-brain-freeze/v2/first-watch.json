@@ -1,0 +1,14 @@
+{
+  "script_hash": "c974a7ea8884486e16a8ea865561c9ad0fe3415e756bbe131b9e44816a7f7803",
+  "alternate": "You bite into ice cream. So why does your forehead hurt? The cold hits the roof of your mouth. But your brain isn't freezing. Here's one way scientists think it happens. A nerve carries signals from the roof of your mouth. Another branch of that same nerve serves your forehead. Your brain can mix up where the pain is coming from. That's called referred pain. The cold is in your mouth, but you feel the ache up here. Next, what makes bread rise?\n",
+  "decision": "Start with the sudden ache and bring the question back with the blame line.",
+  "answers": {
+    "opening": "One big spoonful of ice cream, and suddenly your forehead hurts.",
+    "subject": "Ice cream and face",
+    "terms": "Explain displacement before naming referred pain",
+    "flow": "Bite, palate, branches, forehead",
+    "time": "Follow two branches separately",
+    "continuity": "Blue cold and amber pain",
+    "answer": "So your mouth gets cold, and your forehead gets the blame."
+  }
+}

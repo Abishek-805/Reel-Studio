@@ -1,0 +1,52 @@
+{
+  "project_id": "011",
+  "topic": "Why Do Onions Make You Cry?",
+  "status": "Awaiting approval",
+  "version": "v1",
+  "fps": 30,
+  "duration_s": 38,
+  "composition_id": "Onion004",
+  "script_hash": "f5669fefaeb85006c61217e7225590cce601cead143b9c478c77412993e22499",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "210e070df77f8392e79b2aebb06b56a49e9362baabe691fd1e9b03ea11ec7e40",
+  "cache_key": "cde0f0ca1e27542ab6bacff1cd8c95b5099578aa046f7ac5033174ad4c63b8bc",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "artifact_paths": {
+    "mix": "video-engine/public/onion-v1/youtube.wav",
+    "dry": "projects/011-onion-tears/audio/dry.wav",
+    "raw": "projects/011-onion-tears/audio/raw.json",
+    "video": "projects/011-onion-tears/renders/YouTube.mp4",
+    "captions": "projects/011-onion-tears/renders/YouTube.srt",
+    "publishing": "projects/011-onion-tears/renders/publishing.md",
+    "thumbnail": "projects/011-onion-tears/renders/thumbnail-youtube.png",
+    "cover": "projects/011-onion-tears/renders/cover-vertical.png",
+    "instagram_cover": "projects/011-onion-tears/renders/cover-instagram-safe.png",
+    "follow": "projects\\011-onion-tears\\renders\\Follow.mp4",
+    "followCaptions": "projects\\011-onion-tears\\renders\\Follow.srt",
+    "review": "projects\\011-onion-tears\\renders\\quality-report.md"
+  },
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/011-onion-tears/storyboard.json",
+      "hash": "b79e7d109c3ee5d4954602d0b47b01a0f907ae2ea6e1debc233dcdd39e42f823"
+    },
+    "render": {
+      "status": "pass",
+      "path": "projects/011-onion-tears/renders/YouTube.mp4",
+      "hash": "3e4ecc43b57c7eebfd52889b44281e86d72eb4c47eb6767bff0053aa4cc54073"
+    },
+    "artwork": {
+      "status": "pass",
+      "path": "C:/Users/ashek/Videos/Viral Reel Studio/projects/011-onion-tears/renders/thumbnail-youtube.png",
+      "hash": "21e0df398a17060405b1ab4df189a29be416bc14ef1b36ca7896e3c03ba837f3"
+    }
+  },
+  "warnings": [],
+  "render_inputs": "ed35d3c742fa2482411d074750775bca86b7f455f13e0001851a6f21d789f331",
+  "episode": "004"
+}

@@ -1,0 +1,149 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak naturally like a warm, curious friend beside a sunlit kitchen window, matching crisp conversational flow without theatrical shouting or exaggerated isolated words. Open with natural curiosity on Both desserts contain pineapple, ask So why does only one jiggle in a playful questioning tone highlighting the contrast softly, lean in like sharing a hidden discovery on Fresh pineapple hides an enzyme called bromelain, explain As gelatin cools, its protein chains normally form a network that traps water in one smooth connected breath, introduce a clear conversational shift on But as bromelain cuts those chains apart, leaving the mixture runny, deliver During canning, heat disables the enzyme confidently and straightforwardly without over-stressing heat, and land the whole final sentence And that's why canned pineapple gives you a wobbly dessert instead of a puddle with warm, slightly playful satisfaction cleanly connected from start to finish.",
+  "cues": [
+    {
+      "text": "Both desserts contain pineapple.",
+      "beat": "hook-observation",
+      "intent": "Open cleanly with relatable kitchen setup",
+      "emotion": "natural curious observation",
+      "energy": "warm conversational intrigue",
+      "pace": "natural flowing pace",
+      "rhythm": "smooth unforced observation",
+      "emphasize": [
+        "both",
+        "pineapple"
+      ],
+      "purpose": "Establish comparable desserts immediately while molds pour and release.",
+      "visual_sync": "Hands pour runny fresh batch and release firm canned dome onto stoneware plates",
+      "connection": "direct conversational eye contact",
+      "pause_after": 0.14,
+      "pause_note": "brief natural sentence beat",
+      "start_s": 0.0,
+      "end_s": 1.74
+    },
+    {
+      "text": "So why does only one jiggle?",
+      "beat": "hook-question",
+      "intent": "Pose the mystery playfully without shouting",
+      "emotion": "playful questioning curiosity",
+      "energy": "light lifted contrast",
+      "pace": "natural quizzical cadence",
+      "rhythm": "gentle questioning inflection across jiggle",
+      "emphasize": [
+        "only",
+        "jiggle"
+      ],
+      "purpose": "Spotlight solid wobble vs. liquid puddle contrast cleanly under 3 seconds.",
+      "visual_sync": "Tight 3/4 view highlights trembling dome beside flat runny mixture",
+      "connection": "inviting viewer to wonder why",
+      "pause_after": 0.24,
+      "pause_note": "clean turn before diving inside the fruit",
+      "start_s": 2.6,
+      "end_s": 4.12
+    },
+    {
+      "text": "Fresh pineapple hides an enzyme called bromelain.",
+      "beat": "discovery",
+      "intent": "Reveal the culprit smoothly like a kitchen secret",
+      "emotion": "hidden-discovery intrigue",
+      "energy": "warm focused reveal",
+      "pace": "natural steady articulation",
+      "rhythm": "clear connected discovery",
+      "emphasize": [
+        "hides",
+        "bromelain"
+      ],
+      "purpose": "Transition from recognizable cut fresh pineapple texture into globular bromelain enzyme.",
+      "visual_sync": "Camera moves onto cut pineapple section and dives through golden fibers to Bromelain",
+      "connection": "leaning in to share a clue",
+      "pause_after": 0.22,
+      "pause_note": "brief beat as protein chains enter view",
+      "start_s": 4.68,
+      "end_s": 7.22
+    },
+    {
+      "text": "As gelatin cools, its protein chains normally form a network that traps water.",
+      "beat": "mechanism-normal",
+      "intent": "Establish how intact gel setting works clearly",
+      "emotion": "connected explanatory calm",
+      "energy": "clear conversational warmth",
+      "pace": "connected unhurried flow",
+      "rhythm": "even multi-clause explanation",
+      "emphasize": [
+        "network",
+        "traps",
+        "water"
+      ],
+      "purpose": "Demonstrate normal long strands cross-linking to enclose water pockets upon cooling.",
+      "visual_sync": "Flexible gelatin strands cross-link around luminous water pockets",
+      "connection": "clear visual friend",
+      "pause_after": 0.24,
+      "pause_note": "slight space before contrast shift on But",
+      "start_s": 7.68,
+      "end_s": 12.64
+    },
+    {
+      "text": "But bromelain cuts those chains apart, leaving the mixture runny.",
+      "beat": "mechanism-cleavage",
+      "intent": "Pivot decisively onto enzymatic cleavage and failed gel",
+      "emotion": "meaningful conversational turn and recognition",
+      "energy": "engaged clarity on But and cuts",
+      "pace": "balanced cause-and-effect cadence",
+      "rhythm": "tonal pivot on But synced to cleavage",
+      "emphasize": [
+        "but",
+        "cuts",
+        "runny"
+      ],
+      "purpose": "Synchronize enzyme cleavage directly with cuts and show broken fragments drifting loose.",
+      "visual_sync": "Bromelain binds chain and cleaves on cuts; network collapses beside liquid compare",
+      "connection": "aha cause-and-effect explanation",
+      "pause_after": 0.24,
+      "pause_note": "breath before canning rescue beat",
+      "start_s": 13.08,
+      "end_s": 16.98
+    },
+    {
+      "text": "During canning, heat disables the enzyme.",
+      "beat": "twist-canning",
+      "intent": "State the thermal inactivation fix plainly and confidently",
+      "emotion": "confident straightforward explanation",
+      "energy": "composed clear assurance",
+      "pace": "natural unforced delivery",
+      "rhythm": "even declarative phrasing without excessive heat spike",
+      "emphasize": [
+        "canning",
+        "disables"
+      ],
+      "purpose": "Show gentle canning warmth unfolding the enzyme cleft so chains stay uncut.",
+      "visual_sync": "Steam-warmed canned pineapple transitions to relaxed unfolded enzyme as strand stays whole",
+      "connection": "assured matter-of-fact answer",
+      "pause_after": 0.22,
+      "pause_note": "smooth hinge back to twin kitchen plates",
+      "start_s": 17.4,
+      "end_s": 19.74
+    },
+    {
+      "text": "And that's why canned pineapple gives you a wobbly dessert instead of a puddle!",
+      "beat": "payoff",
+      "intent": "Tie mechanism smoothly back to the opening visual contrast",
+      "emotion": "warm, slightly playful satisfaction",
+      "energy": "warm cohesive resolution",
+      "pace": "flowing full-sentence smile",
+      "rhythm": "naturally connected landing through wobbly dessert and puddle",
+      "emphasize": [
+        "canned",
+        "wobbly",
+        "puddle"
+      ],
+      "purpose": "Wobble the canned dome on wobbly dessert and frame fresh puddle on instead of a puddle.",
+      "visual_sync": "Returned 3/4 view highlights wobbling Canned dome then Fresh puddle cleanly",
+      "connection": "warm closing bridge into retained subscribe card",
+      "pause_after": 0.0,
+      "pause_note": "clean natural settling into engagement card",
+      "start_s": 20.14,
+      "end_s": 24.18
+    }
+  ]
+}

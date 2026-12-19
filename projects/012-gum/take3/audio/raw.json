@@ -1,0 +1,1649 @@
+{
+  "language": "en",
+  "duration": 30.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.02,
+      "text": "Why doesn't gum dissolve? And",
+      "words": [
+        {
+          "word": "Why",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.689
+        },
+        {
+          "word": "doesn't",
+          "start": 0.2,
+          "end": 0.5,
+          "probability": 0.9663
+        },
+        {
+          "word": "gum",
+          "start": 0.5,
+          "end": 0.7,
+          "probability": 0.9912
+        },
+        {
+          "word": "dissolve?",
+          "start": 0.7,
+          "end": 1.16,
+          "probability": 0.9971
+        },
+        {
+          "word": "And",
+          "start": 1.84,
+          "end": 2.02,
+          "probability": 0.9653
+        }
+      ]
+    },
+    {
+      "start": 2.02,
+      "end": 3.04,
+      "text": "where does all that sweetness",
+      "words": [
+        {
+          "word": "where",
+          "start": 2.02,
+          "end": 2.2,
+          "probability": 0.9868
+        },
+        {
+          "word": "does",
+          "start": 2.2,
+          "end": 2.38,
+          "probability": 0.9902
+        },
+        {
+          "word": "all",
+          "start": 2.38,
+          "end": 2.52,
+          "probability": 0.9946
+        },
+        {
+          "word": "that",
+          "start": 2.52,
+          "end": 2.7,
+          "probability": 0.9736
+        },
+        {
+          "word": "sweetness",
+          "start": 2.7,
+          "end": 3.04,
+          "probability": 0.9951
+        }
+      ]
+    },
+    {
+      "start": 3.04,
+      "end": 4.86,
+      "text": "go? Take a look inside",
+      "words": [
+        {
+          "word": "go?",
+          "start": 3.04,
+          "end": 3.48,
+          "probability": 0.9985
+        },
+        {
+          "word": "Take",
+          "start": 4.08,
+          "end": 4.24,
+          "probability": 0.9902
+        },
+        {
+          "word": "a",
+          "start": 4.24,
+          "end": 4.42,
+          "probability": 0.9976
+        },
+        {
+          "word": "look",
+          "start": 4.42,
+          "end": 4.54,
+          "probability": 0.998
+        },
+        {
+          "word": "inside",
+          "start": 4.54,
+          "end": 4.86,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 4.86,
+      "end": 6.28,
+      "text": "a piece of sugary gum.",
+      "words": [
+        {
+          "word": "a",
+          "start": 4.86,
+          "end": 5.18,
+          "probability": 0.9302
+        },
+        {
+          "word": "piece",
+          "start": 5.18,
+          "end": 5.32,
+          "probability": 0.9966
+        },
+        {
+          "word": "of",
+          "start": 5.32,
+          "end": 5.56,
+          "probability": 0.9985
+        },
+        {
+          "word": "sugary",
+          "start": 5.56,
+          "end": 5.86,
+          "probability": 0.9958
+        },
+        {
+          "word": "gum.",
+          "start": 5.86,
+          "end": 6.28,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 6.88,
+      "end": 8.12,
+      "text": "See those little grains of",
+      "words": [
+        {
+          "word": "See",
+          "start": 6.88,
+          "end": 7.08,
+          "probability": 0.9961
+        },
+        {
+          "word": "those",
+          "start": 7.08,
+          "end": 7.26,
+          "probability": 0.9961
+        },
+        {
+          "word": "little",
+          "start": 7.26,
+          "end": 7.54,
+          "probability": 0.9966
+        },
+        {
+          "word": "grains",
+          "start": 7.54,
+          "end": 7.86,
+          "probability": 0.998
+        },
+        {
+          "word": "of",
+          "start": 7.86,
+          "end": 8.12,
+          "probability": 0.9995
+        }
+      ]
+    },
+    {
+      "start": 8.12,
+      "end": 10.0,
+      "text": "sugar? As you chew, your",
+      "words": [
+        {
+          "word": "sugar?",
+          "start": 8.12,
+          "end": 8.4,
+          "probability": 0.999
+        },
+        {
+          "word": "As",
+          "start": 8.78,
+          "end": 8.98,
+          "probability": 0.9941
+        },
+        {
+          "word": "you",
+          "start": 8.98,
+          "end": 9.16,
+          "probability": 0.9976
+        },
+        {
+          "word": "chew,",
+          "start": 9.16,
+          "end": 9.44,
+          "probability": 0.9995
+        },
+        {
+          "word": "your",
+          "start": 9.8,
+          "end": 10.0,
+          "probability": 0.9814
+        }
+      ]
+    },
+    {
+      "start": 10.0,
+      "end": 12.4,
+      "text": "saliva dissolves the sugar. That's",
+      "words": [
+        {
+          "word": "saliva",
+          "start": 10.0,
+          "end": 10.4,
+          "probability": 0.9985
+        },
+        {
+          "word": "dissolves",
+          "start": 10.4,
+          "end": 11.02,
+          "probability": 0.9973
+        },
+        {
+          "word": "the",
+          "start": 11.02,
+          "end": 11.26,
+          "probability": 0.998
+        },
+        {
+          "word": "sugar.",
+          "start": 11.26,
+          "end": 11.56,
+          "probability": 0.999
+        },
+        {
+          "word": "That's",
+          "start": 12.1,
+          "end": 12.4,
+          "probability": 0.9827
+        }
+      ]
+    },
+    {
+      "start": 12.4,
+      "end": 13.56,
+      "text": "what makes it taste sweet.",
+      "words": [
+        {
+          "word": "what",
+          "start": 12.4,
+          "end": 12.5,
+          "probability": 0.999
+        },
+        {
+          "word": "makes",
+          "start": 12.5,
+          "end": 12.7,
+          "probability": 0.9961
+        },
+        {
+          "word": "it",
+          "start": 12.7,
+          "end": 12.9,
+          "probability": 0.9795
+        },
+        {
+          "word": "taste",
+          "start": 12.9,
+          "end": 13.12,
+          "probability": 0.9771
+        },
+        {
+          "word": "sweet.",
+          "start": 13.12,
+          "end": 13.56,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 14.02,
+      "end": 15.12,
+      "text": "But the chewy part is",
+      "words": [
+        {
+          "word": "But",
+          "start": 14.02,
+          "end": 14.2,
+          "probability": 0.9961
+        },
+        {
+          "word": "the",
+          "start": 14.2,
+          "end": 14.34,
+          "probability": 0.9878
+        },
+        {
+          "word": "chewy",
+          "start": 14.34,
+          "end": 14.6,
+          "probability": 0.9902
+        },
+        {
+          "word": "part",
+          "start": 14.6,
+          "end": 14.9,
+          "probability": 0.999
+        },
+        {
+          "word": "is",
+          "start": 14.9,
+          "end": 15.12,
+          "probability": 0.9946
+        }
+      ]
+    },
+    {
+      "start": 15.12,
+      "end": 17.24,
+      "text": "something called gum base. It",
+      "words": [
+        {
+          "word": "something",
+          "start": 15.12,
+          "end": 15.32,
+          "probability": 0.9941
+        },
+        {
+          "word": "called",
+          "start": 15.32,
+          "end": 15.68,
+          "probability": 0.9976
+        },
+        {
+          "word": "gum",
+          "start": 15.68,
+          "end": 16.08,
+          "probability": 0.96
+        },
+        {
+          "word": "base.",
+          "start": 16.08,
+          "end": 16.4,
+          "probability": 0.9556
+        },
+        {
+          "word": "It",
+          "start": 17.02,
+          "end": 17.24,
+          "probability": 0.9971
+        }
+      ]
+    },
+    {
+      "start": 17.24,
+      "end": 19.44,
+      "text": "doesn't dissolve in water. Inside",
+      "words": [
+        {
+          "word": "doesn't",
+          "start": 17.24,
+          "end": 17.52,
+          "probability": 0.9973
+        },
+        {
+          "word": "dissolve",
+          "start": 17.52,
+          "end": 17.84,
+          "probability": 0.999
+        },
+        {
+          "word": "in",
+          "start": 17.84,
+          "end": 18.06,
+          "probability": 0.9985
+        },
+        {
+          "word": "water.",
+          "start": 18.06,
+          "end": 18.34,
+          "probability": 0.9985
+        },
+        {
+          "word": "Inside",
+          "start": 19.04,
+          "end": 19.44,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 19.44,
+      "end": 21.56,
+      "text": "are long, tangled chains called",
+      "words": [
+        {
+          "word": "are",
+          "start": 19.44,
+          "end": 19.74,
+          "probability": 0.9644
+        },
+        {
+          "word": "long,",
+          "start": 19.74,
+          "end": 20.08,
+          "probability": 0.9956
+        },
+        {
+          "word": "tangled",
+          "start": 20.08,
+          "end": 20.56,
+          "probability": 0.6772
+        },
+        {
+          "word": "chains",
+          "start": 20.56,
+          "end": 21.1,
+          "probability": 0.9966
+        },
+        {
+          "word": "called",
+          "start": 21.1,
+          "end": 21.56,
+          "probability": 0.9639
+        }
+      ]
+    },
+    {
+      "start": 21.56,
+      "end": 23.54,
+      "text": "polymers. They stretch as you",
+      "words": [
+        {
+          "word": "polymers.",
+          "start": 21.56,
+          "end": 22.18,
+          "probability": 0.9893
+        },
+        {
+          "word": "They",
+          "start": 22.7,
+          "end": 22.92,
+          "probability": 0.9951
+        },
+        {
+          "word": "stretch",
+          "start": 22.92,
+          "end": 23.2,
+          "probability": 0.9971
+        },
+        {
+          "word": "as",
+          "start": 23.2,
+          "end": 23.4,
+          "probability": 0.9966
+        },
+        {
+          "word": "you",
+          "start": 23.4,
+          "end": 23.54,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 23.54,
+      "end": 25.06,
+      "text": "pull, and curl back up",
+      "words": [
+        {
+          "word": "pull,",
+          "start": 23.54,
+          "end": 23.8,
+          "probability": 0.9985
+        },
+        {
+          "word": "and",
+          "start": 23.8,
+          "end": 24.36,
+          "probability": 0.749
+        },
+        {
+          "word": "curl",
+          "start": 24.36,
+          "end": 24.64,
+          "probability": 0.9976
+        },
+        {
+          "word": "back",
+          "start": 24.64,
+          "end": 24.86,
+          "probability": 0.9985
+        },
+        {
+          "word": "up",
+          "start": 24.86,
+          "end": 25.06,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 25.06,
+      "end": 26.78,
+      "text": "when you let go. That's",
+      "words": [
+        {
+          "word": "when",
+          "start": 25.06,
+          "end": 25.22,
+          "probability": 0.9946
+        },
+        {
+          "word": "you",
+          "start": 25.22,
+          "end": 25.36,
+          "probability": 0.9985
+        },
+        {
+          "word": "let",
+          "start": 25.36,
+          "end": 25.5,
+          "probability": 0.9985
+        },
+        {
+          "word": "go.",
+          "start": 25.5,
+          "end": 25.8,
+          "probability": 0.9995
+        },
+        {
+          "word": "That's",
+          "start": 25.8,
+          "end": 26.78,
+          "probability": 0.6814
+        }
+      ]
+    },
+    {
+      "start": 26.78,
+      "end": 28.72,
+      "text": "why the sweetness disappears, but",
+      "words": [
+        {
+          "word": "why",
+          "start": 26.78,
+          "end": 26.92,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 26.92,
+          "end": 27.06,
+          "probability": 0.9863
+        },
+        {
+          "word": "sweetness",
+          "start": 27.06,
+          "end": 27.4,
+          "probability": 0.9922
+        },
+        {
+          "word": "disappears,",
+          "start": 27.4,
+          "end": 28.0,
+          "probability": 0.9961
+        },
+        {
+          "word": "but",
+          "start": 28.6,
+          "end": 28.72,
+          "probability": 0.9888
+        }
+      ]
+    },
+    {
+      "start": 28.72,
+      "end": 29.72,
+      "text": "the gum sticks around.",
+      "words": [
+        {
+          "word": "the",
+          "start": 28.72,
+          "end": 28.84,
+          "probability": 0.9878
+        },
+        {
+          "word": "gum",
+          "start": 28.84,
+          "end": 29.02,
+          "probability": 0.9937
+        },
+        {
+          "word": "sticks",
+          "start": 29.02,
+          "end": 29.32,
+          "probability": 0.9966
+        },
+        {
+          "word": "around.",
+          "start": 29.32,
+          "end": 29.72,
+          "probability": 0.998
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.689
+    },
+    {
+      "word": "doesn't",
+      "start": 0.2,
+      "end": 0.5,
+      "probability": 0.9663
+    },
+    {
+      "word": "gum",
+      "start": 0.5,
+      "end": 0.7,
+      "probability": 0.9912
+    },
+    {
+      "word": "dissolve?",
+      "start": 0.7,
+      "end": 1.16,
+      "probability": 0.9971
+    },
+    {
+      "word": "And",
+      "start": 1.84,
+      "end": 2.02,
+      "probability": 0.9653
+    },
+    {
+      "word": "where",
+      "start": 2.02,
+      "end": 2.2,
+      "probability": 0.9868
+    },
+    {
+      "word": "does",
+      "start": 2.2,
+      "end": 2.38,
+      "probability": 0.9902
+    },
+    {
+      "word": "all",
+      "start": 2.38,
+      "end": 2.52,
+      "probability": 0.9946
+    },
+    {
+      "word": "that",
+      "start": 2.52,
+      "end": 2.7,
+      "probability": 0.9736
+    },
+    {
+      "word": "sweetness",
+      "start": 2.7,
+      "end": 3.04,
+      "probability": 0.9951
+    },
+    {
+      "word": "go?",
+      "start": 3.04,
+      "end": 3.48,
+      "probability": 0.9985
+    },
+    {
+      "word": "Take",
+      "start": 4.08,
+      "end": 4.24,
+      "probability": 0.9902
+    },
+    {
+      "word": "a",
+      "start": 4.24,
+      "end": 4.42,
+      "probability": 0.9976
+    },
+    {
+      "word": "look",
+      "start": 4.42,
+      "end": 4.54,
+      "probability": 0.998
+    },
+    {
+      "word": "inside",
+      "start": 4.54,
+      "end": 4.86,
+      "probability": 0.9966
+    },
+    {
+      "word": "a",
+      "start": 4.86,
+      "end": 5.18,
+      "probability": 0.9302
+    },
+    {
+      "word": "piece",
+      "start": 5.18,
+      "end": 5.32,
+      "probability": 0.9966
+    },
+    {
+      "word": "of",
+      "start": 5.32,
+      "end": 5.56,
+      "probability": 0.9985
+    },
+    {
+      "word": "sugary",
+      "start": 5.56,
+      "end": 5.86,
+      "probability": 0.9958
+    },
+    {
+      "word": "gum.",
+      "start": 5.86,
+      "end": 6.28,
+      "probability": 0.9985
+    },
+    {
+      "word": "See",
+      "start": 6.88,
+      "end": 7.08,
+      "probability": 0.9961
+    },
+    {
+      "word": "those",
+      "start": 7.08,
+      "end": 7.26,
+      "probability": 0.9961
+    },
+    {
+      "word": "little",
+      "start": 7.26,
+      "end": 7.54,
+      "probability": 0.9966
+    },
+    {
+      "word": "grains",
+      "start": 7.54,
+      "end": 7.86,
+      "probability": 0.998
+    },
+    {
+      "word": "of",
+      "start": 7.86,
+      "end": 8.12,
+      "probability": 0.9995
+    },
+    {
+      "word": "sugar?",
+      "start": 8.12,
+      "end": 8.4,
+      "probability": 0.999
+    },
+    {
+      "word": "As",
+      "start": 8.78,
+      "end": 8.98,
+      "probability": 0.9941
+    },
+    {
+      "word": "you",
+      "start": 8.98,
+      "end": 9.16,
+      "probability": 0.9976
+    },
+    {
+      "word": "chew,",
+      "start": 9.16,
+      "end": 9.44,
+      "probability": 0.9995
+    },
+    {
+      "word": "your",
+      "start": 9.8,
+      "end": 10.0,
+      "probability": 0.9814
+    },
+    {
+      "word": "saliva",
+      "start": 10.0,
+      "end": 10.4,
+      "probability": 0.9985
+    },
+    {
+      "word": "dissolves",
+      "start": 10.4,
+      "end": 11.02,
+      "probability": 0.9973
+    },
+    {
+      "word": "the",
+      "start": 11.02,
+      "end": 11.26,
+      "probability": 0.998
+    },
+    {
+      "word": "sugar.",
+      "start": 11.26,
+      "end": 11.56,
+      "probability": 0.999
+    },
+    {
+      "word": "That's",
+      "start": 12.1,
+      "end": 12.4,
+      "probability": 0.9827
+    },
+    {
+      "word": "what",
+      "start": 12.4,
+      "end": 12.5,
+      "probability": 0.999
+    },
+    {
+      "word": "makes",
+      "start": 12.5,
+      "end": 12.7,
+      "probability": 0.9961
+    },
+    {
+      "word": "it",
+      "start": 12.7,
+      "end": 12.9,
+      "probability": 0.9795
+    },
+    {
+      "word": "taste",
+      "start": 12.9,
+      "end": 13.12,
+      "probability": 0.9771
+    },
+    {
+      "word": "sweet.",
+      "start": 13.12,
+      "end": 13.56,
+      "probability": 0.9985
+    },
+    {
+      "word": "But",
+      "start": 14.02,
+      "end": 14.2,
+      "probability": 0.9961
+    },
+    {
+      "word": "the",
+      "start": 14.2,
+      "end": 14.34,
+      "probability": 0.9878
+    },
+    {
+      "word": "chewy",
+      "start": 14.34,
+      "end": 14.6,
+      "probability": 0.9902
+    },
+    {
+      "word": "part",
+      "start": 14.6,
+      "end": 14.9,
+      "probability": 0.999
+    },
+    {
+      "word": "is",
+      "start": 14.9,
+      "end": 15.12,
+      "probability": 0.9946
+    },
+    {
+      "word": "something",
+      "start": 15.12,
+      "end": 15.32,
+      "probability": 0.9941
+    },
+    {
+      "word": "called",
+      "start": 15.32,
+      "end": 15.68,
+      "probability": 0.9976
+    },
+    {
+      "word": "gum",
+      "start": 15.68,
+      "end": 16.08,
+      "probability": 0.96
+    },
+    {
+      "word": "base.",
+      "start": 16.08,
+      "end": 16.4,
+      "probability": 0.9556
+    },
+    {
+      "word": "It",
+      "start": 17.02,
+      "end": 17.24,
+      "probability": 0.9971
+    },
+    {
+      "word": "doesn't",
+      "start": 17.24,
+      "end": 17.52,
+      "probability": 0.9973
+    },
+    {
+      "word": "dissolve",
+      "start": 17.52,
+      "end": 17.84,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 17.84,
+      "end": 18.06,
+      "probability": 0.9985
+    },
+    {
+      "word": "water.",
+      "start": 18.06,
+      "end": 18.34,
+      "probability": 0.9985
+    },
+    {
+      "word": "Inside",
+      "start": 19.04,
+      "end": 19.44,
+      "probability": 0.9985
+    },
+    {
+      "word": "are",
+      "start": 19.44,
+      "end": 19.74,
+      "probability": 0.9644
+    },
+    {
+      "word": "long,",
+      "start": 19.74,
+      "end": 20.08,
+      "probability": 0.9956
+    },
+    {
+      "word": "tangled",
+      "start": 20.08,
+      "end": 20.56,
+      "probability": 0.6772
+    },
+    {
+      "word": "chains",
+      "start": 20.56,
+      "end": 21.1,
+      "probability": 0.9966
+    },
+    {
+      "word": "called",
+      "start": 21.1,
+      "end": 21.56,
+      "probability": 0.9639
+    },
+    {
+      "word": "polymers.",
+      "start": 21.56,
+      "end": 22.18,
+      "probability": 0.9893
+    },
+    {
+      "word": "They",
+      "start": 22.7,
+      "end": 22.92,
+      "probability": 0.9951
+    },
+    {
+      "word": "stretch",
+      "start": 22.92,
+      "end": 23.2,
+      "probability": 0.9971
+    },
+    {
+      "word": "as",
+      "start": 23.2,
+      "end": 23.4,
+      "probability": 0.9966
+    },
+    {
+      "word": "you",
+      "start": 23.4,
+      "end": 23.54,
+      "probability": 0.9985
+    },
+    {
+      "word": "pull,",
+      "start": 23.54,
+      "end": 23.8,
+      "probability": 0.9985
+    },
+    {
+      "word": "and",
+      "start": 23.8,
+      "end": 24.36,
+      "probability": 0.749
+    },
+    {
+      "word": "curl",
+      "start": 24.36,
+      "end": 24.64,
+      "probability": 0.9976
+    },
+    {
+      "word": "back",
+      "start": 24.64,
+      "end": 24.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "up",
+      "start": 24.86,
+      "end": 25.06,
+      "probability": 0.9976
+    },
+    {
+      "word": "when",
+      "start": 25.06,
+      "end": 25.22,
+      "probability": 0.9946
+    },
+    {
+      "word": "you",
+      "start": 25.22,
+      "end": 25.36,
+      "probability": 0.9985
+    },
+    {
+      "word": "let",
+      "start": 25.36,
+      "end": 25.5,
+      "probability": 0.9985
+    },
+    {
+      "word": "go.",
+      "start": 25.5,
+      "end": 25.8,
+      "probability": 0.9995
+    },
+    {
+      "word": "That's",
+      "start": 25.8,
+      "end": 26.78,
+      "probability": 0.6814
+    },
+    {
+      "word": "why",
+      "start": 26.78,
+      "end": 26.92,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 26.92,
+      "end": 27.06,
+      "probability": 0.9863
+    },
+    {
+      "word": "sweetness",
+      "start": 27.06,
+      "end": 27.4,
+      "probability": 0.9922
+    },
+    {
+      "word": "disappears,",
+      "start": 27.4,
+      "end": 28.0,
+      "probability": 0.9961
+    },
+    {
+      "word": "but",
+      "start": 28.6,
+      "end": 28.72,
+      "probability": 0.9888
+    },
+    {
+      "word": "the",
+      "start": 28.72,
+      "end": 28.84,
+      "probability": 0.9878
+    },
+    {
+      "word": "gum",
+      "start": 28.84,
+      "end": 29.02,
+      "probability": 0.9937
+    },
+    {
+      "word": "sticks",
+      "start": 29.02,
+      "end": 29.32,
+      "probability": 0.9966
+    },
+    {
+      "word": "around.",
+      "start": 29.32,
+      "end": 29.72,
+      "probability": 0.998
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "Why",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.689
+    },
+    {
+      "word": "doesn't",
+      "start": 0.2,
+      "end": 0.5,
+      "probability": 0.9663
+    },
+    {
+      "word": "gum",
+      "start": 0.5,
+      "end": 0.7,
+      "probability": 0.9912
+    },
+    {
+      "word": "dissolve?",
+      "start": 0.7,
+      "end": 1.16,
+      "probability": 0.9971
+    },
+    {
+      "word": "And",
+      "start": 1.84,
+      "end": 2.02,
+      "probability": 0.9653
+    },
+    {
+      "word": "where",
+      "start": 2.02,
+      "end": 2.2,
+      "probability": 0.9868
+    },
+    {
+      "word": "does",
+      "start": 2.2,
+      "end": 2.38,
+      "probability": 0.9902
+    },
+    {
+      "word": "all",
+      "start": 2.38,
+      "end": 2.52,
+      "probability": 0.9946
+    },
+    {
+      "word": "that",
+      "start": 2.52,
+      "end": 2.7,
+      "probability": 0.9736
+    },
+    {
+      "word": "sweetness",
+      "start": 2.7,
+      "end": 3.04,
+      "probability": 0.9951
+    },
+    {
+      "word": "go?",
+      "start": 3.04,
+      "end": 3.48,
+      "probability": 0.9985
+    },
+    {
+      "word": "Take",
+      "start": 4.08,
+      "end": 4.24,
+      "probability": 0.9902
+    },
+    {
+      "word": "a",
+      "start": 4.24,
+      "end": 4.42,
+      "probability": 0.9976
+    },
+    {
+      "word": "look",
+      "start": 4.42,
+      "end": 4.54,
+      "probability": 0.998
+    },
+    {
+      "word": "inside",
+      "start": 4.54,
+      "end": 4.86,
+      "probability": 0.9966
+    },
+    {
+      "word": "a",
+      "start": 4.86,
+      "end": 5.18,
+      "probability": 0.9302
+    },
+    {
+      "word": "piece",
+      "start": 5.18,
+      "end": 5.32,
+      "probability": 0.9966
+    },
+    {
+      "word": "of",
+      "start": 5.32,
+      "end": 5.56,
+      "probability": 0.9985
+    },
+    {
+      "word": "sugary",
+      "start": 5.56,
+      "end": 5.86,
+      "probability": 0.9958
+    },
+    {
+      "word": "gum.",
+      "start": 5.86,
+      "end": 6.28,
+      "probability": 0.9985
+    },
+    {
+      "word": "See",
+      "start": 6.88,
+      "end": 7.08,
+      "probability": 0.9961
+    },
+    {
+      "word": "those",
+      "start": 7.08,
+      "end": 7.26,
+      "probability": 0.9961
+    },
+    {
+      "word": "little",
+      "start": 7.26,
+      "end": 7.54,
+      "probability": 0.9966
+    },
+    {
+      "word": "grains",
+      "start": 7.54,
+      "end": 7.86,
+      "probability": 0.998
+    },
+    {
+      "word": "of",
+      "start": 7.86,
+      "end": 8.12,
+      "probability": 0.9995
+    },
+    {
+      "word": "sugar?",
+      "start": 8.12,
+      "end": 8.4,
+      "probability": 0.999
+    },
+    {
+      "word": "As",
+      "start": 8.78,
+      "end": 8.98,
+      "probability": 0.9941
+    },
+    {
+      "word": "you",
+      "start": 8.98,
+      "end": 9.16,
+      "probability": 0.9976
+    },
+    {
+      "word": "chew,",
+      "start": 9.16,
+      "end": 9.44,
+      "probability": 0.9995
+    },
+    {
+      "word": "your",
+      "start": 9.8,
+      "end": 10.0,
+      "probability": 0.9814
+    },
+    {
+      "word": "saliva",
+      "start": 10.0,
+      "end": 10.4,
+      "probability": 0.9985
+    },
+    {
+      "word": "dissolves",
+      "start": 10.4,
+      "end": 11.02,
+      "probability": 0.9973
+    },
+    {
+      "word": "the",
+      "start": 11.02,
+      "end": 11.26,
+      "probability": 0.998
+    },
+    {
+      "word": "sugar.",
+      "start": 11.26,
+      "end": 11.56,
+      "probability": 0.999
+    },
+    {
+      "word": "That's",
+      "start": 12.1,
+      "end": 12.4,
+      "probability": 0.9827
+    },
+    {
+      "word": "what",
+      "start": 12.4,
+      "end": 12.5,
+      "probability": 0.999
+    },
+    {
+      "word": "makes",
+      "start": 12.5,
+      "end": 12.7,
+      "probability": 0.9961
+    },
+    {
+      "word": "it",
+      "start": 12.7,
+      "end": 12.9,
+      "probability": 0.9795
+    },
+    {
+      "word": "taste",
+      "start": 12.9,
+      "end": 13.12,
+      "probability": 0.9771
+    },
+    {
+      "word": "sweet.",
+      "start": 13.12,
+      "end": 13.56,
+      "probability": 0.9985
+    },
+    {
+      "word": "But",
+      "start": 14.02,
+      "end": 14.2,
+      "probability": 0.9961
+    },
+    {
+      "word": "the",
+      "start": 14.2,
+      "end": 14.34,
+      "probability": 0.9878
+    },
+    {
+      "word": "chewy",
+      "start": 14.34,
+      "end": 14.6,
+      "probability": 0.9902
+    },
+    {
+      "word": "part",
+      "start": 14.6,
+      "end": 14.9,
+      "probability": 0.999
+    },
+    {
+      "word": "is",
+      "start": 14.9,
+      "end": 15.12,
+      "probability": 0.9946
+    },
+    {
+      "word": "something",
+      "start": 15.12,
+      "end": 15.32,
+      "probability": 0.9941
+    },
+    {
+      "word": "called",
+      "start": 15.32,
+      "end": 15.68,
+      "probability": 0.9976
+    },
+    {
+      "word": "gum",
+      "start": 15.68,
+      "end": 16.08,
+      "probability": 0.96
+    },
+    {
+      "word": "base.",
+      "start": 16.08,
+      "end": 16.4,
+      "probability": 0.9556
+    },
+    {
+      "word": "It",
+      "start": 17.02,
+      "end": 17.24,
+      "probability": 0.9971
+    },
+    {
+      "word": "doesn't",
+      "start": 17.24,
+      "end": 17.52,
+      "probability": 0.9973
+    },
+    {
+      "word": "dissolve",
+      "start": 17.52,
+      "end": 17.84,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 17.84,
+      "end": 18.06,
+      "probability": 0.9985
+    },
+    {
+      "word": "water.",
+      "start": 18.06,
+      "end": 18.34,
+      "probability": 0.9985
+    },
+    {
+      "word": "Inside",
+      "start": 19.04,
+      "end": 19.44,
+      "probability": 0.9985
+    },
+    {
+      "word": "are",
+      "start": 19.44,
+      "end": 19.74,
+      "probability": 0.9644
+    },
+    {
+      "word": "long",
+      "start": 19.74,
+      "end": 20.08,
+      "probability": 0.9956
+    },
+    {
+      "word": "tangled",
+      "start": 20.08,
+      "end": 20.56,
+      "probability": 0.6772
+    },
+    {
+      "word": "chains",
+      "start": 20.56,
+      "end": 21.1,
+      "probability": 0.9966
+    },
+    {
+      "word": "called",
+      "start": 21.1,
+      "end": 21.56,
+      "probability": 0.9639
+    },
+    {
+      "word": "polymers.",
+      "start": 21.56,
+      "end": 22.18,
+      "probability": 0.9893
+    },
+    {
+      "word": "They",
+      "start": 22.7,
+      "end": 22.92,
+      "probability": 0.9951
+    },
+    {
+      "word": "stretch",
+      "start": 22.92,
+      "end": 23.2,
+      "probability": 0.9971
+    },
+    {
+      "word": "as",
+      "start": 23.2,
+      "end": 23.4,
+      "probability": 0.9966
+    },
+    {
+      "word": "you",
+      "start": 23.4,
+      "end": 23.54,
+      "probability": 0.9985
+    },
+    {
+      "word": "pull",
+      "start": 23.54,
+      "end": 23.8,
+      "probability": 0.9985
+    },
+    {
+      "word": "and",
+      "start": 23.8,
+      "end": 24.36,
+      "probability": 0.749
+    },
+    {
+      "word": "curl",
+      "start": 24.36,
+      "end": 24.64,
+      "probability": 0.9976
+    },
+    {
+      "word": "back",
+      "start": 24.64,
+      "end": 24.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "up",
+      "start": 24.86,
+      "end": 25.06,
+      "probability": 0.9976
+    },
+    {
+      "word": "when",
+      "start": 25.06,
+      "end": 25.22,
+      "probability": 0.9946
+    },
+    {
+      "word": "you",
+      "start": 25.22,
+      "end": 25.36,
+      "probability": 0.9985
+    },
+    {
+      "word": "let",
+      "start": 25.36,
+      "end": 25.5,
+      "probability": 0.9985
+    },
+    {
+      "word": "go.",
+      "start": 25.5,
+      "end": 25.8,
+      "probability": 0.9995
+    },
+    {
+      "word": "That's",
+      "start": 25.8,
+      "end": 26.78,
+      "probability": 0.6814
+    },
+    {
+      "word": "why",
+      "start": 26.78,
+      "end": 26.92,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 26.92,
+      "end": 27.06,
+      "probability": 0.9863
+    },
+    {
+      "word": "sweetness",
+      "start": 27.06,
+      "end": 27.4,
+      "probability": 0.9922
+    },
+    {
+      "word": "disappears,",
+      "start": 27.4,
+      "end": 28.0,
+      "probability": 0.9961
+    },
+    {
+      "word": "but",
+      "start": 28.6,
+      "end": 28.72,
+      "probability": 0.9888
+    },
+    {
+      "word": "the",
+      "start": 28.72,
+      "end": 28.84,
+      "probability": 0.9878
+    },
+    {
+      "word": "gum",
+      "start": 28.84,
+      "end": 29.02,
+      "probability": 0.9937
+    },
+    {
+      "word": "sticks",
+      "start": 29.02,
+      "end": 29.32,
+      "probability": 0.9966
+    },
+    {
+      "word": "around.",
+      "start": 29.32,
+      "end": 29.72,
+      "probability": 0.998
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 8.104507099998955,
+  "device": "cuda"
+}

@@ -1,0 +1,246 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-3.83",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_001.jpg: procedural SVG kitchen counter with sun-dappled window, potted greenery, clear cyan glass mixing bowl holding expanding tan bread dough, then seamless zoom into aerated crumb pores.",
+        "Confirmed in video-engine/src/projects/017-bread-rising/Film.tsx (tool misclassified shaded bowl and organic dough gradient as cg_3d 45%)."
+      ],
+      "description": "Inside a sunlit kitchen, a clear curved glass bowl sits on a wood-grain tabletop holding pale dough dotted with flour specks. Over 2 seconds the dough swells smoothly upward into a plump dome before camera plunges straight into the warm bubbly dough matrix ('This dough is being inflated by something alive.').",
+      "narrative": {
+        "role": "hook",
+        "point": "Open directly with dough rising rapidly inside an everyday bowl and zoom into the hidden pockets causing the expansion."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Dimensional 2D SVG vector kitchen counter with sunlit window and potted foliage behind a clear cyan-rimmed glass mixing bowl filled with rising bread dough.",
+        "video_prompt": "Dough dome swells upward in clear glass bowl before zooming smoothly inside golden porous dough matrix.",
+        "video_prompt_en": "Dough dome swells upward in clear glass bowl before zooming smoothly inside golden porous dough matrix.",
+        "motion_prompt": "Dough rises smoothly in bowl; rapid inward zoom into porous interior.",
+        "motion_prompt_en": "Dough rises smoothly in bowl; rapid inward zoom into porous interior."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "3.83-13.37",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_002.jpg: stylized golden vector yeast budding cells against undulating gluten protein ribbon lines, releasing triatomic gas spheres that inflate expanding brown pockets held by elastic strands."
+      ],
+      "description": "Microscopic warm amber dough matrix framed by undulating gluten ribbons. Budding oval yeast cells feed and release tiny blue-white carbon dioxide particles (07:56-08:50s) which collect inside nearby gas pockets wrapped by criss-crossing elastic gluten filaments, stretching them into large rounded bubbles (10:23-13:33s).",
+      "narrative": {
+        "role": "info",
+        "point": "Show yeast releasing gas and the stretchy gluten network trapping those growing bubbles rather than letting gas escape."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Dimensional 2D vector illustration of microscopic budding yeast cells releasing blue gas particles into spherical pockets trapped inside amber gluten strand web.",
+        "video_prompt": "Yeast buds swell and release tiny blue-white gas spheres that diffuse into clustered cavities stretched taut by curving gluten strands.",
+        "video_prompt_en": "Yeast buds swell and release tiny blue-white gas spheres that diffuse into clustered cavities stretched taut by curving gluten strands.",
+        "motion_prompt": "Yeast cells emit tiny gas particles into gluten-wrapped cavities which expand radially.",
+        "motion_prompt_en": "Yeast cells emit tiny gas particles into gluten-wrapped cavities which expand radially."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "13.37-15.67",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_003.jpg: procedural pullback from cutaway porous dough domes back out onto full sunlit glass bowl on kitchen counter ('As the bubbles grow, the dough rises.')."
+      ],
+      "description": "Pulls smoothly back out from the aerated internal cross-section cutaway (13:36-13:90s) to restore the sealed crust surface of the swollen dough ball sitting tall above the clear glass mixing bowl rim (14:43-15:63s).",
+      "narrative": {
+        "role": "proof",
+        "point": "Bridge microscopic bubble growth directly back to macro bowl expansion."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": 1,
+      "replication": {
+        "image_prompt": "2D vector clear glass mixing bowl in sunlit kitchen returning from cutaway bubble texture to smooth risen dough ball.",
+        "video_prompt": "Camera pulls back from aerated dough cutaway as cross-section window closes over tall risen dough dome.",
+        "video_prompt_en": "Camera pulls back from aerated dough cutaway as cross-section window closes over tall risen dough dome.",
+        "motion_prompt": "Pull back to full bowl view while internal pore cutaway seals cleanly into crust.",
+        "motion_prompt_en": "Pull back to full bowl view while internal pore cutaway seals cleanly into crust."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "15.67-18.37",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_004.jpg: vector oven rack perspective grid under radiant upper heating strokes as pale scored dough swells and browns smoothly to mahogany crust ('In the oven, that airy structure sets.')."
+      ],
+      "description": "Warm glowing oven cavity with converging wire rack slats and bright upper heating filaments. Pale scored bread loaf balloons upward ('oven spring') while shifting from beige raw dough gradient (15:66s) to rich caramelized golden-brown crust with gentle rising heat steam (18:23s).",
+      "narrative": {
+        "role": "info",
+        "point": "Demonstrate oven spring and heat setting the delicate wet bubble foam into a firm baked crumb."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector orange glowing oven rack scene showing a scored bread loaf puffing tall and baking golden mahogany under warm heating bars.",
+        "video_prompt": "Scored dough loaf rises vertically on glowing oven grate while baking smoothly from pale tan to deep golden brown with subtle heat shimmer.",
+        "video_prompt_en": "Scored dough loaf rises vertically on glowing oven grate while baking smoothly from pale tan to deep golden brown with subtle heat shimmer.",
+        "motion_prompt": "Loaf puffs upward, color gradient deepens into brown crust, wavy heat lines drift above.",
+        "motion_prompt_en": "Loaf puffs upward, color gradient deepens into brown crust, wavy heat lines drift above."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "18.37-23.70",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_005.jpg: stylized radial-shaded 2D hands gripping both sides of baked bread loaf over kitchen wood table, tearing loaf cleanly into two halves to show stretched gluten fibers and airy porous crumb ('Those holes in your bread? That's the structure those bubbles left behind.')."
+      ],
+      "description": "Returns to the sunlit kitchen wooden table. Two articulated foreground vector hands grip a crusty dark-golden bread loaf and tear it apart down the center seam (18:93s). Elastic cream strings briefly stretch between the halves (19:46s) and snap into falling crumbs, displaying the spongy perforated inner crumb structure clearly on both sides.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Deliver tactile real-world proof: tearing baked bread reveals the exact fossilized cavities those bubbles inflated."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector illustration of hands tearing a baked artisanal bread loaf open on a wood kitchen table to reveal porous honeycomb crumb and falling crumbs.",
+        "video_prompt": "Two hands split crusty bread loaf down the middle, stretching sticky internal fibers briefly before snapping open cleanly onto a wooden counter.",
+        "video_prompt_en": "Two hands split crusty bread loaf down the middle, stretching sticky internal fibers briefly before snapping open cleanly onto a wooden counter.",
+        "motion_prompt": "Hands pull loaf halves outward; elastic web strands stretch and snap; crumbs tumble onto table.",
+        "motion_prompt_en": "Hands pull loaf halves outward; elastic web strands stretch and snap; crumbs tumble onto table."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "23.70-30.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_006.jpg: glossy curved crimson chilli pepper sliding onto empty sunlit kitchen wooden counter with crisp cast diagonal shadow + Subscribe engagement CTA card ('Next, how chillies trick your brain.')."
+      ],
+      "description": "Clean transition teaser on the same sunlit kitchen tabletop: torn bread clears aside as a bright glossy red chilli pepper glides in from right and comes to rest with a diagonal table shadow ('Next, how chillies trick your brain.'), joined below by the white UnknownEnergy Like/Subscribe/Bell card.",
+      "narrative": {
+        "role": "cta",
+        "point": "Tease the upcoming chilli topic using continuity of the kitchen bench while displaying subscribe prompt."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector glossy curved crimson chilli resting center on wood kitchen table with long soft shadow above white Subscribe pill card.",
+        "video_prompt": "Bright red chilli glides smoothly onto sunlit wooden tabletop while white Subscribe engagement card pops in below.",
+        "video_prompt_en": "Bright red chilli glides smoothly onto sunlit wooden tabletop while white Subscribe engagement card pops in below.",
+        "motion_prompt": "Red chilli enters from right and settles center with cast shadow; white CTA card appears.",
+        "motion_prompt_en": "Red chilli enters from right and settles center with cast shadow; white CTA card appears."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D vector canvas (1080x1920) stepping smoothly between sunlit table bowl, macro pore dive, yeast/gluten cavity plane, oven interior, torn loaf table view, and teaser prop.",
+      "gear_guess": "Remotion 4.0 programmatic React/SVG engine (017-bread-rising/Film.tsx)."
+    },
+    "lighting": {
+      "lighting_overall": "Warm afternoon sunlight flooding through rear kitchen window pane onto polished tabletop contrasting dark amber subsurface glow inside yeast/gluten matrix and radiant orange oven cavity."
+    },
+    "grade": {
+      "grade_overall": "Rich bakery palette: toasted mahogany crust, creamy honey crumb, deep cyan kitchen shadows, and luminous gold gluten lines."
+    },
+    "editing": {
+      "editing": "Tight 6-shot story in 30.00s: Bowl expansion hook -> Yeast gas & gluten trapping -> Pullback dough rise -> Oven crust set -> Loaf tear payoff -> Chilli teaser CTA."
+    },
+    "format": {
+      "format": "Vertical 1080x1920 30fps Remotion vector edutainment Short with KineticCaptions and Engagement CTA."
+    }
+  },
+  "story": {
+    "summary": "Explains how tiny yeast cells make carbon dioxide gas that gets trapped inside stretchy gluten pockets to inflate rising dough and bake into airy bread holes.",
+    "hook": "0.0-3.8s opens on raw dough swelling smoothly inside a clear glass kitchen bowl before zooming directly into its bubbling pores during 'This dough is being inflated by something alive.'",
+    "highlights": [
+      "Seamless bowl-to-micro-to-oven scale chain (3.8-18.4s): separates yeast gas production from gluten bubble walls so each mechanism stays crystal clear.",
+      "Tactile tear payoff (18.4-23.7s): sculpted vector hands pull apart the baked loaf with stretching fibers and crumbs so the viewer links crumb holes straight back to inflated bubbles.",
+      "Physical teaser prop (23.7-30.0s): slides a glossy red chilli right onto the same sunlit kitchen table to introduce the chilli episode."
+    ]
+  },
+  "cast": {
+    "style": "Dimensional 2D SVG vector studio craft: warm layered gradients without black outlines, organic spline ribbons for wood grain/gluten/smoke, tactile hand radial gradients, and clean KineticCaptions overlays.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Sunlit cozy kitchen counter",
+        "when": "Hook, bowl rise, loaf tear & chilli teaser",
+        "look": "Warm golden window pane bokeh backlight, dark slate wall, potted leafy sprig, and textured dark wood grain counter table.",
+        "shots": [1, 3, 5, 6]
+      },
+      {
+        "id": "S2",
+        "where": "Microscopic dough & yeast matrix",
+        "when": "Fermentation & gluten trap",
+        "look": "Deep roasted umber background striped with semi-translucent undulating amber gluten strands.",
+        "shots": [2]
+      },
+      {
+        "id": "S3",
+        "where": "Hot baking oven chamber",
+        "when": "Oven spring & setting",
+        "look": "Glowing radiant orange backdrop with upper heating bars and perspective rack slats.",
+        "shots": [4]
+      }
+    ],
+    "props": [
+      {
+        "name": "Clear cyan glass mixing bowl & dough",
+        "note": "Transparent bowl highlights dough swelling smoothly above rim.",
+        "shots": [1, 3]
+      },
+      {
+        "name": "Torn artisanal scored bread loaf",
+        "note": "Splits down center seam into matching mirrored honeycomb crumb faces.",
+        "shots": [4, 5]
+      },
+      {
+        "name": "Glossy crimson chilli pepper",
+        "note": "Teaser hero prop sliding in for episode 020/next chilli topic.",
+        "shots": [6]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      { "id": "sticker_01", "is_overlay": true, "what": "End-screen UnknownEnergy Subscribe CTA button overlay" }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

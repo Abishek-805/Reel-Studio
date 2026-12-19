@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Open close and conspiratorial. Leave a pocket of air for the first pop. Land the final clause gently.",
+  "cues": [
+    {
+      "text": "Listen. This candy can pop before you even chew.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "pop"
+      ],
+      "purpose": "Macro on a glistening tongue. A red crystal jolts. Hold the jaw still and let a tiny chip rotate away.",
+      "visual_sync": "Macro on a glistening tongue. A red crystal jolts. Hold the jaw still and let a tiny chip rotate away.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Break a piece open, and you'd find tiny pockets of gas trapped inside.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "pockets"
+      ],
+      "purpose": "Move into a faceted shard. Peel away the front facet as an illustrative cutaway to reveal three unequal pockets.",
+      "visual_sync": "Move into a faceted shard. Peel away the front facet as an illustrative cutaway to reveal three unequal pockets.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "audio": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\projects\\031-orange-balloon\\voice-audition\\take-b\\dry.wav",
+  "duration_s": 20.16,
+  "f0_p10_50_90_hz": [
+    111.1,
+    164.9,
+    210.5
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.52,
+      "intent": "bright amazement",
+      "median_hz": 142.9,
+      "voiced_end_change_semitones": -11.1,
+      "gap_s": 0.5,
+      "accents": [
+        {
+          "word": "orange",
+          "start": 0.28,
+          "hz": 160.0,
+          "relative_dB": 1.7
+        },
+        {
+          "word": "peel",
+          "start": 0.76,
+          "hz": 124.5,
+          "relative_dB": -1.4
+        },
+        {
+          "word": "pop",
+          "start": 1.38,
+          "hz": 163.3,
+          "relative_dB": -2.8
+        },
+        {
+          "word": "touching",
+          "start": 2.86,
+          "hz": 173.9,
+          "relative_dB": -0.4
+        }
+      ],
+      "active_dBFS": -16.2
+    },
+    {
+      "start_s": 4.02,
+      "end_s": 6.56,
+      "intent": "intrigued reveal",
+      "median_hz": 145.5,
+      "voiced_end_change_semitones": -3.7,
+      "gap_s": 0.7,
+      "accents": [
+        {
+          "word": "secret",
+          "start": 4.14,
+          "hz": 207.8,
+          "relative_dB": -0.0
+        },
+        {
+          "word": "droplets.",
+          "start": 6.0,
+          "hz": 113.9,
+          "relative_dB": -1.6
+        }
+      ],
+      "active_dBFS": -16.5
+    },
+    {
+      "start_s": 7.26,
+      "end_s": 11.2,
+      "intent": "clear discovery",
+      "median_hz": 142.9,
+      "voiced_end_change_semitones": 3.2,
+      "gap_s": 0.5,
+      "accents": [
+        {
+          "word": "limonene,",
+          "start": 8.68,
+          "hz": 132.8,
+          "relative_dB": 2.5
+        },
+        {
+          "word": "weakens",
+          "start": 9.82,
+          "hz": 143.5,
+          "relative_dB": -0.1
+        },
+        {
+          "word": "rubber.",
+          "start": 10.94,
+          "hz": 130.1,
+          "relative_dB": -1.6
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 11.7,
+      "end_s": 15.96,
+      "intent": "rising anticipation",
+      "median_hz": 183.9,
+      "voiced_end_change_semitones": -0.4,
+      "gap_s": 0.72,
+      "accents": [
+        {
+          "word": "stretched",
+          "start": 12.86,
+          "hz": 190.5,
+          "relative_dB": -2.2
+        },
+        {
+          "word": "tight,",
+          "start": 13.2,
+          "hz": 195.1,
+          "relative_dB": -1.6
+        },
+        {
+          "word": "tear",
+          "start": 14.8,
+          "hz": 175.8,
+          "relative_dB": 2.3
+        },
+        {
+          "word": "burst.",
+          "start": 15.76,
+          "hz": 155.3,
+          "relative_dB": -0.5
+        }
+      ],
+      "active_dBFS": -15.3
+    },
+    {
+      "start_s": 16.68,
+      "end_s": 18.26,
+      "intent": "grounded proof",
+      "median_hz": 185.0,
+      "voiced_end_change_semitones": 1.7,
+      "gap_s": 0.44,
+      "accents": [
+        {
+          "word": "never",
+          "start": 17.08,
+          "hz": 166.7,
+          "relative_dB": 0.1
+        },
+        {
+          "word": "touched",
+          "start": 17.46,
+          "hz": 210.5,
+          "relative_dB": 0.7
+        }
+      ],
+      "active_dBFS": -16.5
+    },
+    {
+      "start_s": 18.7,
+      "end_s": 19.96,
+      "intent": "warm playful confidence",
+      "median_hz": 210.5,
+      "voiced_end_change_semitones": 3.0,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "oil",
+          "start": 18.92,
+          "hz": 220.7,
+          "relative_dB": 0.3
+        },
+        {
+          "word": "work!",
+          "start": 19.68,
+          "hz": 252.0,
+          "relative_dB": 0.5
+        }
+      ],
+      "active_dBFS": -12.0
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 4.02,
+      "end_s": 6.56,
+      "observed": "Gap 0.7s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 11.7,
+      "end_s": 15.96,
+      "observed": "Gap 0.72s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

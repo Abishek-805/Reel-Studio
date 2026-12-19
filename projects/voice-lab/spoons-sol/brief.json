@@ -1,0 +1,123 @@
+{
+  "hooks": [
+    {
+      "line": "Touch a metal spoon, then a wooden one. Why does metal feel colder?",
+      "technique": "hands-on contrast",
+      "accuracy": "Both can be at room temperature.",
+      "firstThreeSeconds": "Two spoon touches and an immediate cold reaction.",
+      "curiosity": "Same room, different feeling.",
+      "delivery": "Curious and quick, with a clear question.",
+      "payoff": "Heat leaves the hand faster through metal."
+    },
+    {
+      "line": "These two spoons are the same temperature. Why does one feel colder?",
+      "technique": "counterintuitive fact",
+      "accuracy": "True after both spoons equilibrate in the same room.",
+      "firstThreeSeconds": "State the shared temperature before the apparent contradiction.",
+      "curiosity": "Feeling seems to disagree with temperature.",
+      "delivery": "Let the contradiction land before the question.",
+      "payoff": "Touch senses the hand cooling, not just spoon temperature."
+    },
+    {
+      "line": "Your hand gives heat to a spoon. Which spoon takes it faster?",
+      "technique": "prediction question",
+      "accuracy": "For a warmer hand, metal transfers heat faster.",
+      "firstThreeSeconds": "Invite a guess about metal versus wood.",
+      "curiosity": "A transfer rate explains the surprise.",
+      "delivery": "Playful challenge.",
+      "payoff": "Metal carries warmth away faster."
+    }
+  ],
+  "selected": 1,
+  "reason": "The touch action is immediate and the question works without images.",
+  "secondaryBeat": "Both spoons may be exactly the same room temperature.",
+  "reveal": "The metal spoon carries heat away from the hand faster, so the skin cools faster.",
+  "sources": [
+    {
+      "url": "https://www.aps.org/learning-resources/getting-warmer-colder",
+      "claim": "Metal and wood can read the same room temperature yet feel different because of heat conduction."
+    },
+    {
+      "url": "https://www.exploratorium.edu/snacks/cold-metal",
+      "claim": "A surface feels cold when it carries body heat away and cools the skin."
+    }
+  ],
+  "alternate": "These two spoons sat in the same room all day. Touch the wooden one. Now touch the metal one. Why does the metal feel colder? A thermometer could show the same temperature for both. But your hand is warmer than either spoon. Heat flows out of your skin when you touch them. Metal carries that heat away quickly. Wood slows the flow, so your skin stays warmer. Your fingers feel that faster cooling, and call the metal cold.",
+  "decision": "Audition the action-led first draft; retain the thermometer-led alternate as a complete comparison.",
+  "answers": {
+    "opening": "Two familiar spoons create a concrete surprise in the first sentence.",
+    "subject": "A metal spoon feels colder than a wooden spoon at room temperature.",
+    "flow": "Touch, same-temperature twist, heat transfer, skin sensation, answer.",
+    "terms": "Heat means energy moving from the warmer hand toward the cooler spoon.",
+    "time": "About eighty spoken words should fit a short natural read.",
+    "continuity": "The answer directly resolves the opening touch comparison.",
+    "answer": "Metal carries warmth away from skin faster than wood does."
+  },
+  "instruction": "Tell one curious ten-year-old who just touched both spoons. Start with a lively invitation, slow slightly for the same-temperature surprise, and end with a warm, confident answer.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "curious",
+      "purpose": "invite the comparison",
+      "rhythm": "brisk",
+      "visual_sync": "A hand touches metal, then wood, with the colder reaction on metal.",
+      "text": "Touch a metal spoon, then a wooden one. Why does metal feel colder?",
+      "pause_after": 0.3,
+      "emphasize": [
+        "metal",
+        "colder"
+      ]
+    },
+    {
+      "beat": "twist",
+      "emotion": "surprised",
+      "purpose": "correct the first guess",
+      "rhythm": "slow slightly",
+      "visual_sync": "Both spoons rest together in the same room.",
+      "text": "They can both be the same room temperature.",
+      "pause_after": 0.25,
+      "emphasize": [
+        "same"
+      ]
+    },
+    {
+      "beat": "setup",
+      "emotion": "clear",
+      "purpose": "establish heat direction",
+      "rhythm": "steady",
+      "visual_sync": "Show the warmer hand touching each cooler spoon.",
+      "text": "But your hand is warmer, so heat moves from your skin into each spoon.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "warmer",
+        "heat"
+      ]
+    },
+    {
+      "beat": "mechanism",
+      "emotion": "interested",
+      "purpose": "explain the differing rates",
+      "rhythm": "connected",
+      "visual_sync": "Show heat moving quickly through metal and slowly through wood.",
+      "text": "Metal carries that heat away quickly. Wood carries it away much more slowly.",
+      "pause_after": 0.25,
+      "emphasize": [
+        "quickly",
+        "slowly"
+      ]
+    },
+    {
+      "beat": "payoff",
+      "emotion": "satisfied",
+      "purpose": "answer the question",
+      "rhythm": "settle",
+      "visual_sync": "The skin at the metal contact cools sooner.",
+      "text": "So the metal cools your skin faster. That's the cold feeling you notice.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "skin",
+        "cold"
+      ]
+    }
+  ]
+}

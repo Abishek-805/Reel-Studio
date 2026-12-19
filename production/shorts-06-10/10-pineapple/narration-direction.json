@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Treat the two desserts like a kitchen mystery. Give fresh and canned equal weight. Pause just before revealing heat.",
+  "cues": [
+    {
+      "text": "I made two jellies. Only one can wobble.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "wobble"
+      ],
+      "purpose": "Lift two matching moulds. A coral dome bounces twice on the right. Liquid spreads across the left plate.",
+      "visual_sync": "Lift two matching moulds. A coral dome bounces twice on the right. Liquid spreads across the left plate.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Both had pineapple. One fresh, one from a can.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "fresh"
+      ],
+      "purpose": "Rewind to preparation. Split the view between a fresh wedge on the left and a ring lifted from a can on the right.",
+      "visual_sync": "Rewind to preparation. Split the view between a fresh wedge on the left and a ring lifted from a can on the right.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "As gelatin cools, long strands of protein link up into a net that holds water.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "net"
+      ],
+      "purpose": "Dive into the right dessert. Three flexible strands meet at short junctions. Water dots keep moving inside the network.",
+      "visual_sync": "Dive into the right dessert. Three flexible strands meet at short junctions. Water dots keep moving inside the network.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Fresh pineapple contains an enzyme called bromelain.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "bromelain"
+      ],
+      "purpose": "Track a gold marker from the fresh wedge into the left bowl of cooled liquid gelatin. Focus on one long strand.",
+      "visual_sync": "Track a gold marker from the fresh wedge into the left bowl of cooled liquid gelatin. Focus on one long strand.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "It snips those strands into shorter pieces, so the net may never form.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "snips"
+      ],
+      "purpose": "Animate a small enzyme binding and releasing at successive sites. Separated short lengths drift past one another without spanning the bowl.",
+      "visual_sync": "Animate a small enzyme binding and releasing at successive sites. Separated short lengths drift past one another without spanning the bowl.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "But the heat of canning switches that enzyme off.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "heat"
+      ],
+      "purpose": "Match the gold shape inside the canning process. Its pocket changes shape under heat. A strand now passes intact.",
+      "visual_sync": "Match the gold shape inside the canning process. Its pocket changes shape under heat. A strand now passes intact.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "That's why the jelly with canned pineapple gets the wobble.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "wobble"
+      ],
+      "purpose": "Return to the same two plates. Nudge the right plate once. The base stops first and the top follows with a diminishing jiggle.",
+      "visual_sync": "Return to the same two plates. Nudge the right plate once. The base stops first and the top follows with a diminishing jiggle.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

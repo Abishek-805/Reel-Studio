@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Follow gold oil rising in a clear jar. Match the curve of its surface to a spoonful of pale mayonnaise.",
+    "accentFrame": 111,
+    "accentWord": "creamy",
+    "alignedFrames": [
+      0,
+      143
+    ],
+    "words": [
+      0,
+      11
+    ],
+    "sound": "jar set down."
+  },
+  {
+    "action": "Top view. Lemon juice ripples into a glossy yolk in a clean ceramic bowl. The whisk folds the two together.",
+    "accentFrame": 169,
+    "accentWord": "yolk",
+    "alignedFrames": [
+      143,
+      236
+    ],
+    "words": [
+      11,
+      20
+    ],
+    "sound": "two small drops."
+  },
+  {
+    "action": "A thin gold stream bends around the moving wire. Follow one strand under the surface.",
+    "accentFrame": 257,
+    "accentWord": "oil",
+    "alignedFrames": [
+      236,
+      322
+    ],
+    "words": [
+      20,
+      28
+    ],
+    "sound": "short whisk rhythm."
+  },
+  {
+    "action": "Stretch the strand into beads. Let the necks pinch off at different times. Track one pear-shaped bead as it rounds.",
+    "accentFrame": 392,
+    "accentWord": "droplets",
+    "alignedFrames": [
+      322,
+      428
+    ],
+    "words": [
+      28,
+      35
+    ],
+    "sound": "soft ticks."
+  },
+  {
+    "action": "Magnify the boundary. Small amber tails orient into the oil and blue heads face the watery liquid.",
+    "accentFrame": 454,
+    "accentWord": "lecithin",
+    "alignedFrames": [
+      428,
+      547
+    ],
+    "words": [
+      35,
+      44
+    ],
+    "sound": "subtle chime."
+  },
+  {
+    "action": "Bring two coated drops close. Flatten their facing edges slightly, keep the liquid film between them, then separate.",
+    "accentFrame": 604,
+    "accentWord": "joining",
+    "alignedFrames": [
+      547,
+      662
+    ],
+    "words": [
+      44,
+      54
+    ],
+    "sound": "muted bounce."
+  },
+  {
+    "action": "Widen from packed drops to the whisk lifting a soft peak. Return to the spoon and let the tip slowly curl.",
+    "accentFrame": 823,
+    "accentWord": "still",
+    "alignedFrames": [
+      662,
+      857
+    ],
+    "words": [
+      54,
+      73
+    ],
+    "sound": "whisk lift."
+  }
+]

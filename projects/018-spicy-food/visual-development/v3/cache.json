@@ -1,0 +1,90 @@
+{
+  "c51ee2a22e39b95a": {
+    "path": "projects/018-spicy-food/visual-development/v3/A-holding.png",
+    "params": {
+      "prompt": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings. cinematic painterly illustrated documentary still, rich hand-painted brush texture, nonphotographic editorial illustration, volumetric face and hand, artful chiaroscuro. She holds exactly one whole fresh red cayenne chilli pepper up beside her cheek in her raised right hand. Her fingers are visibly wrapped around the green stem. The long red pepper is fully visible in foreground. She looks at the chilli with calm curiosity. Three-quarter portrait from chest up, dark real kitchen, clear foreground and background. Original character concept art. Recognizable hand-pepper contact.",
+      "negative": "bowl, plate, spoon, fork, table food, food preparation, multiple peppers, multiple people, no pepper, empty hand, pepper on plate, photograph, photorealistic photograph, watercolor, flat vector, cartoon, text, logo, watermark, deformed hand, extra fingers, child, teenager, old woman, man",
+      "width": 512,
+      "height": 768,
+      "seed": 184205,
+      "steps": 22,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "f6ff3221816fb22b": {
+    "path": "projects/018-spicy-food/visual-development/v3/B-holding.png",
+    "params": {
+      "prompt": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings. high quality stylized 3D CGI animated film still, visibly computer sculpted but mature anatomy, detailed materials and subsurface skin, Blender-style studio render, dramatic cinematic lighting. She holds exactly one whole fresh red cayenne chilli pepper up beside her cheek in her raised right hand. Her fingers are visibly wrapped around the green stem. The long red pepper is fully visible in foreground. She looks at the chilli with calm curiosity. Three-quarter portrait from chest up, dark real kitchen, clear foreground and background. Original character concept art. Recognizable hand-pepper contact.",
+      "negative": "bowl, plate, spoon, fork, table food, food preparation, multiple peppers, multiple people, no pepper, empty hand, pepper on plate, photograph, photorealistic photograph, watercolor, flat vector, cartoon, text, logo, watermark, deformed hand, extra fingers, child, teenager, old woman, man",
+      "width": 512,
+      "height": 768,
+      "seed": 184205,
+      "steps": 22,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "5fdeaf528c1c83ab": {
+    "path": "projects/018-spicy-food/visual-development/v3/C-holding.png",
+    "params": {
+      "prompt": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings. cinematic hybrid 2.5D layered artwork, detailed illustrated face, volumetric pepper and foreground ice, hand-painted background planes, shallow depth. She holds exactly one whole fresh red cayenne chilli pepper up beside her cheek in her raised right hand. Her fingers are visibly wrapped around the green stem. The long red pepper is fully visible in foreground. She looks at the chilli with calm curiosity. Three-quarter portrait from chest up, dark real kitchen, clear foreground and background. Original character concept art. Recognizable hand-pepper contact.",
+      "negative": "bowl, plate, spoon, fork, table food, food preparation, multiple peppers, multiple people, no pepper, empty hand, pepper on plate, photograph, photorealistic photograph, watercolor, flat vector, cartoon, text, logo, watermark, deformed hand, extra fingers, child, teenager, old woman, man",
+      "width": 512,
+      "height": 768,
+      "seed": 184205,
+      "steps": 22,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "2e99ccab5ceec205": {
+    "path": "projects/018-spicy-food/visual-development/v3/pose-controlled.png",
+    "params": {
+      "prompt": "single adult woman, 32, warm medium brown skin, oval face, dark expressive eyes, short dark curly bob left part, teal linen collared blouse, one small amber stud earrings. She holds one bright red cayenne chili pepper in her right hand, fingers grasp the green stem, pepper is diagonal from lower left toward lips, she studies the pepper with curious expression. Three-quarter portrait chest-up, detailed cinematic hybrid 2.5D painterly documentary illustration, dimensional face and hand, beautiful dramatic soft window light, burgundy shadow, muted teal background. Match the provided pose outline precisely. No other food or bowls.",
+      "negative": "no pepper, pepper on table, bowl, plate, spoon, extra pepper, cartoon, chibi, child, collage, multiple panels, text, watermark, logo, malformed hand, extra fingers",
+      "width": 512,
+      "height": 768,
+      "seed": 184206,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": "control_v11p_sd15_canny_fp16.safetensors",
+      "control_hash": "d3ce342dd726",
+      "control_strength": 0.85,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  }
+}

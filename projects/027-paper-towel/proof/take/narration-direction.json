@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Sound like you are inviting a prediction. Pause after still. Slow down for capillary action, then return to a smile.",
+  "cues": [
+    {
+      "text": "Only the tip of this paper towel is touching the water.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "tip"
+      ],
+      "purpose": "Lower a white diamond-patterned strip until one corner touches blue water. Stop the hand against a fixed rim.",
+      "visual_sync": "Lower a white diamond-patterned strip until one corner touches blue water. Stop the hand against a fixed rim.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "I'm holding it still. So what's climbing up the paper?",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "climbing"
+      ],
+      "purpose": "Lock the camera. A jagged blue front advances past the first embossed diamond while the hand stays planted.",
+      "visual_sync": "Lock the camera. A jagged blue front advances past the first embossed diamond while the hand stays planted.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

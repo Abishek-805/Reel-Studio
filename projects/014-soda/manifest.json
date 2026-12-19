@@ -1,0 +1,41 @@
+{
+  "project_id": "014",
+  "episode": "007",
+  "seriesEpisode": "05",
+  "version": "v1",
+  "status": "Awaiting approval",
+  "topic": "Why Does Soda Fizz?",
+  "fps": 30,
+  "duration_s": 35,
+  "composition_id": "Soda007",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/014-soda/storyboard.json",
+      "hash": "f69db3c31b6a4d56b15f04b0fb49bf18d583d4365c2aeff9ea711330621da63e"
+    }
+  },
+  "warnings": [],
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "cache_key": "a5c85f9a5ed98a39eeabd511ae7f8cd86f34fe27b61a1adef65ff7b555c1d3d4",
+  "script_hash": "2aaebc3f248696d46beee986a2459eab0a064f3c331082a925454ba8f11594b4",
+  "voice_hash": "45591a2fdd36ab4746e04aa94a5b72fe23ce32dc48c8e9bad9d55ab703cc7304",
+  "artifact_paths": {
+    "mix": "video-engine/public/soda-v1/YouTube.wav",
+    "dry": "projects/014-soda/audio/dry.wav",
+    "raw": "projects/014-soda/audio/raw.json",
+    "video": "projects/014-soda/renders/YouTube.mp4",
+    "captions": "projects/014-soda/renders/YouTube.srt",
+    "publishing": "projects/014-soda/renders/publishing.md",
+    "follow": "projects/014-soda/renders/Follow.mp4",
+    "followCaptions": "projects/014-soda/renders/Follow.srt",
+    "thumbnail": "projects/014-soda/renders/thumbnail-youtube.png",
+    "cover": "projects/014-soda/renders/cover-vertical.png",
+    "instagram_cover": "projects/014-soda/renders/cover-instagram-safe.png"
+  }
+}

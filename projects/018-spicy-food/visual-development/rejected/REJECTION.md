@@ -1,0 +1,1 @@
+Rejected by owner. Flat vector characters, weak bite contact, textbook receptor, repetitive microscopic framing and limited emotional acting. Kept as a comparison reference. Do not continue this visual direction.

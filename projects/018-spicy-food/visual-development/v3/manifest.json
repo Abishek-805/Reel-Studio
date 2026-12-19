@@ -1,0 +1,39 @@
+{
+  "model": "DreamShaper_8_pruned.safetensors",
+  "lora": null,
+  "seed": 184205,
+  "steps": 22,
+  "cfg": 7,
+  "resolution": "512x768",
+  "intent": "test clearly staged pepper holding and style differentiation",
+  "character": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings",
+  "frames": [
+    {
+      "path": "A-holding.png",
+      "sha256": "8136a8a56a3ef9fc5198036767a44cbacc7be9029784f48dedc8cdd6b220c414",
+      "prompt": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings. cinematic painterly illustrated documentary still, rich hand-painted brush texture, nonphotographic editorial illustration, volumetric face and hand, artful chiaroscuro. She holds exactly one whole fresh red cayenne chilli pepper up beside her cheek in her raised right hand. Her fingers are visibly wrapped around the green stem. The long red pepper is fully visible in foreground. She looks at the chilli with calm curiosity. Three-quarter portrait from chest up, dark real kitchen, clear foreground and background. Original character concept art. Recognizable hand-pepper contact."
+    },
+    {
+      "path": "B-holding.png",
+      "sha256": "9b23c59e14d20913bc98ae0463db8cde0de45161aa2f3c9a342710029b761bc9",
+      "prompt": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings. high quality stylized 3D CGI animated film still, visibly computer sculpted but mature anatomy, detailed materials and subsurface skin, Blender-style studio render, dramatic cinematic lighting. She holds exactly one whole fresh red cayenne chilli pepper up beside her cheek in her raised right hand. Her fingers are visibly wrapped around the green stem. The long red pepper is fully visible in foreground. She looks at the chilli with calm curiosity. Three-quarter portrait from chest up, dark real kitchen, clear foreground and background. Original character concept art. Recognizable hand-pepper contact."
+    },
+    {
+      "path": "C-holding.png",
+      "sha256": "9181e7b5e57014ffa06f46d63b142adc0ccb701ddd34be329a2e5a64b322efb4",
+      "prompt": "single adult woman age 32, medium brown skin, oval face, short natural black curls at chin length with a left part, brown almond eyes, teal linen shirt, two small amber stud earrings. cinematic hybrid 2.5D layered artwork, detailed illustrated face, volumetric pepper and foreground ice, hand-painted background planes, shallow depth. She holds exactly one whole fresh red cayenne chilli pepper up beside her cheek in her raised right hand. Her fingers are visibly wrapped around the green stem. The long red pepper is fully visible in foreground. She looks at the chilli with calm curiosity. Three-quarter portrait from chest up, dark real kitchen, clear foreground and background. Original character concept art. Recognizable hand-pepper contact."
+    }
+  ],
+  "assets": [
+    {
+      "id": "comfy-pose-controlled-2e99ccab",
+      "type": "illustration",
+      "path": "projects/018-spicy-food/visual-development/v3/pose-controlled.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + control_v11p_sd15_canny_fp16.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 184206,
+      "prompt": "single adult woman, 32, warm medium brown skin, oval face, dark expressive eyes, short dark curly bob left part, teal linen collared blouse, one small amber stud earrings. She holds one bright red cayenne chili pepper in her right hand, fingers grasp the green stem, pepper is diagonal from lower left toward lips, she studies the pepper with curious expression. Three-quarter portrait chest-up, detailed cinematic hybrid 2.5D painterly documentary illustration, dimensional face and hand, beautiful dramatic soft window light, burgundy shadow, muted teal background. Match the provided pose outline precisely. No other food or bowls."
+    }
+  ]
+}

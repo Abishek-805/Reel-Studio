@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Start with a playful challenge. Give the comparison space. End in a relaxed, matter-of-fact tone.",
+  "cues": [
+    {
+      "text": "Push an ice cube underwater. Let go.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "go"
+      ],
+      "purpose": "A fingertip submerges a clear bevelled cube. Ripples climb the nail. Release into a quick upward bounce.",
+      "visual_sync": "A fingertip submerges a clear bevelled cube. Ripples climb the nail. Release into a quick upward bounce.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Up it comes. But isn't ice just frozen water?",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "water"
+      ],
+      "purpose": "Hold the waterline across the cube. Move through one refracting corner into the liquid.",
+      "visual_sync": "Hold the waterline across the cube. Move through one refracting corner into the liquid.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Look closer. In liquid water, tiny molecules move past each other.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "move"
+      ],
+      "purpose": "Track one highlighted molecule in a crowded field. Its neighbours continually trade places.",
+      "visual_sync": "Track one highlighted molecule in a crowded field. Its neighbours continually trade places.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "As the water freezes, those molecules settle into a pattern with more open space.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "space"
+      ],
+      "purpose": "Advance a freezing front from left to right. The same molecules turn and settle around open rings.",
+      "visual_sync": "Advance a freezing front from left to right. The same molecules turn and settle around open rings.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "The same number of molecules now takes up more room.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "same"
+      ],
+      "purpose": "Isolate six markers before and after in a schematic. Keep each colour and size fixed. Expand the outline.",
+      "visual_sync": "Isolate six markers before and after in a schematic. Keep each colour and size fixed. Expand the outline.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "That makes ice less dense than the water around it.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "less"
+      ],
+      "purpose": "Pull back from the open structure to the clear submerged cube. Show the water displaced by its full volume.",
+      "visual_sync": "Pull back from the open structure to the clear submerged cube. Show the water displaced by its full volume.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "So when you let go, the cube rises until just the top sticks out.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "top"
+      ],
+      "purpose": "Replay the release from below the surface. Let the cube bob once and float mostly submerged.",
+      "visual_sync": "Replay the release from below the surface. Let the cube bob once and float mostly submerged.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

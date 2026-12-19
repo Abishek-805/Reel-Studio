@@ -1,0 +1,106 @@
+[
+  {
+    "id": "drop-splash",
+    "frame": 8,
+    "type": "field.drop",
+    "volume": 0.14,
+    "offset": 0,
+    "length": 0.45
+  },
+  {
+    "id": "surface-splash-ring",
+    "frame": 10,
+    "type": "field.splash",
+    "volume": 0.08,
+    "offset": 0.04,
+    "length": 0.42
+  },
+  {
+    "id": "sink-settle-tap",
+    "frame": 140,
+    "type": "soft_tap",
+    "volume": 0.07,
+    "offset": 0,
+    "length": 0.25
+  },
+  {
+    "id": "macro-push-whoosh",
+    "frame": 158,
+    "type": "whoosh",
+    "volume": 0.055,
+    "offset": 0,
+    "length": 0.4
+  },
+  {
+    "id": "nucleation-spark-1",
+    "frame": 195,
+    "type": "ripple_ping",
+    "volume": 0.06,
+    "offset": 0,
+    "length": 0.35
+  },
+  {
+    "id": "nucleation-cluster",
+    "frame": 250,
+    "type": "field.popcorn",
+    "volume": 0.065,
+    "offset": 0,
+    "length": 0.45
+  },
+  {
+    "id": "buoyant-lift-swell",
+    "frame": 372,
+    "type": "whoosh",
+    "volume": 0.055,
+    "offset": 0,
+    "length": 0.45
+  },
+  {
+    "id": "surface-pop-1",
+    "frame": 476,
+    "type": "field.drop",
+    "volume": 0.09,
+    "offset": 0,
+    "length": 0.32
+  },
+  {
+    "id": "surface-pop-2",
+    "frame": 498,
+    "type": "ripple_ping",
+    "volume": 0.07,
+    "offset": 0,
+    "length": 0.28
+  },
+  {
+    "id": "surface-pop-3",
+    "frame": 520,
+    "type": "field.drop",
+    "volume": 0.085,
+    "offset": 0,
+    "length": 0.3
+  },
+  {
+    "id": "elevator-reveal-whoosh",
+    "frame": 592,
+    "type": "whoosh",
+    "volume": 0.06,
+    "offset": 0,
+    "length": 0.45
+  },
+  {
+    "id": "cycle-sparkle-1",
+    "frame": 630,
+    "type": "ripple_ping",
+    "volume": 0.065,
+    "offset": 0,
+    "length": 0.35
+  },
+  {
+    "id": "elevator-payoff-chime",
+    "frame": 760,
+    "type": "ripple_ping",
+    "volume": 0.075,
+    "offset": 0,
+    "length": 0.4
+  }
+]

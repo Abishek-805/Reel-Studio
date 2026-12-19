@@ -1,0 +1,48 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell one curious friend a kitchen science story in a warm, mature, confident American voice. Lower your energy on twist, pause briefly, then reveal the answer clearly. Land heat alarm with warm satisfaction.",
+  "cues": [
+    {
+      "text": "But here's the twist.",
+      "beat": "slow for suspense",
+      "emotion": "slow for suspense",
+      "purpose": "return to kitchen",
+      "visual_sync": "return to kitchen",
+      "emphasize": [
+        "twist"
+      ],
+      "pause_after": 0.26,
+      "rhythm": "slow for suspense",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "The chilli hasn't heated up your mouth.",
+      "beat": "clear revelation",
+      "emotion": "clear revelation",
+      "purpose": "show unmelted ice beside pepper",
+      "visual_sync": "show unmelted ice beside pepper",
+      "emphasize": [
+        "hasn't"
+      ],
+      "pause_after": 0.16,
+      "rhythm": "clear revelation",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "A chemical has triggered your body's heat alarm!",
+      "beat": "warm satisfaction",
+      "emotion": "warm satisfaction",
+      "purpose": "match channel to reaction",
+      "visual_sync": "match channel to reaction",
+      "emphasize": [
+        "heat alarm"
+      ],
+      "pause_after": 0,
+      "rhythm": "warm satisfaction",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    }
+  ]
+}

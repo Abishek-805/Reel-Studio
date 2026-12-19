@@ -5,12 +5,15 @@ description: Write clear, story-led edutainment scripts (25-120s topic-led; 30-4
 
 # Edutainment Scriptwriter & Storyboarder (UnknownEnergy V4)
 
+For scripts and voice use [.agents/skills/spoken-short/SKILL.md](../../../.agents/skills/spoken-short/SKILL.md). For an audio-only test use the private audition route there, with no queue, approval, video or publishing changes. Production retains the V2 listening gates.
+
+
 [Six-stage pilot and activation rule](../../../production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 
 Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.
 
-Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 26–30 seconds including the ending. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
 Use approved local Aiden from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
@@ -36,7 +39,7 @@ Before drafting a single line of voiceover, answer all 8 questions:
 - **F — Journey / Sequence:** Starting state -> environmental trigger -> transformation step-by-step -> surprising finish.
 
 ## Hook & Language Standards
-- **Hooks (`hooks.md`):** Draft `5+` distinct curiosity openings for new topics (`2+` for revisions). Never use *"Did you know..."*, *"Have you ever wondered..."*, *"In today's video..."*, *"You won't believe..."*, or slow logo intros.
+- **Hooks (`hooks.md`):** Draft three distinct spoken openings in director.json (brief.json for private auditions). Never use *"Did you know..."*, *"Have you ever wondered..."*, *"In today's video..."*, *"You won't believe..."*, or slow logo intros.
 - **Explain terms in context:** Speak like a curious, warm storyteller using everyday words and natural contractions. Explain one idea per beat; save technical taxonomy/terminology (`shrimpoluminescence`, `cryoprotectants`) for YouTube descriptions & pinned comments unless intuitive context makes a simple label fun.
 - **Analogy Accuracy:** Never stretch an analogy into scientific falsehood; if an analogy has an exception (*e.g., extracellular ice still freezes around frog cells*), clarify it cleanly.
 

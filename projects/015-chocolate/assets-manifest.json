@@ -1,0 +1,58 @@
+{
+  "film": {
+    "path": "video-engine/src/projects/015-chocolate/Film.tsx",
+    "license": "Original SVG and animation"
+  },
+  "music": {
+    "path": "scripts/sound_design.py",
+    "license": "Original procedural bed and scene cues"
+  },
+  "popcorn": {
+    "title": "Popcorn Real.wav",
+    "creator": "Kevinflo",
+    "foreign_landing_url": "https://freesound.org/people/Kevinflo/sounds/91262",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/91/91262_727342-hq.mp3",
+    "id": "03c537f0-6a05-4967-a11f-88011ad82d61",
+    "credit_required": false,
+    "sha256": "b38998ea79f5a27b3c3a2c5e0b6ca4ec34bff36f62b4d9e173ef603ecfe6ee45",
+    "path": "assets/sound-effects/field/popcorn.mp3"
+  },
+  "sweep": {
+    "title": "Swosh swoosh whoosh air sound, free, high quality",
+    "creator": "qubodup",
+    "foreign_landing_url": "https://freesound.org/people/qubodup/sounds/60026",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/60/60026_71257-hq.mp3",
+    "id": "f1dc6045-7965-41de-87f8-4731d2583fd2",
+    "credit_required": false,
+    "sha256": "2c634c18f58e97f8be4685708e5f9eb60bd10cd084436e978e9b319570ae42fb",
+    "path": "assets/sound-effects/field/sweep.mp3"
+  },
+  "gear": {
+    "title": "Ratchet Wrench Avg Speed Multiple",
+    "creator": "Rudmer_Rotteveel",
+    "foreign_landing_url": "https://freesound.org/people/Rudmer_Rotteveel/sounds/591524",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/591/591524_4921277-hq.mp3",
+    "id": "0789650f-513c-4cad-9c57-1dba877baa90",
+    "credit_required": false,
+    "sha256": "9715211a924ba278233910fe5ba983ad7936e4f792dd371937620c2c470f784a",
+    "path": "assets/sound-effects/field/gear.mp3"
+  },
+  "drop": {
+    "title": "Cave Water Droplet 2.wav",
+    "creator": "Selulance",
+    "foreign_landing_url": "https://freesound.org/people/Selulance/sounds/395259",
+    "license": "cc0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://cdn.freesound.org/previews/395/395259_3979228-hq.mp3",
+    "id": "aa52e8c6-f8ac-4cc6-b50b-c7e37aa3d1f9",
+    "credit_required": false,
+    "sha256": "68580fb463b154d5fc16208f8765cccd596a4499396914c9819629c8310490af",
+    "path": "assets/sound-effects/field/drop.mp3"
+  }
+}

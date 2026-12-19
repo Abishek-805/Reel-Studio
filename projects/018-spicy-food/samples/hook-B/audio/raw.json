@@ -1,0 +1,196 @@
+{
+  "language": "en",
+  "duration": 3.04,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.14,
+      "text": "This chilli is cold. So",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.22,
+          "probability": 0.8301
+        },
+        {
+          "word": "chilli",
+          "start": 0.22,
+          "end": 0.54,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "is",
+          "start": 0.54,
+          "end": 0.78,
+          "probability": 0.9907
+        },
+        {
+          "word": "cold.",
+          "start": 0.78,
+          "end": 1.16,
+          "probability": 0.9683
+        },
+        {
+          "word": "So",
+          "start": 1.8,
+          "end": 2.14,
+          "probability": 0.9502
+        }
+      ]
+    },
+    {
+      "start": 2.14,
+      "end": 2.8,
+      "text": "why does it burn?",
+      "words": [
+        {
+          "word": "why",
+          "start": 2.14,
+          "end": 2.28,
+          "probability": 0.9766
+        },
+        {
+          "word": "does",
+          "start": 2.28,
+          "end": 2.42,
+          "probability": 0.9956
+        },
+        {
+          "word": "it",
+          "start": 2.42,
+          "end": 2.54,
+          "probability": 0.9961
+        },
+        {
+          "word": "burn?",
+          "start": 2.54,
+          "end": 2.8,
+          "probability": 0.9971
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.22,
+      "probability": 0.8301
+    },
+    {
+      "word": "chilli",
+      "start": 0.22,
+      "end": 0.54,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "is",
+      "start": 0.54,
+      "end": 0.78,
+      "probability": 0.9907
+    },
+    {
+      "word": "cold.",
+      "start": 0.78,
+      "end": 1.16,
+      "probability": 0.9683
+    },
+    {
+      "word": "So",
+      "start": 1.8,
+      "end": 2.14,
+      "probability": 0.9502
+    },
+    {
+      "word": "why",
+      "start": 2.14,
+      "end": 2.28,
+      "probability": 0.9766
+    },
+    {
+      "word": "does",
+      "start": 2.28,
+      "end": 2.42,
+      "probability": 0.9956
+    },
+    {
+      "word": "it",
+      "start": 2.42,
+      "end": 2.54,
+      "probability": 0.9961
+    },
+    {
+      "word": "burn?",
+      "start": 2.54,
+      "end": 2.8,
+      "probability": 0.9971
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.22,
+      "probability": 0.8301
+    },
+    {
+      "word": "chili",
+      "start": 0.22,
+      "end": 0.54,
+      "probability": 0.9043
+    },
+    {
+      "word": "is",
+      "start": 0.54,
+      "end": 0.78,
+      "probability": 0.9907
+    },
+    {
+      "word": "cold,",
+      "start": 0.78,
+      "end": 1.16,
+      "probability": 0.9683
+    },
+    {
+      "word": "so",
+      "start": 1.8,
+      "end": 2.14,
+      "probability": 0.9502
+    },
+    {
+      "word": "why",
+      "start": 2.14,
+      "end": 2.28,
+      "probability": 0.9766
+    },
+    {
+      "word": "does",
+      "start": 2.28,
+      "end": 2.42,
+      "probability": 0.9956
+    },
+    {
+      "word": "it",
+      "start": 2.42,
+      "end": 2.54,
+      "probability": 0.9961
+    },
+    {
+      "word": "burn?",
+      "start": 2.54,
+      "end": 2.8,
+      "probability": 0.9971
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 3.43635759999961,
+  "device": "cuda"
+}

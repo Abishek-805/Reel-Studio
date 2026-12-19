@@ -1,0 +1,1033 @@
+{
+  "language": "en",
+  "duration": 24.24,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.52,
+      "text": "Two pineapple jellies. One jiggles.",
+      "words": [
+        {
+          "word": "Two",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.8789
+        },
+        {
+          "word": "pineapple",
+          "start": 0.32,
+          "end": 0.72,
+          "probability": 0.9453
+        },
+        {
+          "word": "jellies.",
+          "start": 0.72,
+          "end": 1.28,
+          "probability": 0.9816
+        },
+        {
+          "word": "One",
+          "start": 1.78,
+          "end": 2.0,
+          "probability": 0.9902
+        },
+        {
+          "word": "jiggles.",
+          "start": 2.0,
+          "end": 2.52,
+          "probability": 0.9919
+        }
+      ]
+    },
+    {
+      "start": 3.02,
+      "end": 5.18,
+      "text": "The other pours! Fresh pineapple",
+      "words": [
+        {
+          "word": "The",
+          "start": 3.02,
+          "end": 3.14,
+          "probability": 0.9907
+        },
+        {
+          "word": "other",
+          "start": 3.14,
+          "end": 3.38,
+          "probability": 0.9985
+        },
+        {
+          "word": "pours!",
+          "start": 3.38,
+          "end": 3.86,
+          "probability": 0.9763
+        },
+        {
+          "word": "Fresh",
+          "start": 4.64,
+          "end": 4.8,
+          "probability": 0.9917
+        },
+        {
+          "word": "pineapple",
+          "start": 4.8,
+          "end": 5.18,
+          "probability": 0.9468
+        }
+      ]
+    },
+    {
+      "start": 5.18,
+      "end": 7.86,
+      "text": "contains bromelain, an enzyme that",
+      "words": [
+        {
+          "word": "contains",
+          "start": 5.18,
+          "end": 5.8,
+          "probability": 0.9941
+        },
+        {
+          "word": "bromelain,",
+          "start": 5.8,
+          "end": 6.72,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "an",
+          "start": 6.98,
+          "end": 7.1,
+          "probability": 0.9956
+        },
+        {
+          "word": "enzyme",
+          "start": 7.1,
+          "end": 7.6,
+          "probability": 0.9995
+        },
+        {
+          "word": "that",
+          "start": 7.6,
+          "end": 7.86,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 7.86,
+      "end": 10.54,
+      "text": "cuts gelatin's protein chains. These",
+      "words": [
+        {
+          "word": "cuts",
+          "start": 7.86,
+          "end": 8.12,
+          "probability": 0.9971
+        },
+        {
+          "word": "gelatin's",
+          "start": 8.12,
+          "end": 8.72,
+          "probability": 0.9438
+        },
+        {
+          "word": "protein",
+          "start": 8.72,
+          "end": 9.14,
+          "probability": 0.9878
+        },
+        {
+          "word": "chains.",
+          "start": 9.14,
+          "end": 9.62,
+          "probability": 0.9966
+        },
+        {
+          "word": "These",
+          "start": 10.38,
+          "end": 10.54,
+          "probability": 0.9946
+        }
+      ]
+    },
+    {
+      "start": 10.54,
+      "end": 11.76,
+      "text": "chains need to form a",
+      "words": [
+        {
+          "word": "chains",
+          "start": 10.54,
+          "end": 10.86,
+          "probability": 0.9976
+        },
+        {
+          "word": "need",
+          "start": 10.86,
+          "end": 11.18,
+          "probability": 0.998
+        },
+        {
+          "word": "to",
+          "start": 11.18,
+          "end": 11.38,
+          "probability": 0.998
+        },
+        {
+          "word": "form",
+          "start": 11.38,
+          "end": 11.6,
+          "probability": 0.9995
+        },
+        {
+          "word": "a",
+          "start": 11.6,
+          "end": 11.76,
+          "probability": 0.9893
+        }
+      ]
+    },
+    {
+      "start": 11.76,
+      "end": 13.28,
+      "text": "network to hold water in",
+      "words": [
+        {
+          "word": "network",
+          "start": 11.76,
+          "end": 12.14,
+          "probability": 0.9976
+        },
+        {
+          "word": "to",
+          "start": 12.14,
+          "end": 12.42,
+          "probability": 0.9927
+        },
+        {
+          "word": "hold",
+          "start": 12.42,
+          "end": 12.68,
+          "probability": 0.9995
+        },
+        {
+          "word": "water",
+          "start": 12.68,
+          "end": 13.0,
+          "probability": 0.998
+        },
+        {
+          "word": "in",
+          "start": 13.0,
+          "end": 13.28,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 13.28,
+      "end": 15.84,
+      "text": "place. But canning uses heat,",
+      "words": [
+        {
+          "word": "place.",
+          "start": 13.28,
+          "end": 13.62,
+          "probability": 0.998
+        },
+        {
+          "word": "But",
+          "start": 14.56,
+          "end": 14.74,
+          "probability": 0.9946
+        },
+        {
+          "word": "canning",
+          "start": 14.74,
+          "end": 15.12,
+          "probability": 0.9822
+        },
+        {
+          "word": "uses",
+          "start": 15.12,
+          "end": 15.5,
+          "probability": 0.9971
+        },
+        {
+          "word": "heat,",
+          "start": 15.5,
+          "end": 15.84,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 16.02,
+      "end": 18.36,
+      "text": "which disables the enzyme. That's",
+      "words": [
+        {
+          "word": "which",
+          "start": 16.02,
+          "end": 16.24,
+          "probability": 0.999
+        },
+        {
+          "word": "disables",
+          "start": 16.24,
+          "end": 16.74,
+          "probability": 0.991
+        },
+        {
+          "word": "the",
+          "start": 16.74,
+          "end": 16.98,
+          "probability": 0.999
+        },
+        {
+          "word": "enzyme.",
+          "start": 16.98,
+          "end": 17.38,
+          "probability": 0.999
+        },
+        {
+          "word": "That's",
+          "start": 18.06,
+          "end": 18.36,
+          "probability": 0.9893
+        }
+      ]
+    },
+    {
+      "start": 18.36,
+      "end": 19.72,
+      "text": "why the canned pineapple jelly",
+      "words": [
+        {
+          "word": "why",
+          "start": 18.36,
+          "end": 18.5,
+          "probability": 0.9966
+        },
+        {
+          "word": "the",
+          "start": 18.5,
+          "end": 18.64,
+          "probability": 0.9946
+        },
+        {
+          "word": "canned",
+          "start": 18.64,
+          "end": 19.02,
+          "probability": 0.998
+        },
+        {
+          "word": "pineapple",
+          "start": 19.02,
+          "end": 19.36,
+          "probability": 0.7144
+        },
+        {
+          "word": "jelly",
+          "start": 19.36,
+          "end": 19.72,
+          "probability": 0.9766
+        }
+      ]
+    },
+    {
+      "start": 19.72,
+      "end": 22.66,
+      "text": "sets. Same fruit. One crucial",
+      "words": [
+        {
+          "word": "sets.",
+          "start": 19.72,
+          "end": 20.12,
+          "probability": 0.9766
+        },
+        {
+          "word": "Same",
+          "start": 20.82,
+          "end": 20.98,
+          "probability": 0.9448
+        },
+        {
+          "word": "fruit.",
+          "start": 20.98,
+          "end": 21.26,
+          "probability": 0.9824
+        },
+        {
+          "word": "One",
+          "start": 22.06,
+          "end": 22.2,
+          "probability": 0.9844
+        },
+        {
+          "word": "crucial",
+          "start": 22.2,
+          "end": 22.66,
+          "probability": 0.9604
+        }
+      ]
+    },
+    {
+      "start": 22.66,
+      "end": 24.0,
+      "text": "difference: heat!",
+      "words": [
+        {
+          "word": "difference:",
+          "start": 22.66,
+          "end": 23.16,
+          "probability": 0.998
+        },
+        {
+          "word": "heat!",
+          "start": 23.76,
+          "end": 24.0,
+          "probability": 0.3848
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.8789
+    },
+    {
+      "word": "pineapple",
+      "start": 0.32,
+      "end": 0.72,
+      "probability": 0.9453
+    },
+    {
+      "word": "jellies.",
+      "start": 0.72,
+      "end": 1.28,
+      "probability": 0.9816
+    },
+    {
+      "word": "One",
+      "start": 1.78,
+      "end": 2.0,
+      "probability": 0.9902
+    },
+    {
+      "word": "jiggles.",
+      "start": 2.0,
+      "end": 2.52,
+      "probability": 0.9919
+    },
+    {
+      "word": "The",
+      "start": 3.02,
+      "end": 3.14,
+      "probability": 0.9907
+    },
+    {
+      "word": "other",
+      "start": 3.14,
+      "end": 3.38,
+      "probability": 0.9985
+    },
+    {
+      "word": "pours!",
+      "start": 3.38,
+      "end": 3.86,
+      "probability": 0.9763
+    },
+    {
+      "word": "Fresh",
+      "start": 4.64,
+      "end": 4.8,
+      "probability": 0.9917
+    },
+    {
+      "word": "pineapple",
+      "start": 4.8,
+      "end": 5.18,
+      "probability": 0.9468
+    },
+    {
+      "word": "contains",
+      "start": 5.18,
+      "end": 5.8,
+      "probability": 0.9941
+    },
+    {
+      "word": "bromelain,",
+      "start": 5.8,
+      "end": 6.72,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "an",
+      "start": 6.98,
+      "end": 7.1,
+      "probability": 0.9956
+    },
+    {
+      "word": "enzyme",
+      "start": 7.1,
+      "end": 7.6,
+      "probability": 0.9995
+    },
+    {
+      "word": "that",
+      "start": 7.6,
+      "end": 7.86,
+      "probability": 0.9976
+    },
+    {
+      "word": "cuts",
+      "start": 7.86,
+      "end": 8.12,
+      "probability": 0.9971
+    },
+    {
+      "word": "gelatin's",
+      "start": 8.12,
+      "end": 8.72,
+      "probability": 0.9438
+    },
+    {
+      "word": "protein",
+      "start": 8.72,
+      "end": 9.14,
+      "probability": 0.9878
+    },
+    {
+      "word": "chains.",
+      "start": 9.14,
+      "end": 9.62,
+      "probability": 0.9966
+    },
+    {
+      "word": "These",
+      "start": 10.38,
+      "end": 10.54,
+      "probability": 0.9946
+    },
+    {
+      "word": "chains",
+      "start": 10.54,
+      "end": 10.86,
+      "probability": 0.9976
+    },
+    {
+      "word": "need",
+      "start": 10.86,
+      "end": 11.18,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 11.18,
+      "end": 11.38,
+      "probability": 0.998
+    },
+    {
+      "word": "form",
+      "start": 11.38,
+      "end": 11.6,
+      "probability": 0.9995
+    },
+    {
+      "word": "a",
+      "start": 11.6,
+      "end": 11.76,
+      "probability": 0.9893
+    },
+    {
+      "word": "network",
+      "start": 11.76,
+      "end": 12.14,
+      "probability": 0.9976
+    },
+    {
+      "word": "to",
+      "start": 12.14,
+      "end": 12.42,
+      "probability": 0.9927
+    },
+    {
+      "word": "hold",
+      "start": 12.42,
+      "end": 12.68,
+      "probability": 0.9995
+    },
+    {
+      "word": "water",
+      "start": 12.68,
+      "end": 13.0,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 13.0,
+      "end": 13.28,
+      "probability": 0.9976
+    },
+    {
+      "word": "place.",
+      "start": 13.28,
+      "end": 13.62,
+      "probability": 0.998
+    },
+    {
+      "word": "But",
+      "start": 14.56,
+      "end": 14.74,
+      "probability": 0.9946
+    },
+    {
+      "word": "canning",
+      "start": 14.74,
+      "end": 15.12,
+      "probability": 0.9822
+    },
+    {
+      "word": "uses",
+      "start": 15.12,
+      "end": 15.5,
+      "probability": 0.9971
+    },
+    {
+      "word": "heat,",
+      "start": 15.5,
+      "end": 15.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "which",
+      "start": 16.02,
+      "end": 16.24,
+      "probability": 0.999
+    },
+    {
+      "word": "disables",
+      "start": 16.24,
+      "end": 16.74,
+      "probability": 0.991
+    },
+    {
+      "word": "the",
+      "start": 16.74,
+      "end": 16.98,
+      "probability": 0.999
+    },
+    {
+      "word": "enzyme.",
+      "start": 16.98,
+      "end": 17.38,
+      "probability": 0.999
+    },
+    {
+      "word": "That's",
+      "start": 18.06,
+      "end": 18.36,
+      "probability": 0.9893
+    },
+    {
+      "word": "why",
+      "start": 18.36,
+      "end": 18.5,
+      "probability": 0.9966
+    },
+    {
+      "word": "the",
+      "start": 18.5,
+      "end": 18.64,
+      "probability": 0.9946
+    },
+    {
+      "word": "canned",
+      "start": 18.64,
+      "end": 19.02,
+      "probability": 0.998
+    },
+    {
+      "word": "pineapple",
+      "start": 19.02,
+      "end": 19.36,
+      "probability": 0.7144
+    },
+    {
+      "word": "jelly",
+      "start": 19.36,
+      "end": 19.72,
+      "probability": 0.9766
+    },
+    {
+      "word": "sets.",
+      "start": 19.72,
+      "end": 20.12,
+      "probability": 0.9766
+    },
+    {
+      "word": "Same",
+      "start": 20.82,
+      "end": 20.98,
+      "probability": 0.9448
+    },
+    {
+      "word": "fruit.",
+      "start": 20.98,
+      "end": 21.26,
+      "probability": 0.9824
+    },
+    {
+      "word": "One",
+      "start": 22.06,
+      "end": 22.2,
+      "probability": 0.9844
+    },
+    {
+      "word": "crucial",
+      "start": 22.2,
+      "end": 22.66,
+      "probability": 0.9604
+    },
+    {
+      "word": "difference:",
+      "start": 22.66,
+      "end": 23.16,
+      "probability": 0.998
+    },
+    {
+      "word": "heat!",
+      "start": 23.76,
+      "end": 24.0,
+      "probability": 0.3848
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "Two",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.8789
+    },
+    {
+      "word": "pineapple",
+      "start": 0.32,
+      "end": 0.72,
+      "probability": 0.9453
+    },
+    {
+      "word": "jellies.",
+      "start": 0.72,
+      "end": 1.28,
+      "probability": 0.9816
+    },
+    {
+      "word": "One",
+      "start": 1.78,
+      "end": 2.0,
+      "probability": 0.9902
+    },
+    {
+      "word": "jiggles.",
+      "start": 2.0,
+      "end": 2.52,
+      "probability": 0.9919
+    },
+    {
+      "word": "The",
+      "start": 3.02,
+      "end": 3.14,
+      "probability": 0.9907
+    },
+    {
+      "word": "other",
+      "start": 3.14,
+      "end": 3.38,
+      "probability": 0.9985
+    },
+    {
+      "word": "pours.",
+      "start": 3.38,
+      "end": 3.86,
+      "probability": 0.9763
+    },
+    {
+      "word": "Fresh",
+      "start": 4.64,
+      "end": 4.8,
+      "probability": 0.9917
+    },
+    {
+      "word": "pineapple",
+      "start": 4.8,
+      "end": 5.18,
+      "probability": 0.9468
+    },
+    {
+      "word": "contains",
+      "start": 5.18,
+      "end": 5.8,
+      "probability": 0.9941
+    },
+    {
+      "word": "bromelan,",
+      "start": 5.8,
+      "end": 6.72,
+      "probability": 0.8015
+    },
+    {
+      "word": "an",
+      "start": 6.98,
+      "end": 7.1,
+      "probability": 0.9956
+    },
+    {
+      "word": "enzyme",
+      "start": 7.1,
+      "end": 7.6,
+      "probability": 0.9995
+    },
+    {
+      "word": "that",
+      "start": 7.6,
+      "end": 7.86,
+      "probability": 0.9976
+    },
+    {
+      "word": "cuts",
+      "start": 7.86,
+      "end": 8.12,
+      "probability": 0.9971
+    },
+    {
+      "word": "gelatin's",
+      "start": 8.12,
+      "end": 8.72,
+      "probability": 0.9438
+    },
+    {
+      "word": "protein",
+      "start": 8.72,
+      "end": 9.14,
+      "probability": 0.9878
+    },
+    {
+      "word": "chains.",
+      "start": 9.14,
+      "end": 9.62,
+      "probability": 0.9966
+    },
+    {
+      "word": "These",
+      "start": 10.38,
+      "end": 10.54,
+      "probability": 0.9946
+    },
+    {
+      "word": "chains",
+      "start": 10.54,
+      "end": 10.86,
+      "probability": 0.9976
+    },
+    {
+      "word": "need",
+      "start": 10.86,
+      "end": 11.18,
+      "probability": 0.998
+    },
+    {
+      "word": "to",
+      "start": 11.18,
+      "end": 11.38,
+      "probability": 0.998
+    },
+    {
+      "word": "form",
+      "start": 11.38,
+      "end": 11.6,
+      "probability": 0.9995
+    },
+    {
+      "word": "a",
+      "start": 11.6,
+      "end": 11.76,
+      "probability": 0.9893
+    },
+    {
+      "word": "network",
+      "start": 11.76,
+      "end": 12.14,
+      "probability": 0.9976
+    },
+    {
+      "word": "to",
+      "start": 12.14,
+      "end": 12.42,
+      "probability": 0.9927
+    },
+    {
+      "word": "hold",
+      "start": 12.42,
+      "end": 12.68,
+      "probability": 0.9995
+    },
+    {
+      "word": "water",
+      "start": 12.68,
+      "end": 13.0,
+      "probability": 0.998
+    },
+    {
+      "word": "in",
+      "start": 13.0,
+      "end": 13.28,
+      "probability": 0.9976
+    },
+    {
+      "word": "place.",
+      "start": 13.28,
+      "end": 13.62,
+      "probability": 0.998
+    },
+    {
+      "word": "But",
+      "start": 14.56,
+      "end": 14.74,
+      "probability": 0.9946
+    },
+    {
+      "word": "canning",
+      "start": 14.74,
+      "end": 15.12,
+      "probability": 0.9822
+    },
+    {
+      "word": "uses",
+      "start": 15.12,
+      "end": 15.5,
+      "probability": 0.9971
+    },
+    {
+      "word": "heat,",
+      "start": 15.5,
+      "end": 15.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "which",
+      "start": 16.02,
+      "end": 16.24,
+      "probability": 0.999
+    },
+    {
+      "word": "disables",
+      "start": 16.24,
+      "end": 16.74,
+      "probability": 0.991
+    },
+    {
+      "word": "the",
+      "start": 16.74,
+      "end": 16.98,
+      "probability": 0.999
+    },
+    {
+      "word": "enzyme.",
+      "start": 16.98,
+      "end": 17.38,
+      "probability": 0.999
+    },
+    {
+      "word": "That's",
+      "start": 18.06,
+      "end": 18.36,
+      "probability": 0.9893
+    },
+    {
+      "word": "why",
+      "start": 18.36,
+      "end": 18.5,
+      "probability": 0.9966
+    },
+    {
+      "word": "the",
+      "start": 18.5,
+      "end": 18.64,
+      "probability": 0.9946
+    },
+    {
+      "word": "canned",
+      "start": 18.64,
+      "end": 19.02,
+      "probability": 0.998
+    },
+    {
+      "word": "pineapple",
+      "start": 19.02,
+      "end": 19.36,
+      "probability": 0.7144
+    },
+    {
+      "word": "jelly",
+      "start": 19.36,
+      "end": 19.72,
+      "probability": 0.9766
+    },
+    {
+      "word": "sets.",
+      "start": 19.72,
+      "end": 20.12,
+      "probability": 0.9766
+    },
+    {
+      "word": "Same",
+      "start": 20.82,
+      "end": 20.98,
+      "probability": 0.9448
+    },
+    {
+      "word": "fruit.",
+      "start": 20.98,
+      "end": 21.26,
+      "probability": 0.9824
+    },
+    {
+      "word": "One",
+      "start": 22.06,
+      "end": 22.2,
+      "probability": 0.9844
+    },
+    {
+      "word": "crucial",
+      "start": 22.2,
+      "end": 22.66,
+      "probability": 0.9604
+    },
+    {
+      "word": "difference.",
+      "start": 22.66,
+      "end": 23.16,
+      "probability": 0.998
+    },
+    {
+      "word": "Heat!",
+      "start": 23.76,
+      "end": 24.0,
+      "probability": 0.3848
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 19.108501600000068,
+  "device": "cuda"
+}

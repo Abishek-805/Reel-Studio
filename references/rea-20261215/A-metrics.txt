@@ -1,0 +1,18 @@
+[(2.13, 106.5), (3.2, 16.1), (3.97, 95.2), (4.3, 17.7), (6.23, 164.0), (8.97, 74.2), (10.77, 141.1), (11.93, 115.9), (12.33, 29.1), (15.6, 17.4), (16.33, 142.6), (20.13, 28.4), (20.9, 20.7), (24.53, 51.5), (26.63, 104.5), (29.6, 14.9), (35.77, 39.6), (36.83, 61.8), (40.33, 19.8), (43.53, 155.8), (45.47, 99.7), (48.87, 15.8), (49.13, 16.0), (54.73, 174.2), (58.97, 18.3), (59.83, 15.4), (61.83, 14.7), (64.47, 167.2)]
+0.4634146341463415
+[Parsed_silencedetect_0 @ 0000023921e7ed00] silence_end: 64.901814 | silence_duration: 1.357687
+[Parsed_silencedetect_0 @ 0000023921e7ed00] silence_end: 68.502812 | silence_duration: 2.433878
+ted loudness:
+    I:         -14.0 LUFS
+    Threshold: -24.2 LUFS
+
+  Loudness range:
+    LRA:         2.6 LU
+    Threshold: -34.3 LUFS
+    LRA low:   -15.5 LUFS
+    LRA high:  -12.9 LUFS
+
+  True peak:
+    Peak:        0.1 dBFS
+[out#0/null @ 0000023921f11e00] video:0KiB audio:11796KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:08.50 bitrate=N/A speed=16.8x elapsed=0:00:04.06    

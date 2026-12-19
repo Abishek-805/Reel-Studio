@@ -1,0 +1,14 @@
+{
+  "script_hash": "3950dec674ccc1df81cb464b5b6e1a50ff89203da51f1c44b960e1d69f344b04",
+  "answers": {
+    "opening": "Yes — opens immediately with an 11-word relatable kitchen question ('Why does a metal spoon feel colder than a wooden one?') right over the two spoons.",
+    "subject": "Yes — names the metal spoon, wooden spoon, hand, skin, and heat cleanly in plain everyday words.",
+    "flow": "Yes — crisp 6-beat arc: question -> same temperature surprise -> warmer hand -> fast vs slow heat pull -> direct answer -> hot-spoon reversal.",
+    "terms": "Yes — zero jargon in speech; plain everyday verbs carry the whole mechanism while visuals show steel lattice cooling vs wood insulation and thermoreceptor firing.",
+    "time": "Yes — 54 spoken words fit naturally around ~21–24 s at Aiden's unaccelerated pace, landing squarely inside the 20–30 s total target including the 2.6 s locked ending card.",
+    "continuity": "Yes — every sentence snaps cleanly into the next with zero filler, making it effortless to follow on first watch without pausing.",
+    "answer": "Yes — gives the direct answer ('That's why metal feels colder.') and closes with the memorable hot-spoon reversal ('But warm both above skin temperature, and suddenly, metal feels hotter!')."
+  },
+  "alternate": "That metal spoon isn't actually colder than wood. Leave both in the same room, and they reach the same temperature. The trick happens in your fingertips. Your nerves sense how warm or cool your skin gets, not the spoon. Since your hand is warmer than the room, heat flows out into both spoons. Metal carries heat away fast, so your skin cools quickly and feels cold. Wood slows heat down near the surface, so your skin stays warmer. Warm both above skin temperature, and heat flows in instead, making the metal feel hotter.",
+  "decision": "Owner directed v2 to tighten total runtime from ~40 s down to the new 20–30 s default target (50–65 spoken words) while keeping Aiden's natural speed and expressive delivery. v1 (93 words, 37.44 s) is preserved untouched in the parent folder; v2 delivers the owner-approved 54-word script retaining the hot-spoon reversal and existing visual direction."
+}

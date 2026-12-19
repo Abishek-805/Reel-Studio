@@ -1,0 +1,478 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.1666666666666665,
+      "startFrame": 0,
+      "endFrame": 65,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "bar",
+      "action": "snap",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c0"
+      ],
+      "narration_word_range": [
+        0,
+        7
+      ],
+      "focalSubject": "bar",
+      "before": "whole",
+      "after": "snap",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "bar",
+      "accentFrame": 24,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "whole",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 64,
+          "pose": "snap"
+        }
+      ]
+    },
+    {
+      "startSec": 2.1666666666666665,
+      "endSec": 3.933333333333333,
+      "startFrame": 65,
+      "endFrame": 118,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "tongue",
+      "action": "soft",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c1"
+      ],
+      "narration_word_range": [
+        7,
+        12
+      ],
+      "focalSubject": "tongue",
+      "before": "firm",
+      "after": "soft",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "tongue",
+      "accentFrame": 90,
+      "keys": [
+        {
+          "frame": 65,
+          "pose": "firm",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 117,
+          "pose": "soft"
+        }
+      ]
+    },
+    {
+      "startSec": 3.933333333333333,
+      "endSec": 8.433333333333334,
+      "startFrame": 118,
+      "endFrame": 253,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "bean",
+      "action": "fat",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "narration_word_range": [
+        12,
+        23
+      ],
+      "focalSubject": "bean",
+      "before": "seed",
+      "after": "fat",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "bean",
+      "accentFrame": 192,
+      "keys": [
+        {
+          "frame": 118,
+          "pose": "seed",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 252,
+          "pose": "fat"
+        }
+      ]
+    },
+    {
+      "startSec": 8.433333333333334,
+      "endSec": 13.7,
+      "startFrame": 253,
+      "endFrame": 411,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "crystals",
+      "action": "varied crystals",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c5"
+      ],
+      "narration_word_range": [
+        23,
+        35
+      ],
+      "focalSubject": "crystals",
+      "before": "mobile",
+      "after": "varied crystals",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "crystals",
+      "accentFrame": 358,
+      "keys": [
+        {
+          "frame": 253,
+          "pose": "mobile",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 410,
+          "pose": "varied crystals"
+        }
+      ]
+    },
+    {
+      "startSec": 13.7,
+      "endSec": 18.2,
+      "startFrame": 411,
+      "endFrame": 546,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "tempering",
+      "action": "cool",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c6",
+        "c7"
+      ],
+      "narration_word_range": [
+        35,
+        48
+      ],
+      "focalSubject": "tempering",
+      "before": "warm",
+      "after": "cool",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "tempering",
+      "accentFrame": 463,
+      "keys": [
+        {
+          "frame": 411,
+          "pose": "warm",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 545,
+          "pose": "cool"
+        }
+      ]
+    },
+    {
+      "startSec": 18.2,
+      "endSec": 21.466666666666665,
+      "startFrame": 546,
+      "endFrame": 644,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "structure",
+      "action": "firm network",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c8"
+      ],
+      "narration_word_range": [
+        48,
+        55
+      ],
+      "focalSubject": "structure",
+      "before": "crystals",
+      "after": "firm network",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "structure",
+      "accentFrame": 581,
+      "keys": [
+        {
+          "frame": 546,
+          "pose": "crystals",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 643,
+          "pose": "firm network"
+        }
+      ]
+    },
+    {
+      "startSec": 21.466666666666665,
+      "endSec": 24.033333333333335,
+      "startFrame": 644,
+      "endFrame": 721,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "snap",
+      "action": "break",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c9"
+      ],
+      "narration_word_range": [
+        55,
+        62
+      ],
+      "focalSubject": "snap",
+      "before": "bar",
+      "after": "break",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "snap",
+      "accentFrame": 690,
+      "keys": [
+        {
+          "frame": 644,
+          "pose": "bar",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 720,
+          "pose": "break"
+        }
+      ]
+    },
+    {
+      "startSec": 24.033333333333335,
+      "endSec": 26.666666666666668,
+      "startFrame": 721,
+      "endFrame": 800,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "melt",
+      "action": "pool",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c10"
+      ],
+      "narration_word_range": [
+        62,
+        71
+      ],
+      "focalSubject": "melt",
+      "before": "square",
+      "after": "pool",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "melt",
+      "accentFrame": 766,
+      "keys": [
+        {
+          "frame": 721,
+          "pose": "square",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 799,
+          "pose": "pool"
+        }
+      ]
+    },
+    {
+      "startSec": 26.666666666666668,
+      "endSec": 31.066666666666666,
+      "startFrame": 800,
+      "endFrame": 932,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "ribbon",
+      "action": "flow",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c11"
+      ],
+      "narration_word_range": [
+        71,
+        82
+      ],
+      "focalSubject": "ribbon",
+      "before": "liquid",
+      "after": "flow",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "ribbon",
+      "accentFrame": 868,
+      "keys": [
+        {
+          "frame": 800,
+          "pose": "liquid",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 931,
+          "pose": "flow"
+        }
+      ]
+    },
+    {
+      "startSec": 31.066666666666666,
+      "endSec": 38.0,
+      "startFrame": 932,
+      "endFrame": 1140,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "preview",
+      "action": "cold sensation",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "c12",
+        "c13"
+      ],
+      "narration_word_range": [
+        82,
+        91
+      ],
+      "focalSubject": "preview",
+      "before": "ice cream",
+      "after": "cold sensation",
+      "continuity": "amber crystals and a glossy bar",
+      "accentWord": "preview",
+      "accentFrame": 1003,
+      "keys": [
+        {
+          "frame": 932,
+          "pose": "ice cream",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 1139,
+          "pose": "cold sensation"
+        }
+      ]
+    }
+  ]
+}

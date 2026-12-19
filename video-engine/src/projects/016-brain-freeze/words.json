@@ -1,0 +1,666 @@
+[
+  {
+    "text": " You",
+    "startMs": 0,
+    "endMs": 200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bite",
+    "startMs": 200,
+    "endMs": 400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " into",
+    "startMs": 400,
+    "endMs": 620,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " ice",
+    "startMs": 620,
+    "endMs": 880,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cream.",
+    "startMs": 880,
+    "endMs": 1240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " So",
+    "startMs": 1560,
+    "endMs": 1780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " why",
+    "startMs": 1780,
+    "endMs": 1960,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " does",
+    "startMs": 1960,
+    "endMs": 2120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " your",
+    "startMs": 2120,
+    "endMs": 2300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " forehead",
+    "startMs": 2300,
+    "endMs": 2700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " hurt?",
+    "startMs": 2700,
+    "endMs": 3020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " The",
+    "startMs": 3400,
+    "endMs": 3500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cold",
+    "startMs": 3500,
+    "endMs": 3820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " hits",
+    "startMs": 3820,
+    "endMs": 4020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 4020,
+    "endMs": 4220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " roof",
+    "startMs": 4220,
+    "endMs": 4380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " of",
+    "startMs": 4380,
+    "endMs": 4540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " your",
+    "startMs": 4540,
+    "endMs": 4700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " mouth.",
+    "startMs": 4700,
+    "endMs": 5000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " But",
+    "startMs": 5540,
+    "endMs": 5760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 5760,
+    "endMs": 5920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " brain",
+    "startMs": 5920,
+    "endMs": 6280,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " isn't",
+    "startMs": 6280,
+    "endMs": 6680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " freezing.",
+    "startMs": 6680,
+    "endMs": 7020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Here's",
+    "startMs": 7860,
+    "endMs": 8060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " one",
+    "startMs": 8060,
+    "endMs": 8220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " way",
+    "startMs": 8220,
+    "endMs": 8440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " scientists",
+    "startMs": 8440,
+    "endMs": 8900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " think",
+    "startMs": 8900,
+    "endMs": 9220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " it",
+    "startMs": 9220,
+    "endMs": 9340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " happens.",
+    "startMs": 9340,
+    "endMs": 9680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " A",
+    "startMs": 10220,
+    "endMs": 10400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " nerve",
+    "startMs": 10400,
+    "endMs": 10720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " carries",
+    "startMs": 10720,
+    "endMs": 11120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " signals",
+    "startMs": 11120,
+    "endMs": 11520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " from",
+    "startMs": 11520,
+    "endMs": 11780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 11780,
+    "endMs": 11920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " roof",
+    "startMs": 11920,
+    "endMs": 12080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " of",
+    "startMs": 12080,
+    "endMs": 12240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " your",
+    "startMs": 12240,
+    "endMs": 12340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " mouth.",
+    "startMs": 12340,
+    "endMs": 12680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Another",
+    "startMs": 13160,
+    "endMs": 13420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " branch",
+    "startMs": 13420,
+    "endMs": 13740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " of",
+    "startMs": 13740,
+    "endMs": 13940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " that",
+    "startMs": 13940,
+    "endMs": 14080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " same",
+    "startMs": 14080,
+    "endMs": 14420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " nerve",
+    "startMs": 14420,
+    "endMs": 14920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " serves",
+    "startMs": 14920,
+    "endMs": 15400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 15400,
+    "endMs": 15700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " forehead.",
+    "startMs": 15700,
+    "endMs": 16140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Your",
+    "startMs": 16840,
+    "endMs": 16940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " brain",
+    "startMs": 16940,
+    "endMs": 17260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " can",
+    "startMs": 17260,
+    "endMs": 17480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " mix",
+    "startMs": 17480,
+    "endMs": 17720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " up",
+    "startMs": 17720,
+    "endMs": 17940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " where",
+    "startMs": 17940,
+    "endMs": 18100,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 18100,
+    "endMs": 18220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " pain",
+    "startMs": 18220,
+    "endMs": 18480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " is",
+    "startMs": 18480,
+    "endMs": 18640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " coming",
+    "startMs": 18640,
+    "endMs": 18860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " from.",
+    "startMs": 18860,
+    "endMs": 19260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 19680,
+    "endMs": 20020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " called",
+    "startMs": 20020,
+    "endMs": 20300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " referred",
+    "startMs": 20300,
+    "endMs": 20660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " pain.",
+    "startMs": 20660,
+    "endMs": 21120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " The",
+    "startMs": 21560,
+    "endMs": 21700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cold",
+    "startMs": 21700,
+    "endMs": 22020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " is",
+    "startMs": 22020,
+    "endMs": 22180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " in",
+    "startMs": 22180,
+    "endMs": 22320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 22320,
+    "endMs": 22420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " mouth,",
+    "startMs": 22420,
+    "endMs": 22760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " but",
+    "startMs": 22880,
+    "endMs": 23120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 23120,
+    "endMs": 23300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " feel",
+    "startMs": 23300,
+    "endMs": 23600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 23600,
+    "endMs": 23840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " ache",
+    "startMs": 23840,
+    "endMs": 24140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " up",
+    "startMs": 24140,
+    "endMs": 24260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " here.",
+    "startMs": 24260,
+    "endMs": 24660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Next,",
+    "startMs": 25340,
+    "endMs": 25940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " what",
+    "startMs": 26340,
+    "endMs": 26400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " makes",
+    "startMs": 26400,
+    "endMs": 26620,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bread",
+    "startMs": 26620,
+    "endMs": 26920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " rise?",
+    "startMs": 26920,
+    "endMs": 27300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

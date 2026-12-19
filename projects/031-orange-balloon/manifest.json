@@ -1,0 +1,54 @@
+{
+  "project_id": "031",
+  "topic": "Can an Orange Pop a Balloon?",
+  "status": "Awaiting approval",
+  "version": "v1",
+  "source_dir": "031-orange-balloon",
+  "fps": 30,
+  "duration_s": 28.0,
+  "composition_id": "OrangeBalloonV1YouTube",
+  "script_hash": "4f673be3832d64677a78662815a44edcde3c89254f8a727f660ef51450153f65",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "5b454ca415523185d6a57c14497d25a5506f8597fc19b23d4799a9a21946e017",
+  "cache_key": "135906604dab99b3de646ee82ce22fb472483245338410261c14f6935236bbf5",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "artifact_paths": {
+    "mix": "projects/031-orange-balloon/audio/mix.wav",
+    "dry": "projects/031-orange-balloon/audio/dry.wav",
+    "captions": "projects/031-orange-balloon/captions/words.json",
+    "raw": "projects/031-orange-balloon/audio/raw.json",
+    "video": "projects/031-orange-balloon/renders/YouTube.mp4",
+    "follow": "projects/031-orange-balloon/renders/Follow.mp4",
+    "youtube_srt": "projects/031-orange-balloon/renders/YouTube.srt",
+    "follow_srt": "projects/031-orange-balloon/renders/Follow.srt",
+    "publishing": "projects/031-orange-balloon/renders/publishing.md",
+    "thumbnail_youtube": "projects/031-orange-balloon/renders/thumbnail-youtube.png",
+    "cover_vertical": "projects/031-orange-balloon/renders/cover-vertical.png",
+    "cover_instagram_safe": "projects/031-orange-balloon/renders/cover-instagram-safe.png",
+    "thumbnail_alt": "projects/031-orange-balloon/renders/thumbnail-alt.png",
+    "quality_report": "projects/031-orange-balloon/quality-report.md",
+    "codex_handoff": "projects/031-orange-balloon/codex-handoff.md"
+  },
+  "stage_status": {
+    "research": "done",
+    "scripting": "done",
+    "voice_generation": "done",
+    "early_visual_gate": "done",
+    "production": "done",
+    "qc_visual": "ready_for_owner_review",
+    "listening": "pending_owner_playback",
+    "preflight": {
+      "status": "pass",
+      "path": "projects/031-orange-balloon/storyboard.json",
+      "hash": "5019d5cec7127cd02465d2385adb88f2ec34a5ba4a096b12301963f15d4b7cfa"
+    }
+  },
+  "warnings": [
+    "Compressed timing and slow-motion macro burst for clarity; limonene acts specifically on susceptible stretched natural latex rubber."
+  ]
+}

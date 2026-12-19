@@ -1,0 +1,217 @@
+{
+  "audio": "projects\\020-chilli-codex\\renders\\YouTube.mp4",
+  "duration_s": 30.613,
+  "f0_p10_50_90_hz": [
+    65.8,
+    140.4,
+    228.6
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.38,
+      "intent": "curiosity",
+      "median_hz": 186.0,
+      "voiced_end_change_semitones": 0.8,
+      "gap_s": 0.58,
+      "accents": [
+        {
+          "word": "burn",
+          "start": 1.62,
+          "hz": 120.3,
+          "relative_dB": 0.8
+        }
+      ],
+      "active_dBFS": -11.5
+    },
+    {
+      "start_s": 2.96,
+      "end_s": 4.06,
+      "intent": "surprise",
+      "median_hz": 231.9,
+      "voiced_end_change_semitones": -1.4,
+      "gap_s": 0.6,
+      "accents": [],
+      "active_dBFS": -10.0
+    },
+    {
+      "start_s": 4.66,
+      "end_s": 8.06,
+      "intent": "contrast",
+      "median_hz": 146.1,
+      "voiced_end_change_semitones": 7.4,
+      "gap_s": 0.64,
+      "accents": [
+        {
+          "word": "sting.",
+          "start": 7.6,
+          "hz": 145.5,
+          "relative_dB": 1.3
+        }
+      ],
+      "active_dBFS": -13.0
+    },
+    {
+      "start_s": 8.7,
+      "end_s": 9.24,
+      "intent": "invitation",
+      "median_hz": 120.3,
+      "voiced_end_change_semitones": -14.5,
+      "gap_s": 0.52,
+      "accents": [
+        {
+          "word": "why.",
+          "start": 8.98,
+          "hz": 93.8,
+          "relative_dB": -5.6
+        }
+      ],
+      "active_dBFS": -10.2
+    },
+    {
+      "start_s": 9.76,
+      "end_s": 13.64,
+      "intent": "explanation",
+      "median_hz": 140.4,
+      "voiced_end_change_semitones": 10.8,
+      "gap_s": 0.86,
+      "accents": [
+        {
+          "word": "hot",
+          "start": 12.76,
+          "hz": 170.2,
+          "relative_dB": -0.4
+        }
+      ],
+      "active_dBFS": -12.1
+    },
+    {
+      "start_s": 14.5,
+      "end_s": 17.22,
+      "intent": "discovery",
+      "median_hz": 136.2,
+      "voiced_end_change_semitones": -19.2,
+      "gap_s": 0.46,
+      "accents": [
+        {
+          "word": "capsaicin.",
+          "start": 16.02,
+          "hz": 75.8,
+          "relative_dB": -5.9
+        }
+      ],
+      "active_dBFS": -13.3
+    },
+    {
+      "start_s": 17.68,
+      "end_s": 19.8,
+      "intent": "recognition",
+      "median_hz": 183.9,
+      "voiced_end_change_semitones": -1.6,
+      "gap_s": 0.56,
+      "accents": [
+        {
+          "word": "same",
+          "start": 18.96,
+          "hz": 192.8,
+          "relative_dB": -0.8
+        }
+      ],
+      "active_dBFS": -11.9
+    },
+    {
+      "start_s": 20.36,
+      "end_s": 22.52,
+      "intent": "urgency",
+      "median_hz": 153.8,
+      "voiced_end_change_semitones": 5.7,
+      "gap_s": 0.5,
+      "accents": [
+        {
+          "word": "warning",
+          "start": 21.6,
+          "hz": 200.0,
+          "relative_dB": -0.4
+        }
+      ],
+      "active_dBFS": -11.3
+    },
+    {
+      "start_s": 23.02,
+      "end_s": 27.44,
+      "intent": "delight",
+      "median_hz": 136.8,
+      "voiced_end_change_semitones": 5.7,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "fiery",
+          "start": 25.78,
+          "hz": 170.2,
+          "relative_dB": 0.7
+        }
+      ],
+      "active_dBFS": -12.9
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.38,
+      "observed": "Gap 0.58s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 2.96,
+      "end_s": 4.06,
+      "observed": "Gap 0.6s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 4.66,
+      "end_s": 8.06,
+      "observed": "Gap 0.64s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 9.76,
+      "end_s": 13.64,
+      "observed": "Gap 0.86s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 17.68,
+      "end_s": 19.8,
+      "observed": "Gap 0.56s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

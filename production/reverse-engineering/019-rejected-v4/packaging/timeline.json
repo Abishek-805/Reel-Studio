@@ -1,0 +1,30 @@
+{
+  "text": [],
+  "stickers": [
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 0.3,
+      "t1": 1.8,
+      "bbox": [
+        0.6,
+        0.257,
+        0.3,
+        0.057
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.0,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_01",
+      "image": "packaging/sticker_01.jpg",
+      "confirmed": true,
+      "what": "Static text leader callout label ('Chilled pepper')"
+    }
+  ],
+  "sfx": []
+}

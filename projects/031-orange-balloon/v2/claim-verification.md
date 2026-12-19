@@ -1,0 +1,8 @@
+# Scientific Claim Verification — `031-orange-balloon` (`v1`)
+
+| # | Script / Visual Claim | Verdict | Primary Sources | Scientific Limits & Visual Guardrails |
+| :--- | :--- | :--- | :--- | :--- |
+| C1 | Orange peel contains oil rich in limonene inside tiny peel droplets. | Verified | `ACS Reactions`; `CERN Science in School (2022, 2018)`; `UNAV Museo de Ciencias` | Bending freshly torn citrus peel ejects misted droplets from outer rind oil glands (`D-limonene`, `C10H16`). Show clear peel pores + golden droplet trajectory without peel touching the balloon. |
+| C2 | Limonene can act as a solvent for natural rubber, weakening susceptible balloon materials. | Verified | `ACS Reactions`; `CERN Science in School (2022)`; `UNAV Museo de Ciencias` | Non-polar limonene interacts with non-polar latex rubber (*cis*-polyisoprene) as a solvent, locally plasticizing/weakening a contact spot. Formulation and vulcanization vary susceptibility; never claim limonene cuts every polymer chain or melts plastic/Mylar. |
+| C3 | An inflated balloon's rubber is under elastic tension. | Verified | `ACS Reactions`; `UNAV Museo de Ciencias` | Pressurized trapped air stretches latex thin (`"already stretched tight"`). Visually show taut elastic curvature, subtle light transmission, and tied neck tension rather than a stiff solid ball. |
+| C4 | A localized failure develops into a rapidly propagating tear, causing the balloon to burst. | Verified | `ACS Reactions`; `UNAV Museo de Ciencias` | Local weakened point cannot hold radial tension; tear slit rips rapidly outward (`Shot 01` & slow-mo `Shot 04`) while latex rubber flaps retract cleanly. Zero sparks, fire, blast shockwave, or unsafe proximity to a face. |

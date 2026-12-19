@@ -1,0 +1,14 @@
+{
+  "script_hash": "b1fbffea24c73ef0dedf1306a2361cc93828e86feb93ba9605262f9eb1875777",
+  "alternate": "Why can a solid bar melt without chewing? Cocoa butter forms crystals as the chocolate cools. The crystals in a well made bar stay firm in your kitchen but melt on your tongue.",
+  "decision": "Match a crisp break to smooth flow.",
+  "answers": {
+    "opening": "How can chocolate snap in your hand, then melt on your tongue?",
+    "subject": "Tempered chocolate bar",
+    "terms": "Define cocoa butter as fat",
+    "flow": "Bean, crystals, tempering, melting",
+    "time": "Show two states of one piece",
+    "continuity": "Carry amber fat across scales",
+    "answer": "Mouth warmth melts the fat crystals"
+  }
+}

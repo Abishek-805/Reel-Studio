@@ -1,0 +1,586 @@
+{
+  "language": "en",
+  "duration": 10.88,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.24,
+      "text": "This chilli is cold. So",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.32,
+          "probability": 0.8638
+        },
+        {
+          "word": "chilli",
+          "start": 0.32,
+          "end": 0.64,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "is",
+          "start": 0.64,
+          "end": 0.94,
+          "probability": 0.9961
+        },
+        {
+          "word": "cold.",
+          "start": 0.94,
+          "end": 1.32,
+          "probability": 0.9941
+        },
+        {
+          "word": "So",
+          "start": 2.06,
+          "end": 2.24,
+          "probability": 0.9761
+        }
+      ]
+    },
+    {
+      "start": 2.24,
+      "end": 4.02,
+      "text": "why does it burn? The",
+      "words": [
+        {
+          "word": "why",
+          "start": 2.24,
+          "end": 2.42,
+          "probability": 0.9229
+        },
+        {
+          "word": "does",
+          "start": 2.42,
+          "end": 2.6,
+          "probability": 0.998
+        },
+        {
+          "word": "it",
+          "start": 2.6,
+          "end": 2.76,
+          "probability": 0.9971
+        },
+        {
+          "word": "burn?",
+          "start": 2.76,
+          "end": 3.04,
+          "probability": 0.9985
+        },
+        {
+          "word": "The",
+          "start": 3.92,
+          "end": 4.02,
+          "probability": 0.9868
+        }
+      ]
+    },
+    {
+      "start": 4.02,
+      "end": 5.98,
+      "text": "burning is real. But the",
+      "words": [
+        {
+          "word": "burning",
+          "start": 4.02,
+          "end": 4.26,
+          "probability": 0.9971
+        },
+        {
+          "word": "is",
+          "start": 4.26,
+          "end": 4.5,
+          "probability": 0.998
+        },
+        {
+          "word": "real.",
+          "start": 4.5,
+          "end": 4.86,
+          "probability": 0.9971
+        },
+        {
+          "word": "But",
+          "start": 5.44,
+          "end": 5.86,
+          "probability": 0.9795
+        },
+        {
+          "word": "the",
+          "start": 5.86,
+          "end": 5.98,
+          "probability": 0.9907
+        }
+      ]
+    },
+    {
+      "start": 5.98,
+      "end": 7.22,
+      "text": "chilli doesn't need to heat",
+      "words": [
+        {
+          "word": "chilli",
+          "start": 5.98,
+          "end": 6.24,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "doesn't",
+          "start": 6.24,
+          "end": 6.64,
+          "probability": 0.9944
+        },
+        {
+          "word": "need",
+          "start": 6.64,
+          "end": 6.86,
+          "probability": 0.9932
+        },
+        {
+          "word": "to",
+          "start": 6.86,
+          "end": 7.06,
+          "probability": 0.9961
+        },
+        {
+          "word": "heat",
+          "start": 7.06,
+          "end": 7.22,
+          "probability": 0.9932
+        }
+      ]
+    },
+    {
+      "start": 7.22,
+      "end": 9.44,
+      "text": "your mouth. It sets off",
+      "words": [
+        {
+          "word": "your",
+          "start": 7.22,
+          "end": 7.44,
+          "probability": 0.9966
+        },
+        {
+          "word": "mouth.",
+          "start": 7.44,
+          "end": 7.78,
+          "probability": 0.9995
+        },
+        {
+          "word": "It",
+          "start": 8.64,
+          "end": 8.86,
+          "probability": 0.9917
+        },
+        {
+          "word": "sets",
+          "start": 8.86,
+          "end": 9.14,
+          "probability": 0.9873
+        },
+        {
+          "word": "off",
+          "start": 9.14,
+          "end": 9.44,
+          "probability": 0.9888
+        }
+      ]
+    },
+    {
+      "start": 9.44,
+      "end": 10.58,
+      "text": "your body's heat alarm!",
+      "words": [
+        {
+          "word": "your",
+          "start": 9.44,
+          "end": 9.64,
+          "probability": 0.9937
+        },
+        {
+          "word": "body's",
+          "start": 9.64,
+          "end": 10.06,
+          "probability": 0.9922
+        },
+        {
+          "word": "heat",
+          "start": 10.06,
+          "end": 10.28,
+          "probability": 0.9951
+        },
+        {
+          "word": "alarm!",
+          "start": 10.28,
+          "end": 10.58,
+          "probability": 0.9922
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.8638
+    },
+    {
+      "word": "chilli",
+      "start": 0.32,
+      "end": 0.64,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.94,
+      "probability": 0.9961
+    },
+    {
+      "word": "cold.",
+      "start": 0.94,
+      "end": 1.32,
+      "probability": 0.9941
+    },
+    {
+      "word": "So",
+      "start": 2.06,
+      "end": 2.24,
+      "probability": 0.9761
+    },
+    {
+      "word": "why",
+      "start": 2.24,
+      "end": 2.42,
+      "probability": 0.9229
+    },
+    {
+      "word": "does",
+      "start": 2.42,
+      "end": 2.6,
+      "probability": 0.998
+    },
+    {
+      "word": "it",
+      "start": 2.6,
+      "end": 2.76,
+      "probability": 0.9971
+    },
+    {
+      "word": "burn?",
+      "start": 2.76,
+      "end": 3.04,
+      "probability": 0.9985
+    },
+    {
+      "word": "The",
+      "start": 3.92,
+      "end": 4.02,
+      "probability": 0.9868
+    },
+    {
+      "word": "burning",
+      "start": 4.02,
+      "end": 4.26,
+      "probability": 0.9971
+    },
+    {
+      "word": "is",
+      "start": 4.26,
+      "end": 4.5,
+      "probability": 0.998
+    },
+    {
+      "word": "real.",
+      "start": 4.5,
+      "end": 4.86,
+      "probability": 0.9971
+    },
+    {
+      "word": "But",
+      "start": 5.44,
+      "end": 5.86,
+      "probability": 0.9795
+    },
+    {
+      "word": "the",
+      "start": 5.86,
+      "end": 5.98,
+      "probability": 0.9907
+    },
+    {
+      "word": "chilli",
+      "start": 5.98,
+      "end": 6.24,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "doesn't",
+      "start": 6.24,
+      "end": 6.64,
+      "probability": 0.9944
+    },
+    {
+      "word": "need",
+      "start": 6.64,
+      "end": 6.86,
+      "probability": 0.9932
+    },
+    {
+      "word": "to",
+      "start": 6.86,
+      "end": 7.06,
+      "probability": 0.9961
+    },
+    {
+      "word": "heat",
+      "start": 7.06,
+      "end": 7.22,
+      "probability": 0.9932
+    },
+    {
+      "word": "your",
+      "start": 7.22,
+      "end": 7.44,
+      "probability": 0.9966
+    },
+    {
+      "word": "mouth.",
+      "start": 7.44,
+      "end": 7.78,
+      "probability": 0.9995
+    },
+    {
+      "word": "It",
+      "start": 8.64,
+      "end": 8.86,
+      "probability": 0.9917
+    },
+    {
+      "word": "sets",
+      "start": 8.86,
+      "end": 9.14,
+      "probability": 0.9873
+    },
+    {
+      "word": "off",
+      "start": 9.14,
+      "end": 9.44,
+      "probability": 0.9888
+    },
+    {
+      "word": "your",
+      "start": 9.44,
+      "end": 9.64,
+      "probability": 0.9937
+    },
+    {
+      "word": "body's",
+      "start": 9.64,
+      "end": 10.06,
+      "probability": 0.9922
+    },
+    {
+      "word": "heat",
+      "start": 10.06,
+      "end": 10.28,
+      "probability": 0.9951
+    },
+    {
+      "word": "alarm!",
+      "start": 10.28,
+      "end": 10.58,
+      "probability": 0.9922
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.32,
+      "probability": 0.8638
+    },
+    {
+      "word": "chili",
+      "start": 0.32,
+      "end": 0.64,
+      "probability": 0.9277
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.94,
+      "probability": 0.9961
+    },
+    {
+      "word": "cold.",
+      "start": 0.94,
+      "end": 1.32,
+      "probability": 0.9941
+    },
+    {
+      "word": "So",
+      "start": 2.06,
+      "end": 2.24,
+      "probability": 0.9761
+    },
+    {
+      "word": "why",
+      "start": 2.24,
+      "end": 2.42,
+      "probability": 0.9229
+    },
+    {
+      "word": "does",
+      "start": 2.42,
+      "end": 2.6,
+      "probability": 0.998
+    },
+    {
+      "word": "it",
+      "start": 2.6,
+      "end": 2.76,
+      "probability": 0.9971
+    },
+    {
+      "word": "burn?",
+      "start": 2.76,
+      "end": 3.04,
+      "probability": 0.9985
+    },
+    {
+      "word": "The",
+      "start": 3.92,
+      "end": 4.02,
+      "probability": 0.9868
+    },
+    {
+      "word": "burning",
+      "start": 4.02,
+      "end": 4.26,
+      "probability": 0.9971
+    },
+    {
+      "word": "is",
+      "start": 4.26,
+      "end": 4.5,
+      "probability": 0.998
+    },
+    {
+      "word": "real,",
+      "start": 4.5,
+      "end": 4.86,
+      "probability": 0.9971
+    },
+    {
+      "word": "but",
+      "start": 5.44,
+      "end": 5.86,
+      "probability": 0.9795
+    },
+    {
+      "word": "the",
+      "start": 5.86,
+      "end": 5.98,
+      "probability": 0.9907
+    },
+    {
+      "word": "chili",
+      "start": 5.98,
+      "end": 6.24,
+      "probability": 0.9917
+    },
+    {
+      "word": "doesn't",
+      "start": 6.24,
+      "end": 6.64,
+      "probability": 0.9944
+    },
+    {
+      "word": "need",
+      "start": 6.64,
+      "end": 6.86,
+      "probability": 0.9932
+    },
+    {
+      "word": "to",
+      "start": 6.86,
+      "end": 7.06,
+      "probability": 0.9961
+    },
+    {
+      "word": "heat",
+      "start": 7.06,
+      "end": 7.22,
+      "probability": 0.9932
+    },
+    {
+      "word": "your",
+      "start": 7.22,
+      "end": 7.44,
+      "probability": 0.9966
+    },
+    {
+      "word": "mouth.",
+      "start": 7.44,
+      "end": 7.78,
+      "probability": 0.9995
+    },
+    {
+      "word": "It",
+      "start": 8.64,
+      "end": 8.86,
+      "probability": 0.9917
+    },
+    {
+      "word": "sets",
+      "start": 8.86,
+      "end": 9.14,
+      "probability": 0.9873
+    },
+    {
+      "word": "off",
+      "start": 9.14,
+      "end": 9.44,
+      "probability": 0.9888
+    },
+    {
+      "word": "your",
+      "start": 9.44,
+      "end": 9.64,
+      "probability": 0.9937
+    },
+    {
+      "word": "body's",
+      "start": 9.64,
+      "end": 10.06,
+      "probability": 0.9922
+    },
+    {
+      "word": "heat",
+      "start": 10.06,
+      "end": 10.28,
+      "probability": 0.9951
+    },
+    {
+      "word": "alarm.",
+      "start": 10.28,
+      "end": 10.58,
+      "probability": 0.9922
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 2.9574556999996275,
+  "device": "cuda"
+}

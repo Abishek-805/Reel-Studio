@@ -96,6 +96,11 @@ def check_asset(item, root=ROOT):
 def preflight(folder):
     file=folder/"manifest.json"
     m=read(file)
+    from director import gate as director_gate
+    director_gate(folder,full=True)
+    if m.get("portable"):
+        from portable import gate
+        gate(folder)
     direction=read(folder/"narration-direction.json")
     profile=profile_for(folder)
     if profile.get("runtime_revision") or profile.get("speaker")=="aiden":

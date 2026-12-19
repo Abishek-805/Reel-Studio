@@ -1,0 +1,285 @@
+{
+  "scenes": [
+    {
+      "sceneId": "Pepper",
+      "startSec": 0,
+      "endSec": 5,
+      "startFrame": 0,
+      "endFrame": 150,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "This chilli is cold. So why does it burn?",
+      "claim_ids": [
+        "C1"
+      ],
+      "benchmark": "017",
+      "component": "components/Illustration.tsx#Pepper",
+      "focalSubject": "cold chilli",
+      "material": "gloss",
+      "environment": "kitchen",
+      "lighting": "warm window",
+      "before": "above ice",
+      "after": "on ice",
+      "action": "settle",
+      "animationType": "articulated SVG",
+      "camera": "gentle push after frame 58",
+      "shot_size": "medium",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "on ice",
+      "continuity": "pepper to perception",
+      "accentWord": "burn?",
+      "accentFrame": 60,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "above ice",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 34,
+          "pose": "contact",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 46,
+          "pose": "settled",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 149,
+          "pose": "on ice",
+          "easeToNext": "eased"
+        }
+      ]
+    },
+    {
+      "sceneId": "Actor",
+      "startSec": 5,
+      "endSec": 10,
+      "startFrame": 150,
+      "endFrame": 300,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "This chilli is cold. So why does it burn?",
+      "claim_ids": [
+        "C1"
+      ],
+      "benchmark": "016",
+      "component": "components/Illustration.tsx#Actor",
+      "focalSubject": "taster",
+      "material": "skin",
+      "environment": "kitchen",
+      "lighting": "warm window",
+      "before": "grip",
+      "after": "wince",
+      "action": "bite and recoil",
+      "animationType": "articulated SVG",
+      "camera": "gentle push after frame 58",
+      "shot_size": "close",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "wince",
+      "continuity": "pepper to perception",
+      "accentWord": "burn?",
+      "accentFrame": 210,
+      "keys": [
+        {
+          "frame": 150,
+          "pose": "grip",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 184,
+          "pose": "teeth meet",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 192,
+          "pose": "bitten edge",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 231,
+          "pose": "wince",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 299,
+          "pose": "wince",
+          "easeToNext": "eased"
+        }
+      ]
+    },
+    {
+      "sceneId": "Channel",
+      "startSec": 10,
+      "endSec": 15,
+      "startFrame": 300,
+      "endFrame": 450,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "A chemical inside it, called capsaicin, activates heat-sensitive receptors in your mouth.",
+      "claim_ids": [
+        "C3"
+      ],
+      "benchmark": "014",
+      "component": "components/Illustration.tsx#Channel",
+      "focalSubject": "TRPV1",
+      "material": "protein",
+      "environment": "sensory pathway",
+      "lighting": "cool rim",
+      "before": "closed",
+      "after": "ions cross",
+      "action": "bind and open",
+      "animationType": "articulated SVG",
+      "camera": "gentle push after frame 58",
+      "shot_size": "macro",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "ions cross",
+      "continuity": "pepper to perception",
+      "accentWord": "mouth.",
+      "accentFrame": 360,
+      "keys": [
+        {
+          "frame": 300,
+          "pose": "closed",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 326,
+          "pose": "bind",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 349,
+          "pose": "open",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 375,
+          "pose": "influx",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 449,
+          "pose": "ions cross",
+          "easeToNext": "eased"
+        }
+      ]
+    },
+    {
+      "sceneId": "Signal",
+      "startSec": 15,
+      "endSec": 20,
+      "startFrame": 450,
+      "endFrame": 600,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "Your nerves send a warning to your brain.",
+      "claim_ids": [
+        "C4"
+      ],
+      "benchmark": "016",
+      "component": "components/Illustration.tsx#Signal",
+      "focalSubject": "nerve",
+      "material": "tissue",
+      "environment": "sensory pathway",
+      "lighting": "cool rim",
+      "before": "mouth",
+      "after": "brain",
+      "action": "trace relay",
+      "animationType": "articulated SVG",
+      "camera": "gentle push after frame 58",
+      "shot_size": "cutaway",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "brain",
+      "continuity": "pepper to perception",
+      "accentWord": "brain.",
+      "accentFrame": 510,
+      "keys": [
+        {
+          "frame": 450,
+          "pose": "mouth",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 498,
+          "pose": "relay",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 550,
+          "pose": "brain",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 599,
+          "pose": "brain",
+          "easeToNext": "eased"
+        }
+      ]
+    },
+    {
+      "sceneId": "payoff",
+      "startSec": 20,
+      "endSec": 25,
+      "startFrame": 600,
+      "endFrame": 750,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "It sets off your body's heat alarm!",
+      "claim_ids": [
+        "C4"
+      ],
+      "benchmark": "016",
+      "component": "components/Illustration.tsx#Actor",
+      "focalSubject": "taster",
+      "material": "skin",
+      "environment": "kitchen",
+      "lighting": "warm window",
+      "before": "wince",
+      "after": "recovery",
+      "action": "release tension",
+      "animationType": "articulated SVG",
+      "camera": "gentle push after frame 58",
+      "shot_size": "close",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "cold pepper, real alarm",
+      "continuity": "pepper to perception",
+      "accentWord": "alarm",
+      "accentFrame": 682,
+      "keys": [
+        {
+          "frame": 600,
+          "pose": "wince",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 680,
+          "pose": "eyes reopen",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 749,
+          "pose": "recovery",
+          "easeToNext": "eased"
+        }
+      ]
+    }
+  ],
+  "fps": 30
+}

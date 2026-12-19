@@ -1,0 +1,555 @@
+[
+  {
+    "text": " How",
+    "startMs": 0,
+    "endMs": 200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 200,
+    "endMs": 360,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 360,
+    "endMs": 500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " spoonful",
+    "startMs": 500,
+    "endMs": 1020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " of",
+    "startMs": 1020,
+    "endMs": 1180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " ice",
+    "startMs": 1180,
+    "endMs": 1320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cream",
+    "startMs": 1320,
+    "endMs": 1620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " burn",
+    "startMs": 1620,
+    "endMs": 1880,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 1880,
+    "endMs": 2080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tongue?",
+    "startMs": 2080,
+    "endMs": 2380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Just",
+    "startMs": 2960,
+    "endMs": 3080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " add",
+    "startMs": 3080,
+    "endMs": 3380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 3380,
+    "endMs": 3520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " little",
+    "startMs": 3520,
+    "endMs": 3720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " chilli.",
+    "startMs": 3720,
+    "endMs": 4060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Even",
+    "startMs": 4660,
+    "endMs": 4900,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " straight",
+    "startMs": 4900,
+    "endMs": 5260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " from",
+    "startMs": 5260,
+    "endMs": 5500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 5500,
+    "endMs": 5680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " freezer,",
+    "startMs": 5680,
+    "endMs": 6080,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 6500,
+    "endMs": 6760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " first",
+    "startMs": 6760,
+    "endMs": 7040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " bite",
+    "startMs": 7040,
+    "endMs": 7340,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 7340,
+    "endMs": 7600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sting.",
+    "startMs": 7600,
+    "endMs": 8060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Here's",
+    "startMs": 8700,
+    "endMs": 8980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " why.",
+    "startMs": 8980,
+    "endMs": 9240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Your",
+    "startMs": 9760,
+    "endMs": 9860,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " mouth",
+    "startMs": 9860,
+    "endMs": 10120,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " has",
+    "startMs": 10120,
+    "endMs": 10420,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " tiny",
+    "startMs": 10420,
+    "endMs": 10820,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sensors",
+    "startMs": 10820,
+    "endMs": 11200,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " that",
+    "startMs": 11200,
+    "endMs": 11520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " warn",
+    "startMs": 11520,
+    "endMs": 11800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " you",
+    "startMs": 11800,
+    "endMs": 12000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " when",
+    "startMs": 12000,
+    "endMs": 12220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " something's",
+    "startMs": 12220,
+    "endMs": 12760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hot",
+    "startMs": 12760,
+    "endMs": 12940,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " enough",
+    "startMs": 12940,
+    "endMs": 13160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 13160,
+    "endMs": 13380,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hurt.",
+    "startMs": 13380,
+    "endMs": 13640,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " Chillies",
+    "startMs": 14500,
+    "endMs": 14680,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " contain",
+    "startMs": 14680,
+    "endMs": 15000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 15000,
+    "endMs": 15180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " chemical",
+    "startMs": 15180,
+    "endMs": 15500,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " called",
+    "startMs": 15500,
+    "endMs": 16020,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " capsaicin.",
+    "startMs": 16020,
+    "endMs": 17220,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " It",
+    "startMs": 17680,
+    "endMs": 17800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 17800,
+    "endMs": 17980,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " switch",
+    "startMs": 17980,
+    "endMs": 18240,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " on",
+    "startMs": 18240,
+    "endMs": 18480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " those",
+    "startMs": 18480,
+    "endMs": 18700,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " very",
+    "startMs": 18700,
+    "endMs": 18960,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " same",
+    "startMs": 18960,
+    "endMs": 19300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " sensors.",
+    "startMs": 19300,
+    "endMs": 19800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " So",
+    "startMs": 20360,
+    "endMs": 20560,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 20560,
+    "endMs": 20760,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " nerves",
+    "startMs": 20760,
+    "endMs": 21180,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " send",
+    "startMs": 21180,
+    "endMs": 21460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " a",
+    "startMs": 21460,
+    "endMs": 21600,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " warning",
+    "startMs": 21600,
+    "endMs": 21800,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " to",
+    "startMs": 21800,
+    "endMs": 22100,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " your",
+    "startMs": 22100,
+    "endMs": 22260,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " brain.",
+    "startMs": 22260,
+    "endMs": 22520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " That's",
+    "startMs": 23020,
+    "endMs": 23320,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " how",
+    "startMs": 23320,
+    "endMs": 23480,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " one",
+    "startMs": 23480,
+    "endMs": 23720,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " scoop",
+    "startMs": 23720,
+    "endMs": 24060,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " can",
+    "startMs": 24060,
+    "endMs": 24300,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " feel",
+    "startMs": 24300,
+    "endMs": 24520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " freezing",
+    "startMs": 24520,
+    "endMs": 25040,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " cold",
+    "startMs": 25040,
+    "endMs": 25520,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " and",
+    "startMs": 25520,
+    "endMs": 25780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " fiery",
+    "startMs": 25780,
+    "endMs": 26160,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " hot",
+    "startMs": 26160,
+    "endMs": 26460,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " at",
+    "startMs": 26460,
+    "endMs": 26620,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " the",
+    "startMs": 26620,
+    "endMs": 26780,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " same",
+    "startMs": 26780,
+    "endMs": 27000,
+    "timestampMs": null,
+    "confidence": null
+  },
+  {
+    "text": " time.",
+    "startMs": 27000,
+    "endMs": 27440,
+    "timestampMs": null,
+    "confidence": null
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "engine": "Kokoro-82M",
+    "voice": "am_puck",
+    "speed": 1.06,
+    "dur_s": 9.259,
+    "gen_s": 54.32
+  },
+  {
+    "engine": "Kokoro-82M",
+    "voice": "am_liam",
+    "speed": 1.06,
+    "dur_s": 7.979,
+    "gen_s": 49.44
+  },
+  {
+    "engine": "Kokoro-82M",
+    "voice": "am_echo",
+    "speed": 1.06,
+    "dur_s": 8.341,
+    "gen_s": 53.69
+  },
+  {
+    "engine": "Kokoro-82M",
+    "voice": "am_fenrir",
+    "speed": 1.08,
+    "dur_s": 8.875,
+    "gen_s": 59.53
+  },
+  {
+    "engine": "Kokoro-82M",
+    "voice": "am_michael",
+    "speed": 1.06,
+    "dur_s": 9.771,
+    "gen_s": 67.39
+  },
+  {
+    "engine": "Kokoro-82M",
+    "voice": "bm_fable",
+    "speed": 1.06,
+    "dur_s": 8.491,
+    "gen_s": 57.52
+  }
+]

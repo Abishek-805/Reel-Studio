@@ -1,0 +1,66 @@
+{
+  "video": "9012acb6f394342635da1af1bc8bd01314a52f193c9b449529fae6aad84ef71a",
+  "board": "c358132881b0c47478da66efcd2886178cd8585f6c884728af3a815189faab17",
+  "status": "Owner inspection required",
+  "shots": [
+    {
+      "scene": "proof-01-peel-spray",
+      "states": [
+        "Orange peel flexes at rest spacing 0.495u from stretched cobalt balloon",
+        "Fine golden limonene droplets travel cleanly across air onto upper-left balloon wall"
+      ],
+      "events": [
+        {
+          "frame": 14,
+          "event": "Peel squeeze releases first fine mist droplets"
+        },
+        {
+          "frame": 44,
+          "event": "Droplets strike and soften localized balloon cheek"
+        }
+      ],
+      "frames": [
+        "frame-0000.jpg",
+        "frame-0014.jpg",
+        "frame-0027.jpg",
+        "frame-0044.jpg",
+        "frame-0054.jpg"
+      ],
+      "change": 2.469,
+      "residualRatio": 1.075,
+      "flags": []
+    },
+    {
+      "scene": "proof-02-burst-retract",
+      "states": [
+        "Solvent-weakened taut cobalt membrane under surface tension",
+        "Elastic rubber tears open into fluttering petals & retracted latex scraps settling cleanly on wood"
+      ],
+      "events": [
+        {
+          "frame": 56,
+          "event": "Rapid star tear opens on upper-left cheek without fire or flash"
+        },
+        {
+          "frame": 66,
+          "event": "Torn latex petals retract & tumble through air"
+        },
+        {
+          "frame": 120,
+          "event": "Retracted scraps settled quietly on tabletop beside intact touch-free peel"
+        }
+      ],
+      "frames": [
+        "frame-0055.jpg",
+        "frame-0056.jpg",
+        "frame-0066.jpg",
+        "frame-0099.jpg",
+        "frame-0120.jpg",
+        "frame-0143.jpg"
+      ],
+      "change": 3.186,
+      "residualRatio": 0.973,
+      "flags": []
+    }
+  ]
+}

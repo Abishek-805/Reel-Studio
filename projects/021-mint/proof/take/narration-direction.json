@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Give the first question a puzzled lift. Slow slightly for menthol. Smile on the last word.",
+  "cues": [
+    {
+      "text": "Why does this mint feel cold?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "cold"
+      ],
+      "purpose": "Macro. A thumb bends a serrated leaf over a sunlit wood counter. A cool reflection runs up the veins.",
+      "visual_sync": "Macro. A thumb bends a serrated leaf over a sunlit wood counter. A cool reflection runs up the veins.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "It's been sitting on the kitchen counter all morning.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "counter"
+      ],
+      "purpose": "Pull out to the mint pot and its shadow. Tilt the sprig back into the light.",
+      "visual_sync": "Pull out to the mint pot and its shadow. Tilt the sprig back into the light.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

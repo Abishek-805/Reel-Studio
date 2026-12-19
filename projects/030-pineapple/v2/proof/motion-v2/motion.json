@@ -1,0 +1,80 @@
+{
+  "video": "cac4433c7800b36f8dbff6d4a7d14acd7d223bdced91b0a8827fd57731ca77ce",
+  "board": "b4a55a3c2748dbead0807b9f170e318c9f7b24bd03eeb320a7054d2fe156019e",
+  "status": "Owner inspection required",
+  "shots": [
+    {
+      "scene": "open-1-pour-vs-wobble",
+      "states": [
+        "Left hand pours Fresh mix while right hand releases Canned gelatin dome onto stoneware dish",
+        "Hands carry molds cleanly away; Canned gelatin compresses & wobbles beside Fresh runny puddle"
+      ],
+      "events": [
+        {
+          "frame": 12,
+          "note": "Canned dome impact squash & radial bulge alongside active Fresh stream"
+        },
+        {
+          "frame": 50,
+          "note": "Both hands and glass molds lift cleanly out upper side margins"
+        }
+      ],
+      "frames": [
+        "frame-0000.jpg",
+        "frame-0012.jpg",
+        "frame-0033.jpg",
+        "frame-0050.jpg",
+        "frame-0065.jpg"
+      ],
+      "change": 3.169,
+      "residualRatio": 1.209,
+      "flags": []
+    },
+    {
+      "scene": "open-2-jiggle-contrast",
+      "states": [
+        "Twin stoneware plates frame solid ruby dome beside liquid Fresh puddle and fresh pineapple",
+        "Secondary wobble synced to 'only one jiggle?' highlights firm gel elasticity"
+      ],
+      "events": [
+        {
+          "frame": 114,
+          "note": "Celebratory elastic dome wobble synced to word jiggle?"
+        }
+      ],
+      "frames": [
+        "frame-0066.jpg",
+        "frame-0091.jpg",
+        "frame-0114.jpg",
+        "frame-0116.jpg"
+      ],
+      "change": 0.694,
+      "residualRatio": 1.248,
+      "flags": [
+        "possibly static"
+      ]
+    },
+    {
+      "scene": "open-3-pineapple-dive",
+      "states": [
+        "Wide three-quarter tabletop view of Fresh and Canned plates",
+        "Camera tracks smoothly inward onto diamond-scaled Fresh pineapple & sliced golden rings"
+      ],
+      "events": [
+        {
+          "frame": 142,
+          "note": "Hero pineapple and slices dominate frame leading into Beat 2"
+        }
+      ],
+      "frames": [
+        "frame-0117.jpg",
+        "frame-0130.jpg",
+        "frame-0142.jpg",
+        "frame-0143.jpg"
+      ],
+      "change": 16.848,
+      "residualRatio": 0.456,
+      "flags": []
+    }
+  ]
+}

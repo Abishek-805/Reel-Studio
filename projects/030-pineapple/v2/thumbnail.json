@@ -1,0 +1,52 @@
+{
+  "lines": [
+    "JELLY",
+    "DESTROYED?"
+  ],
+  "frame": 736,
+  "focus": [
+    555,
+    1020
+  ],
+  "scale": 1.04,
+  "reason": "Close-up glossy ruby gelatin dome packed with golden pineapple wedges standing beside the runny failed Fresh gelatin puddle and diamond-rind pineapple at caption-free, label-free payoff frame 736.",
+  "vertical": {
+    "frame": 736,
+    "focus": [
+      540,
+      1000
+    ],
+    "scale": 1.02,
+    "reason": "Both contrasting Fresh puddle + pineapple and intact Canned cherry dome read cleanly across the central vertical window on mobile feeds and 1:1 grid crops without colliding with the wordmark or hook typography."
+  },
+  "instagram": {
+    "lines": [
+      "JELLY",
+      "DESTROYED?"
+    ],
+    "frame": 736,
+    "focus": [
+      540,
+      1000
+    ],
+    "scale": 0.96
+  },
+  "alternate": {
+    "lines": [
+      "ONLY ONE",
+      "JIGGLES?"
+    ],
+    "frame": 736,
+    "focus": [
+      555,
+      1020
+    ],
+    "scale": 1.04
+  },
+  "alternate_texts": [
+    "JELLY DESTROYED?",
+    "ONLY ONE JIGGLES?",
+    "PINEAPPLE VS JELLY"
+  ],
+  "crop_note": "Verified 16:9 landscape YouTube split composition (left title / right cherry dome + puddle hero), 9:16 portrait cover, and centered 1:1 / 3:4 / 4:5 Instagram profile crops on frame 736 with clean upper wordmark separation and zero overlaid captions."
+}

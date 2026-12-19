@@ -1,0 +1,14 @@
+{
+  "script_hash": "b23ac15ae5737d78660bbd839b6dd2575994f79b8f80a0a50b79b6cfea430eb4",
+  "alternate": "What makes this dough swell? Yeast feeds on sugar and releases gas.",
+  "decision": "Use the original living mystery to compare against Bread.",
+  "answers": {
+    "opening": "Dough expands in glass.",
+    "subject": "Living yeast in dough.",
+    "flow": "Growth leads inside the dough.",
+    "terms": "Carbon dioxide appears as gas.",
+    "time": "Two clauses plus ending.",
+    "continuity": "Match dough and pores.",
+    "answer": "Yeast releases gas."
+  }
+}

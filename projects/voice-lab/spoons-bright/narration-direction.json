@@ -1,0 +1,102 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Start with a lively guessing game. Sound delighted at the surprise. Explain clearly in one flowing conversation, then smile as the answer flips.",
+  "cues": [
+    {
+      "text": "Which spoon is colder?",
+      "beat": "1",
+      "emphasize": [
+        "colder"
+      ],
+      "purpose": "ask",
+      "visual_sync": "two spoons",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "curious"
+    },
+    {
+      "text": "The metal one, or the wooden one?",
+      "beat": "2",
+      "emphasize": [
+        "wooden"
+      ],
+      "purpose": "offer choices",
+      "visual_sync": "compare",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "playful"
+    },
+    {
+      "text": "Leave them side by side overnight, and the answer is… neither.",
+      "beat": "3",
+      "emphasize": [
+        "neither"
+      ],
+      "purpose": "resolve tie",
+      "visual_sync": "same temperature",
+      "rhythm": "pause before the answer",
+      "pause_after": 0.25,
+      "emotion": "surprised"
+    },
+    {
+      "text": "So why does the metal still feel cold?",
+      "beat": "4",
+      "emphasize": [
+        "still"
+      ],
+      "purpose": "reopen",
+      "visual_sync": "hand",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "curious"
+    },
+    {
+      "text": "Your fingers are warmer than both spoons.",
+      "beat": "5",
+      "emphasize": [
+        "warmer"
+      ],
+      "purpose": "establish direction",
+      "visual_sync": "warm finger",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "clear"
+    },
+    {
+      "text": "Metal carries heat away from your skin quickly. Wood takes it away much more slowly.",
+      "beat": "6",
+      "emphasize": [
+        "slowly"
+      ],
+      "purpose": "compare rates",
+      "visual_sync": "heat flow",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "assured"
+    },
+    {
+      "text": "Now imagine both spoons sitting in hot soup.",
+      "beat": "7",
+      "emphasize": [
+        "soup"
+      ],
+      "purpose": "reverse direction",
+      "visual_sync": "soup",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "bright"
+    },
+    {
+      "text": "The same metal can feel hotter, for exactly the same reason.",
+      "beat": "8",
+      "emphasize": [
+        "hotter"
+      ],
+      "purpose": "answer",
+      "visual_sync": "reversed heat flow",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "satisfied"
+    }
+  ]
+}

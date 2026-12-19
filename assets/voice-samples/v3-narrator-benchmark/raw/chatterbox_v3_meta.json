@@ -1,0 +1,26 @@
+[
+  {
+    "id": "cb_michael_ref",
+    "engine": "Chatterbox-Turbo-ONNX q8 (CPU)",
+    "label": "Chatterbox Turbo q8 (Michael AI ref)",
+    "license": "MIT + Apache-2.0 ref",
+    "gen_s": 1091.92,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\cb_michael_ref.wav"
+  },
+  {
+    "id": "cb_puck_ref",
+    "engine": "Chatterbox-Turbo-ONNX q8 (CPU)",
+    "label": "Chatterbox Turbo q8 (Puck young-adult ref)",
+    "license": "MIT + Apache-2.0 ref",
+    "gen_s": 388.48,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\cb_puck_ref.wav"
+  },
+  {
+    "id": "cb_puck_surprised",
+    "engine": "Chatterbox-Turbo-ONNX q8 (CPU)",
+    "label": "Chatterbox Turbo q8 (Puck ref + [surprised] token)",
+    "license": "MIT + Apache-2.0 ref",
+    "gen_s": 622.52,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\cb_puck_surprised.wav"
+  }
+]

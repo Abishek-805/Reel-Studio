@@ -1,0 +1,132 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 78,
+    "accents": [
+      {
+        "word": "dancing",
+        "frame": 62
+      }
+    ],
+    "measuredGap": 0.58,
+    "wpm": 185,
+    "action": "splash and dual opposing raisin motion"
+  },
+  {
+    "beat": "expected",
+    "startFrame": 95,
+    "endFrame": 140,
+    "accents": [
+      {
+        "word": "sink",
+        "frame": 127
+      }
+    ],
+    "measuredGap": 0.7,
+    "wpm": 164,
+    "action": "raisin drifting slowly to the bottom"
+  },
+  {
+    "beat": "turn",
+    "startFrame": 160,
+    "endFrame": 208,
+    "accents": [
+      {
+        "word": "watch",
+        "frame": 167
+      },
+      {
+        "word": "next",
+        "frame": 190
+      }
+    ],
+    "measuredGap": 1.06,
+    "wpm": 190,
+    "action": "macro zoom into raisin crevices"
+  },
+  {
+    "beat": "mechanism",
+    "startFrame": 239,
+    "endFrame": 442,
+    "accents": [
+      {
+        "word": "carbon",
+        "frame": 245
+      },
+      {
+        "word": "dioxide",
+        "frame": 259
+      },
+      {
+        "word": "lifting",
+        "frame": 372
+      },
+      {
+        "word": "life",
+        "frame": 418
+      },
+      {
+        "word": "jackets",
+        "frame": 430
+      }
+    ],
+    "measuredGap": 0.52,
+    "wpm": 134,
+    "action": "bubbles grow, wobble, and carry raisin upward"
+  },
+  {
+    "beat": "twist",
+    "startFrame": 457,
+    "endFrame": 568,
+    "accents": [
+      {
+        "word": "escape",
+        "frame": 502
+      },
+      {
+        "word": "sink",
+        "frame": 542
+      }
+    ],
+    "measuredGap": 0.88,
+    "wpm": 179,
+    "action": "surface bubbles detach sequentially and raisin sinks"
+  },
+  {
+    "beat": "repeat",
+    "startFrame": 594,
+    "endFrame": 639,
+    "accents": [
+      {
+        "word": "repeats",
+        "frame": 626
+      }
+    ],
+    "measuredGap": 0.86,
+    "wpm": 160,
+    "action": "wide pull-out showing four asynchronous swimmers"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 665,
+    "endFrame": 798,
+    "accents": [
+      {
+        "word": "tiny",
+        "frame": 752
+      },
+      {
+        "word": "underwater",
+        "frame": 763
+      },
+      {
+        "word": "elevator",
+        "frame": 781
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 162,
+    "action": "sunlit sparkling glass circulating gracefully"
+  }
+]

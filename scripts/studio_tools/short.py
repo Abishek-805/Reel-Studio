@@ -36,7 +36,7 @@ def init(topic, slug):
     if matches:
         row = matches[0]
     else:
-        number = max(data["nextProjectId"], max(int(p["projectId"]) for p in rows) + 1)
+        number = max(data["nextProjectId"], max((int(p["projectId"]) for p in rows), default=0) + 1)
         row = dict(projectId=f"{number:03}", slug=slug, title=topic, status="Idea",
                    currentVersion=None, exportPath=None, publicationStatus="Unpublished")
         rows.append(row)
@@ -51,7 +51,9 @@ def init(topic, slug):
     board.update(project=dest.name, title=topic)
     write(dest / "storyboard.json", board)
     manifest=read(dest/"manifest.json")
-    manifest.update(project_id=row["projectId"],topic=topic)
+    from director import template
+    manifest.update(project_id=row["projectId"],topic=topic,portable=True,studioWorkflow="v2.0")
+    write(dest/"director.json",dict(template(), explanation=dict(cause="", takeaway="")))
     write(dest/"manifest.json",manifest)
     data["updatedAt"] = date.today().isoformat()
     temp = queue.with_suffix(".tmp")
@@ -163,12 +165,18 @@ def unresolved(raw,script):
 
 
 def qc(video, script, out, device):
+    import hashlib
+    original_hash=hashlib.sha256(video.read_bytes()).hexdigest()
     out.mkdir(parents=True, exist_ok=False)
     meta = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_streams", "-of", "json", video]))
     v, a = [next(s for s in meta["streams"] if s["codec_type"] == kind) for kind in ("video", "audio")]
     require((v["width"], v["height"], v["codec_name"], v["avg_frame_rate"], v["pix_fmt"] in ("yuv420p", "yuvj420p")) ==
             (1080, 1920, "h264", "30/1", True), "Video format")
     require((a["codec_name"], a["sample_rate"], a["channels"]) == ("aac", "48000", 2), "Audio format")
+    seconds = max(float(v["duration"]), float(a["duration"]))
+    # Allow one frame for AAC padding at the upper boundary.
+    if seconds < 26 or seconds > 30 + 1/30:
+        print(f"Timing advisory: {seconds:.3f}s including ending. Prefer 26–30s. Check closure and document any exception.")
     require(abs(float(v["duration"])-float(a["duration"])) < .1, "A/V length mismatch")
     write(out / "streams.json", meta)
     log = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", video,
@@ -192,6 +200,8 @@ def qc(video, script, out, device):
               and not check["repeated_words"])
     result = dict(technicalPass=passed, rawDifferences=changes, flags=flags, loudness=levels["input_i"], peak=levels["input_tp"],
                   completeness=check, creativeReview="pending", listening="pending", rights="pending")
+    require(original_hash==hashlib.sha256(video.read_bytes()).hexdigest(),"Video changed during review")
+    result["video_sha256"]=original_hash
     write(out / "report.json", result)
     print(result)
     require(passed, "Review flags and fix or document intentional choices")
@@ -214,8 +224,18 @@ if __name__ == "__main__":
     for key in ("video", "script", "out"):
         final.add_argument(key, type=Path)
     final.add_argument("--device", choices=["cpu", "cuda"], default="cpu")
+    for name in ("resume","proof"):
+        sub=commands.add_parser(name)
+        sub.add_argument("folder",type=Path)
+        if name=="proof":
+            sub.add_argument("board",type=Path)
+            sub.add_argument("frames",type=int)
     args = parser.parse_args()
-    if args.command == "init":
+    if args.command in ("resume","proof"):
+        import portable
+        if args.command=="resume": portable.resume(args.folder)
+        else: portable.validate(args.folder,args.board,args.frames,False)
+    elif args.command == "init":
         init(args.topic, args.slug)
     elif args.command == "board":
         print(board_check(args.path, args.frames), "shots checked")

@@ -1,0 +1,41 @@
+{
+  "project_id": "016",
+  "episode": "009",
+  "seriesEpisode": "07",
+  "version": "v1",
+  "status": "Awaiting approval",
+  "topic": "Why Does Ice Cream Give You Brain Freeze?",
+  "fps": 30,
+  "duration_s": 31,
+  "composition_id": "Freeze009",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/016-brain-freeze/storyboard.json",
+      "hash": "2de45493c7fa9e9c066549fdc54adea74153bc035e5c5b90c90f8c1bf516ae7a"
+    }
+  },
+  "warnings": [],
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "cache_key": "21f57495f576de9d0cef113ea40f81fd8566119c66f9bf5d8c463d28924999c4",
+  "script_hash": "9ef83158caea7393f962c222fd1a81c7c4c8ba92c6584fbfdc08b166a0e1d8b1",
+  "voice_hash": "ad3798eb80fd8e127d4c2316f34c9f55aed3d6a1c2d329a64b400d41b4ed1578",
+  "artifact_paths": {
+    "mix": "video-engine/public/freeze-v1/YouTube.wav",
+    "dry": "projects/016-brain-freeze/audio/dry.wav",
+    "raw": "projects/016-brain-freeze/audio/raw.json",
+    "video": "projects/016-brain-freeze/renders/YouTube.mp4",
+    "captions": "projects/016-brain-freeze/renders/YouTube.srt",
+    "publishing": "projects/016-brain-freeze/renders/publishing.md",
+    "follow": "projects/016-brain-freeze/renders/Follow.mp4",
+    "followCaptions": "projects/016-brain-freeze/renders/Follow.srt",
+    "thumbnail": "projects/016-brain-freeze/renders/thumbnail-youtube.png",
+    "cover": "projects/016-brain-freeze/renders/cover-vertical.png",
+    "instagram_cover": "projects/016-brain-freeze/renders/cover-instagram-safe.png"
+  }
+}

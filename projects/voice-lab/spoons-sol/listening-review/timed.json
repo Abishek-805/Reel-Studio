@@ -1,0 +1,80 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell one curious ten-year-old who just touched both spoons. Start with a lively invitation, slow slightly for the same-temperature surprise, and end with a warm, confident answer.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "curious",
+      "purpose": "invite the comparison",
+      "rhythm": "brisk",
+      "visual_sync": "A hand touches metal, then wood, with the colder reaction on metal.",
+      "text": "Touch a metal spoon, then a wooden one. Why does metal feel colder?",
+      "pause_after": 0.3,
+      "emphasize": [
+        "metal",
+        "colder"
+      ],
+      "start_s": 0.0,
+      "end_s": 4.8
+    },
+    {
+      "beat": "twist",
+      "emotion": "surprised",
+      "purpose": "correct the first guess",
+      "rhythm": "slow slightly",
+      "visual_sync": "Both spoons rest together in the same room.",
+      "text": "They can both be the same room temperature.",
+      "pause_after": 0.25,
+      "emphasize": [
+        "same"
+      ],
+      "start_s": 5.54,
+      "end_s": 7.46
+    },
+    {
+      "beat": "setup",
+      "emotion": "clear",
+      "purpose": "establish heat direction",
+      "rhythm": "steady",
+      "visual_sync": "Show the warmer hand touching each cooler spoon.",
+      "text": "But your hand is warmer, so heat moves from your skin into each spoon.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "warmer",
+        "heat"
+      ],
+      "start_s": 7.88,
+      "end_s": 12.64
+    },
+    {
+      "beat": "mechanism",
+      "emotion": "interested",
+      "purpose": "explain the differing rates",
+      "rhythm": "connected",
+      "visual_sync": "Show heat moving quickly through metal and slowly through wood.",
+      "text": "Metal carries that heat away quickly. Wood carries it away much more slowly.",
+      "pause_after": 0.25,
+      "emphasize": [
+        "quickly",
+        "slowly"
+      ],
+      "start_s": 13.74,
+      "end_s": 18.42
+    },
+    {
+      "beat": "payoff",
+      "emotion": "satisfied",
+      "purpose": "answer the question",
+      "rhythm": "settle",
+      "visual_sync": "The skin at the metal contact cools sooner.",
+      "text": "So the metal cools your skin faster. That's the cold feeling you notice.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "skin",
+        "cold"
+      ],
+      "start_s": 19.28,
+      "end_s": 23.74
+    }
+  ]
+}

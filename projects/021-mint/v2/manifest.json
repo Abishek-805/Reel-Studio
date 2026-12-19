@@ -1,0 +1,12 @@
+{
+  "renderSource": "video-engine/src/projects/021-mint-v2",
+  "voice": {
+    "cache_key": "6e2484aadf7aa75f8f79f427e63a061580daef6d18b68e563c32464467c91fad",
+    "script_hash": "0373c54ef1ea709548ec7a8b6242591efc42e1075d16187bfaa4e15b6298c764",
+    "voice_hash": "d5e261fb0abd5502b8bd62afd46e269ea7111273d988a572cdf607fdf749eed7"
+  },
+  "approval": "Awaiting owner review",
+  "script": "projects/021-mint/script.txt",
+  "comparison": "compare.jpg",
+  "motion": "motion.mp4"
+}

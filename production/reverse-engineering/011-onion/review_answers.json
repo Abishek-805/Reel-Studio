@@ -1,0 +1,295 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Introduce slicing knife meeting layered purple onion bulb on wooden cutting board.",
+      "narrative": {
+        "role": "hook",
+        "point": "Introduce slicing knife meeting layered purple onion bulb on wooden cutting board."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Introduce slicing knife meeting layered purple onion bulb on wooden cutting board.",
+        "video_prompt": "Introduce slicing knife meeting layered purple onion bulb on wooden cutting board.",
+        "video_prompt_en": "Introduce slicing knife meeting layered purple onion bulb on wooden cutting board.",
+        "motion_prompt": "Introduce slicing knife meeting layered purple onion bulb on wooden cutting board.",
+        "motion_prompt_en": "Introduce slicing knife meeting layered purple onion bulb on wooden cutting board."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "1.43-5.13",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Cut immediately to an extreme close-up blinking eye reacting with irritation.",
+      "narrative": {
+        "role": "context",
+        "point": "Cut immediately to an extreme close-up blinking eye reacting with irritation."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Cut immediately to an extreme close-up blinking eye reacting with irritation.",
+        "video_prompt": "Cut immediately to an extreme close-up blinking eye reacting with irritation.",
+        "video_prompt_en": "Cut immediately to an extreme close-up blinking eye reacting with irritation.",
+        "motion_prompt": "Cut immediately to an extreme close-up blinking eye reacting with irritation.",
+        "motion_prompt_en": "Cut immediately to an extreme close-up blinking eye reacting with irritation."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "5.13-7.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Knife presses deeper through the whole purple onion.",
+      "narrative": {
+        "role": "info",
+        "point": "Knife presses deeper through the whole purple onion."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Knife presses deeper through the whole purple onion.",
+        "video_prompt": "Knife presses deeper through the whole purple onion.",
+        "video_prompt_en": "Knife presses deeper through the whole purple onion.",
+        "motion_prompt": "Knife presses deeper through the whole purple onion.",
+        "motion_prompt_en": "Knife presses deeper through the whole purple onion."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "7.43-17.37",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_004: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas.",
+      "narrative": {
+        "role": "proof",
+        "point": "Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas.",
+        "video_prompt": "Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas.",
+        "video_prompt_en": "Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas.",
+        "motion_prompt": "Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas.",
+        "motion_prompt_en": "Inside onion brick tissue, cell fracture mixes cyan pac-man enzymes with reactive dots into rising gas."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "17.37-19.53",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_005: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Halved purple onion emits golden gas wisps upward.",
+      "narrative": {
+        "role": "info",
+        "point": "Halved purple onion emits golden gas wisps upward."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Halved purple onion emits golden gas wisps upward.",
+        "video_prompt": "Halved purple onion emits golden gas wisps upward.",
+        "video_prompt_en": "Halved purple onion emits golden gas wisps upward.",
+        "motion_prompt": "Halved purple onion emits golden gas wisps upward.",
+        "motion_prompt_en": "Halved purple onion emits golden gas wisps upward."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "19.53-31.57",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_006: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Rising gas wisps sweep across the nose and sting the close-up eye surface.",
+      "narrative": {
+        "role": "info",
+        "point": "Rising gas wisps sweep across the nose and sting the close-up eye surface."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Rising gas wisps sweep across the nose and sting the close-up eye surface.",
+        "video_prompt": "Rising gas wisps sweep across the nose and sting the close-up eye surface.",
+        "video_prompt_en": "Rising gas wisps sweep across the nose and sting the close-up eye surface.",
+        "motion_prompt": "Rising gas wisps sweep across the nose and sting the close-up eye surface.",
+        "motion_prompt_en": "Rising gas wisps sweep across the nose and sting the close-up eye surface."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_007",
+      "time": "31.57-35.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 011-onion shot_007: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/011-onion-v3/Film.tsx."
+      ],
+      "description": "Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 011-onion: Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay.",
+        "video_prompt": "Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay.",
+        "video_prompt_en": "Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay.",
+        "motion_prompt": "Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay.",
+        "motion_prompt_en": "Reveal how tears flush reactive gas away, ending with Subscribe engagement overlay."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/011-onion-v3/Film.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Explains why slicing onions triggers tears: breaking cell walls lets separated enzyme and sulfur precursors react into stinging airborne gas washed away by tears."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Explains why slicing onions triggers tears: breaking cell walls lets separated enzyme and sulfur precursors react into stinging airborne gas washed away by tears.",
+    "hook": "0.0-5.1s alternates sharp kitchen knife contact above a purple onion with a huge blinking close-up eye forming a tear.",
+    "highlights": [
+      "Cell compartmentalization made visual (7.4-17.4s): knife splits one rectangular cell brick, allowing cyan enzymes and pink reactants to combine into rising gas.",
+      "Functional tear payoff (19.5-35.0s): gas drifts up to irritate the close-up eye while sweeping eyelid blinks spread tears to rinse it clear."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Kitchen cutting board & brick-cell interior",
+        "when": "Cutaway",
+        "look": "Sunlit window counter + cellular grid wall with separated compartments.",
+        "shots": [
+          1,
+          3,
+          4,
+          5,
+          7
+        ]
+      },
+      {
+        "id": "S2",
+        "where": "Macro close-up human eye & cheek",
+        "when": "Reaction & rinse",
+        "look": "Warm peach skin tones, detailed green-teal iris reflections, sweeping lashes.",
+        "shots": [
+          2,
+          6
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Chef knife & layered purple onion",
+        "note": "Translucent violet rings splitting apart cleanly in cutaway.",
+        "shots": [
+          1,
+          3,
+          5,
+          6,
+          7
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

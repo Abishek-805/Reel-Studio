@@ -1,0 +1,57 @@
+{
+  "hero_assets": {
+    "path": "video-engine/src/projects/031-orange-balloon/CitrusBalloonAssets.tsx",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural Three.js folded citrus peel, halved orange, translucent limonene droplets, tethered latex balloon, and floor-clamped ribbons",
+    "revision": "v1"
+  },
+  "macro_assets": {
+    "path": "video-engine/src/projects/031-orange-balloon/Shots02to05.tsx",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural Three.js macro peel oil-gland swell beads and backlit stretched latex softening/tearing shell",
+    "revision": "v1"
+  },
+  "materials": {
+    "path": "video-engine/src/projects/031-orange-balloon/materials.ts",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural 1024x1024 citrus pore textures, oak table, teal wall, stretched latex & Fresnel oil shaders",
+    "revision": "v1"
+  },
+  "environment": {
+    "path": "video-engine/src/projects/031-orange-balloon/world.tsx",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural Three.js amber morning window, dark teal kitchen wall, oak tabletop, and grounded contact shadows",
+    "revision": "v1"
+  },
+  "voice": {
+    "path": "projects/031-orange-balloon/v2/audio/dry.wav",
+    "license": "Apache-2.0 / local Qwen3-TTS-1.7B-Aiden (owner-approved voice profile)",
+    "source": "Owner-selected local Aiden Take D, original speed",
+    "profile": "Qwen3-TTS-1.7B-Aiden"
+  },
+  "ending_voice": {
+    "path": "assets/audio/studio/youtube.wav",
+    "license": "Owner-approved UnknownEnergy studio closing audio",
+    "source": "Shared approved studio stem (unmodified)"
+  },
+  "sfx_wind": {
+    "path": "assets/sound-effects/field/wind.mp3",
+    "license": "CC0",
+    "source": "https://freesound.org/people/crashoverride6/sounds/146932"
+  },
+  "sfx_popcorn": {
+    "path": "assets/sound-effects/field/popcorn.mp3",
+    "license": "CC0",
+    "source": "https://freesound.org/people/Kevinflo/sounds/91262"
+  },
+  "sfx_drop": {
+    "path": "assets/sound-effects/field/drop.mp3",
+    "license": "CC0",
+    "source": "https://freesound.org/people/Selulance/sounds/395259"
+  },
+  "sfx_sweep": {
+    "path": "assets/sound-effects/field/sweep.mp3",
+    "license": "CC0",
+    "source": "https://freesound.org/people/qubodup/sounds/60026"
+  }
+}

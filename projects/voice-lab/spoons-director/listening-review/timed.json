@@ -1,0 +1,118 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Let them guess. Smile on neither. Explain the heat clearly and bring a little surprise to hotter.",
+  "cues": [
+    {
+      "text": "Which spoon is colder?",
+      "beat": "1",
+      "emphasize": [
+        "colder"
+      ],
+      "purpose": "ask",
+      "visual_sync": "two spoons",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "curious",
+      "start_s": 0.0,
+      "end_s": 1.24
+    },
+    {
+      "text": "The metal one, or the wooden one?",
+      "beat": "2",
+      "emphasize": [
+        "wooden"
+      ],
+      "purpose": "offer choices",
+      "visual_sync": "compare",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "playful",
+      "start_s": 2.06,
+      "end_s": 4.26
+    },
+    {
+      "text": "Leave them side by side overnight, and the answer is\u2026 neither.",
+      "beat": "3",
+      "emphasize": [
+        "neither"
+      ],
+      "purpose": "resolve tie",
+      "visual_sync": "same temperature",
+      "rhythm": "pause before the answer",
+      "pause_after": 0.25,
+      "emotion": "surprised",
+      "start_s": 4.92,
+      "end_s": 8.94
+    },
+    {
+      "text": "So why does the metal still feel cold?",
+      "beat": "4",
+      "emphasize": [
+        "still"
+      ],
+      "purpose": "reopen",
+      "visual_sync": "hand",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "curious",
+      "start_s": 10.12,
+      "end_s": 12.34
+    },
+    {
+      "text": "Your fingers are warmer than both spoons.",
+      "beat": "5",
+      "emphasize": [
+        "warmer"
+      ],
+      "purpose": "establish direction",
+      "visual_sync": "warm finger",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "clear",
+      "start_s": 13.12,
+      "end_s": 15.4
+    },
+    {
+      "text": "Metal carries heat away from your skin quickly. Wood takes it away much more slowly.",
+      "beat": "6",
+      "emphasize": [
+        "slowly"
+      ],
+      "purpose": "compare rates",
+      "visual_sync": "heat flow",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "assured",
+      "start_s": 16.48,
+      "end_s": 22.04
+    },
+    {
+      "text": "Now imagine both spoons sitting in hot soup.",
+      "beat": "7",
+      "emphasize": [
+        "soup"
+      ],
+      "purpose": "reverse direction",
+      "visual_sync": "soup",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "bright",
+      "start_s": 22.04,
+      "end_s": 25.98
+    },
+    {
+      "text": "The same metal can feel hotter, for exactly the same reason.",
+      "beat": "8",
+      "emphasize": [
+        "hotter"
+      ],
+      "purpose": "answer",
+      "visual_sync": "reversed heat flow",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "satisfied",
+      "start_s": 26.8,
+      "end_s": 31.34
+    }
+  ]
+}

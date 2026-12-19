@@ -1,0 +1,422 @@
+[
+  {
+    "text": "Both",
+    "startMs": 0,
+    "endMs": 260,
+    "timestampMs": null,
+    "confidence": 0.9414
+  },
+  {
+    "text": " desserts",
+    "startMs": 260,
+    "endMs": 620,
+    "timestampMs": null,
+    "confidence": 0.9097
+  },
+  {
+    "text": " contain",
+    "startMs": 620,
+    "endMs": 1220,
+    "timestampMs": null,
+    "confidence": 0.9707
+  },
+  {
+    "text": " pineapple.",
+    "startMs": 1220,
+    "endMs": 1740,
+    "timestampMs": null,
+    "confidence": 0.9663
+  },
+  {
+    "text": " So",
+    "startMs": 2600,
+    "endMs": 2720,
+    "timestampMs": null,
+    "confidence": 0.9834
+  },
+  {
+    "text": " why",
+    "startMs": 2720,
+    "endMs": 3000,
+    "timestampMs": null,
+    "confidence": 0.9058
+  },
+  {
+    "text": " does",
+    "startMs": 3000,
+    "endMs": 3180,
+    "timestampMs": null,
+    "confidence": 0.9902
+  },
+  {
+    "text": " only",
+    "startMs": 3180,
+    "endMs": 3480,
+    "timestampMs": null,
+    "confidence": 0.9932
+  },
+  {
+    "text": " one",
+    "startMs": 3480,
+    "endMs": 3820,
+    "timestampMs": null,
+    "confidence": 0.9814
+  },
+  {
+    "text": " jiggle?",
+    "startMs": 3820,
+    "endMs": 4120,
+    "timestampMs": null,
+    "confidence": 0.9917
+  },
+  {
+    "text": " Fresh",
+    "startMs": 4680,
+    "endMs": 4840,
+    "timestampMs": null,
+    "confidence": 0.9927
+  },
+  {
+    "text": " pineapple",
+    "startMs": 4840,
+    "endMs": 5240,
+    "timestampMs": null,
+    "confidence": 0.9429
+  },
+  {
+    "text": " hides",
+    "startMs": 5240,
+    "endMs": 5620,
+    "timestampMs": null,
+    "confidence": 0.9995
+  },
+  {
+    "text": " an",
+    "startMs": 5620,
+    "endMs": 5840,
+    "timestampMs": null,
+    "confidence": 0.9961
+  },
+  {
+    "text": " enzyme",
+    "startMs": 5840,
+    "endMs": 6180,
+    "timestampMs": null,
+    "confidence": 0.9985
+  },
+  {
+    "text": " called",
+    "startMs": 6180,
+    "endMs": 6600,
+    "timestampMs": null,
+    "confidence": 0.9966
+  },
+  {
+    "text": " bromelain.",
+    "startMs": 6600,
+    "endMs": 7220,
+    "timestampMs": null,
+    "confidence": 0.9648
+  },
+  {
+    "text": " As",
+    "startMs": 7680,
+    "endMs": 7840,
+    "timestampMs": null,
+    "confidence": 0.9951
+  },
+  {
+    "text": " gelatin",
+    "startMs": 7840,
+    "endMs": 8180,
+    "timestampMs": null,
+    "confidence": 0.9727
+  },
+  {
+    "text": " cools,",
+    "startMs": 8180,
+    "endMs": 8920,
+    "timestampMs": null,
+    "confidence": 0.99
+  },
+  {
+    "text": " its",
+    "startMs": 9280,
+    "endMs": 9420,
+    "timestampMs": null,
+    "confidence": 0.9253
+  },
+  {
+    "text": " protein",
+    "startMs": 9420,
+    "endMs": 9860,
+    "timestampMs": null,
+    "confidence": 0.9858
+  },
+  {
+    "text": " chains",
+    "startMs": 9860,
+    "endMs": 10260,
+    "timestampMs": null,
+    "confidence": 0.9956
+  },
+  {
+    "text": " normally",
+    "startMs": 10260,
+    "endMs": 10740,
+    "timestampMs": null,
+    "confidence": 0.9937
+  },
+  {
+    "text": " form",
+    "startMs": 10740,
+    "endMs": 11160,
+    "timestampMs": null,
+    "confidence": 0.998
+  },
+  {
+    "text": " a",
+    "startMs": 11160,
+    "endMs": 11400,
+    "timestampMs": null,
+    "confidence": 0.998
+  },
+  {
+    "text": " network",
+    "startMs": 11400,
+    "endMs": 11680,
+    "timestampMs": null,
+    "confidence": 0.998
+  },
+  {
+    "text": " that",
+    "startMs": 11680,
+    "endMs": 11980,
+    "timestampMs": null,
+    "confidence": 0.998
+  },
+  {
+    "text": " traps",
+    "startMs": 11980,
+    "endMs": 12300,
+    "timestampMs": null,
+    "confidence": 0.998
+  },
+  {
+    "text": " water.",
+    "startMs": 12300,
+    "endMs": 12640,
+    "timestampMs": null,
+    "confidence": 0.999
+  },
+  {
+    "text": " But",
+    "startMs": 13080,
+    "endMs": 13340,
+    "timestampMs": null,
+    "confidence": 0.9917
+  },
+  {
+    "text": " bromelain",
+    "startMs": 13340,
+    "endMs": 14020,
+    "timestampMs": null,
+    "confidence": 0.9988
+  },
+  {
+    "text": " cuts",
+    "startMs": 14020,
+    "endMs": 14320,
+    "timestampMs": null,
+    "confidence": 0.9956
+  },
+  {
+    "text": " those",
+    "startMs": 14320,
+    "endMs": 14660,
+    "timestampMs": null,
+    "confidence": 0.9912
+  },
+  {
+    "text": " chains",
+    "startMs": 14660,
+    "endMs": 15040,
+    "timestampMs": null,
+    "confidence": 0.9961
+  },
+  {
+    "text": " apart,",
+    "startMs": 15040,
+    "endMs": 15460,
+    "timestampMs": null,
+    "confidence": 0.9985
+  },
+  {
+    "text": " leaving",
+    "startMs": 15820,
+    "endMs": 16060,
+    "timestampMs": null,
+    "confidence": 0.9995
+  },
+  {
+    "text": " the",
+    "startMs": 16060,
+    "endMs": 16260,
+    "timestampMs": null,
+    "confidence": 0.9971
+  },
+  {
+    "text": " mixture",
+    "startMs": 16260,
+    "endMs": 16540,
+    "timestampMs": null,
+    "confidence": 0.9995
+  },
+  {
+    "text": " runny.",
+    "startMs": 16540,
+    "endMs": 16980,
+    "timestampMs": null,
+    "confidence": 0.9812
+  },
+  {
+    "text": " During",
+    "startMs": 17400,
+    "endMs": 17620,
+    "timestampMs": null,
+    "confidence": 0.9971
+  },
+  {
+    "text": " canning,",
+    "startMs": 17620,
+    "endMs": 18100,
+    "timestampMs": null,
+    "confidence": 0.9941
+  },
+  {
+    "text": " heat",
+    "startMs": 18460,
+    "endMs": 18620,
+    "timestampMs": null,
+    "confidence": 0.9966
+  },
+  {
+    "text": " disables",
+    "startMs": 18620,
+    "endMs": 19120,
+    "timestampMs": null,
+    "confidence": 0.9722
+  },
+  {
+    "text": " the",
+    "startMs": 19120,
+    "endMs": 19340,
+    "timestampMs": null,
+    "confidence": 0.999
+  },
+  {
+    "text": " enzyme.",
+    "startMs": 19340,
+    "endMs": 19740,
+    "timestampMs": null,
+    "confidence": 0.998
+  },
+  {
+    "text": " And",
+    "startMs": 20140,
+    "endMs": 20340,
+    "timestampMs": null,
+    "confidence": 0.9897
+  },
+  {
+    "text": " that's",
+    "startMs": 20340,
+    "endMs": 20660,
+    "timestampMs": null,
+    "confidence": 0.9866
+  },
+  {
+    "text": " why",
+    "startMs": 20660,
+    "endMs": 20840,
+    "timestampMs": null,
+    "confidence": 0.9971
+  },
+  {
+    "text": " canned",
+    "startMs": 20840,
+    "endMs": 21180,
+    "timestampMs": null,
+    "confidence": 0.8784
+  },
+  {
+    "text": " pineapple",
+    "startMs": 21180,
+    "endMs": 21640,
+    "timestampMs": null,
+    "confidence": 0.999
+  },
+  {
+    "text": " gives",
+    "startMs": 21640,
+    "endMs": 21940,
+    "timestampMs": null,
+    "confidence": 0.9888
+  },
+  {
+    "text": " you",
+    "startMs": 21940,
+    "endMs": 22120,
+    "timestampMs": null,
+    "confidence": 0.9961
+  },
+  {
+    "text": " a",
+    "startMs": 22120,
+    "endMs": 22300,
+    "timestampMs": null,
+    "confidence": 0.9937
+  },
+  {
+    "text": " wobbly",
+    "startMs": 22300,
+    "endMs": 22700,
+    "timestampMs": null,
+    "confidence": 0.9958
+  },
+  {
+    "text": " dessert",
+    "startMs": 22700,
+    "endMs": 23080,
+    "timestampMs": null,
+    "confidence": 0.9497
+  },
+  {
+    "text": " instead",
+    "startMs": 23080,
+    "endMs": 23680,
+    "timestampMs": null,
+    "confidence": 0.8916
+  },
+  {
+    "text": " of",
+    "startMs": 23680,
+    "endMs": 23840,
+    "timestampMs": null,
+    "confidence": 0.9985
+  },
+  {
+    "text": " a",
+    "startMs": 23840,
+    "endMs": 23940,
+    "timestampMs": null,
+    "confidence": 0.9878
+  },
+  {
+    "text": " puddle!",
+    "startMs": 23940,
+    "endMs": 24180,
+    "timestampMs": null,
+    "confidence": 0.9961
+  }
+]

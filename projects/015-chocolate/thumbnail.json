@@ -1,0 +1,33 @@
+{
+  "lines": [
+    "SNAP TO",
+    "SILK"
+  ],
+  "reason": "A breaking bar sets up the contrast with smooth melted chocolate.",
+  "frame": 30,
+  "focus": [
+    490,
+    780
+  ],
+  "scale": 0.97,
+  "vertical": {
+    "frame": 30,
+    "focus": [
+      490,
+      780
+    ],
+    "scale": 0.97,
+    "reason": "The gap and crumbs emphasize the snap."
+  },
+  "alternate_texts": [
+    "WHY IT MELTS"
+  ],
+  "crop_note": "Center the break and headline in the grid.",
+  "instagram": {
+    "scale": 0.88,
+    "focus": [
+      490,
+      780
+    ]
+  }
+}

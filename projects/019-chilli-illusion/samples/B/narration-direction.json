@@ -1,0 +1,73 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak with brisk, bright curiosity and strong vocal contrast for a smart curious friend. Underscore cold cleanly, punch the surprised rise on why does it burn, pause sharply before The burning is real, emphasize doesn't need crisply, and deliver heat alarm with vivid discovery energy.",
+  "cues": [
+    {
+      "text": "This chilli is cold.",
+      "beat": "hook-calm",
+      "emotion": "calm observation",
+      "purpose": "ground temperature contradiction",
+      "visual_sync": "chilli lifted off ice",
+      "emphasize": [
+        "cold"
+      ],
+      "pause_after": 0.15,
+      "rhythm": "understated measured start",
+      "pace": "natural"
+    },
+    {
+      "text": "So why does it burn?",
+      "beat": "hook-question",
+      "emotion": "sudden curiosity",
+      "purpose": "spark central mystery",
+      "visual_sync": "water droplet slides",
+      "emphasize": [
+        "burn"
+      ],
+      "pause_after": 0.35,
+      "rhythm": "gentle upward rise",
+      "pace": "natural"
+    },
+    {
+      "text": "The burning is real.",
+      "beat": "revelation-truth",
+      "emotion": "serious validation",
+      "purpose": "validate genuine pain",
+      "visual_sync": "character discomfort vs cold pepper",
+      "emphasize": [
+        "real"
+      ],
+      "pause_after": 0.25,
+      "rhythm": "short grounded pause",
+      "pace": "natural"
+    },
+    {
+      "text": "But the chilli doesn't need to heat your mouth.",
+      "beat": "revelation-contrast",
+      "emotion": "clear revelation",
+      "purpose": "separate chemical signal from thermal heat",
+      "visual_sync": "ice intact beside chilli",
+      "emphasize": [
+        "doesn't",
+        "need"
+      ],
+      "pause_after": 0.15,
+      "rhythm": "crisp emphasis on contrast",
+      "pace": "natural"
+    },
+    {
+      "text": "It sets off your body's heat alarm!",
+      "beat": "payoff",
+      "emotion": "satisfying discovery",
+      "purpose": "deliver memorable final metaphor",
+      "visual_sync": "TRPV1 channel opens -> expression clicks",
+      "emphasize": [
+        "heat",
+        "alarm"
+      ],
+      "pause_after": 0.0,
+      "rhythm": "warm resolved finish",
+      "pace": "natural"
+    }
+  ]
+}

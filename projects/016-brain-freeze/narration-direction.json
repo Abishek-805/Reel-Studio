@@ -1,0 +1,158 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "You bite into ice cream. So why does your forehead hurt?",
+      "beat": "bite",
+      "intent": "bite",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "forehead"
+      ],
+      "purpose": "bite",
+      "visual_sync": "bite",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 3.02
+    },
+    {
+      "text": "The cold hits the roof of your mouth. But your brain isn't freezing.",
+      "beat": "palate",
+      "intent": "palate",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "cold"
+      ],
+      "purpose": "palate",
+      "visual_sync": "palate",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 3.4,
+      "end_s": 7.02
+    },
+    {
+      "text": "Here's one way scientists think it happens.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "think"
+      ],
+      "purpose": "explanation",
+      "visual_sync": "explanation",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 7.86,
+      "end_s": 9.68
+    },
+    {
+      "text": "A nerve carries signals from the roof of your mouth. Another branch of that same nerve serves your forehead.",
+      "beat": "branches",
+      "intent": "branches",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "branch"
+      ],
+      "purpose": "branches",
+      "visual_sync": "branches",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 10.22,
+      "end_s": 16.14
+    },
+    {
+      "text": "Your brain can mix up where the pain is coming from.",
+      "beat": "location",
+      "intent": "location",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "pain"
+      ],
+      "purpose": "location",
+      "visual_sync": "location",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 16.84,
+      "end_s": 19.26
+    },
+    {
+      "text": "That's called referred pain.",
+      "beat": "name",
+      "intent": "name",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "referred"
+      ],
+      "purpose": "name",
+      "visual_sync": "name",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 19.68,
+      "end_s": 21.12
+    },
+    {
+      "text": "The cold is in your mouth, but you feel the ache up here.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "ache"
+      ],
+      "purpose": "contrast",
+      "visual_sync": "contrast",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 21.56,
+      "end_s": 24.66
+    },
+    {
+      "text": "Next, what makes bread rise?",
+      "beat": "bread",
+      "intent": "bread",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "bread"
+      ],
+      "purpose": "bread",
+      "visual_sync": "bread",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 25.34,
+      "end_s": 27.3
+    }
+  ]
+}

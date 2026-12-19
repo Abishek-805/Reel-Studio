@@ -1,0 +1,44 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Sound fascinated and conversational. Lift your energy on alive and grow. Smile at the reveal. Use natural American English, connected phrasing and short pauses. Articulate carbon dioxide and gluten clearly. Finish with renewed curiosity.",
+  "cues": [
+    {
+      "text": "This dough is being inflated by something alive.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "alive"
+      ],
+      "purpose": "curiosity",
+      "visual_sync": "curiosity",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 2.74
+    },
+    {
+      "text": "Deep inside, tiny yeast cells feed on sugars and release carbon dioxide.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "yeast"
+      ],
+      "purpose": "discovery",
+      "visual_sync": "discovery",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 3.3,
+      "end_s": 8.04
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "project": "030-pineapple-v2",
+  "title": "Fresh vs Canned Pineapple Gelatin — Refined Gate 2 Opening",
+  "durationSeconds": 4.8,
+  "scenes": [
+    {
+      "id": "open-1-pour-vs-wobble",
+      "sceneId": "open-1-pour-vs-wobble",
+      "startSec": 0.0,
+      "endSec": 2.2,
+      "startFrame": 0,
+      "endFrame": 66,
+      "before": "Left hand pours Fresh mix while right hand releases Canned gelatin dome onto stoneware dish",
+      "after": "Hands carry molds cleanly away; Canned gelatin compresses & wobbles beside Fresh runny puddle",
+      "keys": [
+        { "frame": 12, "note": "Canned dome impact squash & radial bulge alongside active Fresh stream" },
+        { "frame": 50, "note": "Both hands and glass molds lift cleanly out upper side margins" }
+      ]
+    },
+    {
+      "id": "open-2-jiggle-contrast",
+      "sceneId": "open-2-jiggle-contrast",
+      "startSec": 2.2,
+      "endSec": 3.9,
+      "startFrame": 66,
+      "endFrame": 117,
+      "before": "Twin stoneware plates frame solid ruby dome beside liquid Fresh puddle and fresh pineapple",
+      "after": "Secondary wobble synced to 'only one jiggle?' highlights firm gel elasticity",
+      "keys": [
+        { "frame": 114, "note": "Celebratory elastic dome wobble synced to word jiggle?" }
+      ]
+    },
+    {
+      "id": "open-3-pineapple-dive",
+      "sceneId": "open-3-pineapple-dive",
+      "startSec": 3.9,
+      "endSec": 4.8,
+      "startFrame": 117,
+      "endFrame": 144,
+      "before": "Wide three-quarter tabletop view of Fresh and Canned plates",
+      "after": "Camera tracks smoothly inward onto diamond-scaled Fresh pineapple & sliced golden rings",
+      "keys": [
+        { "frame": 142, "note": "Hero pineapple and slices dominate frame leading into Beat 2" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "hooks": [
+    {
+      "line": "How did this orange peel pop a balloon?",
+      "technique": "Question",
+      "accuracy": "Show a susceptible latex balloon.",
+      "firstThreeSeconds": "Both objects, spray then pop.",
+      "curiosity": "How did it cross the gap?",
+      "delivery": "Stress pop and pause.",
+      "payoff": "Oil reaches the latex."
+    },
+    {
+      "line": "No pin. Just an orange peel.",
+      "technique": "Pattern interrupt",
+      "accuracy": "No needle appears in the demo.",
+      "firstThreeSeconds": "Frame the stem and skin, cut to burst.",
+      "curiosity": "What replaces the pin?",
+      "delivery": "Short contrast.",
+      "payoff": "A rip starts in weakened latex."
+    },
+    {
+      "line": "What crossed this gap?",
+      "technique": "Curiosity gap",
+      "accuracy": "Only oil crosses.",
+      "firstThreeSeconds": "Follow a single glint in flight.",
+      "curiosity": "Can a drop do it?",
+      "delivery": "Pause over the gap.",
+      "payoff": "Show the drop at contact."
+    }
+  ],
+  "selected": 1,
+  "reason": "Names both subjects before the visible result.",
+  "secondaryBeat": "Look again. The peel never touched it.",
+  "reveal": "Oil crosses the gap and weakens stretched latex.",
+  "listening": {
+    "identity": "Take D kept the Popcorn and Raisins conversational placement.",
+    "writing": "One little rip avoids the ambiguous tear.",
+    "delivery": "Replay in the pause before Look again, then lean into the closing contrast.",
+    "pronunciation": "Checked limonene and rip against the spoken text.",
+    "ownerDecision": "take d is good use it and finish the entire balloon video for both platforms",
+    "approved": true,
+    "drySHA256": "e0fccb5b08c05d6041c7b8fbe29d2886d688297bda1096fd763b30defebcb6d2"
+  }
+}

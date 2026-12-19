@@ -1,0 +1,242 @@
+{
+  "010-popcorn": {
+    "video": "exports/010-popcorn-v1.0/YouTube.mp4",
+    "duration": 34.603,
+    "frames": [
+      {
+        "t": 1.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/010-popcorn/f1_1.0s.png"
+      },
+      {
+        "t": 5.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/010-popcorn/f2_5.5s.png"
+      },
+      {
+        "t": 11.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/010-popcorn/f3_11.5s.png"
+      },
+      {
+        "t": 16.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/010-popcorn/f4_16.5s.png"
+      },
+      {
+        "t": 22.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/010-popcorn/f5_22.0s.png"
+      },
+      {
+        "t": 29.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/010-popcorn/f6_29.0s.png"
+      }
+    ]
+  },
+  "011-onion": {
+    "video": "projects/011-onion-tears/v3/renders/YouTube.mp4",
+    "duration": 35.008,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/011-onion/f1_1.5s.png"
+      },
+      {
+        "t": 6.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/011-onion/f2_6.0s.png"
+      },
+      {
+        "t": 12.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/011-onion/f3_12.0s.png"
+      },
+      {
+        "t": 18.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/011-onion/f4_18.0s.png"
+      },
+      {
+        "t": 24.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/011-onion/f5_24.0s.png"
+      },
+      {
+        "t": 30.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/011-onion/f6_30.0s.png"
+      }
+    ]
+  },
+  "012-gum": {
+    "video": "projects/012-gum/v2/renders/YouTube.mp4",
+    "duration": 36.011,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/012-gum/f1_1.5s.png"
+      },
+      {
+        "t": 7.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/012-gum/f2_7.0s.png"
+      },
+      {
+        "t": 14.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/012-gum/f3_14.0s.png"
+      },
+      {
+        "t": 20.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/012-gum/f4_20.0s.png"
+      },
+      {
+        "t": 26.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/012-gum/f5_26.0s.png"
+      },
+      {
+        "t": 31.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/012-gum/f6_31.5s.png"
+      }
+    ]
+  },
+  "013-apple": {
+    "video": "projects/013-apple/renders/YouTube.mp4",
+    "duration": 34.005,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/013-apple/f1_1.5s.png"
+      },
+      {
+        "t": 6.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/013-apple/f2_6.5s.png"
+      },
+      {
+        "t": 13.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/013-apple/f3_13.0s.png"
+      },
+      {
+        "t": 19.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/013-apple/f4_19.0s.png"
+      },
+      {
+        "t": 25.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/013-apple/f5_25.0s.png"
+      },
+      {
+        "t": 30.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/013-apple/f6_30.0s.png"
+      }
+    ]
+  },
+  "014-soda": {
+    "video": "projects/014-soda/renders/YouTube.mp4",
+    "duration": 35.008,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/014-soda/f1_1.5s.png"
+      },
+      {
+        "t": 7.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/014-soda/f2_7.0s.png"
+      },
+      {
+        "t": 13.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/014-soda/f3_13.5s.png"
+      },
+      {
+        "t": 20.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/014-soda/f4_20.0s.png"
+      },
+      {
+        "t": 26.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/014-soda/f5_26.0s.png"
+      },
+      {
+        "t": 30.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/014-soda/f6_30.5s.png"
+      }
+    ]
+  },
+  "015-chocolate": {
+    "video": "projects/015-chocolate/renders/YouTube.mp4",
+    "duration": 38.016,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/015-chocolate/f1_1.5s.png"
+      },
+      {
+        "t": 7.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/015-chocolate/f2_7.5s.png"
+      },
+      {
+        "t": 14.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/015-chocolate/f3_14.5s.png"
+      },
+      {
+        "t": 21.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/015-chocolate/f4_21.5s.png"
+      },
+      {
+        "t": 28.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/015-chocolate/f5_28.0s.png"
+      },
+      {
+        "t": 33.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/015-chocolate/f6_33.5s.png"
+      }
+    ]
+  },
+  "016-brain-freeze": {
+    "video": "projects/016-brain-freeze/v2/delivery/YouTube.mp4",
+    "duration": 37.013,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/016-brain-freeze/f1_1.5s.png"
+      },
+      {
+        "t": 7.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/016-brain-freeze/f2_7.0s.png"
+      },
+      {
+        "t": 14.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/016-brain-freeze/f3_14.0s.png"
+      },
+      {
+        "t": 20.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/016-brain-freeze/f4_20.0s.png"
+      },
+      {
+        "t": 26.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/016-brain-freeze/f5_26.0s.png"
+      },
+      {
+        "t": 32.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/016-brain-freeze/f6_32.0s.png"
+      }
+    ]
+  },
+  "017-bread": {
+    "video": "projects/017-bread-rising/renders/YouTube.mp4",
+    "duration": 30.016,
+    "frames": [
+      {
+        "t": 1.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/017-bread/f1_1.5s.png"
+      },
+      {
+        "t": 6.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/017-bread/f2_6.0s.png"
+      },
+      {
+        "t": 11.5,
+        "file": "projects/019-chilli-illusion/benchmark/frames/017-bread/f3_11.5s.png"
+      },
+      {
+        "t": 17.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/017-bread/f4_17.0s.png"
+      },
+      {
+        "t": 22.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/017-bread/f5_22.0s.png"
+      },
+      {
+        "t": 26.0,
+        "file": "projects/019-chilli-illusion/benchmark/frames/017-bread/f6_26.0s.png"
+      }
+    ]
+  }
+}

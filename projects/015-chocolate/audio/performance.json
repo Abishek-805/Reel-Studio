@@ -1,0 +1,225 @@
+{
+  "audio": "projects\\015-chocolate\\audio\\dry.wav",
+  "duration_s": 34.24,
+  "f0_p10_50_90_hz": [
+    103.2,
+    133.3,
+    179.8
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.34,
+      "intent": "curious",
+      "median_hz": 137.3,
+      "voiced_end_change_semitones": 7.4,
+      "gap_s": 0.58,
+      "accents": [
+        {
+          "word": "snap",
+          "start": 0.8,
+          "hz": 126.0,
+          "relative_dB": -2.3
+        }
+      ],
+      "active_dBFS": -15.3
+    },
+    {
+      "start_s": 3.92,
+      "end_s": 7.72,
+      "intent": "curious",
+      "median_hz": 146.8,
+      "voiced_end_change_semitones": -3.1,
+      "gap_s": 0.72,
+      "accents": [
+        {
+          "word": "butter,",
+          "start": 4.98,
+          "hz": 110.7,
+          "relative_dB": -2.4
+        }
+      ],
+      "active_dBFS": -15.6
+    },
+    {
+      "start_s": 8.44,
+      "end_s": 12.74,
+      "intent": "curious",
+      "median_hz": 144.1,
+      "voiced_end_change_semitones": -4.8,
+      "gap_s": 0.96,
+      "accents": [
+        {
+          "word": "crystals.",
+          "start": 12.38,
+          "hz": 141.6,
+          "relative_dB": -2.9
+        }
+      ],
+      "active_dBFS": -14.9
+    },
+    {
+      "start_s": 13.7,
+      "end_s": 17.42,
+      "intent": "curious",
+      "median_hz": 139.1,
+      "voiced_end_change_semitones": 0.6,
+      "gap_s": 0.78,
+      "accents": [
+        {
+          "word": "cool",
+          "start": 15.42,
+          "hz": 141.6,
+          "relative_dB": 0.7
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 18.2,
+      "end_s": 23.38,
+      "intent": "curious",
+      "median_hz": 115.9,
+      "voiced_end_change_semitones": 0.3,
+      "gap_s": 0.66,
+      "accents": [
+        {
+          "word": "solid",
+          "start": 19.46,
+          "hz": 118.5,
+          "relative_dB": -0.2
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 24.04,
+      "end_s": 25.98,
+      "intent": "curious",
+      "median_hz": 126.0,
+      "voiced_end_change_semitones": -1.1,
+      "gap_s": 0.68,
+      "accents": [
+        {
+          "word": "melt",
+          "start": 25.52,
+          "hz": 120.3,
+          "relative_dB": -1.2
+        }
+      ],
+      "active_dBFS": -13.9
+    },
+    {
+      "start_s": 26.66,
+      "end_s": 30.26,
+      "intent": "curious",
+      "median_hz": 137.9,
+      "voiced_end_change_semitones": 0.8,
+      "gap_s": 0.8,
+      "accents": [
+        {
+          "word": "smooth.",
+          "start": 29.9,
+          "hz": 131.1,
+          "relative_dB": 2.3
+        }
+      ],
+      "active_dBFS": -15.5
+    },
+    {
+      "start_s": 31.06,
+      "end_s": 33.96,
+      "intent": "curious",
+      "median_hz": 129.0,
+      "voiced_end_change_semitones": -3.0,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "freeze?",
+          "start": 33.68,
+          "hz": 123.1,
+          "relative_dB": 0.1
+        }
+      ],
+      "active_dBFS": -15.3
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.34,
+      "observed": "Gap 0.58s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 3.92,
+      "end_s": 7.72,
+      "observed": "Gap 0.72s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 8.44,
+      "end_s": 12.74,
+      "observed": "Gap 0.96s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 13.7,
+      "end_s": 17.42,
+      "observed": "Gap 0.78s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 18.2,
+      "end_s": 23.38,
+      "observed": "Gap 0.66s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 24.04,
+      "end_s": 25.98,
+      "observed": "Gap 0.68s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 26.66,
+      "end_s": 30.26,
+      "observed": "Gap 0.8s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "text": [],
+  "stickers": [
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 3.0,
+      "t1": 4.3,
+      "bbox": [
+        0.1,
+        0.686,
+        0.75,
+        0.086
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.9,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": true,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_02",
+      "image": "packaging/sticker_02.jpg",
+      "confirmed": true,
+      "what": "KineticCaptions dark pill or Engagement card"
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 10.3,
+      "t1": 12.7,
+      "bbox": [
+        0.15,
+        0.686,
+        0.65,
+        0.086
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 1.9,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": true,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_03",
+      "image": "packaging/sticker_03.jpg",
+      "confirmed": true,
+      "what": "KineticCaptions dark pill or Engagement card"
+    },
+    {
+      "kind": "static_sticker",
+      "kind_zh": "static sticker / image",
+      "t0": 33.4,
+      "t1": 34.5,
+      "bbox": [
+        0.3,
+        0.686,
+        0.3,
+        0.086
+      ],
+      "animated": false,
+      "loop_period_s": null,
+      "looping": false,
+      "activity": 0.9,
+      "appears_mid_shot": true,
+      "disappears_mid_shot": false,
+      "crosses_cut": false,
+      "confidence": "confirmed",
+      "id": "sticker_04",
+      "image": "packaging/sticker_04.jpg",
+      "confirmed": true,
+      "what": "KineticCaptions dark pill or Engagement card"
+    }
+  ],
+  "sfx": [
+    {
+      "t": 1.022,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 3.135,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": -0.135,
+        "ref": "sticker_02"
+      }
+    },
+    {
+      "t": 4.621,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 10.31,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic_anchored",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": -0.01,
+        "ref": "sticker_03"
+      }
+    },
+    {
+      "t": 14.199,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 14.408,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 16.567,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 16.776,
+      "type": "ding",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 19.853,
+      "type": "pop",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": null
+    },
+    {
+      "t": 33.309,
+      "type": "whoosh",
+      "description": null,
+      "source": "deterministic",
+      "confidence": "low",
+      "on": {
+        "type": "sticker_in",
+        "what": "static sticker / image appears",
+        "dt": 0.091,
+        "ref": "sticker_04"
+      }
+    }
+  ]
+}

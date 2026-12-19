@@ -1,0 +1,14 @@
+{
+  "script_hash": "b914139b436a255e1091ded6088e9cec92b5042100e5e6e98e18a641b0bf1f9e",
+  "alternate": "Why is there a puddle under this glass? The glass is cold enough to turn some of the water vapour in the air into liquid. The droplets join until they run down the glass. That's where the puddle came from.",
+  "decision": "The coloured tea gives viewers a clue before the narrator reveals the source.",
+  "answers": {
+    "opening": "My iced tea is red. So why are these drops clear?",
+    "subject": "Why Does a Cold Glass Sweat?",
+    "flow": "Why is there a puddle under this glass? The glass is cold enough to turn some of the water vapour in the air into liquid. The droplets join until they run down the glass. That's where the puddle came from.",
+    "terms": "The water came from the air. In humid air a surface below the dew point collects liquid water from vapour. Keep the wall intact and show no liquid crossing it. Microscopic dots represent invisible vapour.",
+    "time": "Allow about 26.2 seconds before the card. Hold the mechanism through the next clause.",
+    "continuity": "Two drops touch, snap into one, stretch under gravity and slide past the lemon to the coaster.",
+    "answer": "That's condensation. And there goes water from my kitchen air, running down the glass."
+  }
+}

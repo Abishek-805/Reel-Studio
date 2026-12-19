@@ -1,0 +1,140 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 83,
+    "accents": [
+      {
+        "word": "raisins",
+        "frame": 7
+      },
+      {
+        "word": "dancing",
+        "frame": 69
+      }
+    ],
+    "measuredGap": 0.46,
+    "wpm": 174,
+    "action": "opening upward/downward raisins crossing paths"
+  },
+  {
+    "beat": "expected",
+    "startFrame": 97,
+    "endFrame": 145,
+    "accents": [
+      {
+        "word": "first",
+        "frame": 100
+      },
+      {
+        "word": "sink",
+        "frame": 133
+      }
+    ],
+    "measuredGap": 0.58,
+    "wpm": 150,
+    "action": "slow drag descent toward floor"
+  },
+  {
+    "beat": "turn",
+    "startFrame": 162,
+    "endFrame": 211,
+    "accents": [
+      {
+        "word": "watch",
+        "frame": 170
+      }
+    ],
+    "measuredGap": 1.04,
+    "wpm": 185,
+    "action": "macro lens settles on brown crease"
+  },
+  {
+    "beat": "mechanism",
+    "startFrame": 242,
+    "endFrame": 453,
+    "accents": [
+      {
+        "word": "carbon",
+        "frame": 242
+      },
+      {
+        "word": "dioxide",
+        "frame": 256
+      },
+      {
+        "word": "lifting",
+        "frame": 384
+      },
+      {
+        "word": "life",
+        "frame": 428
+      },
+      {
+        "word": "jackets",
+        "frame": 442
+      }
+    ],
+    "measuredGap": 0.8,
+    "wpm": 128,
+    "action": "bubbles cling and hoist raisin skyward"
+  },
+  {
+    "beat": "twist",
+    "startFrame": 476,
+    "endFrame": 590,
+    "accents": [
+      {
+        "word": "bubbles",
+        "frame": 515
+      },
+      {
+        "word": "escape",
+        "frame": 523
+      },
+      {
+        "word": "again",
+        "frame": 580
+      }
+    ],
+    "measuredGap": 0.58,
+    "wpm": 175,
+    "action": "popping top bubbles and downward turn"
+  },
+  {
+    "beat": "repeat",
+    "startFrame": 607,
+    "endFrame": 645,
+    "accents": [
+      {
+        "word": "cycle",
+        "frame": 616
+      },
+      {
+        "word": "repeats",
+        "frame": 629
+      }
+    ],
+    "measuredGap": 0.74,
+    "wpm": 194,
+    "action": "camera widens to multi-raisin dance"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 667,
+    "endFrame": 787,
+    "accents": [
+      {
+        "word": "underwater",
+        "frame": 754
+      },
+      {
+        "word": "elevator",
+        "frame": 771
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 180,
+    "action": "continuous backlit soda dance"
+  }
+]

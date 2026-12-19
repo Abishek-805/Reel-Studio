@@ -1,0 +1,159 @@
+{
+  "audio": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\projects\\voice-lab\\spoons-sol\\audio\\dry.wav",
+  "duration_s": 24.0,
+  "f0_p10_50_90_hz": [
+    97.0,
+    123.6,
+    158.4
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 4.8,
+      "intent": "curious",
+      "median_hz": 132.2,
+      "voiced_end_change_semitones": 6.3,
+      "gap_s": 0.74,
+      "accents": [
+        {
+          "word": "metal",
+          "start": 0.44,
+          "hz": 126.0,
+          "relative_dB": 2.9
+        },
+        {
+          "word": "metal",
+          "start": 3.68,
+          "hz": 131.2,
+          "relative_dB": 2.0
+        },
+        {
+          "word": "colder?",
+          "start": 4.32,
+          "hz": 163.3,
+          "relative_dB": 0.3
+        }
+      ],
+      "active_dBFS": -16.0
+    },
+    {
+      "start_s": 5.54,
+      "end_s": 7.46,
+      "intent": "surprised",
+      "median_hz": 117.6,
+      "voiced_end_change_semitones": -0.4,
+      "gap_s": 0.42,
+      "accents": [
+        {
+          "word": "same",
+          "start": 6.46,
+          "hz": 118.5,
+          "relative_dB": -0.1
+        }
+      ],
+      "active_dBFS": -14.8
+    },
+    {
+      "start_s": 7.88,
+      "end_s": 12.64,
+      "intent": "clear",
+      "median_hz": 127.0,
+      "voiced_end_change_semitones": 0.1,
+      "gap_s": 1.1,
+      "accents": [
+        {
+          "word": "warmer,",
+          "start": 8.88,
+          "hz": 115.1,
+          "relative_dB": 1.9
+        },
+        {
+          "word": "heat",
+          "start": 10.1,
+          "hz": 145.5,
+          "relative_dB": -1.7
+        }
+      ],
+      "active_dBFS": -15.0
+    },
+    {
+      "start_s": 13.74,
+      "end_s": 18.42,
+      "intent": "interested",
+      "median_hz": 112.7,
+      "voiced_end_change_semitones": 0.6,
+      "gap_s": 0.86,
+      "accents": [
+        {
+          "word": "quickly,",
+          "start": 15.06,
+          "hz": 128.5,
+          "relative_dB": 0.4
+        },
+        {
+          "word": "slowly.",
+          "start": 17.92,
+          "hz": 101.9,
+          "relative_dB": -2.0
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 19.28,
+      "end_s": 23.74,
+      "intent": "satisfied",
+      "median_hz": 132.2,
+      "voiced_end_change_semitones": -0.2,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "skin",
+          "start": 20.66,
+          "hz": 129.0,
+          "relative_dB": 0.1
+        },
+        {
+          "word": "cold",
+          "start": 22.58,
+          "hz": 151.7,
+          "relative_dB": -0.7
+        }
+      ],
+      "active_dBFS": -14.2
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 7.88,
+      "end_s": 12.64,
+      "observed": "Gap 1.1s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 13.74,
+      "end_s": 18.42,
+      "observed": "Gap 0.86s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

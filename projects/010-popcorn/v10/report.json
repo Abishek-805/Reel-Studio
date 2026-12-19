@@ -1,0 +1,16 @@
+{
+  "technicalPass": true,
+  "rawDifferences": [],
+  "flags": [],
+  "loudness": "-15.56",
+  "peak": "-3.26",
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "creativeReview": "pending",
+  "listening": "pending",
+  "rights": "pending"
+}

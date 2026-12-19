@@ -1,0 +1,158 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "How can chocolate snap in your hand, then melt on your tongue?",
+      "beat": "break bar",
+      "intent": "break bar",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "snap"
+      ],
+      "purpose": "break bar",
+      "visual_sync": "break bar",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 3.34
+    },
+    {
+      "text": "The secret is cocoa butter. That's the fat in cocoa beans.",
+      "beat": "bean cutaway",
+      "intent": "bean cutaway",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "butter"
+      ],
+      "purpose": "bean cutaway",
+      "visual_sync": "bean cutaway",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 3.92,
+      "end_s": 7.72
+    },
+    {
+      "text": "When chocolate cools, that fat can form several different kinds of crystals.",
+      "beat": "crystal types",
+      "intent": "crystal types",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "crystals"
+      ],
+      "purpose": "crystal types",
+      "visual_sync": "crystal types",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 8.44,
+      "end_s": 12.74
+    },
+    {
+      "text": "Chocolate makers carefully heat and cool it to get just the right kind.",
+      "beat": "tempering",
+      "intent": "tempering",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "cool"
+      ],
+      "purpose": "tempering",
+      "visual_sync": "tempering",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 13.7,
+      "end_s": 17.42
+    },
+    {
+      "text": "Those crystals stay solid at room temperature. That's what gives the bar that snap.",
+      "beat": "snap again",
+      "intent": "snap again",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "solid"
+      ],
+      "purpose": "snap again",
+      "visual_sync": "snap again",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 18.2,
+      "end_s": 23.38
+    },
+    {
+      "text": "But your mouth is warm enough to melt them.",
+      "beat": "warm tongue",
+      "intent": "warm tongue",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "melt"
+      ],
+      "purpose": "warm tongue",
+      "visual_sync": "warm tongue",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 24.04,
+      "end_s": 25.98
+    },
+    {
+      "text": "Now the fat can flow, and the chocolate feels silky smooth.",
+      "beat": "liquid ribbon",
+      "intent": "liquid ribbon",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "smooth"
+      ],
+      "purpose": "liquid ribbon",
+      "visual_sync": "liquid ribbon",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 26.66,
+      "end_s": 30.26
+    },
+    {
+      "text": "Next, why does ice cream give you brain freeze?",
+      "beat": "ice cream",
+      "intent": "ice cream",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "freeze"
+      ],
+      "purpose": "ice cream",
+      "visual_sync": "ice cream",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 31.06,
+      "end_s": 33.96
+    }
+  ]
+}

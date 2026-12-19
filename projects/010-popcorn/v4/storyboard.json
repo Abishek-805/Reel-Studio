@@ -1,0 +1,416 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 5.066666666666666,
+      "startFrame": 0,
+      "endFrame": 152,
+      "shot_size": "medium",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "pop above pan",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C4"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "jump",
+        "lens"
+      ],
+      "narration_word_range": [
+        0,
+        14
+      ],
+      "focalSubject": "kernel",
+      "before": "intact hull",
+      "after": "pop above pan",
+      "continuity": "gold rim and tip",
+      "accentWord": "fluffy",
+      "accentFrame": 95,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "poised",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 151,
+          "pose": "pop above pan"
+        }
+      ]
+    },
+    {
+      "startSec": 5.066666666666666,
+      "endSec": 7.5,
+      "startFrame": 152,
+      "endFrame": 225,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "dolly into grain",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        14,
+        21
+      ],
+      "focalSubject": "kernel",
+      "before": "pop above pan",
+      "after": "dolly into grain",
+      "continuity": "gold rim and tip",
+      "accentWord": "inside",
+      "accentFrame": 166,
+      "keys": [
+        {
+          "frame": 152,
+          "pose": "pop above pan",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 224,
+          "pose": "dolly into grain"
+        }
+      ]
+    },
+    {
+      "startSec": 7.5,
+      "endSec": 11.166666666666666,
+      "startFrame": 225,
+      "endFrame": 335,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "reveal moisture",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        21,
+        35
+      ],
+      "focalSubject": "kernel",
+      "before": "dolly into grain",
+      "after": "reveal moisture",
+      "continuity": "gold rim and tip",
+      "accentWord": "starch",
+      "accentFrame": 256,
+      "keys": [
+        {
+          "frame": 225,
+          "pose": "dolly into grain",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 334,
+          "pose": "reveal moisture"
+        }
+      ]
+    },
+    {
+      "startSec": 11.166666666666666,
+      "endSec": 14.766666666666667,
+      "startFrame": 335,
+      "endFrame": 443,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "apply heat",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        35,
+        47
+      ],
+      "focalSubject": "kernel",
+      "before": "reveal moisture",
+      "after": "apply heat",
+      "continuity": "gold rim and tip",
+      "accentWord": "steam",
+      "accentFrame": 416,
+      "keys": [
+        {
+          "frame": 335,
+          "pose": "reveal moisture",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 442,
+          "pose": "apply heat"
+        }
+      ]
+    },
+    {
+      "startSec": 14.766666666666667,
+      "endSec": 18.7,
+      "startFrame": 443,
+      "endFrame": 561,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "push against shell",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        47,
+        57
+      ],
+      "focalSubject": "kernel",
+      "before": "apply heat",
+      "after": "push against shell",
+      "continuity": "gold rim and tip",
+      "accentWord": "pressure",
+      "accentFrame": 508,
+      "keys": [
+        {
+          "frame": 443,
+          "pose": "apply heat",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 560,
+          "pose": "push against shell"
+        }
+      ]
+    },
+    {
+      "startSec": 18.7,
+      "endSec": 20.666666666666668,
+      "startFrame": 561,
+      "endFrame": 620,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "soften grain boundaries",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        57,
+        62
+      ],
+      "focalSubject": "kernel",
+      "before": "push against shell",
+      "after": "soften grain boundaries",
+      "continuity": "gold rim and tip",
+      "accentWord": "soft",
+      "accentFrame": 588,
+      "keys": [
+        {
+          "frame": 561,
+          "pose": "push against shell",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 619,
+          "pose": "soften grain boundaries"
+        }
+      ]
+    },
+    {
+      "startSec": 20.666666666666668,
+      "endSec": 23.066666666666666,
+      "startFrame": 620,
+      "endFrame": 692,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "fracture seam",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "split"
+      ],
+      "narration_word_range": [
+        62,
+        67
+      ],
+      "focalSubject": "kernel",
+      "before": "soften grain boundaries",
+      "after": "fracture seam",
+      "continuity": "gold rim and tip",
+      "accentWord": "splits",
+      "accentFrame": 652,
+      "keys": [
+        {
+          "frame": 620,
+          "pose": "soften grain boundaries",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 691,
+          "pose": "fracture seam"
+        }
+      ]
+    },
+    {
+      "startSec": 23.066666666666666,
+      "endSec": 27.266666666666666,
+      "startFrame": 692,
+      "endFrame": 818,
+      "shot_size": "macro",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "grow porous lobes",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        67,
+        79
+      ],
+      "focalSubject": "kernel",
+      "before": "fracture seam",
+      "after": "grow porous lobes",
+      "continuity": "gold rim and tip",
+      "accentWord": "foam",
+      "accentFrame": 789,
+      "keys": [
+        {
+          "frame": 692,
+          "pose": "fracture seam",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 817,
+          "pose": "grow porous lobes"
+        }
+      ]
+    },
+    {
+      "startSec": 27.266666666666666,
+      "endSec": 33.0,
+      "startFrame": 818,
+      "endFrame": 990,
+      "shot_size": "medium",
+      "camera": "centered on grain",
+      "subject": "golden grain",
+      "action": "land in bowl",
+      "transition": "match center",
+      "caption_zone": [
+        80,
+        1210,
+        900,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "land"
+      ],
+      "narration_word_range": [
+        79,
+        91
+      ],
+      "focalSubject": "kernel",
+      "before": "grow porous lobes",
+      "after": "land in bowl",
+      "continuity": "gold rim and tip",
+      "accentWord": "crunchy",
+      "accentFrame": 905,
+      "keys": [
+        {
+          "frame": 818,
+          "pose": "grow porous lobes",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 989,
+          "pose": "land in bowl"
+        }
+      ]
+    }
+  ]
+}

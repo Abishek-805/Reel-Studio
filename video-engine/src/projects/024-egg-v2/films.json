@@ -1,0 +1,595 @@
+[
+  {
+    "folder": "024-egg",
+    "n": 799,
+    "starts": [
+      0,
+      105,
+      206,
+      318,
+      478,
+      582,
+      689,
+      799
+    ],
+    "words": [
+      {
+        "text": " This",
+        "startMs": 0,
+        "endMs": 340,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " egg",
+        "startMs": 340,
+        "endMs": 640,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " sinks",
+        "startMs": 640,
+        "endMs": 940,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " here,",
+        "startMs": 940,
+        "endMs": 1400,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " but",
+        "startMs": 1600,
+        "endMs": 1760,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " floats",
+        "startMs": 1760,
+        "endMs": 2080,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " over",
+        "startMs": 2080,
+        "endMs": 2420,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " here.",
+        "startMs": 2420,
+        "endMs": 2760,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Same",
+        "startMs": 3500,
+        "endMs": 3660,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " egg.",
+        "startMs": 3660,
+        "endMs": 3900,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Same",
+        "startMs": 4520,
+        "endMs": 4760,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " shell.",
+        "startMs": 4760,
+        "endMs": 5200,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " What",
+        "startMs": 5760,
+        "endMs": 5940,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " changed?",
+        "startMs": 5940,
+        "endMs": 6260,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " The",
+        "startMs": 6860,
+        "endMs": 6980,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " water.",
+        "startMs": 6980,
+        "endMs": 7240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " I",
+        "startMs": 7780,
+        "endMs": 8000,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " dissolved",
+        "startMs": 8000,
+        "endMs": 8360,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " salt",
+        "startMs": 8360,
+        "endMs": 8800,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " in",
+        "startMs": 8800,
+        "endMs": 9020,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 9020,
+        "endMs": 9120,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " second",
+        "startMs": 9120,
+        "endMs": 9360,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " glass.",
+        "startMs": 9360,
+        "endMs": 9740,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Now",
+        "startMs": 10600,
+        "endMs": 10860,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " a",
+        "startMs": 11040,
+        "endMs": 11180,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " cup",
+        "startMs": 11180,
+        "endMs": 11340,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " of",
+        "startMs": 11340,
+        "endMs": 11560,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " that",
+        "startMs": 11560,
+        "endMs": 11720,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " salty",
+        "startMs": 11720,
+        "endMs": 12140,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " water",
+        "startMs": 12140,
+        "endMs": 12600,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " weighs",
+        "startMs": 12600,
+        "endMs": 13060,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " more",
+        "startMs": 13060,
+        "endMs": 13480,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " than",
+        "startMs": 13480,
+        "endMs": 13680,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " a",
+        "startMs": 13680,
+        "endMs": 13900,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " cup",
+        "startMs": 13900,
+        "endMs": 14000,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " of",
+        "startMs": 14000,
+        "endMs": 14240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " plain",
+        "startMs": 14240,
+        "endMs": 14620,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " water.",
+        "startMs": 14620,
+        "endMs": 15080,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " When",
+        "startMs": 15920,
+        "endMs": 16100,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 16100,
+        "endMs": 16220,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " egg",
+        "startMs": 16220,
+        "endMs": 16360,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " goes",
+        "startMs": 16360,
+        "endMs": 16560,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " under,",
+        "startMs": 16560,
+        "endMs": 16900,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " it",
+        "startMs": 17140,
+        "endMs": 17340,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " pushes",
+        "startMs": 17340,
+        "endMs": 17620,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " water",
+        "startMs": 17620,
+        "endMs": 17960,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " out",
+        "startMs": 17960,
+        "endMs": 18200,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " of",
+        "startMs": 18200,
+        "endMs": 18300,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " the",
+        "startMs": 18300,
+        "endMs": 18400,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " way.",
+        "startMs": 18400,
+        "endMs": 18620,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " The",
+        "startMs": 19400,
+        "endMs": 19580,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " more",
+        "startMs": 19580,
+        "endMs": 19740,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " that",
+        "startMs": 19740,
+        "endMs": 19940,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " water",
+        "startMs": 19940,
+        "endMs": 20220,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " weighs,",
+        "startMs": 20220,
+        "endMs": 20440,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " the",
+        "startMs": 20980,
+        "endMs": 21200,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " stronger",
+        "startMs": 21200,
+        "endMs": 21520,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 21520,
+        "endMs": 21780,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " upward",
+        "startMs": 21780,
+        "endMs": 22080,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " push.",
+        "startMs": 22080,
+        "endMs": 22420,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " With",
+        "startMs": 22980,
+        "endMs": 23140,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " enough",
+        "startMs": 23140,
+        "endMs": 23340,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " salt,",
+        "startMs": 23340,
+        "endMs": 23720,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " that",
+        "startMs": 24120,
+        "endMs": 24280,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " push",
+        "startMs": 24280,
+        "endMs": 24500,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " lifts",
+        "startMs": 24500,
+        "endMs": 24860,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 24860,
+        "endMs": 25080,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " egg",
+        "startMs": 25080,
+        "endMs": 25280,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " right",
+        "startMs": 25280,
+        "endMs": 25500,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " to",
+        "startMs": 25500,
+        "endMs": 25660,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 25660,
+        "endMs": 25800,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " surface.",
+        "startMs": 25800,
+        "endMs": 26040,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ],
+    "cover": 93
+  }
+]

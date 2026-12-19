@@ -1,0 +1,200 @@
+{
+  "2ad2523ad704a6b4": {
+    "path": "projects/018-spicy-food/visual-development/A/holding.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Detailed cinematic 2.5D illustrated science documentary frame, hand-painted surfaces with sculpted volumetric forms, tactile layered brushwork, anatomically plausible face, rich natural material response, soft subsurface light, realistic contact shadows, shallow depth of field, deep burgundy and muted teal with warm cream highlights, theatrical but believable film lighting. cinematic close portrait, three-quarter camera, the woman holding a glossy red chilli between two fingers beside clear melting ice, relaxed curious expression, she looks at the chilli, fingertip contact and droplets in sharp focus, dark kitchen background with practical cool window light and warm amber bounce, subject occupies center right, rich depth and negative space. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "9680259a62f0ad54": {
+    "path": "projects/018-spicy-food/visual-development/A/burning.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Detailed cinematic 2.5D illustrated science documentary frame, hand-painted surfaces with sculpted volumetric forms, tactile layered brushwork, anatomically plausible face, rich natural material response, soft subsurface light, realistic contact shadows, shallow depth of field, deep burgundy and muted teal with warm cream highlights, theatrical but believable film lighting. cinematic close portrait, same woman after a small bite of the red chilli, the chilli clearly has a tiny bitten notch in her hand, authentic delayed spicy discomfort turning into realization, eyebrows lift, eyes glance toward ice, cheeks tense slightly, jaw closes into a natural chew, subtle shoulder draw back, restrained adult acting, tactile skin, warm practical side light against cool kitchen, same wardrobe and identity. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "775e5e1f79fb54a2": {
+    "path": "projects/018-spicy-food/visual-development/A/receptor.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Detailed cinematic 2.5D illustrated science documentary frame, hand-painted surfaces with sculpted volumetric forms, tactile layered brushwork, anatomically plausible face, rich natural material response, soft subsurface light, realistic contact shadows, shallow depth of field, deep burgundy and muted teal with warm cream highlights, theatrical but believable film lighting. immersive scientific macro environment within oral tissue, a scientifically representative TRPV1 membrane ion channel embedded in layered curved lipid membrane, recognizable channel protein shaped like a selective gated pore with structural depth, capsaicin represented as one small amber molecule approaching the channel binding pocket, nearby small calcium and sodium ions, organic membrane folds recede into deep burgundy teal space, no labels, no flames, no sparks, clear unambiguous depth and cause. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "796b2fe3d483c972": {
+    "path": "projects/018-spicy-food/visual-development/B/holding.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Stylized lightweight 3D animated feature film still, carefully sculpted adult character, high-quality physically based shading, natural proportions, detailed eyes, subtle subsurface scattering, strand-defined curls, tactile linen and glossy pepper skin, dimensional cinematic key light and fill, nuanced expressions, moderate depth of field, rich burgundy and muted teal with warm cream accents. cinematic close portrait, three-quarter camera, the woman holding a glossy red chilli between two fingers beside clear melting ice, relaxed curious expression, she looks at the chilli, fingertip contact and droplets in sharp focus, dark kitchen background with practical cool window light and warm amber bounce, subject occupies center right, rich depth and negative space. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "e9cce163f96f6539": {
+    "path": "projects/018-spicy-food/visual-development/B/burning.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Stylized lightweight 3D animated feature film still, carefully sculpted adult character, high-quality physically based shading, natural proportions, detailed eyes, subtle subsurface scattering, strand-defined curls, tactile linen and glossy pepper skin, dimensional cinematic key light and fill, nuanced expressions, moderate depth of field, rich burgundy and muted teal with warm cream accents. cinematic close portrait, same woman after a small bite of the red chilli, the chilli clearly has a tiny bitten notch in her hand, authentic delayed spicy discomfort turning into realization, eyebrows lift, eyes glance toward ice, cheeks tense slightly, jaw closes into a natural chew, subtle shoulder draw back, restrained adult acting, tactile skin, warm practical side light against cool kitchen, same wardrobe and identity. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "a97f341b263d4ce7": {
+    "path": "projects/018-spicy-food/visual-development/B/receptor.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Stylized lightweight 3D animated feature film still, carefully sculpted adult character, high-quality physically based shading, natural proportions, detailed eyes, subtle subsurface scattering, strand-defined curls, tactile linen and glossy pepper skin, dimensional cinematic key light and fill, nuanced expressions, moderate depth of field, rich burgundy and muted teal with warm cream accents. immersive scientific macro environment within oral tissue, a scientifically representative TRPV1 membrane ion channel embedded in layered curved lipid membrane, recognizable channel protein shaped like a selective gated pore with structural depth, capsaicin represented as one small amber molecule approaching the channel binding pocket, nearby small calcium and sodium ions, organic membrane folds recede into deep burgundy teal space, no labels, no flames, no sparks, clear unambiguous depth and cause. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "51948b1c9c97889b": {
+    "path": "projects/018-spicy-food/visual-development/C/holding.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Hybrid 2.5D layered illustration with a dimensional sculpted character and physically shaped scientific mechanism, painted fine surface detail over volumetric forms, layered depth planes, cinematic practical light, warm cream key and cool teal rim, natural skin and cloth materials, polished documentary composition, burgundy tissue fading into muted teal depth. cinematic close portrait, three-quarter camera, the woman holding a glossy red chilli between two fingers beside clear melting ice, relaxed curious expression, she looks at the chilli, fingertip contact and droplets in sharp focus, dark kitchen background with practical cool window light and warm amber bounce, subject occupies center right, rich depth and negative space. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "1ee3725bdc84b826": {
+    "path": "projects/018-spicy-food/visual-development/C/burning.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Hybrid 2.5D layered illustration with a dimensional sculpted character and physically shaped scientific mechanism, painted fine surface detail over volumetric forms, layered depth planes, cinematic practical light, warm cream key and cool teal rim, natural skin and cloth materials, polished documentary composition, burgundy tissue fading into muted teal depth. cinematic close portrait, same woman after a small bite of the red chilli, the chilli clearly has a tiny bitten notch in her hand, authentic delayed spicy discomfort turning into realization, eyebrows lift, eyes glance toward ice, cheeks tense slightly, jaw closes into a natural chew, subtle shoulder draw back, restrained adult acting, tactile skin, warm practical side light against cool kitchen, same wardrobe and identity. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "72087d1a5f81a245": {
+    "path": "projects/018-spicy-food/visual-development/C/receptor.png",
+    "params": {
+      "prompt": "same original adult woman in every frame, early thirties, warm medium-deep brown skin, softly square oval face, short natural black curls with a left side part, dark brown almond eyes, strong natural eyebrows, subtle freckles, small amber stud earrings, teal linen blouse. Hybrid 2.5D layered illustration with a dimensional sculpted character and physically shaped scientific mechanism, painted fine surface detail over volumetric forms, layered depth planes, cinematic practical light, warm cream key and cool teal rim, natural skin and cloth materials, polished documentary composition, burgundy tissue fading into muted teal depth. immersive scientific macro environment within oral tissue, a scientifically representative TRPV1 membrane ion channel embedded in layered curved lipid membrane, recognizable channel protein shaped like a selective gated pore with structural depth, capsaicin represented as one small amber molecule approaching the channel binding pocket, nearby small calcium and sodium ions, organic membrane folds recede into deep burgundy teal space, no labels, no flames, no sparks, clear unambiguous depth and cause. original visual development artwork, premium art direction, deliberate composition, professional color grading, crisp natural anatomy and hands, no writing.",
+      "negative": "flat icon, infographic, diagram poster, vector cartoon, childlike, chibi, anime, waxy skin, plastic face, stiff expression, expressionless, disconnected object, incorrect bite, extra fingers, fused fingers, duplicate features, malformed face, malformed channel, straight parallel bars, flame, fire, lightning, text, letters, watermark, logo, blur, low detail, low resolution, artificial pose, collage, split screen",
+      "width": 512,
+      "height": 768,
+      "seed": 184202,
+      "steps": 20,
+      "cfg": 6.5,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  }
+}

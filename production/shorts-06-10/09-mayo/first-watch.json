@@ -1,0 +1,14 @@
+{
+  "script_hash": "b9e265ac69bbaff83bf20ef9a93433b278f4ab1a3e966912eeed381146aba944",
+  "alternate": "Why does mayonnaise stay creamy? Whisking divides oil into droplets. Egg yolk contains lecithin, which helps cover the droplets and keeps them from joining so quickly. Lots of separate droplets packed together make mayonnaise thick.",
+  "decision": "Begin with a separating dressing and end on a spoon that holds its shape.",
+  "answers": {
+    "opening": "Oil and water split apart. So how does mayonnaise stay creamy?",
+    "subject": "Why Doesn't Mayonnaise Separate?",
+    "flow": "Why does mayonnaise stay creamy? Whisking divides oil into droplets. Egg yolk contains lecithin, which helps cover the droplets and keeps them from joining so quickly. Lots of separate droplets packed together make mayonnaise thick.",
+    "terms": "That golden stream breaks into tiny droplets. Traditional mayonnaise is an oil-in-water emulsion. Yolk components including lecithin help keep droplets apart. Show gradual addition and temporary stability. No chemical conversion or soap in food.",
+    "time": "Allow about 26.5 seconds before the card. Hold the mechanism through the next clause.",
+    "continuity": "Widen from packed drops to the whisk lifting a soft peak. Return to the spoon and let the tip slowly curl.",
+    "answer": "Pack enough of them together, and you get a thick spoonful of mayo. The oil is still in there."
+  }
+}

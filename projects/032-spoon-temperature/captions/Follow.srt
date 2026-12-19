@@ -1,0 +1,67 @@
+1
+00:00:00,000 --> 00:00:02,540
+That metal spoon isn't actually colder
+
+2
+00:00:02,540 --> 00:00:03,160
+than wood.
+
+3
+00:00:03,720 --> 00:00:05,300
+Leave both in the same room,
+
+4
+00:00:05,620 --> 00:00:07,420
+and they reach the same temperature.
+
+5
+00:00:07,820 --> 00:00:09,500
+The trick happens in your fingertips.
+
+6
+00:00:10,040 --> 00:00:12,520
+Your nerves sense how warm or cool
+
+7
+00:00:12,520 --> 00:00:14,720
+your skin gets, not the spoon.
+
+8
+00:00:15,380 --> 00:00:17,180
+Since your hand is warmer than the
+
+9
+00:00:17,180 --> 00:00:19,920
+room, heat flows out into both spoons.
+
+10
+00:00:20,360 --> 00:00:22,140
+Metal carries heat away fast,
+
+11
+00:00:22,600 --> 00:00:24,840
+so your skin cools quickly and feels
+
+12
+00:00:24,840 --> 00:00:25,340
+cold.
+
+13
+00:00:25,340 --> 00:00:27,740
+Wood slows heat down near the surface,
+
+14
+00:00:28,460 --> 00:00:30,360
+so your skin stays warmer.
+
+15
+00:00:31,080 --> 00:00:32,800
+Warm both above skin temperature,
+
+16
+00:00:33,340 --> 00:00:35,040
+and heat flows in instead,
+
+17
+00:00:35,780 --> 00:00:37,260
+making the metal feel hotter.

@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Ask with amused disbelief. Follow the upward motion with a small pitch rise. Drop the voice on sinks.",
+  "cues": [
+    {
+      "text": "This raisin just sank. So why is it coming back up?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "up"
+      ],
+      "purpose": "Side view. Follow a dark raisin down past a lemon reflection. It rolls, gathers bubbles and lifts off.",
+      "visual_sync": "Side view. Follow a dark raisin down past a lemon reflection. It rolls, gathers bubbles and lifts off.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Watch the wrinkles.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "wrinkles"
+      ],
+      "purpose": "Match a bright crease to a magnified furrow. Keep a chipped ridge on the left as a landmark.",
+      "visual_sync": "Match a bright crease to a magnified furrow. Keep a chipped ridge on the left as a landmark.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

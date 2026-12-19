@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Give the first question a puzzled lift. Slow slightly for menthol. Smile on the last word.",
+  "cues": [
+    {
+      "text": "Why does this mint feel cold?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "cold"
+      ],
+      "purpose": "Macro. A thumb bends a serrated leaf over a sunlit wood counter. A cool reflection runs up the veins.",
+      "visual_sync": "Macro. A thumb bends a serrated leaf over a sunlit wood counter. A cool reflection runs up the veins.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "It's been sitting on the kitchen counter all morning.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "counter"
+      ],
+      "purpose": "Pull out to the mint pot and its shadow. Tilt the sprig back into the light.",
+      "visual_sync": "Pull out to the mint pot and its shadow. Tilt the sprig back into the light.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Take a bite, and the leaves release a chemical called menthol.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "menthol"
+      ],
+      "purpose": "Cut on the bite. A torn edge separates along a vein. Track one pale green marker into the mouth.",
+      "visual_sync": "Cut on the bite. A torn edge separates along a vein. Track one pale green marker into the mouth.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Now, some of the nerves in your mouth have tiny sensors that respond to cooling.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "cooling"
+      ],
+      "purpose": "Dive through a lip cutaway. A cool wash reaches a forked nerve ending. Two blue lobes rotate apart.",
+      "visual_sync": "Dive through a lip cutaway. A cool wash reaches a forked nerve ending. Two blue lobes rotate apart.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Here's the trick. Menthol can switch those sensors on, too.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "too"
+      ],
+      "purpose": "Reset to warm light. Repeat precisely the same opening motion when the marker arrives.",
+      "visual_sync": "Reset to warm light. Repeat precisely the same opening motion when the marker arrives.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "They send a signal to your brain, and you feel a chill.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "chill"
+      ],
+      "purpose": "Follow one pulse along the nerve to a profile. Let the eyes widen at arrival.",
+      "visual_sync": "Follow one pulse along the nerve to a profile. Let the eyes widen at arrival.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "All that coolness, from a leaf at room temperature.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "leaf"
+      ],
+      "purpose": "Match back to the first leaf in warm sunlight. Roll the stem between fingertips and settle.",
+      "visual_sync": "Match back to the first leaf in warm sunlight. Roll the stem between fingertips and settle.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

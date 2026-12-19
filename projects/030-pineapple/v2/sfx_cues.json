@@ -1,0 +1,96 @@
+[
+  {
+    "id": "pour-splash",
+    "frame": 4,
+    "type": "field.splash",
+    "offset": 0.04,
+    "length": 0.42,
+    "volume": 0.14
+  },
+  {
+    "id": "dome-land-tap",
+    "frame": 9,
+    "type": "soft_tap",
+    "volume": 0.16
+  },
+  {
+    "id": "jiggle-wobble-1",
+    "frame": 86,
+    "type": "valve_pop",
+    "volume": 0.11
+  },
+  {
+    "id": "pineapple-entry-whoosh",
+    "frame": 118,
+    "type": "whoosh",
+    "volume": 0.11
+  },
+  {
+    "id": "bromelain-discovery",
+    "frame": 184,
+    "type": "spark_pop",
+    "volume": 0.12
+  },
+  {
+    "id": "water-trap-ping",
+    "frame": 338,
+    "type": "ripple_ping",
+    "volume": 0.11
+  },
+  {
+    "id": "cleave-cut-hero",
+    "frame": 421,
+    "type": "soft_tap",
+    "volume": 0.18
+  },
+  {
+    "id": "cleave-snap-pop",
+    "frame": 422,
+    "type": "valve_pop",
+    "volume": 0.13
+  },
+  {
+    "id": "cleave-snap-2",
+    "frame": 445,
+    "type": "soft_tap",
+    "volume": 0.11
+  },
+  {
+    "id": "cleave-snap-3",
+    "frame": 462,
+    "type": "soft_tap",
+    "volume": 0.09
+  },
+  {
+    "id": "canning-steam-breath",
+    "frame": 520,
+    "type": "field.wind",
+    "offset": 0.4,
+    "length": 0.85,
+    "volume": 0.09
+  },
+  {
+    "id": "heat-inactivate-chime",
+    "frame": 576,
+    "type": "tooth_chime",
+    "volume": 0.10
+  },
+  {
+    "id": "return-table-whoosh",
+    "frame": 602,
+    "type": "whoosh",
+    "volume": 0.10
+  },
+  {
+    "id": "payoff-wobble-bounce",
+    "frame": 670,
+    "type": "valve_pop",
+    "volume": 0.13
+  },
+  {
+    "id": "payoff-wobble-shimmer",
+    "frame": 672,
+    "type": "spark_pop",
+    "volume": 0.11
+  }
+]

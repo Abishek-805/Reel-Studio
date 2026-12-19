@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Side view. Follow a dark raisin down past a lemon reflection. It rolls, gathers bubbles and lifts off.",
+    "accentFrame": 107,
+    "accentWord": "up",
+    "alignedFrames": [
+      0,
+      137
+    ],
+    "words": [
+      0,
+      11
+    ],
+    "sound": "plunk then rising pluck."
+  },
+  {
+    "action": "Match a bright crease to a magnified furrow. Keep a chipped ridge on the left as a landmark.",
+    "accentFrame": 149,
+    "accentWord": "wrinkles",
+    "alignedFrames": [
+      137,
+      176
+    ],
+    "words": [
+      11,
+      14
+    ],
+    "sound": "tiny tick."
+  },
+  {
+    "action": "Grow transparent bubbles on ridges. Let unattached ones drift past independently.",
+    "accentFrame": 271,
+    "accentWord": "cling",
+    "alignedFrames": [
+      176,
+      322
+    ],
+    "words": [
+      14,
+      26
+    ],
+    "sound": "soft fizz."
+  },
+  {
+    "action": "Trace the combined silhouette in pale gold. Compare its outline to the raisin alone in the same position.",
+    "accentFrame": 454,
+    "accentWord": "water",
+    "alignedFrames": [
+      322,
+      492
+    ],
+    "words": [
+      26,
+      41
+    ],
+    "sound": "gentle swell."
+  },
+  {
+    "action": "Pull wide as the cluster tips and accelerates up. Keep the bubbles visibly attached.",
+    "accentFrame": 555,
+    "accentWord": "lift",
+    "alignedFrames": [
+      492,
+      602
+    ],
+    "words": [
+      41,
+      51
+    ],
+    "sound": "rising pluck."
+  },
+  {
+    "action": "Distort the reflection on contact. Pop the top cluster, roll the raisin sideways and let it fall.",
+    "accentFrame": 704,
+    "accentWord": "sinks",
+    "alignedFrames": [
+      602,
+      753
+    ],
+    "words": [
+      51,
+      62
+    ],
+    "sound": "two soft pops."
+  },
+  {
+    "action": "Repeat the original lift with a new bubble pattern and the same chipped ridge.",
+    "accentFrame": 818,
+    "accentWord": "back",
+    "alignedFrames": [
+      753,
+      847
+    ],
+    "words": [
+      62,
+      73
+    ],
+    "sound": "return pluck."
+  }
+]

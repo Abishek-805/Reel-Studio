@@ -1,0 +1,44 @@
+{
+  "hooks": [
+    {
+      "line": "Why does a metal spoon feel colder than a wooden spoon in the same room?",
+      "technique": "Immediate everyday question",
+      "accuracy": "The feeling is caused by heat transfer, not different room temperatures.",
+      "firstThreeSeconds": "",
+      "curiosity": "",
+      "delivery": "",
+      "payoff": ""
+    },
+    {
+      "line": "The metal spoon is not secretly colder—the difference is how quickly it steals your warmth.",
+      "technique": "Myth correction",
+      "accuracy": "Metal conducts heat more readily than wood.",
+      "firstThreeSeconds": "",
+      "curiosity": "",
+      "delivery": "",
+      "payoff": ""
+    },
+    {
+      "line": "Touch two spoons in one room, and your hand becomes the thermometer.",
+      "technique": "Concrete analogy",
+      "accuracy": "The hand senses heat leaving skin.",
+      "firstThreeSeconds": "",
+      "curiosity": "",
+      "delivery": "",
+      "payoff": ""
+    }
+  ],
+  "selected": 1,
+  "reason": "The myth correction is immediate and gives Aiden a clear contrast.",
+  "secondaryBeat": "Both spoons can be at nearly the same room temperature, yet one drains warmth faster.",
+  "reveal": "Metal moves heat away from your warmer hand quickly; wood slows that exchange.",
+  "listening": {
+    "identity": "",
+    "writing": "",
+    "delivery": "",
+    "pronunciation": "",
+    "ownerDecision": "",
+    "approved": false,
+    "drySHA256": ""
+  }
+}

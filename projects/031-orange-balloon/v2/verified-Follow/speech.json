@@ -1,0 +1,1401 @@
+{
+  "language": "en",
+  "duration": 28.949,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.04,
+      "text": "How did this orange peel",
+      "words": [
+        {
+          "word": "How",
+          "start": 0.0,
+          "end": 0.2,
+          "probability": 0.8734
+        },
+        {
+          "word": "did",
+          "start": 0.2,
+          "end": 0.3,
+          "probability": 0.9919
+        },
+        {
+          "word": "this",
+          "start": 0.3,
+          "end": 0.5,
+          "probability": 0.9908
+        },
+        {
+          "word": "orange",
+          "start": 0.5,
+          "end": 0.8,
+          "probability": 0.9737
+        },
+        {
+          "word": "peel",
+          "start": 0.8,
+          "end": 1.04,
+          "probability": 0.9608
+        }
+      ]
+    },
+    {
+      "start": 1.04,
+      "end": 3.16,
+      "text": "pop a balloon? Look again.",
+      "words": [
+        {
+          "word": "pop",
+          "start": 1.04,
+          "end": 1.32,
+          "probability": 0.9949
+        },
+        {
+          "word": "a",
+          "start": 1.32,
+          "end": 1.44,
+          "probability": 0.9947
+        },
+        {
+          "word": "balloon?",
+          "start": 1.44,
+          "end": 1.74,
+          "probability": 0.9944
+        },
+        {
+          "word": "Look",
+          "start": 2.72,
+          "end": 2.86,
+          "probability": 0.9893
+        },
+        {
+          "word": "again.",
+          "start": 2.86,
+          "end": 3.16,
+          "probability": 0.9819
+        }
+      ]
+    },
+    {
+      "start": 3.74,
+      "end": 5.12,
+      "text": "The peel never touched it.",
+      "words": [
+        {
+          "word": "The",
+          "start": 3.74,
+          "end": 3.84,
+          "probability": 0.9917
+        },
+        {
+          "word": "peel",
+          "start": 3.84,
+          "end": 4.04,
+          "probability": 0.9607
+        },
+        {
+          "word": "never",
+          "start": 4.04,
+          "end": 4.34,
+          "probability": 0.999
+        },
+        {
+          "word": "touched",
+          "start": 4.34,
+          "end": 4.62,
+          "probability": 0.9988
+        },
+        {
+          "word": "it.",
+          "start": 4.62,
+          "end": 5.12,
+          "probability": 0.9979
+        }
+      ]
+    },
+    {
+      "start": 5.7,
+      "end": 6.98,
+      "text": "But watch what flies out",
+      "words": [
+        {
+          "word": "But",
+          "start": 5.7,
+          "end": 5.88,
+          "probability": 0.995
+        },
+        {
+          "word": "watch",
+          "start": 5.88,
+          "end": 6.14,
+          "probability": 0.9846
+        },
+        {
+          "word": "what",
+          "start": 6.14,
+          "end": 6.36,
+          "probability": 0.9963
+        },
+        {
+          "word": "flies",
+          "start": 6.36,
+          "end": 6.62,
+          "probability": 0.9932
+        },
+        {
+          "word": "out",
+          "start": 6.62,
+          "end": 6.98,
+          "probability": 0.9988
+        }
+      ]
+    },
+    {
+      "start": 6.98,
+      "end": 8.14,
+      "text": "when you bend the peel.",
+      "words": [
+        {
+          "word": "when",
+          "start": 6.98,
+          "end": 7.32,
+          "probability": 0.8654
+        },
+        {
+          "word": "you",
+          "start": 7.32,
+          "end": 7.48,
+          "probability": 0.9991
+        },
+        {
+          "word": "bend",
+          "start": 7.48,
+          "end": 7.68,
+          "probability": 0.9947
+        },
+        {
+          "word": "the",
+          "start": 7.68,
+          "end": 7.86,
+          "probability": 0.9956
+        },
+        {
+          "word": "peel.",
+          "start": 7.86,
+          "end": 8.14,
+          "probability": 0.971
+        }
+      ]
+    },
+    {
+      "start": 8.66,
+      "end": 10.16,
+      "text": "Those tiny drops are oil.",
+      "words": [
+        {
+          "word": "Those",
+          "start": 8.66,
+          "end": 8.82,
+          "probability": 0.9946
+        },
+        {
+          "word": "tiny",
+          "start": 8.82,
+          "end": 9.16,
+          "probability": 0.9988
+        },
+        {
+          "word": "drops",
+          "start": 9.16,
+          "end": 9.58,
+          "probability": 0.999
+        },
+        {
+          "word": "are",
+          "start": 9.58,
+          "end": 9.84,
+          "probability": 0.8774
+        },
+        {
+          "word": "oil.",
+          "start": 9.84,
+          "end": 10.16,
+          "probability": 0.9963
+        }
+      ]
+    },
+    {
+      "start": 11.14,
+      "end": 12.1,
+      "text": "Inside that oil is a",
+      "words": [
+        {
+          "word": "Inside",
+          "start": 11.14,
+          "end": 11.26,
+          "probability": 0.9967
+        },
+        {
+          "word": "that",
+          "start": 11.26,
+          "end": 11.5,
+          "probability": 0.9619
+        },
+        {
+          "word": "oil",
+          "start": 11.5,
+          "end": 11.76,
+          "probability": 0.9969
+        },
+        {
+          "word": "is",
+          "start": 11.76,
+          "end": 11.96,
+          "probability": 0.9895
+        },
+        {
+          "word": "a",
+          "start": 11.96,
+          "end": 12.1,
+          "probability": 0.9973
+        }
+      ]
+    },
+    {
+      "start": 12.1,
+      "end": 14.32,
+      "text": "chemical called limonene. It can",
+      "words": [
+        {
+          "word": "chemical",
+          "start": 12.1,
+          "end": 12.38,
+          "probability": 0.9987
+        },
+        {
+          "word": "called",
+          "start": 12.38,
+          "end": 12.9,
+          "probability": 0.9959
+        },
+        {
+          "word": "limonene.",
+          "start": 12.9,
+          "end": 13.44,
+          "probability": 0.8925
+        },
+        {
+          "word": "It",
+          "start": 14.04,
+          "end": 14.16,
+          "probability": 0.9958
+        },
+        {
+          "word": "can",
+          "start": 14.16,
+          "end": 14.32,
+          "probability": 0.9993
+        }
+      ]
+    },
+    {
+      "start": 14.32,
+      "end": 15.38,
+      "text": "weaken the rubber in a",
+      "words": [
+        {
+          "word": "weaken",
+          "start": 14.32,
+          "end": 14.6,
+          "probability": 0.9973
+        },
+        {
+          "word": "the",
+          "start": 14.6,
+          "end": 14.8,
+          "probability": 0.9983
+        },
+        {
+          "word": "rubber",
+          "start": 14.8,
+          "end": 15.04,
+          "probability": 0.999
+        },
+        {
+          "word": "in",
+          "start": 15.04,
+          "end": 15.22,
+          "probability": 0.9919
+        },
+        {
+          "word": "a",
+          "start": 15.22,
+          "end": 15.38,
+          "probability": 0.9939
+        }
+      ]
+    },
+    {
+      "start": 15.38,
+      "end": 17.26,
+      "text": "latex balloon. And the rubber",
+      "words": [
+        {
+          "word": "latex",
+          "start": 15.38,
+          "end": 15.72,
+          "probability": 0.9922
+        },
+        {
+          "word": "balloon.",
+          "start": 15.72,
+          "end": 16.2,
+          "probability": 0.9985
+        },
+        {
+          "word": "And",
+          "start": 16.64,
+          "end": 16.92,
+          "probability": 0.3989
+        },
+        {
+          "word": "the",
+          "start": 16.92,
+          "end": 17.04,
+          "probability": 0.998
+        },
+        {
+          "word": "rubber",
+          "start": 17.04,
+          "end": 17.26,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 17.26,
+      "end": 19.82,
+      "text": "is already stretched tight. One",
+      "words": [
+        {
+          "word": "is",
+          "start": 17.26,
+          "end": 17.46,
+          "probability": 0.9952
+        },
+        {
+          "word": "already",
+          "start": 17.46,
+          "end": 17.82,
+          "probability": 0.9979
+        },
+        {
+          "word": "stretched",
+          "start": 17.82,
+          "end": 18.24,
+          "probability": 0.99
+        },
+        {
+          "word": "tight.",
+          "start": 18.24,
+          "end": 18.7,
+          "probability": 0.9978
+        },
+        {
+          "word": "One",
+          "start": 19.52,
+          "end": 19.82,
+          "probability": 0.9912
+        }
+      ]
+    },
+    {
+      "start": 19.82,
+      "end": 21.2,
+      "text": "little rip, and the whole",
+      "words": [
+        {
+          "word": "little",
+          "start": 19.82,
+          "end": 20.08,
+          "probability": 0.999
+        },
+        {
+          "word": "rip,",
+          "start": 20.08,
+          "end": 20.36,
+          "probability": 0.9932
+        },
+        {
+          "word": "and",
+          "start": 20.36,
+          "end": 20.78,
+          "probability": 0.8612
+        },
+        {
+          "word": "the",
+          "start": 20.78,
+          "end": 20.94,
+          "probability": 0.997
+        },
+        {
+          "word": "whole",
+          "start": 20.94,
+          "end": 21.2,
+          "probability": 0.9986
+        }
+      ]
+    },
+    {
+      "start": 21.2,
+      "end": 23.54,
+      "text": "balloon bursts. So the peel",
+      "words": [
+        {
+          "word": "balloon",
+          "start": 21.2,
+          "end": 21.62,
+          "probability": 0.9977
+        },
+        {
+          "word": "bursts.",
+          "start": 21.62,
+          "end": 22.08,
+          "probability": 0.9964
+        },
+        {
+          "word": "So",
+          "start": 22.94,
+          "end": 23.16,
+          "probability": 0.9947
+        },
+        {
+          "word": "the",
+          "start": 23.16,
+          "end": 23.28,
+          "probability": 0.9658
+        },
+        {
+          "word": "peel",
+          "start": 23.28,
+          "end": 23.54,
+          "probability": 0.9409
+        }
+      ]
+    },
+    {
+      "start": 23.54,
+      "end": 25.42,
+      "text": "missed the balloon. The oil",
+      "words": [
+        {
+          "word": "missed",
+          "start": 23.54,
+          "end": 23.82,
+          "probability": 0.975
+        },
+        {
+          "word": "the",
+          "start": 23.82,
+          "end": 24.04,
+          "probability": 0.9989
+        },
+        {
+          "word": "balloon.",
+          "start": 24.04,
+          "end": 24.36,
+          "probability": 0.9972
+        },
+        {
+          "word": "The",
+          "start": 25.02,
+          "end": 25.14,
+          "probability": 0.9961
+        },
+        {
+          "word": "oil",
+          "start": 25.14,
+          "end": 25.42,
+          "probability": 0.9982
+        }
+      ]
+    },
+    {
+      "start": 25.42,
+      "end": 25.94,
+      "text": "didn\u2019t.",
+      "words": [
+        {
+          "word": "didn\u2019t.",
+          "start": 25.42,
+          "end": 25.94,
+          "probability": 0.996
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "How",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.8734
+    },
+    {
+      "word": "did",
+      "start": 0.2,
+      "end": 0.3,
+      "probability": 0.9919
+    },
+    {
+      "word": "this",
+      "start": 0.3,
+      "end": 0.5,
+      "probability": 0.9908
+    },
+    {
+      "word": "orange",
+      "start": 0.5,
+      "end": 0.8,
+      "probability": 0.9737
+    },
+    {
+      "word": "peel",
+      "start": 0.8,
+      "end": 1.04,
+      "probability": 0.9608
+    },
+    {
+      "word": "pop",
+      "start": 1.04,
+      "end": 1.32,
+      "probability": 0.9949
+    },
+    {
+      "word": "a",
+      "start": 1.32,
+      "end": 1.44,
+      "probability": 0.9947
+    },
+    {
+      "word": "balloon?",
+      "start": 1.44,
+      "end": 1.74,
+      "probability": 0.9944
+    },
+    {
+      "word": "Look",
+      "start": 2.72,
+      "end": 2.86,
+      "probability": 0.9893
+    },
+    {
+      "word": "again.",
+      "start": 2.86,
+      "end": 3.16,
+      "probability": 0.9819
+    },
+    {
+      "word": "The",
+      "start": 3.74,
+      "end": 3.84,
+      "probability": 0.9917
+    },
+    {
+      "word": "peel",
+      "start": 3.84,
+      "end": 4.04,
+      "probability": 0.9607
+    },
+    {
+      "word": "never",
+      "start": 4.04,
+      "end": 4.34,
+      "probability": 0.999
+    },
+    {
+      "word": "touched",
+      "start": 4.34,
+      "end": 4.62,
+      "probability": 0.9988
+    },
+    {
+      "word": "it.",
+      "start": 4.62,
+      "end": 5.12,
+      "probability": 0.9979
+    },
+    {
+      "word": "But",
+      "start": 5.7,
+      "end": 5.88,
+      "probability": 0.995
+    },
+    {
+      "word": "watch",
+      "start": 5.88,
+      "end": 6.14,
+      "probability": 0.9846
+    },
+    {
+      "word": "what",
+      "start": 6.14,
+      "end": 6.36,
+      "probability": 0.9963
+    },
+    {
+      "word": "flies",
+      "start": 6.36,
+      "end": 6.62,
+      "probability": 0.9932
+    },
+    {
+      "word": "out",
+      "start": 6.62,
+      "end": 6.98,
+      "probability": 0.9988
+    },
+    {
+      "word": "when",
+      "start": 6.98,
+      "end": 7.32,
+      "probability": 0.8654
+    },
+    {
+      "word": "you",
+      "start": 7.32,
+      "end": 7.48,
+      "probability": 0.9991
+    },
+    {
+      "word": "bend",
+      "start": 7.48,
+      "end": 7.68,
+      "probability": 0.9947
+    },
+    {
+      "word": "the",
+      "start": 7.68,
+      "end": 7.86,
+      "probability": 0.9956
+    },
+    {
+      "word": "peel.",
+      "start": 7.86,
+      "end": 8.14,
+      "probability": 0.971
+    },
+    {
+      "word": "Those",
+      "start": 8.66,
+      "end": 8.82,
+      "probability": 0.9946
+    },
+    {
+      "word": "tiny",
+      "start": 8.82,
+      "end": 9.16,
+      "probability": 0.9988
+    },
+    {
+      "word": "drops",
+      "start": 9.16,
+      "end": 9.58,
+      "probability": 0.999
+    },
+    {
+      "word": "are",
+      "start": 9.58,
+      "end": 9.84,
+      "probability": 0.8774
+    },
+    {
+      "word": "oil.",
+      "start": 9.84,
+      "end": 10.16,
+      "probability": 0.9963
+    },
+    {
+      "word": "Inside",
+      "start": 11.14,
+      "end": 11.26,
+      "probability": 0.9967
+    },
+    {
+      "word": "that",
+      "start": 11.26,
+      "end": 11.5,
+      "probability": 0.9619
+    },
+    {
+      "word": "oil",
+      "start": 11.5,
+      "end": 11.76,
+      "probability": 0.9969
+    },
+    {
+      "word": "is",
+      "start": 11.76,
+      "end": 11.96,
+      "probability": 0.9895
+    },
+    {
+      "word": "a",
+      "start": 11.96,
+      "end": 12.1,
+      "probability": 0.9973
+    },
+    {
+      "word": "chemical",
+      "start": 12.1,
+      "end": 12.38,
+      "probability": 0.9987
+    },
+    {
+      "word": "called",
+      "start": 12.38,
+      "end": 12.9,
+      "probability": 0.9959
+    },
+    {
+      "word": "limonene.",
+      "start": 12.9,
+      "end": 13.44,
+      "probability": 0.8925
+    },
+    {
+      "word": "It",
+      "start": 14.04,
+      "end": 14.16,
+      "probability": 0.9958
+    },
+    {
+      "word": "can",
+      "start": 14.16,
+      "end": 14.32,
+      "probability": 0.9993
+    },
+    {
+      "word": "weaken",
+      "start": 14.32,
+      "end": 14.6,
+      "probability": 0.9973
+    },
+    {
+      "word": "the",
+      "start": 14.6,
+      "end": 14.8,
+      "probability": 0.9983
+    },
+    {
+      "word": "rubber",
+      "start": 14.8,
+      "end": 15.04,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 15.04,
+      "end": 15.22,
+      "probability": 0.9919
+    },
+    {
+      "word": "a",
+      "start": 15.22,
+      "end": 15.38,
+      "probability": 0.9939
+    },
+    {
+      "word": "latex",
+      "start": 15.38,
+      "end": 15.72,
+      "probability": 0.9922
+    },
+    {
+      "word": "balloon.",
+      "start": 15.72,
+      "end": 16.2,
+      "probability": 0.9985
+    },
+    {
+      "word": "And",
+      "start": 16.64,
+      "end": 16.92,
+      "probability": 0.3989
+    },
+    {
+      "word": "the",
+      "start": 16.92,
+      "end": 17.04,
+      "probability": 0.998
+    },
+    {
+      "word": "rubber",
+      "start": 17.04,
+      "end": 17.26,
+      "probability": 0.9985
+    },
+    {
+      "word": "is",
+      "start": 17.26,
+      "end": 17.46,
+      "probability": 0.9952
+    },
+    {
+      "word": "already",
+      "start": 17.46,
+      "end": 17.82,
+      "probability": 0.9979
+    },
+    {
+      "word": "stretched",
+      "start": 17.82,
+      "end": 18.24,
+      "probability": 0.99
+    },
+    {
+      "word": "tight.",
+      "start": 18.24,
+      "end": 18.7,
+      "probability": 0.9978
+    },
+    {
+      "word": "One",
+      "start": 19.52,
+      "end": 19.82,
+      "probability": 0.9912
+    },
+    {
+      "word": "little",
+      "start": 19.82,
+      "end": 20.08,
+      "probability": 0.999
+    },
+    {
+      "word": "rip,",
+      "start": 20.08,
+      "end": 20.36,
+      "probability": 0.9932
+    },
+    {
+      "word": "and",
+      "start": 20.36,
+      "end": 20.78,
+      "probability": 0.8612
+    },
+    {
+      "word": "the",
+      "start": 20.78,
+      "end": 20.94,
+      "probability": 0.997
+    },
+    {
+      "word": "whole",
+      "start": 20.94,
+      "end": 21.2,
+      "probability": 0.9986
+    },
+    {
+      "word": "balloon",
+      "start": 21.2,
+      "end": 21.62,
+      "probability": 0.9977
+    },
+    {
+      "word": "bursts.",
+      "start": 21.62,
+      "end": 22.08,
+      "probability": 0.9964
+    },
+    {
+      "word": "So",
+      "start": 22.94,
+      "end": 23.16,
+      "probability": 0.9947
+    },
+    {
+      "word": "the",
+      "start": 23.16,
+      "end": 23.28,
+      "probability": 0.9658
+    },
+    {
+      "word": "peel",
+      "start": 23.28,
+      "end": 23.54,
+      "probability": 0.9409
+    },
+    {
+      "word": "missed",
+      "start": 23.54,
+      "end": 23.82,
+      "probability": 0.975
+    },
+    {
+      "word": "the",
+      "start": 23.82,
+      "end": 24.04,
+      "probability": 0.9989
+    },
+    {
+      "word": "balloon.",
+      "start": 24.04,
+      "end": 24.36,
+      "probability": 0.9972
+    },
+    {
+      "word": "The",
+      "start": 25.02,
+      "end": 25.14,
+      "probability": 0.9961
+    },
+    {
+      "word": "oil",
+      "start": 25.14,
+      "end": 25.42,
+      "probability": 0.9982
+    },
+    {
+      "word": "didn\u2019t.",
+      "start": 25.42,
+      "end": 25.94,
+      "probability": 0.996
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "How",
+      "start": 0.0,
+      "end": 0.2,
+      "probability": 0.8734
+    },
+    {
+      "word": "did",
+      "start": 0.2,
+      "end": 0.3,
+      "probability": 0.9919
+    },
+    {
+      "word": "this",
+      "start": 0.3,
+      "end": 0.5,
+      "probability": 0.9908
+    },
+    {
+      "word": "orange",
+      "start": 0.5,
+      "end": 0.8,
+      "probability": 0.9737
+    },
+    {
+      "word": "peel",
+      "start": 0.8,
+      "end": 1.04,
+      "probability": 0.9608
+    },
+    {
+      "word": "pop",
+      "start": 1.04,
+      "end": 1.32,
+      "probability": 0.9949
+    },
+    {
+      "word": "a",
+      "start": 1.32,
+      "end": 1.44,
+      "probability": 0.9947
+    },
+    {
+      "word": "balloon?",
+      "start": 1.44,
+      "end": 1.74,
+      "probability": 0.9944
+    },
+    {
+      "word": "Look",
+      "start": 2.72,
+      "end": 2.86,
+      "probability": 0.9893
+    },
+    {
+      "word": "again,",
+      "start": 2.86,
+      "end": 3.16,
+      "probability": 0.9819
+    },
+    {
+      "word": "the",
+      "start": 3.74,
+      "end": 3.84,
+      "probability": 0.9917
+    },
+    {
+      "word": "peel",
+      "start": 3.84,
+      "end": 4.04,
+      "probability": 0.9607
+    },
+    {
+      "word": "never",
+      "start": 4.04,
+      "end": 4.34,
+      "probability": 0.999
+    },
+    {
+      "word": "touched",
+      "start": 4.34,
+      "end": 4.62,
+      "probability": 0.9988
+    },
+    {
+      "word": "it.",
+      "start": 4.62,
+      "end": 5.12,
+      "probability": 0.9979
+    },
+    {
+      "word": "But",
+      "start": 5.7,
+      "end": 5.88,
+      "probability": 0.995
+    },
+    {
+      "word": "watch",
+      "start": 5.88,
+      "end": 6.14,
+      "probability": 0.9846
+    },
+    {
+      "word": "what",
+      "start": 6.14,
+      "end": 6.36,
+      "probability": 0.9963
+    },
+    {
+      "word": "flies",
+      "start": 6.36,
+      "end": 6.62,
+      "probability": 0.9932
+    },
+    {
+      "word": "out",
+      "start": 6.62,
+      "end": 6.98,
+      "probability": 0.9988
+    },
+    {
+      "word": "when",
+      "start": 6.98,
+      "end": 7.32,
+      "probability": 0.8654
+    },
+    {
+      "word": "you",
+      "start": 7.32,
+      "end": 7.48,
+      "probability": 0.9991
+    },
+    {
+      "word": "bend",
+      "start": 7.48,
+      "end": 7.68,
+      "probability": 0.9947
+    },
+    {
+      "word": "the",
+      "start": 7.68,
+      "end": 7.86,
+      "probability": 0.9956
+    },
+    {
+      "word": "peel.",
+      "start": 7.86,
+      "end": 8.14,
+      "probability": 0.971
+    },
+    {
+      "word": "Those",
+      "start": 8.66,
+      "end": 8.82,
+      "probability": 0.9946
+    },
+    {
+      "word": "tiny",
+      "start": 8.82,
+      "end": 9.16,
+      "probability": 0.9988
+    },
+    {
+      "word": "drops",
+      "start": 9.16,
+      "end": 9.58,
+      "probability": 0.999
+    },
+    {
+      "word": "are",
+      "start": 9.58,
+      "end": 9.84,
+      "probability": 0.8774
+    },
+    {
+      "word": "oil.",
+      "start": 9.84,
+      "end": 10.16,
+      "probability": 0.9963
+    },
+    {
+      "word": "Inside",
+      "start": 11.14,
+      "end": 11.26,
+      "probability": 0.9967
+    },
+    {
+      "word": "that",
+      "start": 11.26,
+      "end": 11.5,
+      "probability": 0.9619
+    },
+    {
+      "word": "oil",
+      "start": 11.5,
+      "end": 11.76,
+      "probability": 0.9969
+    },
+    {
+      "word": "is",
+      "start": 11.76,
+      "end": 11.96,
+      "probability": 0.9895
+    },
+    {
+      "word": "a",
+      "start": 11.96,
+      "end": 12.1,
+      "probability": 0.9973
+    },
+    {
+      "word": "chemical",
+      "start": 12.1,
+      "end": 12.38,
+      "probability": 0.9987
+    },
+    {
+      "word": "called",
+      "start": 12.38,
+      "end": 12.9,
+      "probability": 0.9959
+    },
+    {
+      "word": "limonene.",
+      "start": 12.9,
+      "end": 13.44,
+      "probability": 0.8925
+    },
+    {
+      "word": "It",
+      "start": 14.04,
+      "end": 14.16,
+      "probability": 0.9958
+    },
+    {
+      "word": "can",
+      "start": 14.16,
+      "end": 14.32,
+      "probability": 0.9993
+    },
+    {
+      "word": "weaken",
+      "start": 14.32,
+      "end": 14.6,
+      "probability": 0.9973
+    },
+    {
+      "word": "the",
+      "start": 14.6,
+      "end": 14.8,
+      "probability": 0.9983
+    },
+    {
+      "word": "rubber",
+      "start": 14.8,
+      "end": 15.04,
+      "probability": 0.999
+    },
+    {
+      "word": "in",
+      "start": 15.04,
+      "end": 15.22,
+      "probability": 0.9919
+    },
+    {
+      "word": "a",
+      "start": 15.22,
+      "end": 15.38,
+      "probability": 0.9939
+    },
+    {
+      "word": "latex",
+      "start": 15.38,
+      "end": 15.72,
+      "probability": 0.9922
+    },
+    {
+      "word": "balloon",
+      "start": 15.72,
+      "end": 16.2,
+      "probability": 0.9985
+    },
+    {
+      "word": "and",
+      "start": 16.64,
+      "end": 16.92,
+      "probability": 0.3989
+    },
+    {
+      "word": "the",
+      "start": 16.92,
+      "end": 17.04,
+      "probability": 0.998
+    },
+    {
+      "word": "rubber",
+      "start": 17.04,
+      "end": 17.26,
+      "probability": 0.9985
+    },
+    {
+      "word": "is",
+      "start": 17.26,
+      "end": 17.46,
+      "probability": 0.9952
+    },
+    {
+      "word": "already",
+      "start": 17.46,
+      "end": 17.82,
+      "probability": 0.9979
+    },
+    {
+      "word": "stretched",
+      "start": 17.82,
+      "end": 18.24,
+      "probability": 0.99
+    },
+    {
+      "word": "tight.",
+      "start": 18.24,
+      "end": 18.7,
+      "probability": 0.9978
+    },
+    {
+      "word": "One",
+      "start": 19.52,
+      "end": 19.82,
+      "probability": 0.9912
+    },
+    {
+      "word": "little",
+      "start": 19.82,
+      "end": 20.08,
+      "probability": 0.999
+    },
+    {
+      "word": "rip",
+      "start": 20.08,
+      "end": 20.36,
+      "probability": 0.9932
+    },
+    {
+      "word": "and",
+      "start": 20.36,
+      "end": 20.78,
+      "probability": 0.8612
+    },
+    {
+      "word": "the",
+      "start": 20.78,
+      "end": 20.94,
+      "probability": 0.997
+    },
+    {
+      "word": "whole",
+      "start": 20.94,
+      "end": 21.2,
+      "probability": 0.9986
+    },
+    {
+      "word": "balloon",
+      "start": 21.2,
+      "end": 21.62,
+      "probability": 0.9977
+    },
+    {
+      "word": "bursts.",
+      "start": 21.62,
+      "end": 22.08,
+      "probability": 0.9964
+    },
+    {
+      "word": "So",
+      "start": 22.94,
+      "end": 23.16,
+      "probability": 0.9947
+    },
+    {
+      "word": "the",
+      "start": 23.16,
+      "end": 23.28,
+      "probability": 0.9658
+    },
+    {
+      "word": "peel",
+      "start": 23.28,
+      "end": 23.54,
+      "probability": 0.9409
+    },
+    {
+      "word": "missed",
+      "start": 23.54,
+      "end": 23.82,
+      "probability": 0.975
+    },
+    {
+      "word": "the",
+      "start": 23.82,
+      "end": 24.04,
+      "probability": 0.9989
+    },
+    {
+      "word": "balloon.",
+      "start": 24.04,
+      "end": 24.36,
+      "probability": 0.9972
+    },
+    {
+      "word": "The",
+      "start": 25.02,
+      "end": 25.14,
+      "probability": 0.9961
+    },
+    {
+      "word": "oil",
+      "start": 25.14,
+      "end": 25.42,
+      "probability": 0.9982
+    },
+    {
+      "word": "didn't.",
+      "start": 25.42,
+      "end": 25.94,
+      "probability": 0.996
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 6.252219699999841,
+  "device": "cpu"
+}

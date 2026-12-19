@@ -1,0 +1,77 @@
+{
+  "yzsp-studio/voiceover-direction": {
+    "commit": "37b399e361b5a75daca51c524d5b1aaee2ef4f8d",
+    "license": "MIT",
+    "paths": [
+      "voiceover-direction"
+    ],
+    "hashes": {
+      "LICENSE": "9ca792508854d661f5c9ea39d8bb1ce5905658c0348f3565e7b924e1773a6a15",
+      "voiceover-direction/meta.yaml": "cc44de561723faa0131e56a7167e53bf8569b93c216e9ca69de8871e8149cc35",
+      "voiceover-direction/SKILL.md": "8ee532dbd69ce4b6f571800a91fbf06a5109634ee3f38e78dba09e51e175701a"
+    }
+  },
+  "SkillMedev/skills": {
+    "commit": "97a13607d669157a4a16d5ba79b77f208319f7b9",
+    "license": "MIT",
+    "paths": [
+      "skills/narration-script",
+      "skills/video-hook-writer"
+    ],
+    "hashes": {
+      "LICENSE": "e55c0849226f9059d1b291000940bda5f88121f12a90c0d8c899fcccdb292292",
+      "narration-script/SKILL.md": "ec082f0f801fb8bc80889173cb1983efe139424ada5cb0dcd109aafc51d3c76d",
+      "video-hook-writer/SKILL.md": "45b08365a48433242d64557c0aa4f378af3cfb41d3b386b6994760278c2e4836"
+    }
+  },
+  "vyralcontent/content-skills": {
+    "commit": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+    "license": "MIT",
+    "paths": [
+      "skills/viral-short-form",
+      "skills/viral-short-form-ideas"
+    ],
+    "hashes": {
+      "LICENSE": "be8811056fcb4e42ffc633e7d6a81d24891b08df063e58178128c5061257265d",
+      "viral-short-form/README.md": "952352abe637946ca134868e8ccceecfc3cc2e67ee57645a160085dc0022c5ea",
+      "viral-short-form/SKILL.md": "d6563c8c5b4231ef18729bbd4b2888badb376962d23ce7ae62b3220608834d28",
+      "viral-short-form-ideas/SKILL.md": "8a8807438741972c463896e681a2b145f42ea0da661d5c4c7c3fae1fc42d6eae",
+      "viral-short-form-ideas/assets/content-matrix.md": "994afbf11d16cb293f20a033c30bf939322540d6eacb156ea28642d8c9f61ffd",
+      "viral-short-form-ideas/assets/idea-tracker.md": "1da050e491b89762fd7042c77d2a7776c023a2dbb0236de6e33f93009440fdb4",
+      "viral-short-form-ideas/assets/mining-checklist.md": "4653753bc89cab6f1a03b064ac9ecd115c5d092cfc5d4352b7fae049e59329a7",
+      "viral-short-form-ideas/assets/pillar-worksheet.md": "0da86ae98f0e1b35869b5bdc2c21b4e6a6fff8a29f58c7f7766890ad102a78d1",
+      "viral-short-form-ideas/assets/repurposing-plan.md": "f0f8dd6140466613adab6d7edf547d9a27e87398aa3166b63eeb6905ca007c47",
+      "viral-short-form-ideas/references/anti-patterns.md": "b259bf60ab1006b3c96105f25d1baf9f8038c1a55ed5fb402e82320876e15667",
+      "viral-short-form-ideas/references/evergreen-vs-trend.md": "7bbabfedab7919cfc236b1896520639a3d80a8817fd4edb256e6fb7c5e358611",
+      "viral-short-form-ideas/references/frameworks.md": "08ef9536c65663e02302c6621901db9654d9e8ea10911952c2a6d29436b0ef22",
+      "viral-short-form-ideas/references/idea-evaluation.md": "8a2d08e421c2ab997bf99560c80615332d5c669afea3c22472275aa7dd554d10",
+      "viral-short-form-ideas/references/mining.md": "070d9ecf107f10f7d51c6dc53b0fc0c95d3d4ff25b76e39caf1e33dfc224ac03",
+      "viral-short-form-ideas/references/pillars.md": "a0a585d2fe04f2c4de81217d6f065098c57abc1e70b67693aed37ed7dce0d8c7",
+      "viral-short-form-ideas/references/repurposing.md": "8b7fe9dd34c01dce37fe27dd8d5e8560bb032c59126df7d750496bd10765bfba",
+      "viral-short-form/assets/carousel-outline.md": "7315711bacd3f16699f79c092d06593a2f82c3d7439719cfbc7051177a34987a",
+      "viral-short-form/assets/hook-checklist.md": "6456655d33648fae3d2b1b92328ea938f5dc9dd42b4d25dd842196d29e1c1a6c",
+      "viral-short-form/assets/script-template.md": "6dbdcf994a6c50f6647399ffa708f7f30812572892542ab6bee6f0d2cb563f2e",
+      "viral-short-form/references/formats.md": "9f878f916893dcb11e51646de15f1b6e1dcf669b1de5df1dcb4c6bdcb38434f1",
+      "viral-short-form/references/hooks.md": "af4e48a26c8bf25b5ce02e0e0f341df441837414467b424196e3ef9705d0abc3",
+      "viral-short-form/references/metrics-honesty.md": "5ede2a2e048961ad99eaddd4ef49cd9230d02ed8e0300e52d26295a2ab7b91a8",
+      "viral-short-form/references/platforms.md": "07c57e889cfb300e1dbe7bd7d3bee355448c6f3bc6d5362dbf23e4e0c72d9386",
+      "viral-short-form/references/retention.md": "b17d82377441091ef08b57b6e32b046b7c53956d1a87e94ad63b59d4c4f1ba06"
+    }
+  },
+  "social-media-skills/skills": {
+    "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+    "license": "MIT",
+    "paths": [
+      "skills/short-form-video-script"
+    ],
+    "hashes": {
+      "LICENSE": "0da5befdfbe93f4dd08098d43fcd115c8455ae4fef7672f800e761e843727c13",
+      "short-form-video-script/SKILL.md": "927833bf11f0213f8504b24b3cef25a9cbf4793922bacdb6b4f4e75afa5b1363",
+      "short-form-video-script/evals/evals.json": "878a5ed3715d53fcad3173159f649dea48419224a52e33f8c5813ae8a726afb3",
+      "short-form-video-script/references/scope-and-connections.md": "ef9947b2a7681bd13aadf010e73d84535eeb8bee0d4e7f96245cc7c6558b82b2",
+      "short-form-video-script/references/script-anatomy-and-templates.md": "e768402b568a72f498b27d13b2c9cfa6339331b4f242de4290096699729c2d94",
+      "short-form-video-script/references/short-form-video-script-2026-reality.md": "fddac2a4a065f73b6c1704192fad29bc92459a9b847445fd20753fae7f0e58a0",
+      "short-form-video-script/references/the-watch-framework.md": "b5c433bf893110d0dcf5e1148b7f09fce61e52796c6332286531873a575fce9b"
+    }
+  }
+}

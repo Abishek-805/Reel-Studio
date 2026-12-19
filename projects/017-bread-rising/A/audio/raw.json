@@ -1,0 +1,1247 @@
+{
+  "language": "en",
+  "duration": 25.44,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.4,
+      "text": "This dough is being inflated",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.9229
+        },
+        {
+          "word": "dough",
+          "start": 0.24,
+          "end": 0.52,
+          "probability": 0.9678
+        },
+        {
+          "word": "is",
+          "start": 0.52,
+          "end": 0.72,
+          "probability": 0.9941
+        },
+        {
+          "word": "being",
+          "start": 0.72,
+          "end": 0.92,
+          "probability": 0.9966
+        },
+        {
+          "word": "inflated",
+          "start": 0.92,
+          "end": 1.4,
+          "probability": 0.9922
+        }
+      ]
+    },
+    {
+      "start": 1.4,
+      "end": 3.98,
+      "text": "by something alive. Deep inside,",
+      "words": [
+        {
+          "word": "by",
+          "start": 1.4,
+          "end": 1.66,
+          "probability": 0.9971
+        },
+        {
+          "word": "something",
+          "start": 1.66,
+          "end": 2.02,
+          "probability": 0.9976
+        },
+        {
+          "word": "alive.",
+          "start": 2.02,
+          "end": 2.6,
+          "probability": 0.9634
+        },
+        {
+          "word": "Deep",
+          "start": 3.2,
+          "end": 3.42,
+          "probability": 0.9951
+        },
+        {
+          "word": "inside,",
+          "start": 3.42,
+          "end": 3.98,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 4.52,
+      "end": 5.9,
+      "text": "tiny yeast cells feed on",
+      "words": [
+        {
+          "word": "tiny",
+          "start": 4.52,
+          "end": 4.78,
+          "probability": 0.9844
+        },
+        {
+          "word": "yeast",
+          "start": 4.78,
+          "end": 5.06,
+          "probability": 0.9956
+        },
+        {
+          "word": "cells",
+          "start": 5.06,
+          "end": 5.48,
+          "probability": 0.9961
+        },
+        {
+          "word": "feed",
+          "start": 5.48,
+          "end": 5.7,
+          "probability": 0.9922
+        },
+        {
+          "word": "on",
+          "start": 5.7,
+          "end": 5.9,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 8.08,
+      "text": "sugars and release carbon dioxide.",
+      "words": [
+        {
+          "word": "sugars",
+          "start": 5.9,
+          "end": 6.3,
+          "probability": 0.9961
+        },
+        {
+          "word": "and",
+          "start": 6.3,
+          "end": 6.76,
+          "probability": 0.8892
+        },
+        {
+          "word": "release",
+          "start": 6.76,
+          "end": 7.08,
+          "probability": 0.9966
+        },
+        {
+          "word": "carbon",
+          "start": 7.08,
+          "end": 7.44,
+          "probability": 0.9868
+        },
+        {
+          "word": "dioxide.",
+          "start": 7.44,
+          "end": 8.08,
+          "probability": 0.9897
+        }
+      ]
+    },
+    {
+      "start": 8.76,
+      "end": 9.82,
+      "text": "But the gas gets trapped",
+      "words": [
+        {
+          "word": "But",
+          "start": 8.76,
+          "end": 8.96,
+          "probability": 0.9922
+        },
+        {
+          "word": "the",
+          "start": 8.96,
+          "end": 9.08,
+          "probability": 0.9858
+        },
+        {
+          "word": "gas",
+          "start": 9.08,
+          "end": 9.32,
+          "probability": 0.9775
+        },
+        {
+          "word": "gets",
+          "start": 9.32,
+          "end": 9.54,
+          "probability": 0.9893
+        },
+        {
+          "word": "trapped",
+          "start": 9.54,
+          "end": 9.82,
+          "probability": 0.9995
+        }
+      ]
+    },
+    {
+      "start": 9.82,
+      "end": 11.52,
+      "text": "inside a stretchy network called",
+      "words": [
+        {
+          "word": "inside",
+          "start": 9.82,
+          "end": 10.14,
+          "probability": 0.9824
+        },
+        {
+          "word": "a",
+          "start": 10.14,
+          "end": 10.32,
+          "probability": 0.9878
+        },
+        {
+          "word": "stretchy",
+          "start": 10.32,
+          "end": 10.68,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "network",
+          "start": 10.68,
+          "end": 11.18,
+          "probability": 0.9756
+        },
+        {
+          "word": "called",
+          "start": 11.18,
+          "end": 11.52,
+          "probability": 0.9902
+        }
+      ]
+    },
+    {
+      "start": 11.52,
+      "end": 13.54,
+      "text": "gluten. As the bubbles grow,",
+      "words": [
+        {
+          "word": "gluten.",
+          "start": 11.52,
+          "end": 11.82,
+          "probability": 0.9751
+        },
+        {
+          "word": "As",
+          "start": 12.56,
+          "end": 12.8,
+          "probability": 0.998
+        },
+        {
+          "word": "the",
+          "start": 12.8,
+          "end": 12.96,
+          "probability": 0.9971
+        },
+        {
+          "word": "bubbles",
+          "start": 12.96,
+          "end": 13.2,
+          "probability": 0.9956
+        },
+        {
+          "word": "grow,",
+          "start": 13.2,
+          "end": 13.54,
+          "probability": 0.9941
+        }
+      ]
+    },
+    {
+      "start": 13.96,
+      "end": 15.38,
+      "text": "the dough rises. In the",
+      "words": [
+        {
+          "word": "the",
+          "start": 13.96,
+          "end": 14.1,
+          "probability": 0.9971
+        },
+        {
+          "word": "dough",
+          "start": 14.1,
+          "end": 14.3,
+          "probability": 0.998
+        },
+        {
+          "word": "rises.",
+          "start": 14.3,
+          "end": 14.72,
+          "probability": 0.9966
+        },
+        {
+          "word": "In",
+          "start": 15.12,
+          "end": 15.24,
+          "probability": 0.9937
+        },
+        {
+          "word": "the",
+          "start": 15.24,
+          "end": 15.38,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 15.38,
+      "end": 17.4,
+      "text": "oven, that airy structure sets.",
+      "words": [
+        {
+          "word": "oven,",
+          "start": 15.38,
+          "end": 15.6,
+          "probability": 0.9976
+        },
+        {
+          "word": "that",
+          "start": 16.04,
+          "end": 16.24,
+          "probability": 0.9888
+        },
+        {
+          "word": "airy",
+          "start": 16.24,
+          "end": 16.66,
+          "probability": 0.9812
+        },
+        {
+          "word": "structure",
+          "start": 16.66,
+          "end": 16.94,
+          "probability": 0.9971
+        },
+        {
+          "word": "sets.",
+          "start": 16.94,
+          "end": 17.4,
+          "probability": 0.9956
+        }
+      ]
+    },
+    {
+      "start": 18.1,
+      "end": 19.24,
+      "text": "Those holes in your bread?",
+      "words": [
+        {
+          "word": "Those",
+          "start": 18.1,
+          "end": 18.38,
+          "probability": 0.9932
+        },
+        {
+          "word": "holes",
+          "start": 18.38,
+          "end": 18.62,
+          "probability": 0.9956
+        },
+        {
+          "word": "in",
+          "start": 18.62,
+          "end": 18.84,
+          "probability": 0.9976
+        },
+        {
+          "word": "your",
+          "start": 18.84,
+          "end": 18.96,
+          "probability": 0.9951
+        },
+        {
+          "word": "bread?",
+          "start": 18.96,
+          "end": 19.24,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 19.82,
+      "end": 21.16,
+      "text": "That's the structure those bubbles",
+      "words": [
+        {
+          "word": "That's",
+          "start": 19.82,
+          "end": 20.04,
+          "probability": 0.9834
+        },
+        {
+          "word": "the",
+          "start": 20.04,
+          "end": 20.22,
+          "probability": 0.998
+        },
+        {
+          "word": "structure",
+          "start": 20.22,
+          "end": 20.56,
+          "probability": 0.9956
+        },
+        {
+          "word": "those",
+          "start": 20.56,
+          "end": 20.82,
+          "probability": 0.9761
+        },
+        {
+          "word": "bubbles",
+          "start": 20.82,
+          "end": 21.16,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 21.16,
+      "end": 24.24,
+      "text": "left behind. Next, how chillies",
+      "words": [
+        {
+          "word": "left",
+          "start": 21.16,
+          "end": 21.46,
+          "probability": 0.9966
+        },
+        {
+          "word": "behind.",
+          "start": 21.46,
+          "end": 21.94,
+          "probability": 0.999
+        },
+        {
+          "word": "Next,",
+          "start": 22.7,
+          "end": 22.98,
+          "probability": 0.9849
+        },
+        {
+          "word": "how",
+          "start": 23.62,
+          "end": 23.82,
+          "probability": 0.98
+        },
+        {
+          "word": "chillies",
+          "start": 23.82,
+          "end": 24.24,
+          "probability": 1.0,
+          "reconciled": true
+        }
+      ]
+    },
+    {
+      "start": 24.24,
+      "end": 25.16,
+      "text": "trick your brain.",
+      "words": [
+        {
+          "word": "trick",
+          "start": 24.24,
+          "end": 24.62,
+          "probability": 0.9966
+        },
+        {
+          "word": "your",
+          "start": 24.62,
+          "end": 24.84,
+          "probability": 0.9961
+        },
+        {
+          "word": "brain.",
+          "start": 24.84,
+          "end": 25.16,
+          "probability": 0.9985
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.9229
+    },
+    {
+      "word": "dough",
+      "start": 0.24,
+      "end": 0.52,
+      "probability": 0.9678
+    },
+    {
+      "word": "is",
+      "start": 0.52,
+      "end": 0.72,
+      "probability": 0.9941
+    },
+    {
+      "word": "being",
+      "start": 0.72,
+      "end": 0.92,
+      "probability": 0.9966
+    },
+    {
+      "word": "inflated",
+      "start": 0.92,
+      "end": 1.4,
+      "probability": 0.9922
+    },
+    {
+      "word": "by",
+      "start": 1.4,
+      "end": 1.66,
+      "probability": 0.9971
+    },
+    {
+      "word": "something",
+      "start": 1.66,
+      "end": 2.02,
+      "probability": 0.9976
+    },
+    {
+      "word": "alive.",
+      "start": 2.02,
+      "end": 2.6,
+      "probability": 0.9634
+    },
+    {
+      "word": "Deep",
+      "start": 3.2,
+      "end": 3.42,
+      "probability": 0.9951
+    },
+    {
+      "word": "inside,",
+      "start": 3.42,
+      "end": 3.98,
+      "probability": 0.998
+    },
+    {
+      "word": "tiny",
+      "start": 4.52,
+      "end": 4.78,
+      "probability": 0.9844
+    },
+    {
+      "word": "yeast",
+      "start": 4.78,
+      "end": 5.06,
+      "probability": 0.9956
+    },
+    {
+      "word": "cells",
+      "start": 5.06,
+      "end": 5.48,
+      "probability": 0.9961
+    },
+    {
+      "word": "feed",
+      "start": 5.48,
+      "end": 5.7,
+      "probability": 0.9922
+    },
+    {
+      "word": "on",
+      "start": 5.7,
+      "end": 5.9,
+      "probability": 0.9985
+    },
+    {
+      "word": "sugars",
+      "start": 5.9,
+      "end": 6.3,
+      "probability": 0.9961
+    },
+    {
+      "word": "and",
+      "start": 6.3,
+      "end": 6.76,
+      "probability": 0.8892
+    },
+    {
+      "word": "release",
+      "start": 6.76,
+      "end": 7.08,
+      "probability": 0.9966
+    },
+    {
+      "word": "carbon",
+      "start": 7.08,
+      "end": 7.44,
+      "probability": 0.9868
+    },
+    {
+      "word": "dioxide.",
+      "start": 7.44,
+      "end": 8.08,
+      "probability": 0.9897
+    },
+    {
+      "word": "But",
+      "start": 8.76,
+      "end": 8.96,
+      "probability": 0.9922
+    },
+    {
+      "word": "the",
+      "start": 8.96,
+      "end": 9.08,
+      "probability": 0.9858
+    },
+    {
+      "word": "gas",
+      "start": 9.08,
+      "end": 9.32,
+      "probability": 0.9775
+    },
+    {
+      "word": "gets",
+      "start": 9.32,
+      "end": 9.54,
+      "probability": 0.9893
+    },
+    {
+      "word": "trapped",
+      "start": 9.54,
+      "end": 9.82,
+      "probability": 0.9995
+    },
+    {
+      "word": "inside",
+      "start": 9.82,
+      "end": 10.14,
+      "probability": 0.9824
+    },
+    {
+      "word": "a",
+      "start": 10.14,
+      "end": 10.32,
+      "probability": 0.9878
+    },
+    {
+      "word": "stretchy",
+      "start": 10.32,
+      "end": 10.68,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "network",
+      "start": 10.68,
+      "end": 11.18,
+      "probability": 0.9756
+    },
+    {
+      "word": "called",
+      "start": 11.18,
+      "end": 11.52,
+      "probability": 0.9902
+    },
+    {
+      "word": "gluten.",
+      "start": 11.52,
+      "end": 11.82,
+      "probability": 0.9751
+    },
+    {
+      "word": "As",
+      "start": 12.56,
+      "end": 12.8,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 12.8,
+      "end": 12.96,
+      "probability": 0.9971
+    },
+    {
+      "word": "bubbles",
+      "start": 12.96,
+      "end": 13.2,
+      "probability": 0.9956
+    },
+    {
+      "word": "grow,",
+      "start": 13.2,
+      "end": 13.54,
+      "probability": 0.9941
+    },
+    {
+      "word": "the",
+      "start": 13.96,
+      "end": 14.1,
+      "probability": 0.9971
+    },
+    {
+      "word": "dough",
+      "start": 14.1,
+      "end": 14.3,
+      "probability": 0.998
+    },
+    {
+      "word": "rises.",
+      "start": 14.3,
+      "end": 14.72,
+      "probability": 0.9966
+    },
+    {
+      "word": "In",
+      "start": 15.12,
+      "end": 15.24,
+      "probability": 0.9937
+    },
+    {
+      "word": "the",
+      "start": 15.24,
+      "end": 15.38,
+      "probability": 0.999
+    },
+    {
+      "word": "oven,",
+      "start": 15.38,
+      "end": 15.6,
+      "probability": 0.9976
+    },
+    {
+      "word": "that",
+      "start": 16.04,
+      "end": 16.24,
+      "probability": 0.9888
+    },
+    {
+      "word": "airy",
+      "start": 16.24,
+      "end": 16.66,
+      "probability": 0.9812
+    },
+    {
+      "word": "structure",
+      "start": 16.66,
+      "end": 16.94,
+      "probability": 0.9971
+    },
+    {
+      "word": "sets.",
+      "start": 16.94,
+      "end": 17.4,
+      "probability": 0.9956
+    },
+    {
+      "word": "Those",
+      "start": 18.1,
+      "end": 18.38,
+      "probability": 0.9932
+    },
+    {
+      "word": "holes",
+      "start": 18.38,
+      "end": 18.62,
+      "probability": 0.9956
+    },
+    {
+      "word": "in",
+      "start": 18.62,
+      "end": 18.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "your",
+      "start": 18.84,
+      "end": 18.96,
+      "probability": 0.9951
+    },
+    {
+      "word": "bread?",
+      "start": 18.96,
+      "end": 19.24,
+      "probability": 0.998
+    },
+    {
+      "word": "That's",
+      "start": 19.82,
+      "end": 20.04,
+      "probability": 0.9834
+    },
+    {
+      "word": "the",
+      "start": 20.04,
+      "end": 20.22,
+      "probability": 0.998
+    },
+    {
+      "word": "structure",
+      "start": 20.22,
+      "end": 20.56,
+      "probability": 0.9956
+    },
+    {
+      "word": "those",
+      "start": 20.56,
+      "end": 20.82,
+      "probability": 0.9761
+    },
+    {
+      "word": "bubbles",
+      "start": 20.82,
+      "end": 21.16,
+      "probability": 0.9976
+    },
+    {
+      "word": "left",
+      "start": 21.16,
+      "end": 21.46,
+      "probability": 0.9966
+    },
+    {
+      "word": "behind.",
+      "start": 21.46,
+      "end": 21.94,
+      "probability": 0.999
+    },
+    {
+      "word": "Next,",
+      "start": 22.7,
+      "end": 22.98,
+      "probability": 0.9849
+    },
+    {
+      "word": "how",
+      "start": 23.62,
+      "end": 23.82,
+      "probability": 0.98
+    },
+    {
+      "word": "chillies",
+      "start": 23.82,
+      "end": 24.24,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "trick",
+      "start": 24.24,
+      "end": 24.62,
+      "probability": 0.9966
+    },
+    {
+      "word": "your",
+      "start": 24.62,
+      "end": 24.84,
+      "probability": 0.9961
+    },
+    {
+      "word": "brain.",
+      "start": 24.84,
+      "end": 25.16,
+      "probability": 0.9985
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.9229
+    },
+    {
+      "word": "dough",
+      "start": 0.24,
+      "end": 0.52,
+      "probability": 0.9678
+    },
+    {
+      "word": "is",
+      "start": 0.52,
+      "end": 0.72,
+      "probability": 0.9941
+    },
+    {
+      "word": "being",
+      "start": 0.72,
+      "end": 0.92,
+      "probability": 0.9966
+    },
+    {
+      "word": "inflated",
+      "start": 0.92,
+      "end": 1.4,
+      "probability": 0.9922
+    },
+    {
+      "word": "by",
+      "start": 1.4,
+      "end": 1.66,
+      "probability": 0.9971
+    },
+    {
+      "word": "something",
+      "start": 1.66,
+      "end": 2.02,
+      "probability": 0.9976
+    },
+    {
+      "word": "alive.",
+      "start": 2.02,
+      "end": 2.6,
+      "probability": 0.9634
+    },
+    {
+      "word": "Deep",
+      "start": 3.2,
+      "end": 3.42,
+      "probability": 0.9951
+    },
+    {
+      "word": "inside,",
+      "start": 3.42,
+      "end": 3.98,
+      "probability": 0.998
+    },
+    {
+      "word": "tiny",
+      "start": 4.52,
+      "end": 4.78,
+      "probability": 0.9844
+    },
+    {
+      "word": "yeast",
+      "start": 4.78,
+      "end": 5.06,
+      "probability": 0.9956
+    },
+    {
+      "word": "cells",
+      "start": 5.06,
+      "end": 5.48,
+      "probability": 0.9961
+    },
+    {
+      "word": "feed",
+      "start": 5.48,
+      "end": 5.7,
+      "probability": 0.9922
+    },
+    {
+      "word": "on",
+      "start": 5.7,
+      "end": 5.9,
+      "probability": 0.9985
+    },
+    {
+      "word": "sugars",
+      "start": 5.9,
+      "end": 6.3,
+      "probability": 0.9961
+    },
+    {
+      "word": "and",
+      "start": 6.3,
+      "end": 6.76,
+      "probability": 0.8892
+    },
+    {
+      "word": "release",
+      "start": 6.76,
+      "end": 7.08,
+      "probability": 0.9966
+    },
+    {
+      "word": "carbon",
+      "start": 7.08,
+      "end": 7.44,
+      "probability": 0.9868
+    },
+    {
+      "word": "dioxide.",
+      "start": 7.44,
+      "end": 8.08,
+      "probability": 0.9897
+    },
+    {
+      "word": "But",
+      "start": 8.76,
+      "end": 8.96,
+      "probability": 0.9922
+    },
+    {
+      "word": "the",
+      "start": 8.96,
+      "end": 9.08,
+      "probability": 0.9858
+    },
+    {
+      "word": "gas",
+      "start": 9.08,
+      "end": 9.32,
+      "probability": 0.9775
+    },
+    {
+      "word": "gets",
+      "start": 9.32,
+      "end": 9.54,
+      "probability": 0.9893
+    },
+    {
+      "word": "trapped",
+      "start": 9.54,
+      "end": 9.82,
+      "probability": 0.9995
+    },
+    {
+      "word": "inside",
+      "start": 9.82,
+      "end": 10.14,
+      "probability": 0.9824
+    },
+    {
+      "word": "a",
+      "start": 10.14,
+      "end": 10.32,
+      "probability": 0.9878
+    },
+    {
+      "word": "stretching",
+      "start": 10.32,
+      "end": 10.68,
+      "probability": 0.9839
+    },
+    {
+      "word": "network",
+      "start": 10.68,
+      "end": 11.18,
+      "probability": 0.9756
+    },
+    {
+      "word": "called",
+      "start": 11.18,
+      "end": 11.52,
+      "probability": 0.9902
+    },
+    {
+      "word": "gluten.",
+      "start": 11.52,
+      "end": 11.82,
+      "probability": 0.9751
+    },
+    {
+      "word": "As",
+      "start": 12.56,
+      "end": 12.8,
+      "probability": 0.998
+    },
+    {
+      "word": "the",
+      "start": 12.8,
+      "end": 12.96,
+      "probability": 0.9971
+    },
+    {
+      "word": "bubbles",
+      "start": 12.96,
+      "end": 13.2,
+      "probability": 0.9956
+    },
+    {
+      "word": "grow,",
+      "start": 13.2,
+      "end": 13.54,
+      "probability": 0.9941
+    },
+    {
+      "word": "the",
+      "start": 13.96,
+      "end": 14.1,
+      "probability": 0.9971
+    },
+    {
+      "word": "dough",
+      "start": 14.1,
+      "end": 14.3,
+      "probability": 0.998
+    },
+    {
+      "word": "rises.",
+      "start": 14.3,
+      "end": 14.72,
+      "probability": 0.9966
+    },
+    {
+      "word": "In",
+      "start": 15.12,
+      "end": 15.24,
+      "probability": 0.9937
+    },
+    {
+      "word": "the",
+      "start": 15.24,
+      "end": 15.38,
+      "probability": 0.999
+    },
+    {
+      "word": "oven,",
+      "start": 15.38,
+      "end": 15.6,
+      "probability": 0.9976
+    },
+    {
+      "word": "that",
+      "start": 16.04,
+      "end": 16.24,
+      "probability": 0.9888
+    },
+    {
+      "word": "airy",
+      "start": 16.24,
+      "end": 16.66,
+      "probability": 0.9812
+    },
+    {
+      "word": "structure",
+      "start": 16.66,
+      "end": 16.94,
+      "probability": 0.9971
+    },
+    {
+      "word": "sets.",
+      "start": 16.94,
+      "end": 17.4,
+      "probability": 0.9956
+    },
+    {
+      "word": "Those",
+      "start": 18.1,
+      "end": 18.38,
+      "probability": 0.9932
+    },
+    {
+      "word": "holes",
+      "start": 18.38,
+      "end": 18.62,
+      "probability": 0.9956
+    },
+    {
+      "word": "in",
+      "start": 18.62,
+      "end": 18.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "your",
+      "start": 18.84,
+      "end": 18.96,
+      "probability": 0.9951
+    },
+    {
+      "word": "bread,",
+      "start": 18.96,
+      "end": 19.24,
+      "probability": 0.998
+    },
+    {
+      "word": "that's",
+      "start": 19.82,
+      "end": 20.04,
+      "probability": 0.9834
+    },
+    {
+      "word": "the",
+      "start": 20.04,
+      "end": 20.22,
+      "probability": 0.998
+    },
+    {
+      "word": "structure",
+      "start": 20.22,
+      "end": 20.56,
+      "probability": 0.9956
+    },
+    {
+      "word": "those",
+      "start": 20.56,
+      "end": 20.82,
+      "probability": 0.9761
+    },
+    {
+      "word": "bubbles",
+      "start": 20.82,
+      "end": 21.16,
+      "probability": 0.9976
+    },
+    {
+      "word": "left",
+      "start": 21.16,
+      "end": 21.46,
+      "probability": 0.9966
+    },
+    {
+      "word": "behind.",
+      "start": 21.46,
+      "end": 21.94,
+      "probability": 0.999
+    },
+    {
+      "word": "Next,",
+      "start": 22.7,
+      "end": 22.98,
+      "probability": 0.9849
+    },
+    {
+      "word": "how",
+      "start": 23.62,
+      "end": 23.82,
+      "probability": 0.98
+    },
+    {
+      "word": "chilies",
+      "start": 23.82,
+      "end": 24.24,
+      "probability": 0.7947
+    },
+    {
+      "word": "trick",
+      "start": 24.24,
+      "end": 24.62,
+      "probability": 0.9966
+    },
+    {
+      "word": "your",
+      "start": 24.62,
+      "end": 24.84,
+      "probability": 0.9961
+    },
+    {
+      "word": "brain.",
+      "start": 24.84,
+      "end": 25.16,
+      "probability": 0.9985
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 16.156105699999898,
+  "device": "cuda"
+}

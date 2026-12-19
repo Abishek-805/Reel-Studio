@@ -1,0 +1,14 @@
+{
+  "script_hash": "68c0a7d5bafd7aae30e81ef4f2e4323a7fbd1a8f6e0a163802674805626a3f83",
+  "alternate": "Can you float an egg with salt? An egg sinks in plain water. Dissolving enough salt increases the density of the water. The submerged egg pushes aside heavier liquid, so the upward push grows. The egg rises until it floats.",
+  "decision": "The recurring speckle proves it is the same egg.",
+  "answers": {
+    "opening": "This egg sinks here, but floats over here.",
+    "subject": "How Can the Same Egg Sink and Float?",
+    "flow": "Can you float an egg with salt? An egg sinks in plain water. Dissolving enough salt increases the density of the water. The submerged egg pushes aside heavier liquid, so the upward push grows. The egg rises until it floats.",
+    "terms": "Now a cup of that salty water weighs more than a cup of plain water. Use an egg that sinks in fresh water and a sufficiently dense salt solution. Keep egg mass and volume fixed. No freshness test.",
+    "time": "Allow about 26.1 seconds before the card. Hold the mechanism through the next clause.",
+    "continuity": "Release the egg. Shorten the up arrow as the shell emerges until the forces balance. Bob once and settle.",
+    "answer": "With enough salt, that push lifts the egg right to the surface."
+  }
+}

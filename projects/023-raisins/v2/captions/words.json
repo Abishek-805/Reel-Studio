@@ -1,0 +1,474 @@
+[
+  {
+    "text": " Put",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " raisins",
+    "startMs": 240,
+    "endMs": 660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " in",
+    "startMs": 660,
+    "endMs": 840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " soda,",
+    "startMs": 840,
+    "endMs": 1240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 1580,
+    "endMs": 1680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " they",
+    "startMs": 1680,
+    "endMs": 1820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " start",
+    "startMs": 1820,
+    "endMs": 2080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " dancing!",
+    "startMs": 2080,
+    "endMs": 2600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " At",
+    "startMs": 3180,
+    "endMs": 3300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " first,",
+    "startMs": 3300,
+    "endMs": 3680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " they",
+    "startMs": 4000,
+    "endMs": 4240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sink.",
+    "startMs": 4240,
+    "endMs": 4640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " But",
+    "startMs": 5340,
+    "endMs": 5560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " watch",
+    "startMs": 5560,
+    "endMs": 5880,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " what",
+    "startMs": 5880,
+    "endMs": 6080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " happens",
+    "startMs": 6080,
+    "endMs": 6340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " next.",
+    "startMs": 6340,
+    "endMs": 6920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Tiny",
+    "startMs": 7980,
+    "endMs": 8160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " carbon",
+    "startMs": 8160,
+    "endMs": 8620,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " dioxide",
+    "startMs": 8620,
+    "endMs": 9180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bubbles",
+    "startMs": 9180,
+    "endMs": 9740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " collect",
+    "startMs": 9740,
+    "endMs": 10200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " along",
+    "startMs": 10200,
+    "endMs": 10680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " their",
+    "startMs": 10680,
+    "endMs": 10900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " wrinkled",
+    "startMs": 10900,
+    "endMs": 11300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " surfaces,",
+    "startMs": 11300,
+    "endMs": 11840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " lifting",
+    "startMs": 12400,
+    "endMs": 12680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " them",
+    "startMs": 12680,
+    "endMs": 12940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " like",
+    "startMs": 12940,
+    "endMs": 13160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " microscopic",
+    "startMs": 13160,
+    "endMs": 13920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " life",
+    "startMs": 13920,
+    "endMs": 14340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " jackets.",
+    "startMs": 14340,
+    "endMs": 14720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " At",
+    "startMs": 15240,
+    "endMs": 15400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 15400,
+    "endMs": 15540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " surface,",
+    "startMs": 15540,
+    "endMs": 15940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 16360,
+    "endMs": 16480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bubbles",
+    "startMs": 16480,
+    "endMs": 16720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " escape,",
+    "startMs": 16720,
+    "endMs": 17120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 17480,
+    "endMs": 17600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 17600,
+    "endMs": 17700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " raisins",
+    "startMs": 17700,
+    "endMs": 18060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sink",
+    "startMs": 18060,
+    "endMs": 18440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " again.",
+    "startMs": 18440,
+    "endMs": 18920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Then",
+    "startMs": 19800,
+    "endMs": 20060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 20060,
+    "endMs": 20460,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cycle",
+    "startMs": 20460,
+    "endMs": 20860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " repeats!",
+    "startMs": 20860,
+    "endMs": 21300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " You've",
+    "startMs": 22160,
+    "endMs": 22420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " accidentally",
+    "startMs": 22420,
+    "endMs": 22860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " turned",
+    "startMs": 22860,
+    "endMs": 23320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " a",
+    "startMs": 23320,
+    "endMs": 23500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " glass",
+    "startMs": 23500,
+    "endMs": 23760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " of",
+    "startMs": 23760,
+    "endMs": 23940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " soda",
+    "startMs": 23940,
+    "endMs": 24360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " into",
+    "startMs": 24360,
+    "endMs": 24820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 24820,
+    "endMs": 25060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " tiny",
+    "startMs": 25060,
+    "endMs": 25420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " underwater",
+    "startMs": 25420,
+    "endMs": 26040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " elevator.",
+    "startMs": 26040,
+    "endMs": 26600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

@@ -1,0 +1,139 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Sound like you are inviting a prediction. Pause after still. Slow down for capillary action, then return to a smile.",
+  "cues": [
+    {
+      "text": "Only the tip of this paper towel is touching the water.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "tip"
+      ],
+      "purpose": "Lower a white diamond-patterned strip until one corner touches blue water. Stop the hand against a fixed rim.",
+      "visual_sync": "Lower a white diamond-patterned strip until one corner touches blue water. Stop the hand against a fixed rim.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 2.86
+    },
+    {
+      "text": "I'm holding it still. So what's climbing up the paper?",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "climbing"
+      ],
+      "purpose": "Lock the camera. A jagged blue front advances past the first embossed diamond while the hand stays planted.",
+      "visual_sync": "Lock the camera. A jagged blue front advances past the first embossed diamond while the hand stays planted.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 3.22,
+      "end_s": 6.12
+    },
+    {
+      "text": "Look between the fibres.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "between"
+      ],
+      "purpose": "Dive into the leading edge. Unwind the diamond into overlapping cream fibres separated by branching gaps.",
+      "visual_sync": "Dive into the leading edge. Unwind the diamond into overlapping cream fibres separated by branching gaps.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 6.64,
+      "end_s": 7.8
+    },
+    {
+      "text": "Water sticks to those fibres. And water molecules stick to each other.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "sticks"
+      ],
+      "purpose": "Curve a blue meniscus up both sides of a narrow gap. Keep neighbouring molecules together behind the leading edge.",
+      "visual_sync": "Curve a blue meniscus up both sides of a narrow gap. Keep neighbouring molecules together behind the leading edge.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 8.34,
+      "end_s": 12.46
+    },
+    {
+      "text": "In those tiny gaps, these forces can draw water upwards, even against gravity.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "upwards"
+      ],
+      "purpose": "Track the front through a fork. One path reaches the next fibre first. Leave the wider space partly dry.",
+      "visual_sync": "Track the front through a fork. One path reaches the next fibre first. Leave the wider space partly dry.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 13.12,
+      "end_s": 18.42
+    },
+    {
+      "text": "That's called capillary action.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "capillary"
+      ],
+      "purpose": "Pull back through the same fork. Let the blue branches reconnect into a recognisable wet edge.",
+      "visual_sync": "Pull back through the same fork. Let the blue branches reconnect into a recognisable wet edge.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 19.02,
+      "end_s": 20.68
+    },
+    {
+      "text": "See that blue patch way up here? The water got there before I even moved my hand.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "hand"
+      ],
+      "purpose": "Match the original framing. The stain passes another diamond and slows. Hold on the unmoved fingertips.",
+      "visual_sync": "Match the original framing. The stain passes another diamond and slows. Hold on the unmoved fingertips.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 21.24,
+      "end_s": 27.04
+    }
+  ]
+}

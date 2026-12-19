@@ -1,0 +1,56 @@
+{
+  "lines": [
+    "WHY METAL",
+    "FEELS COLD"
+  ],
+  "frame": 170,
+  "focus": [
+    470,
+    745
+  ],
+  "scale": 0.9,
+  "reason": "Both spoons rest side by side under warm morning light with the digital thermometer confirming 22°C on the steel bowl and both matching 22°C = 22°C badges clearly visible — immediate visual contradiction without spoiling the mechanism.",
+  "vertical": {
+    "frame": 365,
+    "focus": [
+      490,
+      690
+    ],
+    "scale": 0.88,
+    "reason": "Twin glass cutaway loupes contrast fast downward golden heat flow cooling the metal fingertip ('METAL · FAST') against warm trapped surface heat in wood ('WOOD · SLOW') — generous breathing room above the hook title and instantly legible at phone size.",
+    "lines": [
+      "SAME ROOM",
+      "FEELS COLD?"
+    ]
+  },
+  "instagram": {
+    "frame": 365,
+    "focus": [
+      490,
+      690
+    ],
+    "scale": 0.88,
+    "lines": [
+      "SAME ROOM",
+      "FEELS COLD?"
+    ]
+  },
+  "alternate": {
+    "frame": 558,
+    "focus": [
+      470,
+      745
+    ],
+    "scale": 0.88,
+    "lines": [
+      "WAIT... IT",
+      "FEELS HOT?!"
+    ]
+  },
+  "alternate_texts": [
+    "SAME ROOM, COLDER?",
+    "NOT ACTUALLY COLDER",
+    "FEELS HOT TOO?"
+  ],
+  "crop_note": "Landscape uses the side-by-side 22°C thermometer spoon frame at scale 0.90 so both spoons and matching 22°C = 22°C pills remain clear inside the vignette. Portrait uses the twin cutaway heat-race loupes (frame 365, showing both METAL · FAST and WOOD · SLOW) at scale 0.88 so both loupes and the two-line hook survive centred 1:1, 4:5, and 3:4 grid crops with crisp separation."
+}

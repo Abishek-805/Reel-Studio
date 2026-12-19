@@ -1,0 +1,49 @@
+{
+  "hooks": [
+    {
+      "line": "That metal spoon isn't actually colder than wood.",
+      "technique": "Cat 08 negation / myth buster",
+      "accuracy": "Accurate when both spoons have reached thermal equilibrium in the same room (stated in sentence 2).",
+      "firstThreeSeconds": "Warm kitchen counter with brushed stainless steel and carved wooden spoons side by side; digital thermometer sweeps from wood (22°C) to metal (22°C) while a hand touches both.",
+      "curiosity": "Contradicts immediate everyday touch experience so the brain opens a question loop right away.",
+      "delivery": "Short 8-word declarative punch; crisp stress on isn't and colder suits Aiden's confident conversational tone.",
+      "payoff": "Sets up both the room-temperature proof and the final hot-spoon reversal where metal feels hotter instead."
+    },
+    {
+      "line": "Why does metal feel freezing beside the exact same-temperature wood?",
+      "technique": "Cat 06 direct question with sensory contrast",
+      "accuracy": "Slightly hyperbolic with 'freezing' since room-temperature metal feels cool rather than literally freezing; better avoided for scientific precision.",
+      "firstThreeSeconds": "Split frame contrasting blue heat-loss shimmer around metal spoon against warm honey wood spoon while matching 22°C readout pops between them.",
+      "curiosity": "Direct question invites a mental guess, though the 'Why does...' format feels more textbook than a sharp contradiction.",
+      "delivery": "11 words; slightly tighter breath before 'exact same-temperature wood' could sound busier than Hook 1.",
+      "payoff": "Resolves into conductivity explanation, though less punchy setup for the reversal."
+    },
+    {
+      "line": "Touch both spoons right now, and your fingers will lie to you.",
+      "technique": "Cat 01 curiosity gap / second-person prediction challenge",
+      "accuracy": "Figurative ('lie') is acceptable as sensory illusion framing, though slightly less exact than stating temperature equality directly.",
+      "firstThreeSeconds": "Two spoons slide onto a sunlit butcher block; fingertip taps wood calmly (warm glow), taps metal (subtle recoil ripple), then camera tilts to matching 22°C readout.",
+      "curiosity": "Strong interactive challenge that invites a real-world check after watching.",
+      "delivery": "Playful, slightly longer 12-word line; takes an extra second to introduce the temperature puzzle itself.",
+      "payoff": "Connects nicely to fingertip nerves, though Hook 1 hits the core paradox faster."
+    }
+  ],
+  "selected": 1,
+  "reason": "Hook 1 is the shortest, most accurate, and fastest scroll-stopper: it contradicts a lived kitchen sensation in 8 crisp words with zero exaggeration ('freezing') and pairs immediately with the sweeping thermometer proving both spoons read 22°C.",
+  "secondaryBeat": "Your nerves sense how warm or cool your skin gets, not the spoon — so heat leaving faster drops your skin temperature more quickly.",
+  "reveal": "Metal carries heat away fast so your skin cools quickly and feels cold, wood slows heat down near the surface so your skin stays warmer, and warming both above skin temperature sends heat in instead, making the metal feel hotter.",
+  "listening": {
+    "identity": "Owner explicitly approved Take A voice identity and complete 37.44-second Aiden narration against approved Popcorn and Raisins benchmarks (seed 1895, natural speed preserved, zero regeneration or speed adjustment).",
+    "writing": "Revised per owner feedback before synthesis: corrected skin temperature sensing ('Your nerves sense how warm or cool your skin gets, not the spoon'), tightened phrasing, 93 words, grade 4.2 advisory.",
+    "delivery": "Natural conversational pacing (~149 WPM including pauses) across hook, equilibrium proof, fingertip pivot, material contrast, and warm-spoon reversal. Owner approved complete take after full listening review.",
+    "pronunciation": "100.0% raw CUDA Whisper completeness (0 missing runs, 0 repeated words). Specifically flagged 25.0-26.0 s 'cold. Wood' (0.0 s Whisper gap, 0.31 ASR confidence on 'Wood') and final words 'feel hotter.' for owner listening; owner approved full recording unmodified.",
+    "ownerDecision": "2026-12-19: 'I approve the complete 37.44-second Aiden narration. Preserve the exact approved recording without regeneration or speed adjustments.'",
+    "approved": true,
+    "drySHA256": "543ec101426742da8712f946aa18c8f8a0cf0a499b87cf2c5e1e0c97e90e9ff4",
+    "nativeSHA256": "2b66f9875c647e5603c53a39ed054c7d3d9c717dafbf5f30c117599fc4997123",
+    "rawComparison": "Raw native.wav active dBFS by third: [-20.47, -21.26, -22.38], a 1.91 dB natural taper with review_tail=false (unlike rejected Orange projection loss). Dry balanced take preserves natural cadence without pitch or speed changes.",
+    "opening": "0.00-7.42 s: Alert myth-busting hook ('isn't actually colder than wood') flows cleanly into the calm room-temperature equilibrium setup.",
+    "explanation": "7.82-30.36 s: Clear pivot into fingertips, accurate skin-temperature sensing rule, smooth material contrast between metal pulling heat away fast and wood slowing heat down near the surface.",
+    "payoff": "31.08-37.26 s: Bright playful reversal ('Warm both above skin temperature, and heat flows in instead, making the metal feel hotter.') landing cleanly 0.24 s before the 78-frame locked StudioMaster ending card."
+  }
+}

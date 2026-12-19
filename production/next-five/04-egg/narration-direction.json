@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Stress same and water. Give the two jars equal time. Let the final line sound like a discovery.",
+  "cues": [
+    {
+      "text": "This egg sinks here, but floats over here.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "floats"
+      ],
+      "purpose": "Two quick matched shots. Release a freckled egg below the surface in identical glasses. First it sinks, then it rises.",
+      "visual_sync": "Two quick matched shots. Release a freckled egg below the surface in identical glasses. First it sinks, then it rises.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Same egg. Same shell. What changed?",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "Same"
+      ],
+      "purpose": "Track the same three freckles as a spoon transfers the egg. Hold just before the reveal.",
+      "visual_sync": "Track the same three freckles as a spoon transfers the egg. Hold just before the reveal.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "The water. I dissolved salt in the second glass.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "salt"
+      ],
+      "purpose": "Replay preparation with the egg absent. Salt crystals tumble in, swirl and disappear.",
+      "visual_sync": "Replay preparation with the egg absent. Salt crystals tumble in, swirl and disappear.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Now a cup of that salty water weighs more than a cup of plain water.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "more"
+      ],
+      "purpose": "Two identical cups at equal fill lines lower onto a balance. Tip toward the salty side.",
+      "visual_sync": "Two identical cups at equal fill lines lower onto a balance. Tip toward the salty side.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "When the egg goes under, it pushes water out of the way.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "pushes"
+      ],
+      "purpose": "Match to the submerged egg. Tint the liquid volume displaced by the shell, then let it flow around.",
+      "visual_sync": "Match to the submerged egg. Tint the liquid volume displaced by the shell, then let it flow around.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "The more that water weighs, the stronger the upward push.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "push"
+      ],
+      "purpose": "Match the submerged position in each glass. Extend one upward arrow in the salty glass. Keep the downward arrow unchanged.",
+      "visual_sync": "Match the submerged position in each glass. Extend one upward arrow in the salty glass. Keep the downward arrow unchanged.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "With enough salt, that push lifts the egg right to the surface.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "surface"
+      ],
+      "purpose": "Release the egg. Shorten the up arrow as the shell emerges until the forces balance. Bob once and settle.",
+      "visual_sync": "Release the egg. Shorten the up arrow as the shell emerges until the forces balance. Bob once and settle.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

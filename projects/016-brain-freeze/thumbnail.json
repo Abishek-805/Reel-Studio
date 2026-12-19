@@ -1,0 +1,33 @@
+{
+  "lines": [
+    "BRAIN",
+    "FREEZE?"
+  ],
+  "reason": "The wince connects a familiar scoop with sudden pain.",
+  "frame": 78,
+  "focus": [
+    497,
+    780
+  ],
+  "scale": 0.88,
+  "vertical": {
+    "frame": 78,
+    "focus": [
+      497,
+      780
+    ],
+    "scale": 0.88,
+    "reason": "Keep the cone and forehead in the same crop."
+  },
+  "alternate_texts": [
+    "ICE CREAM HEADACHE"
+  ],
+  "crop_note": "Center the face, scoop and hook.",
+  "instagram": {
+    "scale": 0.8,
+    "focus": [
+      497,
+      780
+    ]
+  }
+}

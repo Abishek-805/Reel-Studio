@@ -1,0 +1,198 @@
+{
+  "audio": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\projects\\voice-lab\\spoons-director\\audio\\dry.wav",
+  "duration_s": 31.6,
+  "f0_p10_50_90_hz": [
+    103.9,
+    136.8,
+    176.2
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.24,
+      "intent": "curious",
+      "median_hz": 145.5,
+      "voiced_end_change_semitones": 3.7,
+      "gap_s": 0.82,
+      "accents": [
+        {
+          "word": "colder?",
+          "start": 0.86,
+          "hz": 142.9,
+          "relative_dB": 0.3
+        }
+      ],
+      "active_dBFS": -16.4
+    },
+    {
+      "start_s": 2.06,
+      "end_s": 4.26,
+      "intent": "playful",
+      "median_hz": 146.8,
+      "voiced_end_change_semitones": -1.2,
+      "gap_s": 0.66,
+      "accents": [
+        {
+          "word": "wooden",
+          "start": 3.48,
+          "hz": 145.5,
+          "relative_dB": 0.4
+        }
+      ],
+      "active_dBFS": -14.7
+    },
+    {
+      "start_s": 4.92,
+      "end_s": 8.94,
+      "intent": "surprised",
+      "median_hz": 156.9,
+      "voiced_end_change_semitones": 0.0,
+      "gap_s": 1.18,
+      "accents": [
+        {
+          "word": "neither.",
+          "start": 8.5,
+          "hz": 166.7,
+          "relative_dB": 4.3
+        }
+      ],
+      "active_dBFS": -14.8
+    },
+    {
+      "start_s": 10.12,
+      "end_s": 12.34,
+      "intent": "curious",
+      "median_hz": 119.4,
+      "voiced_end_change_semitones": -2.9,
+      "gap_s": 0.78,
+      "accents": [
+        {
+          "word": "still",
+          "start": 11.1,
+          "hz": 119.4,
+          "relative_dB": -1.3
+        }
+      ],
+      "active_dBFS": -17.0
+    },
+    {
+      "start_s": 13.12,
+      "end_s": 15.4,
+      "intent": "clear",
+      "median_hz": 130.1,
+      "voiced_end_change_semitones": -3.3,
+      "gap_s": 1.08,
+      "accents": [
+        {
+          "word": "warmer",
+          "start": 13.92,
+          "hz": 123.6,
+          "relative_dB": -0.3
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 16.48,
+      "end_s": 22.04,
+      "intent": "assured",
+      "median_hz": 129.0,
+      "voiced_end_change_semitones": -0.7,
+      "gap_s": 0.0,
+      "accents": [
+        {
+          "word": "slowly.",
+          "start": 21.5,
+          "hz": 113.9,
+          "relative_dB": -3.6
+        }
+      ],
+      "active_dBFS": -15.9
+    },
+    {
+      "start_s": 22.04,
+      "end_s": 25.98,
+      "intent": "bright",
+      "median_hz": 142.9,
+      "voiced_end_change_semitones": 0.1,
+      "gap_s": 0.82,
+      "accents": [
+        {
+          "word": "soup.",
+          "start": 25.58,
+          "hz": 141.6,
+          "relative_dB": -2.4
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 26.8,
+      "end_s": 31.34,
+      "intent": "satisfied",
+      "median_hz": 135.6,
+      "voiced_end_change_semitones": -0.3,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "hotter",
+          "start": 28.62,
+          "hz": 127.5,
+          "relative_dB": -2.0
+        }
+      ],
+      "active_dBFS": -15.2
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.24,
+      "observed": "Gap 0.82s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 4.92,
+      "end_s": 8.94,
+      "observed": "Gap 1.18s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 13.12,
+      "end_s": 15.4,
+      "observed": "Gap 1.08s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 22.04,
+      "end_s": 25.98,
+      "observed": "Gap 0.82s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

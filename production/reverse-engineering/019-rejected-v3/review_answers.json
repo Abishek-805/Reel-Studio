@@ -1,0 +1,279 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-3.50",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v3 shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx."
+      ],
+      "description": "Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem.",
+      "narrative": {
+        "role": "hook",
+        "point": "Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v3: Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem.",
+        "video_prompt": "Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem.",
+        "video_prompt_en": "Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem.",
+        "motion_prompt": "Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem.",
+        "motion_prompt_en": "Red chilli sits on ice-cube saucer as condensation drops and outlined fingertips lift stem."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "3.50-8.50",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v3 shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx."
+      ],
+      "description": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear.",
+      "narrative": {
+        "role": "context",
+        "point": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v3: Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear.",
+        "video_prompt": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear.",
+        "video_prompt_en": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear.",
+        "motion_prompt": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear.",
+        "motion_prompt_en": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Discomfort squint",
+        "intensity": "mid",
+        "face": "Boy lifts tiny pepper to mouth in dim wood kitchen, bites tip awkwardly, then squints without orange mouth-heat halo or tear.",
+        "body": "Character visible in scene.",
+        "arc": [],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "8.50-13.50",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v3 shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx."
+      ],
+      "description": "Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns.",
+      "narrative": {
+        "role": "info",
+        "point": "Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v3: Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns.",
+        "video_prompt": "Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns.",
+        "video_prompt_en": "Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns.",
+        "motion_prompt": "Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns.",
+        "motion_prompt_en": "Annotated TRPV1 channel diagram displays white pointer callouts ('TRPV1 heat receptor', 'Capsaicin', 'Positive ions rush in') over straight vertical lipid columns."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "13.50-17.50",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v3 shot_004: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx."
+      ],
+      "description": "Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders.",
+      "narrative": {
+        "role": "proof",
+        "point": "Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v3: Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders.",
+        "video_prompt": "Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders.",
+        "video_prompt_en": "Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders.",
+        "motion_prompt": "Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders.",
+        "motion_prompt_en": "Split side-by-side cards titled CAPSAICIN and HIGH HEAT contrast double channels inside thin labeled borders."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "17.50-21.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v3 shot_005: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx."
+      ],
+      "description": "Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward.",
+      "narrative": {
+        "role": "info",
+        "point": "Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v3: Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward.",
+        "video_prompt": "Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward.",
+        "video_prompt_en": "Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward.",
+        "motion_prompt": "Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward.",
+        "motion_prompt_en": "Cyan head profile displays tiny label 'Trigeminal nerve relay (simplified)' as pulse travels brainward."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "21.00-25.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v3 shot_006: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx."
+      ],
+      "description": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v3: Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge.",
+        "video_prompt": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge.",
+        "video_prompt_en": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge.",
+        "motion_prompt": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge.",
+        "motion_prompt_en": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Recovery curiosity",
+        "intensity": "mid",
+        "face": "Returns to boy squinting then smiling beside unmelted ice plate at lower right with circular yellow temple badge.",
+        "body": "Character visible in scene.",
+        "arc": [],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/019-chilli-illusion/v3/ProofEntry.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Rejected Antigravity V3 silent proof attempting 016/017 house style with YoungBoyCharacter holding tiny pepper, annotated TRPV1 comparison, and head profile."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Rejected Antigravity V3 silent proof attempting 016/017 house style with YoungBoyCharacter holding tiny pepper, annotated TRPV1 comparison, and head profile.",
+    "hook": "0.0-3.5s drips condensation bead off a red chilli on an ice saucer before hand lifts stem.",
+    "highlights": [
+      "Reveals exact failure causes despite reusing 016 Boy contour: dark stroke borders on face/fingers, tiny 0.36x chilli tucked rigidly at collarbone height, dull dim window lighting, textbook label leader lines in TRPV1 & nerve shots, and zero zooming mouth payoff."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "Boy / Figure",
+        "kind": "cartoon",
+        "look": "Illustrated character where present.",
+        "role": "Subject",
+        "voice": "Aiden VO",
+        "shots": [
+          2,
+          6
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Dim sunlit kitchen & labeled biological slides",
+        "when": "Rejected V3 proof",
+        "look": "Outlined YoungBoyCharacter on wood kitchen + textbook callout labels over membranes.",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "0.36x Red Chilli & ice saucer",
+        "note": "Underscaled chilli gripped near collar with visible outlines.",
+        "shots": [
+          1,
+          2,
+          6
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": false,
+        "what": "Brain gyrus contour inside anatomical head diagram"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

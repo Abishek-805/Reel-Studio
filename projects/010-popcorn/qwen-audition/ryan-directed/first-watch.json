@@ -1,0 +1,14 @@
+{
+  "script_hash": "949183dac4c06f5822d34a76d486880c3e39cf98897b2ea5a75acfd3ab095dcb",
+  "alternate": "Two spoons sit together all night. Why does only one feel cold? Your hand loses heat faster to metal than wood.",
+  "decision": "Establish equal temperature and warmer fingers before comparing heat transfer.",
+  "answers": {
+    "opening": "Immediate contrast",
+    "subject": "Two familiar spoons",
+    "flow": "Equilibrium, touch, cooling",
+    "terms": "Heat flow shown through touch",
+    "time": "Short parallel comparisons",
+    "continuity": "Same pair throughout",
+    "answer": "Skin cools faster on metal"
+  }
+}

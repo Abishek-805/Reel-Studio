@@ -1,0 +1,1401 @@
+{
+  "language": "en",
+  "duration": 31.6,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.2,
+      "text": "Which spoon is colder? The",
+      "words": [
+        {
+          "word": "Which",
+          "start": 0.0,
+          "end": 0.3,
+          "probability": 0.6843
+        },
+        {
+          "word": "spoon",
+          "start": 0.3,
+          "end": 0.64,
+          "probability": 0.9764
+        },
+        {
+          "word": "is",
+          "start": 0.64,
+          "end": 0.86,
+          "probability": 0.9957
+        },
+        {
+          "word": "colder?",
+          "start": 0.86,
+          "end": 1.24,
+          "probability": 0.9806
+        },
+        {
+          "word": "The",
+          "start": 2.06,
+          "end": 2.2,
+          "probability": 0.9798
+        }
+      ]
+    },
+    {
+      "start": 2.2,
+      "end": 3.7,
+      "text": "metal one, or the wooden",
+      "words": [
+        {
+          "word": "metal",
+          "start": 2.2,
+          "end": 2.4,
+          "probability": 0.9818
+        },
+        {
+          "word": "one,",
+          "start": 2.4,
+          "end": 2.68,
+          "probability": 0.977
+        },
+        {
+          "word": "or",
+          "start": 2.68,
+          "end": 3.36,
+          "probability": 0.6272
+        },
+        {
+          "word": "the",
+          "start": 3.36,
+          "end": 3.48,
+          "probability": 0.9798
+        },
+        {
+          "word": "wooden",
+          "start": 3.48,
+          "end": 3.7,
+          "probability": 0.9727
+        }
+      ]
+    },
+    {
+      "start": 3.7,
+      "end": 5.9,
+      "text": "one? Leave them side by",
+      "words": [
+        {
+          "word": "one?",
+          "start": 3.7,
+          "end": 4.26,
+          "probability": 0.9947
+        },
+        {
+          "word": "Leave",
+          "start": 4.92,
+          "end": 5.14,
+          "probability": 0.9869
+        },
+        {
+          "word": "them",
+          "start": 5.14,
+          "end": 5.4,
+          "probability": 0.9967
+        },
+        {
+          "word": "side",
+          "start": 5.4,
+          "end": 5.72,
+          "probability": 0.9888
+        },
+        {
+          "word": "by",
+          "start": 5.72,
+          "end": 5.9,
+          "probability": 0.8683
+        }
+      ]
+    },
+    {
+      "start": 5.9,
+      "end": 7.88,
+      "text": "side overnight, and the answer",
+      "words": [
+        {
+          "word": "side",
+          "start": 5.9,
+          "end": 6.3,
+          "probability": 0.9983
+        },
+        {
+          "word": "overnight,",
+          "start": 6.3,
+          "end": 6.72,
+          "probability": 0.9229
+        },
+        {
+          "word": "and",
+          "start": 6.72,
+          "end": 7.46,
+          "probability": 0.4645
+        },
+        {
+          "word": "the",
+          "start": 7.46,
+          "end": 7.58,
+          "probability": 0.9858
+        },
+        {
+          "word": "answer",
+          "start": 7.58,
+          "end": 7.88,
+          "probability": 0.9948
+        }
+      ]
+    },
+    {
+      "start": 7.88,
+      "end": 10.66,
+      "text": "is\u2026 neither. So why does",
+      "words": [
+        {
+          "word": "is\u2026",
+          "start": 7.88,
+          "end": 8.5,
+          "probability": 0.9968
+        },
+        {
+          "word": "neither.",
+          "start": 8.5,
+          "end": 8.94,
+          "probability": 0.4697
+        },
+        {
+          "word": "So",
+          "start": 10.12,
+          "end": 10.3,
+          "probability": 0.9385
+        },
+        {
+          "word": "why",
+          "start": 10.3,
+          "end": 10.5,
+          "probability": 0.9275
+        },
+        {
+          "word": "does",
+          "start": 10.5,
+          "end": 10.66,
+          "probability": 0.9938
+        }
+      ]
+    },
+    {
+      "start": 10.66,
+      "end": 12.34,
+      "text": "the metal still feel cold?",
+      "words": [
+        {
+          "word": "the",
+          "start": 10.66,
+          "end": 10.84,
+          "probability": 0.9809
+        },
+        {
+          "word": "metal",
+          "start": 10.84,
+          "end": 11.1,
+          "probability": 0.9968
+        },
+        {
+          "word": "still",
+          "start": 11.1,
+          "end": 11.48,
+          "probability": 0.9924
+        },
+        {
+          "word": "feel",
+          "start": 11.48,
+          "end": 11.86,
+          "probability": 0.9963
+        },
+        {
+          "word": "cold?",
+          "start": 11.86,
+          "end": 12.34,
+          "probability": 0.9964
+        }
+      ]
+    },
+    {
+      "start": 13.12,
+      "end": 14.58,
+      "text": "Your fingers are warmer than",
+      "words": [
+        {
+          "word": "Your",
+          "start": 13.12,
+          "end": 13.26,
+          "probability": 0.987
+        },
+        {
+          "word": "fingers",
+          "start": 13.26,
+          "end": 13.56,
+          "probability": 0.9981
+        },
+        {
+          "word": "are",
+          "start": 13.56,
+          "end": 13.92,
+          "probability": 0.9986
+        },
+        {
+          "word": "warmer",
+          "start": 13.92,
+          "end": 14.3,
+          "probability": 0.9962
+        },
+        {
+          "word": "than",
+          "start": 14.3,
+          "end": 14.58,
+          "probability": 0.993
+        }
+      ]
+    },
+    {
+      "start": 14.58,
+      "end": 17.34,
+      "text": "both spoons. Metal carries heat",
+      "words": [
+        {
+          "word": "both",
+          "start": 14.58,
+          "end": 14.84,
+          "probability": 0.9904
+        },
+        {
+          "word": "spoons.",
+          "start": 14.84,
+          "end": 15.4,
+          "probability": 0.9944
+        },
+        {
+          "word": "Metal",
+          "start": 16.48,
+          "end": 16.58,
+          "probability": 0.9658
+        },
+        {
+          "word": "carries",
+          "start": 16.58,
+          "end": 17.04,
+          "probability": 0.9941
+        },
+        {
+          "word": "heat",
+          "start": 17.04,
+          "end": 17.34,
+          "probability": 0.9989
+        }
+      ]
+    },
+    {
+      "start": 17.34,
+      "end": 18.9,
+      "text": "away from your skin quickly.",
+      "words": [
+        {
+          "word": "away",
+          "start": 17.34,
+          "end": 17.68,
+          "probability": 0.9988
+        },
+        {
+          "word": "from",
+          "start": 17.68,
+          "end": 17.9,
+          "probability": 0.9975
+        },
+        {
+          "word": "your",
+          "start": 17.9,
+          "end": 18.06,
+          "probability": 0.9954
+        },
+        {
+          "word": "skin",
+          "start": 18.06,
+          "end": 18.36,
+          "probability": 0.9993
+        },
+        {
+          "word": "quickly.",
+          "start": 18.36,
+          "end": 18.9,
+          "probability": 0.9913
+        }
+      ]
+    },
+    {
+      "start": 19.94,
+      "end": 21.18,
+      "text": "Wood takes it away much",
+      "words": [
+        {
+          "word": "Wood",
+          "start": 19.94,
+          "end": 20.02,
+          "probability": 0.9875
+        },
+        {
+          "word": "takes",
+          "start": 20.02,
+          "end": 20.3,
+          "probability": 0.9929
+        },
+        {
+          "word": "it",
+          "start": 20.3,
+          "end": 20.48,
+          "probability": 0.9954
+        },
+        {
+          "word": "away",
+          "start": 20.48,
+          "end": 20.76,
+          "probability": 0.9959
+        },
+        {
+          "word": "much",
+          "start": 20.76,
+          "end": 21.18,
+          "probability": 0.9898
+        }
+      ]
+    },
+    {
+      "start": 21.18,
+      "end": 24.22,
+      "text": "more slowly. Now imagine both",
+      "words": [
+        {
+          "word": "more",
+          "start": 21.18,
+          "end": 21.5,
+          "probability": 0.9983
+        },
+        {
+          "word": "slowly.",
+          "start": 21.5,
+          "end": 22.04,
+          "probability": 0.998
+        },
+        {
+          "word": "Now",
+          "start": 22.04,
+          "end": 23.42,
+          "probability": 0.6154
+        },
+        {
+          "word": "imagine",
+          "start": 23.42,
+          "end": 23.78,
+          "probability": 0.7022
+        },
+        {
+          "word": "both",
+          "start": 23.78,
+          "end": 24.22,
+          "probability": 0.9652
+        }
+      ]
+    },
+    {
+      "start": 24.22,
+      "end": 25.98,
+      "text": "spoons sitting in hot soup.",
+      "words": [
+        {
+          "word": "spoons",
+          "start": 24.22,
+          "end": 24.84,
+          "probability": 0.9824
+        },
+        {
+          "word": "sitting",
+          "start": 24.84,
+          "end": 25.12,
+          "probability": 0.9935
+        },
+        {
+          "word": "in",
+          "start": 25.12,
+          "end": 25.38,
+          "probability": 0.9981
+        },
+        {
+          "word": "hot",
+          "start": 25.38,
+          "end": 25.58,
+          "probability": 0.9723
+        },
+        {
+          "word": "soup.",
+          "start": 25.58,
+          "end": 25.98,
+          "probability": 0.9927
+        }
+      ]
+    },
+    {
+      "start": 26.8,
+      "end": 28.62,
+      "text": "The same metal can feel",
+      "words": [
+        {
+          "word": "The",
+          "start": 26.8,
+          "end": 26.92,
+          "probability": 0.9788
+        },
+        {
+          "word": "same",
+          "start": 26.92,
+          "end": 27.22,
+          "probability": 0.9972
+        },
+        {
+          "word": "metal",
+          "start": 27.22,
+          "end": 27.6,
+          "probability": 0.9907
+        },
+        {
+          "word": "can",
+          "start": 27.6,
+          "end": 28.22,
+          "probability": 0.9666
+        },
+        {
+          "word": "feel",
+          "start": 28.22,
+          "end": 28.62,
+          "probability": 0.9759
+        }
+      ]
+    },
+    {
+      "start": 28.62,
+      "end": 30.98,
+      "text": "hotter, for exactly the same",
+      "words": [
+        {
+          "word": "hotter,",
+          "start": 28.62,
+          "end": 29.1,
+          "probability": 0.9891
+        },
+        {
+          "word": "for",
+          "start": 29.1,
+          "end": 29.88,
+          "probability": 0.5921
+        },
+        {
+          "word": "exactly",
+          "start": 29.88,
+          "end": 30.36,
+          "probability": 0.9607
+        },
+        {
+          "word": "the",
+          "start": 30.36,
+          "end": 30.74,
+          "probability": 0.9972
+        },
+        {
+          "word": "same",
+          "start": 30.74,
+          "end": 30.98,
+          "probability": 0.9995
+        }
+      ]
+    },
+    {
+      "start": 30.98,
+      "end": 31.34,
+      "text": "reason.",
+      "words": [
+        {
+          "word": "reason.",
+          "start": 30.98,
+          "end": 31.34,
+          "probability": 0.9982
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Which",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.6843
+    },
+    {
+      "word": "spoon",
+      "start": 0.3,
+      "end": 0.64,
+      "probability": 0.9764
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.86,
+      "probability": 0.9957
+    },
+    {
+      "word": "colder?",
+      "start": 0.86,
+      "end": 1.24,
+      "probability": 0.9806
+    },
+    {
+      "word": "The",
+      "start": 2.06,
+      "end": 2.2,
+      "probability": 0.9798
+    },
+    {
+      "word": "metal",
+      "start": 2.2,
+      "end": 2.4,
+      "probability": 0.9818
+    },
+    {
+      "word": "one,",
+      "start": 2.4,
+      "end": 2.68,
+      "probability": 0.977
+    },
+    {
+      "word": "or",
+      "start": 2.68,
+      "end": 3.36,
+      "probability": 0.6272
+    },
+    {
+      "word": "the",
+      "start": 3.36,
+      "end": 3.48,
+      "probability": 0.9798
+    },
+    {
+      "word": "wooden",
+      "start": 3.48,
+      "end": 3.7,
+      "probability": 0.9727
+    },
+    {
+      "word": "one?",
+      "start": 3.7,
+      "end": 4.26,
+      "probability": 0.9947
+    },
+    {
+      "word": "Leave",
+      "start": 4.92,
+      "end": 5.14,
+      "probability": 0.9869
+    },
+    {
+      "word": "them",
+      "start": 5.14,
+      "end": 5.4,
+      "probability": 0.9967
+    },
+    {
+      "word": "side",
+      "start": 5.4,
+      "end": 5.72,
+      "probability": 0.9888
+    },
+    {
+      "word": "by",
+      "start": 5.72,
+      "end": 5.9,
+      "probability": 0.8683
+    },
+    {
+      "word": "side",
+      "start": 5.9,
+      "end": 6.3,
+      "probability": 0.9983
+    },
+    {
+      "word": "overnight,",
+      "start": 6.3,
+      "end": 6.72,
+      "probability": 0.9229
+    },
+    {
+      "word": "and",
+      "start": 6.72,
+      "end": 7.46,
+      "probability": 0.4645
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.58,
+      "probability": 0.9858
+    },
+    {
+      "word": "answer",
+      "start": 7.58,
+      "end": 7.88,
+      "probability": 0.9948
+    },
+    {
+      "word": "is\u2026",
+      "start": 7.88,
+      "end": 8.5,
+      "probability": 0.9968
+    },
+    {
+      "word": "neither.",
+      "start": 8.5,
+      "end": 8.94,
+      "probability": 0.4697
+    },
+    {
+      "word": "So",
+      "start": 10.12,
+      "end": 10.3,
+      "probability": 0.9385
+    },
+    {
+      "word": "why",
+      "start": 10.3,
+      "end": 10.5,
+      "probability": 0.9275
+    },
+    {
+      "word": "does",
+      "start": 10.5,
+      "end": 10.66,
+      "probability": 0.9938
+    },
+    {
+      "word": "the",
+      "start": 10.66,
+      "end": 10.84,
+      "probability": 0.9809
+    },
+    {
+      "word": "metal",
+      "start": 10.84,
+      "end": 11.1,
+      "probability": 0.9968
+    },
+    {
+      "word": "still",
+      "start": 11.1,
+      "end": 11.48,
+      "probability": 0.9924
+    },
+    {
+      "word": "feel",
+      "start": 11.48,
+      "end": 11.86,
+      "probability": 0.9963
+    },
+    {
+      "word": "cold?",
+      "start": 11.86,
+      "end": 12.34,
+      "probability": 0.9964
+    },
+    {
+      "word": "Your",
+      "start": 13.12,
+      "end": 13.26,
+      "probability": 0.987
+    },
+    {
+      "word": "fingers",
+      "start": 13.26,
+      "end": 13.56,
+      "probability": 0.9981
+    },
+    {
+      "word": "are",
+      "start": 13.56,
+      "end": 13.92,
+      "probability": 0.9986
+    },
+    {
+      "word": "warmer",
+      "start": 13.92,
+      "end": 14.3,
+      "probability": 0.9962
+    },
+    {
+      "word": "than",
+      "start": 14.3,
+      "end": 14.58,
+      "probability": 0.993
+    },
+    {
+      "word": "both",
+      "start": 14.58,
+      "end": 14.84,
+      "probability": 0.9904
+    },
+    {
+      "word": "spoons.",
+      "start": 14.84,
+      "end": 15.4,
+      "probability": 0.9944
+    },
+    {
+      "word": "Metal",
+      "start": 16.48,
+      "end": 16.58,
+      "probability": 0.9658
+    },
+    {
+      "word": "carries",
+      "start": 16.58,
+      "end": 17.04,
+      "probability": 0.9941
+    },
+    {
+      "word": "heat",
+      "start": 17.04,
+      "end": 17.34,
+      "probability": 0.9989
+    },
+    {
+      "word": "away",
+      "start": 17.34,
+      "end": 17.68,
+      "probability": 0.9988
+    },
+    {
+      "word": "from",
+      "start": 17.68,
+      "end": 17.9,
+      "probability": 0.9975
+    },
+    {
+      "word": "your",
+      "start": 17.9,
+      "end": 18.06,
+      "probability": 0.9954
+    },
+    {
+      "word": "skin",
+      "start": 18.06,
+      "end": 18.36,
+      "probability": 0.9993
+    },
+    {
+      "word": "quickly.",
+      "start": 18.36,
+      "end": 18.9,
+      "probability": 0.9913
+    },
+    {
+      "word": "Wood",
+      "start": 19.94,
+      "end": 20.02,
+      "probability": 0.9875
+    },
+    {
+      "word": "takes",
+      "start": 20.02,
+      "end": 20.3,
+      "probability": 0.9929
+    },
+    {
+      "word": "it",
+      "start": 20.3,
+      "end": 20.48,
+      "probability": 0.9954
+    },
+    {
+      "word": "away",
+      "start": 20.48,
+      "end": 20.76,
+      "probability": 0.9959
+    },
+    {
+      "word": "much",
+      "start": 20.76,
+      "end": 21.18,
+      "probability": 0.9898
+    },
+    {
+      "word": "more",
+      "start": 21.18,
+      "end": 21.5,
+      "probability": 0.9983
+    },
+    {
+      "word": "slowly.",
+      "start": 21.5,
+      "end": 22.04,
+      "probability": 0.998
+    },
+    {
+      "word": "Now",
+      "start": 22.04,
+      "end": 23.42,
+      "probability": 0.6154
+    },
+    {
+      "word": "imagine",
+      "start": 23.42,
+      "end": 23.78,
+      "probability": 0.7022
+    },
+    {
+      "word": "both",
+      "start": 23.78,
+      "end": 24.22,
+      "probability": 0.9652
+    },
+    {
+      "word": "spoons",
+      "start": 24.22,
+      "end": 24.84,
+      "probability": 0.9824
+    },
+    {
+      "word": "sitting",
+      "start": 24.84,
+      "end": 25.12,
+      "probability": 0.9935
+    },
+    {
+      "word": "in",
+      "start": 25.12,
+      "end": 25.38,
+      "probability": 0.9981
+    },
+    {
+      "word": "hot",
+      "start": 25.38,
+      "end": 25.58,
+      "probability": 0.9723
+    },
+    {
+      "word": "soup.",
+      "start": 25.58,
+      "end": 25.98,
+      "probability": 0.9927
+    },
+    {
+      "word": "The",
+      "start": 26.8,
+      "end": 26.92,
+      "probability": 0.9788
+    },
+    {
+      "word": "same",
+      "start": 26.92,
+      "end": 27.22,
+      "probability": 0.9972
+    },
+    {
+      "word": "metal",
+      "start": 27.22,
+      "end": 27.6,
+      "probability": 0.9907
+    },
+    {
+      "word": "can",
+      "start": 27.6,
+      "end": 28.22,
+      "probability": 0.9666
+    },
+    {
+      "word": "feel",
+      "start": 28.22,
+      "end": 28.62,
+      "probability": 0.9759
+    },
+    {
+      "word": "hotter,",
+      "start": 28.62,
+      "end": 29.1,
+      "probability": 0.9891
+    },
+    {
+      "word": "for",
+      "start": 29.1,
+      "end": 29.88,
+      "probability": 0.5921
+    },
+    {
+      "word": "exactly",
+      "start": 29.88,
+      "end": 30.36,
+      "probability": 0.9607
+    },
+    {
+      "word": "the",
+      "start": 30.36,
+      "end": 30.74,
+      "probability": 0.9972
+    },
+    {
+      "word": "same",
+      "start": 30.74,
+      "end": 30.98,
+      "probability": 0.9995
+    },
+    {
+      "word": "reason.",
+      "start": 30.98,
+      "end": 31.34,
+      "probability": 0.9982
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "Which",
+      "start": 0.0,
+      "end": 0.3,
+      "probability": 0.6843
+    },
+    {
+      "word": "spoon",
+      "start": 0.3,
+      "end": 0.64,
+      "probability": 0.9764
+    },
+    {
+      "word": "is",
+      "start": 0.64,
+      "end": 0.86,
+      "probability": 0.9957
+    },
+    {
+      "word": "colder?",
+      "start": 0.86,
+      "end": 1.24,
+      "probability": 0.9806
+    },
+    {
+      "word": "The",
+      "start": 2.06,
+      "end": 2.2,
+      "probability": 0.9798
+    },
+    {
+      "word": "metal",
+      "start": 2.2,
+      "end": 2.4,
+      "probability": 0.9818
+    },
+    {
+      "word": "one",
+      "start": 2.4,
+      "end": 2.68,
+      "probability": 0.977
+    },
+    {
+      "word": "or",
+      "start": 2.68,
+      "end": 3.36,
+      "probability": 0.6272
+    },
+    {
+      "word": "the",
+      "start": 3.36,
+      "end": 3.48,
+      "probability": 0.9798
+    },
+    {
+      "word": "wooden",
+      "start": 3.48,
+      "end": 3.7,
+      "probability": 0.9727
+    },
+    {
+      "word": "one?",
+      "start": 3.7,
+      "end": 4.26,
+      "probability": 0.9947
+    },
+    {
+      "word": "Leave",
+      "start": 4.92,
+      "end": 5.14,
+      "probability": 0.9869
+    },
+    {
+      "word": "them",
+      "start": 5.14,
+      "end": 5.4,
+      "probability": 0.9967
+    },
+    {
+      "word": "side",
+      "start": 5.4,
+      "end": 5.72,
+      "probability": 0.9888
+    },
+    {
+      "word": "by",
+      "start": 5.72,
+      "end": 5.9,
+      "probability": 0.8683
+    },
+    {
+      "word": "side",
+      "start": 5.9,
+      "end": 6.3,
+      "probability": 0.9983
+    },
+    {
+      "word": "overnight",
+      "start": 6.3,
+      "end": 6.72,
+      "probability": 0.9229
+    },
+    {
+      "word": "and",
+      "start": 6.72,
+      "end": 7.46,
+      "probability": 0.4645
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.58,
+      "probability": 0.9858
+    },
+    {
+      "word": "answer",
+      "start": 7.58,
+      "end": 7.88,
+      "probability": 0.9948
+    },
+    {
+      "word": "is",
+      "start": 7.88,
+      "end": 8.5,
+      "probability": 0.9968
+    },
+    {
+      "word": "neither.",
+      "start": 8.5,
+      "end": 8.94,
+      "probability": 0.4697
+    },
+    {
+      "word": "So",
+      "start": 10.12,
+      "end": 10.3,
+      "probability": 0.9385
+    },
+    {
+      "word": "why",
+      "start": 10.3,
+      "end": 10.5,
+      "probability": 0.9275
+    },
+    {
+      "word": "does",
+      "start": 10.5,
+      "end": 10.66,
+      "probability": 0.9938
+    },
+    {
+      "word": "the",
+      "start": 10.66,
+      "end": 10.84,
+      "probability": 0.9809
+    },
+    {
+      "word": "metal",
+      "start": 10.84,
+      "end": 11.1,
+      "probability": 0.9968
+    },
+    {
+      "word": "still",
+      "start": 11.1,
+      "end": 11.48,
+      "probability": 0.9924
+    },
+    {
+      "word": "feel",
+      "start": 11.48,
+      "end": 11.86,
+      "probability": 0.9963
+    },
+    {
+      "word": "cold?",
+      "start": 11.86,
+      "end": 12.34,
+      "probability": 0.9964
+    },
+    {
+      "word": "Your",
+      "start": 13.12,
+      "end": 13.26,
+      "probability": 0.987
+    },
+    {
+      "word": "fingers",
+      "start": 13.26,
+      "end": 13.56,
+      "probability": 0.9981
+    },
+    {
+      "word": "are",
+      "start": 13.56,
+      "end": 13.92,
+      "probability": 0.9986
+    },
+    {
+      "word": "warmer",
+      "start": 13.92,
+      "end": 14.3,
+      "probability": 0.9962
+    },
+    {
+      "word": "than",
+      "start": 14.3,
+      "end": 14.58,
+      "probability": 0.993
+    },
+    {
+      "word": "both",
+      "start": 14.58,
+      "end": 14.84,
+      "probability": 0.9904
+    },
+    {
+      "word": "spoons.",
+      "start": 14.84,
+      "end": 15.4,
+      "probability": 0.9944
+    },
+    {
+      "word": "Metal",
+      "start": 16.48,
+      "end": 16.58,
+      "probability": 0.9658
+    },
+    {
+      "word": "carries",
+      "start": 16.58,
+      "end": 17.04,
+      "probability": 0.9941
+    },
+    {
+      "word": "heat",
+      "start": 17.04,
+      "end": 17.34,
+      "probability": 0.9989
+    },
+    {
+      "word": "away",
+      "start": 17.34,
+      "end": 17.68,
+      "probability": 0.9988
+    },
+    {
+      "word": "from",
+      "start": 17.68,
+      "end": 17.9,
+      "probability": 0.9975
+    },
+    {
+      "word": "your",
+      "start": 17.9,
+      "end": 18.06,
+      "probability": 0.9954
+    },
+    {
+      "word": "skin",
+      "start": 18.06,
+      "end": 18.36,
+      "probability": 0.9993
+    },
+    {
+      "word": "quickly.",
+      "start": 18.36,
+      "end": 18.9,
+      "probability": 0.9913
+    },
+    {
+      "word": "Wood",
+      "start": 19.94,
+      "end": 20.02,
+      "probability": 0.9875
+    },
+    {
+      "word": "takes",
+      "start": 20.02,
+      "end": 20.3,
+      "probability": 0.9929
+    },
+    {
+      "word": "it",
+      "start": 20.3,
+      "end": 20.48,
+      "probability": 0.9954
+    },
+    {
+      "word": "away",
+      "start": 20.48,
+      "end": 20.76,
+      "probability": 0.9959
+    },
+    {
+      "word": "much",
+      "start": 20.76,
+      "end": 21.18,
+      "probability": 0.9898
+    },
+    {
+      "word": "more",
+      "start": 21.18,
+      "end": 21.5,
+      "probability": 0.9983
+    },
+    {
+      "word": "slowly.",
+      "start": 21.5,
+      "end": 22.04,
+      "probability": 0.998
+    },
+    {
+      "word": "Now",
+      "start": 22.04,
+      "end": 23.42,
+      "probability": 0.6154
+    },
+    {
+      "word": "imagine",
+      "start": 23.42,
+      "end": 23.78,
+      "probability": 0.7022
+    },
+    {
+      "word": "both",
+      "start": 23.78,
+      "end": 24.22,
+      "probability": 0.9652
+    },
+    {
+      "word": "spoons",
+      "start": 24.22,
+      "end": 24.84,
+      "probability": 0.9824
+    },
+    {
+      "word": "sitting",
+      "start": 24.84,
+      "end": 25.12,
+      "probability": 0.9935
+    },
+    {
+      "word": "in",
+      "start": 25.12,
+      "end": 25.38,
+      "probability": 0.9981
+    },
+    {
+      "word": "hot",
+      "start": 25.38,
+      "end": 25.58,
+      "probability": 0.9723
+    },
+    {
+      "word": "soup.",
+      "start": 25.58,
+      "end": 25.98,
+      "probability": 0.9927
+    },
+    {
+      "word": "The",
+      "start": 26.8,
+      "end": 26.92,
+      "probability": 0.9788
+    },
+    {
+      "word": "same",
+      "start": 26.92,
+      "end": 27.22,
+      "probability": 0.9972
+    },
+    {
+      "word": "metal",
+      "start": 27.22,
+      "end": 27.6,
+      "probability": 0.9907
+    },
+    {
+      "word": "can",
+      "start": 27.6,
+      "end": 28.22,
+      "probability": 0.9666
+    },
+    {
+      "word": "feel",
+      "start": 28.22,
+      "end": 28.62,
+      "probability": 0.9759
+    },
+    {
+      "word": "hotter",
+      "start": 28.62,
+      "end": 29.1,
+      "probability": 0.9891
+    },
+    {
+      "word": "for",
+      "start": 29.1,
+      "end": 29.88,
+      "probability": 0.5921
+    },
+    {
+      "word": "exactly",
+      "start": 29.88,
+      "end": 30.36,
+      "probability": 0.9607
+    },
+    {
+      "word": "the",
+      "start": 30.36,
+      "end": 30.74,
+      "probability": 0.9972
+    },
+    {
+      "word": "same",
+      "start": 30.74,
+      "end": 30.98,
+      "probability": 0.9995
+    },
+    {
+      "word": "reason.",
+      "start": 30.98,
+      "end": 31.34,
+      "probability": 0.9982
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 10.943331300000011,
+  "device": "cpu"
+}

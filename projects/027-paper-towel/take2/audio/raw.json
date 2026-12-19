@@ -1,0 +1,1407 @@
+{
+  "language": "en",
+  "duration": 26.0,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 0.94,
+      "text": "Only the tip of this",
+      "words": [
+        {
+          "word": "Only",
+          "start": 0.0,
+          "end": 0.28,
+          "probability": 0.8628
+        },
+        {
+          "word": "the",
+          "start": 0.28,
+          "end": 0.44,
+          "probability": 0.9951
+        },
+        {
+          "word": "tip",
+          "start": 0.44,
+          "end": 0.6,
+          "probability": 0.9971
+        },
+        {
+          "word": "of",
+          "start": 0.6,
+          "end": 0.76,
+          "probability": 0.9985
+        },
+        {
+          "word": "this",
+          "start": 0.76,
+          "end": 0.94,
+          "probability": 0.9858
+        }
+      ]
+    },
+    {
+      "start": 0.94,
+      "end": 2.2,
+      "text": "paper towel is touching the",
+      "words": [
+        {
+          "word": "paper",
+          "start": 0.94,
+          "end": 1.22,
+          "probability": 0.9995
+        },
+        {
+          "word": "towel",
+          "start": 1.22,
+          "end": 1.52,
+          "probability": 0.9946
+        },
+        {
+          "word": "is",
+          "start": 1.52,
+          "end": 1.74,
+          "probability": 0.9697
+        },
+        {
+          "word": "touching",
+          "start": 1.74,
+          "end": 1.98,
+          "probability": 0.999
+        },
+        {
+          "word": "the",
+          "start": 1.98,
+          "end": 2.2,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 2.2,
+      "end": 4.02,
+      "text": "water. I'm holding it still.",
+      "words": [
+        {
+          "word": "water.",
+          "start": 2.2,
+          "end": 2.5,
+          "probability": 0.9995
+        },
+        {
+          "word": "I'm",
+          "start": 3.14,
+          "end": 3.36,
+          "probability": 0.9651
+        },
+        {
+          "word": "holding",
+          "start": 3.36,
+          "end": 3.54,
+          "probability": 0.9995
+        },
+        {
+          "word": "it",
+          "start": 3.54,
+          "end": 3.7,
+          "probability": 0.9961
+        },
+        {
+          "word": "still.",
+          "start": 3.7,
+          "end": 4.02,
+          "probability": 0.9971
+        }
+      ]
+    },
+    {
+      "start": 4.86,
+      "end": 6.16,
+      "text": "So what's climbing up the",
+      "words": [
+        {
+          "word": "So",
+          "start": 4.86,
+          "end": 5.04,
+          "probability": 0.9951
+        },
+        {
+          "word": "what's",
+          "start": 5.04,
+          "end": 5.46,
+          "probability": 0.9202
+        },
+        {
+          "word": "climbing",
+          "start": 5.46,
+          "end": 5.76,
+          "probability": 0.9976
+        },
+        {
+          "word": "up",
+          "start": 5.76,
+          "end": 6.0,
+          "probability": 0.9966
+        },
+        {
+          "word": "the",
+          "start": 6.0,
+          "end": 6.16,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 6.16,
+      "end": 7.98,
+      "text": "paper? Look between the fibres.",
+      "words": [
+        {
+          "word": "paper?",
+          "start": 6.16,
+          "end": 6.46,
+          "probability": 0.999
+        },
+        {
+          "word": "Look",
+          "start": 6.96,
+          "end": 7.14,
+          "probability": 0.9941
+        },
+        {
+          "word": "between",
+          "start": 7.14,
+          "end": 7.46,
+          "probability": 0.9956
+        },
+        {
+          "word": "the",
+          "start": 7.46,
+          "end": 7.64,
+          "probability": 0.9971
+        },
+        {
+          "word": "fibres.",
+          "start": 7.64,
+          "end": 7.98,
+          "probability": 1.0,
+          "reconciled": true
+        }
+      ]
+    },
+    {
+      "start": 8.92,
+      "end": 10.26,
+      "text": "Water sticks to those fibres.",
+      "words": [
+        {
+          "word": "Water",
+          "start": 8.92,
+          "end": 9.04,
+          "probability": 0.9927
+        },
+        {
+          "word": "sticks",
+          "start": 9.04,
+          "end": 9.4,
+          "probability": 0.9946
+        },
+        {
+          "word": "to",
+          "start": 9.4,
+          "end": 9.64,
+          "probability": 0.999
+        },
+        {
+          "word": "those",
+          "start": 9.64,
+          "end": 9.86,
+          "probability": 0.9976
+        },
+        {
+          "word": "fibres.",
+          "start": 9.86,
+          "end": 10.26,
+          "probability": 1.0,
+          "reconciled": true
+        }
+      ]
+    },
+    {
+      "start": 10.92,
+      "end": 12.42,
+      "text": "And water molecules stick to",
+      "words": [
+        {
+          "word": "And",
+          "start": 10.92,
+          "end": 11.02,
+          "probability": 0.9946
+        },
+        {
+          "word": "water",
+          "start": 11.02,
+          "end": 11.3,
+          "probability": 0.9976
+        },
+        {
+          "word": "molecules",
+          "start": 11.3,
+          "end": 11.84,
+          "probability": 0.9976
+        },
+        {
+          "word": "stick",
+          "start": 11.84,
+          "end": 12.24,
+          "probability": 0.9951
+        },
+        {
+          "word": "to",
+          "start": 12.24,
+          "end": 12.42,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 12.42,
+      "end": 14.06,
+      "text": "each other. In those tiny",
+      "words": [
+        {
+          "word": "each",
+          "start": 12.42,
+          "end": 12.58,
+          "probability": 0.999
+        },
+        {
+          "word": "other.",
+          "start": 12.58,
+          "end": 12.84,
+          "probability": 0.9971
+        },
+        {
+          "word": "In",
+          "start": 13.42,
+          "end": 13.5,
+          "probability": 0.959
+        },
+        {
+          "word": "those",
+          "start": 13.5,
+          "end": 13.7,
+          "probability": 0.998
+        },
+        {
+          "word": "tiny",
+          "start": 13.7,
+          "end": 14.06,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 14.06,
+      "end": 15.34,
+      "text": "gaps, the pull can draw",
+      "words": [
+        {
+          "word": "gaps,",
+          "start": 14.06,
+          "end": 14.46,
+          "probability": 0.9995
+        },
+        {
+          "word": "the",
+          "start": 14.58,
+          "end": 14.68,
+          "probability": 0.9976
+        },
+        {
+          "word": "pull",
+          "start": 14.68,
+          "end": 14.9,
+          "probability": 1.0,
+          "reconciled": true
+        },
+        {
+          "word": "can",
+          "start": 14.9,
+          "end": 15.1,
+          "probability": 0.998
+        },
+        {
+          "word": "draw",
+          "start": 15.1,
+          "end": 15.34,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 15.34,
+      "end": 17.84,
+      "text": "water upwards, even against gravity.",
+      "words": [
+        {
+          "word": "water",
+          "start": 15.34,
+          "end": 15.64,
+          "probability": 0.9976
+        },
+        {
+          "word": "upwards,",
+          "start": 15.64,
+          "end": 16.08,
+          "probability": 0.9946
+        },
+        {
+          "word": "even",
+          "start": 16.74,
+          "end": 16.94,
+          "probability": 0.998
+        },
+        {
+          "word": "against",
+          "start": 16.94,
+          "end": 17.3,
+          "probability": 0.9995
+        },
+        {
+          "word": "gravity.",
+          "start": 17.3,
+          "end": 17.84,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 18.54,
+      "end": 20.76,
+      "text": "That's called capillary action. See",
+      "words": [
+        {
+          "word": "That's",
+          "start": 18.54,
+          "end": 18.8,
+          "probability": 0.9934
+        },
+        {
+          "word": "called",
+          "start": 18.8,
+          "end": 19.02,
+          "probability": 0.9976
+        },
+        {
+          "word": "capillary",
+          "start": 19.02,
+          "end": 19.52,
+          "probability": 0.9739
+        },
+        {
+          "word": "action.",
+          "start": 19.52,
+          "end": 20.0,
+          "probability": 0.999
+        },
+        {
+          "word": "See",
+          "start": 20.64,
+          "end": 20.76,
+          "probability": 0.9966
+        }
+      ]
+    },
+    {
+      "start": 20.76,
+      "end": 22.04,
+      "text": "that blue patch way up",
+      "words": [
+        {
+          "word": "that",
+          "start": 20.76,
+          "end": 20.94,
+          "probability": 0.9946
+        },
+        {
+          "word": "blue",
+          "start": 20.94,
+          "end": 21.16,
+          "probability": 0.999
+        },
+        {
+          "word": "patch",
+          "start": 21.16,
+          "end": 21.52,
+          "probability": 0.999
+        },
+        {
+          "word": "way",
+          "start": 21.52,
+          "end": 21.84,
+          "probability": 0.8472
+        },
+        {
+          "word": "up",
+          "start": 21.84,
+          "end": 22.04,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 22.04,
+      "end": 23.86,
+      "text": "here? The water got there",
+      "words": [
+        {
+          "word": "here?",
+          "start": 22.04,
+          "end": 22.3,
+          "probability": 0.998
+        },
+        {
+          "word": "The",
+          "start": 22.9,
+          "end": 23.08,
+          "probability": 0.9956
+        },
+        {
+          "word": "water",
+          "start": 23.08,
+          "end": 23.34,
+          "probability": 0.9995
+        },
+        {
+          "word": "got",
+          "start": 23.34,
+          "end": 23.6,
+          "probability": 0.9985
+        },
+        {
+          "word": "there",
+          "start": 23.6,
+          "end": 23.86,
+          "probability": 0.9985
+        }
+      ]
+    },
+    {
+      "start": 23.86,
+      "end": 25.54,
+      "text": "before I even moved my",
+      "words": [
+        {
+          "word": "before",
+          "start": 23.86,
+          "end": 24.24,
+          "probability": 0.9951
+        },
+        {
+          "word": "I",
+          "start": 24.24,
+          "end": 24.46,
+          "probability": 0.9971
+        },
+        {
+          "word": "even",
+          "start": 24.46,
+          "end": 24.84,
+          "probability": 0.999
+        },
+        {
+          "word": "moved",
+          "start": 24.84,
+          "end": 25.26,
+          "probability": 0.9932
+        },
+        {
+          "word": "my",
+          "start": 25.26,
+          "end": 25.54,
+          "probability": 0.9995
+        }
+      ]
+    },
+    {
+      "start": 25.54,
+      "end": 25.84,
+      "text": "hand.",
+      "words": [
+        {
+          "word": "hand.",
+          "start": 25.54,
+          "end": 25.84,
+          "probability": 0.9683
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Only",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.8628
+    },
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.44,
+      "probability": 0.9951
+    },
+    {
+      "word": "tip",
+      "start": 0.44,
+      "end": 0.6,
+      "probability": 0.9971
+    },
+    {
+      "word": "of",
+      "start": 0.6,
+      "end": 0.76,
+      "probability": 0.9985
+    },
+    {
+      "word": "this",
+      "start": 0.76,
+      "end": 0.94,
+      "probability": 0.9858
+    },
+    {
+      "word": "paper",
+      "start": 0.94,
+      "end": 1.22,
+      "probability": 0.9995
+    },
+    {
+      "word": "towel",
+      "start": 1.22,
+      "end": 1.52,
+      "probability": 0.9946
+    },
+    {
+      "word": "is",
+      "start": 1.52,
+      "end": 1.74,
+      "probability": 0.9697
+    },
+    {
+      "word": "touching",
+      "start": 1.74,
+      "end": 1.98,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 1.98,
+      "end": 2.2,
+      "probability": 0.9976
+    },
+    {
+      "word": "water.",
+      "start": 2.2,
+      "end": 2.5,
+      "probability": 0.9995
+    },
+    {
+      "word": "I'm",
+      "start": 3.14,
+      "end": 3.36,
+      "probability": 0.9651
+    },
+    {
+      "word": "holding",
+      "start": 3.36,
+      "end": 3.54,
+      "probability": 0.9995
+    },
+    {
+      "word": "it",
+      "start": 3.54,
+      "end": 3.7,
+      "probability": 0.9961
+    },
+    {
+      "word": "still.",
+      "start": 3.7,
+      "end": 4.02,
+      "probability": 0.9971
+    },
+    {
+      "word": "So",
+      "start": 4.86,
+      "end": 5.04,
+      "probability": 0.9951
+    },
+    {
+      "word": "what's",
+      "start": 5.04,
+      "end": 5.46,
+      "probability": 0.9202
+    },
+    {
+      "word": "climbing",
+      "start": 5.46,
+      "end": 5.76,
+      "probability": 0.9976
+    },
+    {
+      "word": "up",
+      "start": 5.76,
+      "end": 6.0,
+      "probability": 0.9966
+    },
+    {
+      "word": "the",
+      "start": 6.0,
+      "end": 6.16,
+      "probability": 0.998
+    },
+    {
+      "word": "paper?",
+      "start": 6.16,
+      "end": 6.46,
+      "probability": 0.999
+    },
+    {
+      "word": "Look",
+      "start": 6.96,
+      "end": 7.14,
+      "probability": 0.9941
+    },
+    {
+      "word": "between",
+      "start": 7.14,
+      "end": 7.46,
+      "probability": 0.9956
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.64,
+      "probability": 0.9971
+    },
+    {
+      "word": "fibres.",
+      "start": 7.64,
+      "end": 7.98,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "Water",
+      "start": 8.92,
+      "end": 9.04,
+      "probability": 0.9927
+    },
+    {
+      "word": "sticks",
+      "start": 9.04,
+      "end": 9.4,
+      "probability": 0.9946
+    },
+    {
+      "word": "to",
+      "start": 9.4,
+      "end": 9.64,
+      "probability": 0.999
+    },
+    {
+      "word": "those",
+      "start": 9.64,
+      "end": 9.86,
+      "probability": 0.9976
+    },
+    {
+      "word": "fibres.",
+      "start": 9.86,
+      "end": 10.26,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "And",
+      "start": 10.92,
+      "end": 11.02,
+      "probability": 0.9946
+    },
+    {
+      "word": "water",
+      "start": 11.02,
+      "end": 11.3,
+      "probability": 0.9976
+    },
+    {
+      "word": "molecules",
+      "start": 11.3,
+      "end": 11.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "stick",
+      "start": 11.84,
+      "end": 12.24,
+      "probability": 0.9951
+    },
+    {
+      "word": "to",
+      "start": 12.24,
+      "end": 12.42,
+      "probability": 0.9985
+    },
+    {
+      "word": "each",
+      "start": 12.42,
+      "end": 12.58,
+      "probability": 0.999
+    },
+    {
+      "word": "other.",
+      "start": 12.58,
+      "end": 12.84,
+      "probability": 0.9971
+    },
+    {
+      "word": "In",
+      "start": 13.42,
+      "end": 13.5,
+      "probability": 0.959
+    },
+    {
+      "word": "those",
+      "start": 13.5,
+      "end": 13.7,
+      "probability": 0.998
+    },
+    {
+      "word": "tiny",
+      "start": 13.7,
+      "end": 14.06,
+      "probability": 0.999
+    },
+    {
+      "word": "gaps,",
+      "start": 14.06,
+      "end": 14.46,
+      "probability": 0.9995
+    },
+    {
+      "word": "the",
+      "start": 14.58,
+      "end": 14.68,
+      "probability": 0.9976
+    },
+    {
+      "word": "pull",
+      "start": 14.68,
+      "end": 14.9,
+      "probability": 1.0,
+      "reconciled": true
+    },
+    {
+      "word": "can",
+      "start": 14.9,
+      "end": 15.1,
+      "probability": 0.998
+    },
+    {
+      "word": "draw",
+      "start": 15.1,
+      "end": 15.34,
+      "probability": 0.9985
+    },
+    {
+      "word": "water",
+      "start": 15.34,
+      "end": 15.64,
+      "probability": 0.9976
+    },
+    {
+      "word": "upwards,",
+      "start": 15.64,
+      "end": 16.08,
+      "probability": 0.9946
+    },
+    {
+      "word": "even",
+      "start": 16.74,
+      "end": 16.94,
+      "probability": 0.998
+    },
+    {
+      "word": "against",
+      "start": 16.94,
+      "end": 17.3,
+      "probability": 0.9995
+    },
+    {
+      "word": "gravity.",
+      "start": 17.3,
+      "end": 17.84,
+      "probability": 0.9985
+    },
+    {
+      "word": "That's",
+      "start": 18.54,
+      "end": 18.8,
+      "probability": 0.9934
+    },
+    {
+      "word": "called",
+      "start": 18.8,
+      "end": 19.02,
+      "probability": 0.9976
+    },
+    {
+      "word": "capillary",
+      "start": 19.02,
+      "end": 19.52,
+      "probability": 0.9739
+    },
+    {
+      "word": "action.",
+      "start": 19.52,
+      "end": 20.0,
+      "probability": 0.999
+    },
+    {
+      "word": "See",
+      "start": 20.64,
+      "end": 20.76,
+      "probability": 0.9966
+    },
+    {
+      "word": "that",
+      "start": 20.76,
+      "end": 20.94,
+      "probability": 0.9946
+    },
+    {
+      "word": "blue",
+      "start": 20.94,
+      "end": 21.16,
+      "probability": 0.999
+    },
+    {
+      "word": "patch",
+      "start": 21.16,
+      "end": 21.52,
+      "probability": 0.999
+    },
+    {
+      "word": "way",
+      "start": 21.52,
+      "end": 21.84,
+      "probability": 0.8472
+    },
+    {
+      "word": "up",
+      "start": 21.84,
+      "end": 22.04,
+      "probability": 0.999
+    },
+    {
+      "word": "here?",
+      "start": 22.04,
+      "end": 22.3,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 22.9,
+      "end": 23.08,
+      "probability": 0.9956
+    },
+    {
+      "word": "water",
+      "start": 23.08,
+      "end": 23.34,
+      "probability": 0.9995
+    },
+    {
+      "word": "got",
+      "start": 23.34,
+      "end": 23.6,
+      "probability": 0.9985
+    },
+    {
+      "word": "there",
+      "start": 23.6,
+      "end": 23.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "before",
+      "start": 23.86,
+      "end": 24.24,
+      "probability": 0.9951
+    },
+    {
+      "word": "I",
+      "start": 24.24,
+      "end": 24.46,
+      "probability": 0.9971
+    },
+    {
+      "word": "even",
+      "start": 24.46,
+      "end": 24.84,
+      "probability": 0.999
+    },
+    {
+      "word": "moved",
+      "start": 24.84,
+      "end": 25.26,
+      "probability": 0.9932
+    },
+    {
+      "word": "my",
+      "start": 25.26,
+      "end": 25.54,
+      "probability": 0.9995
+    },
+    {
+      "word": "hand.",
+      "start": 25.54,
+      "end": 25.84,
+      "probability": 0.9683
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "Only",
+      "start": 0.0,
+      "end": 0.28,
+      "probability": 0.8628
+    },
+    {
+      "word": "the",
+      "start": 0.28,
+      "end": 0.44,
+      "probability": 0.9951
+    },
+    {
+      "word": "tip",
+      "start": 0.44,
+      "end": 0.6,
+      "probability": 0.9971
+    },
+    {
+      "word": "of",
+      "start": 0.6,
+      "end": 0.76,
+      "probability": 0.9985
+    },
+    {
+      "word": "this",
+      "start": 0.76,
+      "end": 0.94,
+      "probability": 0.9858
+    },
+    {
+      "word": "paper",
+      "start": 0.94,
+      "end": 1.22,
+      "probability": 0.9995
+    },
+    {
+      "word": "towel",
+      "start": 1.22,
+      "end": 1.52,
+      "probability": 0.9946
+    },
+    {
+      "word": "is",
+      "start": 1.52,
+      "end": 1.74,
+      "probability": 0.9697
+    },
+    {
+      "word": "touching",
+      "start": 1.74,
+      "end": 1.98,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 1.98,
+      "end": 2.2,
+      "probability": 0.9976
+    },
+    {
+      "word": "water.",
+      "start": 2.2,
+      "end": 2.5,
+      "probability": 0.9995
+    },
+    {
+      "word": "I'm",
+      "start": 3.14,
+      "end": 3.36,
+      "probability": 0.9651
+    },
+    {
+      "word": "holding",
+      "start": 3.36,
+      "end": 3.54,
+      "probability": 0.9995
+    },
+    {
+      "word": "it",
+      "start": 3.54,
+      "end": 3.7,
+      "probability": 0.9961
+    },
+    {
+      "word": "still.",
+      "start": 3.7,
+      "end": 4.02,
+      "probability": 0.9971
+    },
+    {
+      "word": "So",
+      "start": 4.86,
+      "end": 5.04,
+      "probability": 0.9951
+    },
+    {
+      "word": "what's",
+      "start": 5.04,
+      "end": 5.46,
+      "probability": 0.9202
+    },
+    {
+      "word": "climbing",
+      "start": 5.46,
+      "end": 5.76,
+      "probability": 0.9976
+    },
+    {
+      "word": "up",
+      "start": 5.76,
+      "end": 6.0,
+      "probability": 0.9966
+    },
+    {
+      "word": "the",
+      "start": 6.0,
+      "end": 6.16,
+      "probability": 0.998
+    },
+    {
+      "word": "paper?",
+      "start": 6.16,
+      "end": 6.46,
+      "probability": 0.999
+    },
+    {
+      "word": "Look",
+      "start": 6.96,
+      "end": 7.14,
+      "probability": 0.9941
+    },
+    {
+      "word": "between",
+      "start": 7.14,
+      "end": 7.46,
+      "probability": 0.9956
+    },
+    {
+      "word": "the",
+      "start": 7.46,
+      "end": 7.64,
+      "probability": 0.9971
+    },
+    {
+      "word": "fibers.",
+      "start": 7.64,
+      "end": 7.98,
+      "probability": 0.9385
+    },
+    {
+      "word": "Water",
+      "start": 8.92,
+      "end": 9.04,
+      "probability": 0.9927
+    },
+    {
+      "word": "sticks",
+      "start": 9.04,
+      "end": 9.4,
+      "probability": 0.9946
+    },
+    {
+      "word": "to",
+      "start": 9.4,
+      "end": 9.64,
+      "probability": 0.999
+    },
+    {
+      "word": "those",
+      "start": 9.64,
+      "end": 9.86,
+      "probability": 0.9976
+    },
+    {
+      "word": "fibers.",
+      "start": 9.86,
+      "end": 10.26,
+      "probability": 0.9985
+    },
+    {
+      "word": "And",
+      "start": 10.92,
+      "end": 11.02,
+      "probability": 0.9946
+    },
+    {
+      "word": "water",
+      "start": 11.02,
+      "end": 11.3,
+      "probability": 0.9976
+    },
+    {
+      "word": "molecules",
+      "start": 11.3,
+      "end": 11.84,
+      "probability": 0.9976
+    },
+    {
+      "word": "stick",
+      "start": 11.84,
+      "end": 12.24,
+      "probability": 0.9951
+    },
+    {
+      "word": "to",
+      "start": 12.24,
+      "end": 12.42,
+      "probability": 0.9985
+    },
+    {
+      "word": "each",
+      "start": 12.42,
+      "end": 12.58,
+      "probability": 0.999
+    },
+    {
+      "word": "other.",
+      "start": 12.58,
+      "end": 12.84,
+      "probability": 0.9971
+    },
+    {
+      "word": "In",
+      "start": 13.42,
+      "end": 13.5,
+      "probability": 0.959
+    },
+    {
+      "word": "those",
+      "start": 13.5,
+      "end": 13.7,
+      "probability": 0.998
+    },
+    {
+      "word": "tiny",
+      "start": 13.7,
+      "end": 14.06,
+      "probability": 0.999
+    },
+    {
+      "word": "gaps,",
+      "start": 14.06,
+      "end": 14.46,
+      "probability": 0.9995
+    },
+    {
+      "word": "the",
+      "start": 14.58,
+      "end": 14.68,
+      "probability": 0.9976
+    },
+    {
+      "word": "pole",
+      "start": 14.68,
+      "end": 14.9,
+      "probability": 0.7856
+    },
+    {
+      "word": "can",
+      "start": 14.9,
+      "end": 15.1,
+      "probability": 0.998
+    },
+    {
+      "word": "draw",
+      "start": 15.1,
+      "end": 15.34,
+      "probability": 0.9985
+    },
+    {
+      "word": "water",
+      "start": 15.34,
+      "end": 15.64,
+      "probability": 0.9976
+    },
+    {
+      "word": "upwards,",
+      "start": 15.64,
+      "end": 16.08,
+      "probability": 0.9946
+    },
+    {
+      "word": "even",
+      "start": 16.74,
+      "end": 16.94,
+      "probability": 0.998
+    },
+    {
+      "word": "against",
+      "start": 16.94,
+      "end": 17.3,
+      "probability": 0.9995
+    },
+    {
+      "word": "gravity.",
+      "start": 17.3,
+      "end": 17.84,
+      "probability": 0.9985
+    },
+    {
+      "word": "That's",
+      "start": 18.54,
+      "end": 18.8,
+      "probability": 0.9934
+    },
+    {
+      "word": "called",
+      "start": 18.8,
+      "end": 19.02,
+      "probability": 0.9976
+    },
+    {
+      "word": "capillary",
+      "start": 19.02,
+      "end": 19.52,
+      "probability": 0.9739
+    },
+    {
+      "word": "action.",
+      "start": 19.52,
+      "end": 20.0,
+      "probability": 0.999
+    },
+    {
+      "word": "See",
+      "start": 20.64,
+      "end": 20.76,
+      "probability": 0.9966
+    },
+    {
+      "word": "that",
+      "start": 20.76,
+      "end": 20.94,
+      "probability": 0.9946
+    },
+    {
+      "word": "blue",
+      "start": 20.94,
+      "end": 21.16,
+      "probability": 0.999
+    },
+    {
+      "word": "patch",
+      "start": 21.16,
+      "end": 21.52,
+      "probability": 0.999
+    },
+    {
+      "word": "way",
+      "start": 21.52,
+      "end": 21.84,
+      "probability": 0.8472
+    },
+    {
+      "word": "up",
+      "start": 21.84,
+      "end": 22.04,
+      "probability": 0.999
+    },
+    {
+      "word": "here?",
+      "start": 22.04,
+      "end": 22.3,
+      "probability": 0.998
+    },
+    {
+      "word": "The",
+      "start": 22.9,
+      "end": 23.08,
+      "probability": 0.9956
+    },
+    {
+      "word": "water",
+      "start": 23.08,
+      "end": 23.34,
+      "probability": 0.9995
+    },
+    {
+      "word": "got",
+      "start": 23.34,
+      "end": 23.6,
+      "probability": 0.9985
+    },
+    {
+      "word": "there",
+      "start": 23.6,
+      "end": 23.86,
+      "probability": 0.9985
+    },
+    {
+      "word": "before",
+      "start": 23.86,
+      "end": 24.24,
+      "probability": 0.9951
+    },
+    {
+      "word": "I",
+      "start": 24.24,
+      "end": 24.46,
+      "probability": 0.9971
+    },
+    {
+      "word": "even",
+      "start": 24.46,
+      "end": 24.84,
+      "probability": 0.999
+    },
+    {
+      "word": "moved",
+      "start": 24.84,
+      "end": 25.26,
+      "probability": 0.9932
+    },
+    {
+      "word": "my",
+      "start": 25.26,
+      "end": 25.54,
+      "probability": 0.9995
+    },
+    {
+      "word": "hand.",
+      "start": 25.54,
+      "end": 25.84,
+      "probability": 0.9683
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 5.917975100000149,
+  "device": "cuda"
+}

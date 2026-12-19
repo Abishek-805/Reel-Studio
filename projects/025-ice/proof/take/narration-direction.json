@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Start with a playful challenge. Give the comparison space. End in a relaxed, matter-of-fact tone.",
+  "cues": [
+    {
+      "text": "Push an ice cube underwater. Let go.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "go"
+      ],
+      "purpose": "A fingertip submerges a clear bevelled cube. Ripples climb the nail. Release into a quick upward bounce.",
+      "visual_sync": "A fingertip submerges a clear bevelled cube. Ripples climb the nail. Release into a quick upward bounce.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Up it comes. But isn't ice just frozen water?",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "water"
+      ],
+      "purpose": "Hold the waterline across the cube. Move through one refracting corner into the liquid.",
+      "visual_sync": "Hold the waterline across the cube. Move through one refracting corner into the liquid.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

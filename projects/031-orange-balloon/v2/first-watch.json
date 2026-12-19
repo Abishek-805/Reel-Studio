@@ -1,0 +1,14 @@
+{
+  "script_hash": "158ef21e16e4b4dde743c18d5bfe1eba169fa9e72392953d0b202df6253eec36",
+  "alternate": "This orange peel can pop a balloon without even touching it!\n\nThe secret is hidden inside those tiny droplets.\n\nThey contain an oil called limonene, which weakens the balloon's rubber.\n\nAnd because the rubber is already stretched tight, even a tiny tear can make it burst.\n\nThe peel never touched the balloon. Its oil did all the work!\n",
+  "decision": "Replace ambiguous tear and show oil crossing the gap. Keep latex qualification.",
+  "answers": {
+    "opening": "Burst on the question with orange visible.",
+    "subject": "Blue latex balloon and orange peel.",
+    "flow": "Replay then trace one droplet to a stretched spot.",
+    "terms": "Introduce limonene as a chemical in the oil.",
+    "time": "Allow the complete thought to set shot lengths.",
+    "continuity": "Same peel orientation and gap throughout.",
+    "answer": "Oil contacts and weakens the stretched rubber."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "lines": [
+    "WHY IS IT",
+    "DANCING?"
+  ],
+  "reason": "Close-up Hero raisin mid-ascent wrapped in backlit CO2 bubbles inside sparkling soda (caption-free gap f450) paired with clear Curiosity hook.",
+  "frame": 450,
+  "focus": [
+    530,
+    800
+  ],
+  "scale": 1.05,
+  "instagram": {
+    "lines": [
+      "WHY IS IT",
+      "DANCING?"
+    ],
+    "frame": 650,
+    "focus": [
+      525,
+      860
+    ],
+    "scale": 1.0
+  },
+  "alternate": {
+    "lines": [
+      "RAISINS IN",
+      "SODA?!"
+    ],
+    "frame": 650,
+    "focus": [
+      525,
+      820
+    ],
+    "scale": 1.0
+  },
+  "vertical": {
+    "frame": 650,
+    "focus": [
+      525,
+      840
+    ],
+    "scale": 1.02,
+    "reason": "Full backlit crystal soda glass on warm oak tabletop beside sunlit window during caption-free beat f650 so raisin-plus-soda combination reads cleanly on mobile feeds and 1:1 profile grids."
+  },
+  "alternate_texts": [
+    "WHY IS IT DANCING?",
+    "RAISINS IN SODA?!",
+    "TINY BUBBLE ELEVATORS"
+  ],
+  "crop_note": "Verified 16:9 landscape crop on frame 450 (large hero raisin surrounded by bubbles inside glass), 9:16 vertical Reels/Shorts cover and 1:1 safe Instagram profile center crop on frame 650 without overlapping caption bars."
+}

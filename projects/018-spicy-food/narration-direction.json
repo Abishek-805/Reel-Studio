@@ -1,0 +1,118 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell one curious friend a kitchen science story in a warm, mature, confident American voice. State cold calmly, take a short beat, then ask why with genuine surprise on burn. Say capsaicin clearly. Build controlled urgency toward dangerously high temperatures. Lower your energy on twist, pause briefly, then reveal the answer clearly. Land heat alarm with warm satisfaction.",
+  "cues": [
+    {
+      "text": "This chilli is cold.",
+      "beat": "calm observation",
+      "emotion": "calm observation",
+      "purpose": "lift from ice",
+      "visual_sync": "lift from ice",
+      "emphasize": [
+        "cold"
+      ],
+      "pause_after": 0.2,
+      "rhythm": "calm observation",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "So why does it burn?",
+      "beat": "rising curiosity",
+      "emotion": "rising curiosity",
+      "purpose": "bite and brow lift",
+      "visual_sync": "bite and brow lift",
+      "emphasize": [
+        "burn"
+      ],
+      "pause_after": 0.25,
+      "rhythm": "rising curiosity",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "Inside it is a chemical called capsaicin.",
+      "beat": "quiet discovery, kap-SAY-sin",
+      "emotion": "quiet discovery, kap-SAY-sin",
+      "purpose": "enter mouth",
+      "visual_sync": "enter mouth",
+      "emphasize": [
+        "capsaicin"
+      ],
+      "pause_after": 0.18,
+      "rhythm": "quiet discovery, kap-SAY-sin",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "When you take a bite, it activates the same receptors that respond to dangerously high temperatures.",
+      "beat": "build controlled intensity",
+      "emotion": "build controlled intensity",
+      "purpose": "open channel then compare heat",
+      "visual_sync": "open channel then compare heat",
+      "emphasize": [
+        "dangerously high temperatures"
+      ],
+      "pause_after": 0.18,
+      "rhythm": "build controlled intensity",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "Your nerves send a warning straight to your brain.",
+      "beat": "urgent but clear",
+      "emotion": "urgent but clear",
+      "purpose": "trace sensory path",
+      "visual_sync": "trace sensory path",
+      "emphasize": [
+        "warning"
+      ],
+      "pause_after": 0.2,
+      "rhythm": "urgent but clear",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "But here's the twist.",
+      "beat": "slow for suspense",
+      "emotion": "slow for suspense",
+      "purpose": "return to kitchen",
+      "visual_sync": "return to kitchen",
+      "emphasize": [
+        "twist"
+      ],
+      "pause_after": 0.26,
+      "rhythm": "slow for suspense",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "The chilli hasn't heated up your mouth.",
+      "beat": "clear revelation",
+      "emotion": "clear revelation",
+      "purpose": "show unmelted ice beside pepper",
+      "visual_sync": "show unmelted ice beside pepper",
+      "emphasize": [
+        "hasn't"
+      ],
+      "pause_after": 0.16,
+      "rhythm": "clear revelation",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    },
+    {
+      "text": "A chemical has triggered your body's heat alarm!",
+      "beat": "warm satisfaction",
+      "emotion": "warm satisfaction",
+      "purpose": "match channel to reaction",
+      "visual_sync": "match channel to reaction",
+      "emphasize": [
+        "heat alarm"
+      ],
+      "pause_after": 0,
+      "rhythm": "warm satisfaction",
+      "pace": "natural",
+      "pause_note": "Intent only. Keep connected."
+    }
+  ]
+}

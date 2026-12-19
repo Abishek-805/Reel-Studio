@@ -1,0 +1,124 @@
+{
+  "video": "b78674162b03f50775a1e970334a6e76ae54dd9055c2f8a98e191793d40e6ace",
+  "board": "96b5b9dd071c25a3e3b6e63c9590c05db6eb25af801716ce4ad329edf5b26e30",
+  "status": "Owner inspection required",
+  "shots": [
+    {
+      "scene": "proof-1-drop-and-sink",
+      "states": [
+        "Fresh raisin enters above liquid meniscus while companion raisins pass inside the soda.",
+        "Hero raisin decelerates smoothly under fluid drag and settles gently onto the thick curved glass floor."
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "pose": "Fresh hero poised above meniscus while companions move inside glass",
+          "easeToNext": "quadratic drop",
+          "secondaryAction": "Free fizz streams rising"
+        },
+        {
+          "frame": 10,
+          "pose": "Meniscus contact splash ring and delicate backlit droplets",
+          "easeToNext": "viscous drag",
+          "secondaryAction": "Ripple expands across top"
+        },
+        {
+          "frame": 28,
+          "pose": "Mid-depth tumbling slow sink",
+          "easeToNext": "damped settle",
+          "secondaryAction": "Companion B tips downward"
+        },
+        {
+          "frame": 41,
+          "pose": "Settled gently on glass bottom",
+          "easeToNext": "macro hold",
+          "secondaryAction": "Tiny trace bubbles begin"
+        }
+      ],
+      "frames": [
+        "frame-0000.jpg",
+        "frame-0010.jpg",
+        "frame-0021.jpg",
+        "frame-0028.jpg",
+        "frame-0041.jpg"
+      ],
+      "change": 18.965,
+      "residualRatio": 0.438,
+      "flags": []
+    },
+    {
+      "scene": "proof-2-macro-nucleation",
+      "states": [
+        "Dark settled crevices on glass floor with bare surface folds.",
+        "Fold channels bloom with bright backlit carbon dioxide bubbles preparing asymmetric buoyancy wobble."
+      ],
+      "events": [
+        {
+          "frame": 45,
+          "pose": "Pinpoint crevice bubble nucleation starts inside deep mahogany valleys",
+          "easeToNext": "sublinear sqrt growth",
+          "secondaryAction": "Macro camera locks focus"
+        },
+        {
+          "frame": 68,
+          "pose": "Multi-fold bubble coat clearly visible in sharp window backlight",
+          "easeToNext": "growth + coalescence",
+          "secondaryAction": "Neighbor bubbles slide tangentially"
+        },
+        {
+          "frame": 91,
+          "pose": "Asymmetrical buoyant torque begins rocking hero raisin",
+          "easeToNext": "wobble onset",
+          "secondaryAction": "Companion C begins its rise"
+        }
+      ],
+      "frames": [
+        "frame-0042.jpg",
+        "frame-0045.jpg",
+        "frame-0067.jpg",
+        "frame-0068.jpg",
+        "frame-0091.jpg"
+      ],
+      "change": 7.86,
+      "residualRatio": 0.614,
+      "flags": []
+    },
+    {
+      "scene": "proof-3-wobble-and-ascent",
+      "states": [
+        "Tipping wobble fighting gravity on glass bottom.",
+        "Smooth buoyant ascent carrying attached bubbles high toward the liquid surface alongside asynchronous companions."
+      ],
+      "events": [
+        {
+          "frame": 98,
+          "pose": "Hero rocks noticeably side-to-side under unbalanced bubble torque",
+          "easeToNext": "smooth breakaway",
+          "secondaryAction": "Companion B rests near floor"
+        },
+        {
+          "frame": 115,
+          "pose": "Clean buoyant liftoff moving steadily upward with bubble jacket intact",
+          "easeToNext": "smooth ascent",
+          "secondaryAction": "Camera pulls back smoothly"
+        },
+        {
+          "frame": 149,
+          "pose": "Mid-upper glass climb with crystal meniscus visible overhead",
+          "easeToNext": "hold",
+          "secondaryAction": "Tabletop caustic and reflection glow"
+        }
+      ],
+      "frames": [
+        "frame-0092.jpg",
+        "frame-0098.jpg",
+        "frame-0115.jpg",
+        "frame-0121.jpg",
+        "frame-0149.jpg"
+      ],
+      "change": 17.584,
+      "residualRatio": 0.513,
+      "flags": []
+    }
+  ]
+}

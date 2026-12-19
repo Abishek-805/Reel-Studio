@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tap-wood",
+    "frame": 112,
+    "type": "soft_tap",
+    "volume": 0.42
+  },
+  {
+    "id": "ping-wood",
+    "frame": 120,
+    "type": "ripple_ping",
+    "volume": 0.32
+  },
+  {
+    "id": "tap-steel",
+    "frame": 152,
+    "type": "soft_tap",
+    "volume": 0.44
+  },
+  {
+    "id": "ping-match",
+    "frame": 165,
+    "type": "tooth_chime",
+    "volume": 0.36
+  },
+  {
+    "id": "whoosh-cut",
+    "frame": 196,
+    "type": "whoosh",
+    "volume": 0.34
+  },
+  {
+    "id": "tap-dual",
+    "frame": 234,
+    "type": "soft_tap",
+    "volume": 0.38
+  },
+  {
+    "id": "whoosh-metal",
+    "frame": 268,
+    "type": "whoosh",
+    "volume": 0.34
+  },
+  {
+    "id": "whoosh-wood",
+    "frame": 344,
+    "type": "whoosh",
+    "volume": 0.26
+  },
+  {
+    "id": "ping-cold",
+    "frame": 433,
+    "type": "ripple_ping",
+    "volume": 0.34
+  },
+  {
+    "id": "whoosh-flip",
+    "frame": 462,
+    "type": "whoosh",
+    "volume": 0.38
+  },
+  {
+    "id": "pop-reverse",
+    "frame": 541,
+    "type": "spark_pop",
+    "volume": 0.38
+  },
+  {
+    "id": "tap-hot",
+    "frame": 584,
+    "type": "soft_tap",
+    "volume": 0.38
+  }
+]

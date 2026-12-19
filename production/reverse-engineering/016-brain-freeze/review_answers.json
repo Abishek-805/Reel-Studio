@@ -1,0 +1,300 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-4.73",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_001.jpg: 2D vector cartoon boy in orange shirt inside striped ice-cream parlor lifting a pink ice-cream scoop to his open mouth, pausing briefly, then snapping brows inward, clamping lids shut, and flashing amber forehead lightning bolts.",
+        "Confirmed directly in video-engine/src/projects/016-brain-freeze-v2/Film.tsx: 100% deterministic Remotion TSX + SVG procedural shapes and radial gradients (tools misclassified smooth skin shading as ai_video 61%)."
+      ],
+      "description": "Boy in orange shirt inside an ice-cream shop watches a silver spoon holding a pink sprinkled scoop rise smoothly toward his mouth (00:00-01:03s), bites and retracts the empty spoon while chewing calmly (01:90-02:40s), then abruptly winces as eyebrows tilt sharply inward, eyes shut tight, mouth frowns downward, and amber forehead lightning bolts flash at upper-left hairline (03:16-04:70s).",
+      "narrative": {
+        "role": "hook",
+        "point": "Open with an immediate human cause-and-effect paradox: taking a single cold bite of ice cream unexpectedly makes your forehead hurt."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Stylized 2D vector boy in bright orange shirt inside ice-cream parlor lifting a spoon with pink sprinkle ice-cream scoop toward his smiling mouth.",
+        "video_prompt": "Boy tracks spoon toward open mouth, eats ice cream, pauses briefly, then winces painfully with flashing amber pain bolts on his forehead.",
+        "video_prompt_en": "Boy tracks spoon toward open mouth, eats ice cream, pauses briefly, then winces painfully with flashing amber pain bolts on his forehead.",
+        "motion_prompt": "Spoon enters mouth, pulls away empty; after calm swallow, eyebrows slam down, lids shut tight, amber temple glow and jagged bolts flash.",
+        "motion_prompt_en": "Spoon enters mouth, pulls away empty; after calm swallow, eyebrows slam down, lids shut tight, amber temple glow and jagged bolts flash."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Surprise turning to pain",
+        "intensity": "high",
+        "face": "Pupils follow spoon into open mouth, relaxes calmly as spoon leaves, then brows snap sharply down, eyelids squeeze shut, downturned mouth, forehead lights up with orange radial glow and bolts.",
+        "body": "Right hand brings spoon to mouth and pulls back down-left; mild head jolt on brain freeze strike.",
+        "arc": [
+          { "t": 0.0, "state": "Open cheerful gaze watching incoming pink ice-cream spoon" },
+          { "t": 1.0, "state": "Mouth open biting scoop off spoon" },
+          { "t": 2.4, "state": "Calm chewing pause before pain onset" },
+          { "t": 3.17, "state": "Peak wince: clamped lids, angled brows, frown mouth, forehead lightning flare" }
+        ],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    },
+    {
+      "id": "shot_002",
+      "time": "4.73-8.87",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_002.jpg: same procedural SVG Boy and spoon rig opening out of the wince back into wide curious eyes as spoon sits held at chest height during 'But the ice cream never touched your forehead.'",
+        "Tool misclassified low-change recovery hold as still_motion(75%); source code Film.tsx proves live Remotion JSX animation."
+      ],
+      "description": "Holds in the same ice-cream parlor as forehead bolts fade out (04:73-06:30s) and the boy's eyes open wide again, holding the intact pink ice-cream spoon down away from his mouth while looking puzzled toward the viewer/forehead ('But the ice cream never touched your forehead. So what happened?').",
+      "narrative": {
+        "role": "context",
+        "point": "Emphasize the spatial mismatch: the cold ice cream stays in the mouth while the pain registers on the forehead."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": 1,
+      "replication": {
+        "image_prompt": "Same 2D vector cartoon boy in orange shirt recovering from brain-freeze wince while holding full pink sprinkle scoop lower-left.",
+        "video_prompt": "Boy recovers from forehead pain squeeze back to wide open eyes glancing up and holding spoon away from face.",
+        "video_prompt_en": "Boy recovers from forehead pain squeeze back to wide open eyes glancing up and holding spoon away from face.",
+        "motion_prompt": "Forehead bolts fade, brows lift back, eyes open smoothly, spoon remains poised near chest.",
+        "motion_prompt_en": "Forehead bolts fade, brows lift back, eyes open smoothly, spoon remains poised near chest."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Curiosity / bewilderment",
+        "intensity": "mid",
+        "face": "Eyelids open from tight wince into wide almond curiosity as hairline glow disappears.",
+        "body": "Right hand holds pink scoop steady below chin level showing distance from forehead.",
+        "arc": [
+          { "t": 0.0, "state": "Finishing wince squeeze with forehead lightning active" },
+          { "t": 1.97, "state": "Eyes open wide, relaxed mouth, spoon held below mouth" }
+        ],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "8.87-12.27",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_003.jpg: clean procedural SVG cutaway inside an open mouth with uniform rounded rectangle tooth crowns, corrugated pink palate ridges, pink ice scoop touching roof of mouth, and expanding icy cyan ellipse rings."
+      ],
+      "description": "Inside-mouth cutaway framing an upper arch of white teeth and a ribbed pink hard palate. A pink ice-cream scoop rises onto the roof of the mouth and melts away into three concentric cyan-white cold ripple rings ('That icy bite chilled the roof of your mouth.').",
+      "narrative": {
+        "role": "info",
+        "point": "Locate the actual physical trigger inside the upper palate where extreme cold hits oral nerves."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector open-mouth cutaway looking up at arched white teeth and pink ribbed hard palate with glowing cyan cold rings where strawberry scoop touched.",
+        "video_prompt": "Pink scoop touches hard palate ribs and shrinks as expanding luminous blue cold rings pulse across roof of mouth.",
+        "video_prompt_en": "Pink scoop touches hard palate ribs and shrinks as expanding luminous blue cold rings pulse across roof of mouth.",
+        "motion_prompt": "Scoop ascends to palate, fades smaller, icy cyan ripple ovals expand outward on hard palate.",
+        "motion_prompt_en": "Scoop ascends to palate, fades smaller, icy cyan ripple ovals expand outward on hard palate."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "12.27-26.37",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_004.jpg: vector cyan-outlined human profile silhouette over deep blue radial grid containing coral brain folds and branching cranial nerve tracts illuminated in icy blue (mouth branch) vs amber-gold (forehead branch)."
+      ],
+      "description": "Medical cutaway side-profile head outlined in electric cyan over concentric dark-navy rings. An initial zoom highlights the glowing blue mouth branch sending pulses toward a bright relay node, which joins with the amber forehead branch feeding into the skull; finally amber sparks ignite both forehead temple and lightning flash ('Scientists think a nerve may explain the rest... That's called referred pain.').",
+      "narrative": {
+        "role": "proof",
+        "point": "Demonstrate shared trigeminal/palate nerve junction so a cold signal from the mouth registers visually as pain in the forehead."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector medical cutaway of human head side profile outlined in luminous cyan over deep navy radial gradient, showing dual branching cyan mouth and amber forehead nerves converging inside the brain.",
+        "video_prompt": "Blue palate impulse lights lower branch toward relay node, camera shifts to whole head as amber signal races up upper branch and flashes warning lightning on forehead.",
+        "video_prompt_en": "Blue palate impulse lights lower branch toward relay node, camera shifts to whole head as amber signal races up upper branch and flashes warning lightning on forehead.",
+        "motion_prompt": "Blue cold glow pulses at roof of mouth, signal travels up branching nerve into bright node and up amber forehead branch triggering forehead burst.",
+        "motion_prompt_en": "Blue cold glow pulses at roof of mouth, signal travels up branching nerve into bright node and up amber forehead branch triggering forehead burst."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "26.37-31.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_005.jpg: direct return to the exact SVG Boy character inside striped ice-cream parlor blinking, rubbing/reacting to brief second forehead lightning wince, and smiling straight at camera ('So your mouth gets cold, and your forehead gets the blame.')."
+      ],
+      "description": "Cuts back to the boy inside the same ice-cream shop. He blinks playfully while his left mouth cools/pulses, winces briefly again as a crisp amber bolt flashes at his forehead temple (29:10-29:33s), then recovers with wide smiling eyes to punch home 'So your mouth gets cold, and your forehead gets the blame.'",
+      "narrative": {
+        "role": "payoff",
+        "point": "Bring back the human boy to reinforce mouth-cold vs forehead-blame symmetry in one quick beat."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": 1,
+      "replication": {
+        "image_prompt": "Same 2D vector boy in orange shirt inside striped ice-cream parlor alternating calm smile and quick forehead lightning wince.",
+        "video_prompt": "Boy blinks softly, briefly winces with forehead temple bolt, and opens back into a friendly knowing smile.",
+        "video_prompt_en": "Boy blinks softly, briefly winces with forehead temple bolt, and opens back into a friendly knowing smile.",
+        "motion_prompt": "Quick blink, timed wince + forehead flash, recover back to open eyes and warm smile.",
+        "motion_prompt_en": "Quick blink, timed wince + forehead flash, recover back to open eyes and warm smile."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Amused recognition",
+        "intensity": "mid",
+        "face": "Natural blink, sharp brief squint wince synchronized with forehead flash, recovering into bright friendly open-eyed smile.",
+        "body": "Chest-up seated pose centered in parlor.",
+        "arc": [
+          { "t": 0.0, "state": "Calm friendly open-eyed smile with gentle blink" },
+          { "t": 2.73, "state": "Brief forehead wince and temple lightning flash" },
+          { "t": 3.8, "state": "Recovered wide-eyed smile" }
+        ],
+        "voice": "",
+        "key": false,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    },
+    {
+      "id": "shot_006",
+      "time": "31.43-37.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected shots/shot_006.jpg: procedural vector transparent cyan glass bowl on the exact striped parlor counter showing raw dough expanding smoothly into tall golden porous bread dough ('Next, what makes bread rise?') with end-screen Subscribe card."
+      ],
+      "description": "Next-episode continuity bridge on the same ice-cream shop counter: a clear vector glass bowl holding pale raw dough smoothly inflates upward into a tall golden airy loaf dome as the narration asks 'Next, what makes bread rise?' alongside the white UnknownEnergy Like/Subscribe/Bell card.",
+      "narrative": {
+        "role": "cta",
+        "point": "Prompt subscription and seamlessly tease the very next film (017 Bread Rising) on the same counter."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "2D vector transparent cyan-rimmed glass mixing bowl on parlor counter holding rising golden dough dome studded with bubbles below white Subscribe pill.",
+        "video_prompt": "Pale flat dough inflates rapidly into a tall golden domed loaf inside clear glass bowl as Subscribe engagement pill fades in.",
+        "video_prompt_en": "Pale flat dough inflates rapidly into a tall golden domed loaf inside clear glass bowl as Subscribe engagement pill fades in.",
+        "motion_prompt": "Dough inflates upward with tiny pore spots as white CTA card enters below.",
+        "motion_prompt_en": "Dough inflates upward with tiny pore spots as white CTA card enters below."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D vector canvas (1080x1920) stepping between chest-up parlor medium-closeups, open-mouth palatal cutaway, cyan head profile zoom, and counter teaser.",
+      "gear_guess": "Remotion 4.0 programmatic React/SVG engine (016-brain-freeze-v2/Film.tsx)."
+    },
+    "lighting": {
+      "lighting_overall": "Warm stylized radial face shading under parlor hanging bulbs contrasting luminous icy-blue cold rings and amber pain flashes on dark navy medical backgrounds."
+    },
+    "grade": {
+      "grade_overall": "Crisp playful edutainment palette: coral shirt + cherry stripes against deep marine navy and electric cyan anatomy lines."
+    },
+    "editing": {
+      "editing": "6-shot progression in 37.00s: Ice-cream bite & forehead jolt (0-4.7s) -> Never-touched-forehead bewilderment (4.7-8.9s) -> Mouth palate chilling (8.9-12.3s) -> Shared nerve wiring & referred pain (12.3-26.4s) -> Boy symmetry payoff (26.4-31.4s) -> Bread rising bridge + Subscribe CTA (31.4-37.0s)."
+    },
+    "format": {
+      "format": "Vertical 1080x1920 30fps Remotion vector edutainment Short with KineticCaptions pills and Engagement Subscribe card."
+    }
+  },
+  "story": {
+    "summary": "Explains brain freeze as referred pain: freezing cold hits nerves in the roof of the mouth that share wiring with forehead sensation, so your brain misattributes where it hurts.",
+    "hook": "0.0-4.7s opens with a relatable human reaction: boy eats one big spoonful of strawberry ice cream and immediately winces as lightning bolts strike his forehead before learning 'the ice cream never touched your forehead.'",
+    "highlights": [
+      "Original stylized Boy character (`Kid`) carries both the opening problem, physical ice-cream bite, forehead pain lightning, and ending visual symmetry without complex UI labels.",
+      "Spatial continuity counter teaser (31.4-37.0s): swaps out the boy cleanly on the exact same striped shop counter for the clear dough bowl bridging into episode 017 (Bread Rising)."
+    ]
+  },
+  "cast": {
+    "style": "Dimensional 2D SVG vector illustration matching UnknownEnergy house style: crisp rounded silhouettes without dark borders, multi-stop warm radial facial gradients, big expressive eyebrows/eyelashes, and luminous cyan anatomical line art on deep navy backdrops.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "Boy (Ice Cream Eater)",
+        "kind": "cartoon",
+        "look": "Same canonical round-headed young boy (~610px head width, dark curly pompadour puffs, coral orange sweater with cream collar, freckles, teal eyes) later reused in 020-chilli-codex.",
+        "role": "Primary human protagonist demonstrating cause (mouth cold) vs perceived symptom (forehead pain).",
+        "voice": "Off-screen Aiden narrator (~133 WPM with purposeful visual breathing pauses)",
+        "shots": [1, 2, 5]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Ice-cream parlor counter",
+        "when": "Hook, bewilderment, payoff & bread bridge",
+        "look": "Cream-and-red striped parlor awning, pendant lamps, pastel ice-cream cones on dark teal backdrop.",
+        "shots": [1, 2, 5, 6]
+      },
+      {
+        "id": "S2",
+        "where": "Oral palate & cranial nerve cutaway",
+        "when": "Mechanism explanation",
+        "look": "Macro hard-palate teeth arch transitioning to cyan-outlined side profile over dark radial navy grids.",
+        "shots": [3, 4]
+      }
+    ],
+    "props": [
+      {
+        "name": "Chrome spoon & strawberry sprinkle scoop",
+        "note": "Identical spoon arc geometry later adapted cleanly into 020-chilli-codex.",
+        "shots": [1, 2, 3]
+      },
+      {
+        "name": "Clear glass bowl with rising dough",
+        "note": "Bridge teaser leading directly into 017-bread-rising.",
+        "shots": [6]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      { "id": "sticker_01", "is_overlay": true, "what": "KineticCaptions dark pill overlay ('your forehead.')" },
+      { "id": "sticker_02", "is_overlay": false, "what": "Animated cyan nerve impulse node on anatomical diagram (part of base artwork)" },
+      { "id": "sticker_03", "is_overlay": true, "what": "KineticCaptions dark pill overlay during nerve explanation" },
+      { "id": "sticker_04", "is_overlay": true, "what": "KineticCaptions dark pill overlay ('gets the blame.')" },
+      { "id": "sticker_05", "is_overlay": true, "what": "KineticCaptions dark pill overlay ('what makes bread rise?')" },
+      { "id": "sticker_06", "is_overlay": true, "what": "UnknownEnergy Subscribe CTA white card button" }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

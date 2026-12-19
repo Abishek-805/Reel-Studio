@@ -1,0 +1,140 @@
+[
+  {
+    "beat": "hook-observation",
+    "startFrame": 0,
+    "endFrame": 53,
+    "accents": [
+      {
+        "word": "both",
+        "frame": 0
+      },
+      {
+        "word": "pineapple",
+        "frame": 37
+      }
+    ],
+    "measuredGap": 0.86,
+    "wpm": 138,
+    "action": "Hands pour runny fresh batch and release firm canned dome onto stoneware plates"
+  },
+  {
+    "beat": "hook-question",
+    "startFrame": 78,
+    "endFrame": 124,
+    "accents": [
+      {
+        "word": "only",
+        "frame": 95
+      },
+      {
+        "word": "jiggle",
+        "frame": 115
+      }
+    ],
+    "measuredGap": 0.56,
+    "wpm": 237,
+    "action": "Tight 3/4 view highlights trembling dome beside flat runny mixture"
+  },
+  {
+    "beat": "discovery",
+    "startFrame": 140,
+    "endFrame": 217,
+    "accents": [
+      {
+        "word": "hides",
+        "frame": 157
+      },
+      {
+        "word": "bromelain",
+        "frame": 198
+      }
+    ],
+    "measuredGap": 0.46,
+    "wpm": 165,
+    "action": "Camera moves onto cut pineapple section and dives through golden fibers to Bromelain"
+  },
+  {
+    "beat": "mechanism-normal",
+    "startFrame": 230,
+    "endFrame": 380,
+    "accents": [
+      {
+        "word": "network",
+        "frame": 342
+      },
+      {
+        "word": "traps",
+        "frame": 359
+      },
+      {
+        "word": "water",
+        "frame": 369
+      }
+    ],
+    "measuredGap": 0.44,
+    "wpm": 157,
+    "action": "Flexible gelatin strands cross-link around luminous water pockets"
+  },
+  {
+    "beat": "mechanism-cleavage",
+    "startFrame": 392,
+    "endFrame": 510,
+    "accents": [
+      {
+        "word": "but",
+        "frame": 392
+      },
+      {
+        "word": "cuts",
+        "frame": 421
+      },
+      {
+        "word": "runny",
+        "frame": 496
+      }
+    ],
+    "measuredGap": 0.42,
+    "wpm": 154,
+    "action": "Bromelain binds chain and cleaves on cuts; network collapses beside liquid compare"
+  },
+  {
+    "beat": "twist-canning",
+    "startFrame": 522,
+    "endFrame": 593,
+    "accents": [
+      {
+        "word": "canning",
+        "frame": 529
+      },
+      {
+        "word": "disables",
+        "frame": 559
+      }
+    ],
+    "measuredGap": 0.4,
+    "wpm": 154,
+    "action": "Steam-warmed canned pineapple transitions to relaxed unfolded enzyme as strand stays whole"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 604,
+    "endFrame": 726,
+    "accents": [
+      {
+        "word": "canned",
+        "frame": 625
+      },
+      {
+        "word": "wobbly",
+        "frame": 669
+      },
+      {
+        "word": "puddle",
+        "frame": 718
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 208,
+    "action": "Returned 3/4 view highlights wobbling Canned dome then Fresh puddle cleanly"
+  }
+]

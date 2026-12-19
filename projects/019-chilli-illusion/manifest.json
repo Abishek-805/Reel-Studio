@@ -1,0 +1,34 @@
+{
+  "project_id": "019",
+  "topic": "Why spicy food burns your mouth",
+  "status": "Scripting",
+  "portable": true,
+  "version": "v3",
+  "source_dir": "019-chilli-illusion/v3",
+  "fps": 30,
+  "duration_s": null,
+  "composition_id": "",
+  "script_hash": "988638104df65cf623f08da96454468942edc3b7abe7bab04acc4a943a40983a",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "",
+  "cache_key": "",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4"
+  ],
+  "artifact_paths": {
+    "mix": "",
+    "dry": "",
+    "captions": "",
+    "raw": "",
+    "video": "",
+    "cover": "",
+    "publishing": ""
+  },
+  "stage_status": {},
+  "warnings": [
+    "Owner visual review of proof/v3/proof.mp4 and listening selection of samples/A|B|C pending before full narration and production."
+  ]
+}

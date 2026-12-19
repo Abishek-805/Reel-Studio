@@ -1,0 +1,192 @@
+{
+  "audio": "projects\\017-bread-rising\\audio\\dry.wav",
+  "duration_s": 26.48,
+  "f0_p10_50_90_hz": [
+    93.6,
+    137.9,
+    192.8
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.74,
+      "intent": "curiosity",
+      "median_hz": 135.6,
+      "voiced_end_change_semitones": 10.7,
+      "gap_s": 0.56,
+      "accents": [
+        {
+          "word": "alive.",
+          "start": 2.18,
+          "hz": 131.7,
+          "relative_dB": -0.1
+        }
+      ],
+      "active_dBFS": -15.4
+    },
+    {
+      "start_s": 3.3,
+      "end_s": 8.04,
+      "intent": "discovery",
+      "median_hz": 142.9,
+      "voiced_end_change_semitones": 1.9,
+      "gap_s": 0.58,
+      "accents": [
+        {
+          "word": "yeast",
+          "start": 4.72,
+          "hz": 153.1,
+          "relative_dB": 0.2
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 8.62,
+      "end_s": 12.04,
+      "intent": "suspense",
+      "median_hz": 142.9,
+      "voiced_end_change_semitones": 7.7,
+      "gap_s": 0.62,
+      "accents": [
+        {
+          "word": "trapped",
+          "start": 9.5,
+          "hz": 155.3,
+          "relative_dB": -0.2
+        }
+      ],
+      "active_dBFS": -16.5
+    },
+    {
+      "start_s": 12.66,
+      "end_s": 14.9,
+      "intent": "wonder",
+      "median_hz": 149.5,
+      "voiced_end_change_semitones": 1.6,
+      "gap_s": 0.78,
+      "accents": [
+        {
+          "word": "grow,",
+          "start": 13.36,
+          "hz": 121.2,
+          "relative_dB": 1.9
+        }
+      ],
+      "active_dBFS": -14.3
+    },
+    {
+      "start_s": 15.68,
+      "end_s": 18.0,
+      "intent": "calm",
+      "median_hz": 130.6,
+      "voiced_end_change_semitones": 0.8,
+      "gap_s": 0.62,
+      "accents": [
+        {
+          "word": "sets.",
+          "start": 17.5,
+          "hz": 100.3,
+          "relative_dB": -5.5
+        }
+      ],
+      "active_dBFS": -15.7
+    },
+    {
+      "start_s": 18.62,
+      "end_s": 23.06,
+      "intent": "resolution",
+      "median_hz": 137.9,
+      "voiced_end_change_semitones": 4.3,
+      "gap_s": 0.8,
+      "accents": [
+        {
+          "word": "holes",
+          "start": 18.84,
+          "hz": 120.8,
+          "relative_dB": -2.0
+        }
+      ],
+      "active_dBFS": -15.3
+    },
+    {
+      "start_s": 23.86,
+      "end_s": 26.24,
+      "intent": "invitation",
+      "median_hz": 145.5,
+      "voiced_end_change_semitones": 7.5,
+      "gap_s": null,
+      "accents": [],
+      "active_dBFS": -15.3
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.74,
+      "observed": "Gap 0.56s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 3.3,
+      "end_s": 8.04,
+      "observed": "Gap 0.58s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 8.62,
+      "end_s": 12.04,
+      "observed": "Gap 0.62s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 12.66,
+      "end_s": 14.9,
+      "observed": "Gap 0.78s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 15.68,
+      "end_s": 18.0,
+      "observed": "Gap 0.62s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 18.62,
+      "end_s": 23.06,
+      "observed": "Gap 0.8s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

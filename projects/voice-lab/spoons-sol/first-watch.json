@@ -1,0 +1,14 @@
+{
+  "script_hash": "39ad8fdd358ba530b66e721edcc30de0612d2b5e83ce486db697046e44340d6b",
+  "answers": {
+    "opening": "Two familiar spoons create a concrete surprise in the first sentence.",
+    "subject": "A metal spoon feels colder than a wooden spoon at room temperature.",
+    "flow": "Touch, same-temperature twist, heat transfer, skin sensation, answer.",
+    "terms": "Heat means energy moving from the warmer hand toward the cooler spoon.",
+    "time": "About eighty spoken words should fit a short natural read.",
+    "continuity": "The answer directly resolves the opening touch comparison.",
+    "answer": "Metal carries warmth away from skin faster than wood does."
+  },
+  "alternate": "These two spoons sat in the same room all day. Touch the wooden one. Now touch the metal one. Why does the metal feel colder? A thermometer could show the same temperature for both. But your hand is warmer than either spoon. Heat flows out of your skin when you touch them. Metal carries that heat away quickly. Wood slows the flow, so your skin stays warmer. Your fingers feel that faster cooling, and call the metal cold.",
+  "decision": "Audition the action-led first draft; retain the thermometer-led alternate as a complete comparison."
+}

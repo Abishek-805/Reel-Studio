@@ -1,0 +1,83 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Speak up clearly with crisp vocal energy and natural pacing. Spark amazement on the opening line, keep tiny droplets and limonene bright and clear, build steady tension on stretched tight, and smile as you land the final reveal.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "bright amazement",
+      "text": "This orange peel can pop a balloon without even touching it!",
+      "emphasize": [
+        "orange",
+        "peel",
+        "pop",
+        "touching"
+      ],
+      "pause_after": 0,
+      "start_s": 0.0,
+      "end_s": 4.1
+    },
+    {
+      "beat": "clue",
+      "emotion": "intrigued reveal",
+      "text": "The secret is hidden inside those tiny droplets.",
+      "emphasize": [
+        "secret",
+        "droplets"
+      ],
+      "pause_after": 0,
+      "start_s": 4.56,
+      "end_s": 7.28
+    },
+    {
+      "beat": "mechanism",
+      "emotion": "clear discovery",
+      "text": "They contain an oil called limonene, which weakens the balloon's rubber.",
+      "emphasize": [
+        "limonene",
+        "weakens",
+        "rubber"
+      ],
+      "pause_after": 0,
+      "start_s": 8.0,
+      "end_s": 12.4
+    },
+    {
+      "beat": "tension",
+      "emotion": "rising anticipation",
+      "text": "And because the rubber is already stretched tight, even a tiny tear can make it burst.",
+      "emphasize": [
+        "stretched",
+        "tight",
+        "tear",
+        "burst"
+      ],
+      "pause_after": 0,
+      "start_s": 13.1,
+      "end_s": 17.68
+    },
+    {
+      "beat": "payoff-setup",
+      "emotion": "grounded proof",
+      "text": "The peel never touched the balloon.",
+      "emphasize": [
+        "never",
+        "touched"
+      ],
+      "pause_after": 0,
+      "start_s": 18.5,
+      "end_s": 20.3
+    },
+    {
+      "beat": "payoff-land",
+      "emotion": "warm playful confidence",
+      "text": "Its oil did all the work!",
+      "emphasize": [
+        "oil",
+        "work"
+      ],
+      "pause_after": 0,
+      "start_s": 20.88,
+      "end_s": 22.28
+    }
+  ]
+}

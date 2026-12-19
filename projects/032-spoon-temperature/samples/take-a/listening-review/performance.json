@@ -1,0 +1,127 @@
+{
+  "audio": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\projects\\032-spoon-temperature\\samples\\take-a\\audio\\dry.wav",
+  "duration_s": 15.36,
+  "f0_p10_50_90_hz": [
+    103.9,
+    148.1,
+    213.3
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.86,
+      "intent": "confident curiosity",
+      "median_hz": 133.3,
+      "voiced_end_change_semitones": 2.0,
+      "gap_s": 0.36,
+      "accents": [
+        {
+          "word": "isn't",
+          "start": 1.02,
+          "hz": 173.0,
+          "relative_dB": 0.7
+        },
+        {
+          "word": "colder",
+          "start": 1.92,
+          "hz": 131.1,
+          "relative_dB": -3.3
+        }
+      ],
+      "active_dBFS": -14.9
+    },
+    {
+      "start_s": 3.22,
+      "end_s": 5.94,
+      "intent": "clear friendly teaching",
+      "median_hz": 141.0,
+      "voiced_end_change_semitones": -2.8,
+      "gap_s": 0.86,
+      "accents": [
+        {
+          "word": "can't",
+          "start": 3.6,
+          "hz": 172.0,
+          "relative_dB": -0.0
+        },
+        {
+          "word": "directly.",
+          "start": 5.38,
+          "hz": 113.5,
+          "relative_dB": -5.1
+        }
+      ],
+      "active_dBFS": -15.6
+    },
+    {
+      "start_s": 6.8,
+      "end_s": 10.7,
+      "intent": "illuminating discovery",
+      "median_hz": 149.5,
+      "voiced_end_change_semitones": 0.9,
+      "gap_s": 0.7,
+      "accents": [
+        {
+          "word": "fast",
+          "start": 9.04,
+          "hz": 146.1,
+          "relative_dB": -4.1
+        },
+        {
+          "word": "leaves",
+          "start": 9.78,
+          "hz": 139.1,
+          "relative_dB": -2.7
+        }
+      ],
+      "active_dBFS": -14.9
+    },
+    {
+      "start_s": 11.4,
+      "end_s": 15.16,
+      "intent": "crisp lively contrast",
+      "median_hz": 175.8,
+      "voiced_end_change_semitones": 1.3,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "fast,",
+          "start": 12.76,
+          "hz": 126.0,
+          "relative_dB": -5.4
+        },
+        {
+          "word": "cools",
+          "start": 14.12,
+          "hz": 183.9,
+          "relative_dB": 3.3
+        }
+      ],
+      "active_dBFS": -15.0
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 3.22,
+      "end_s": 5.94,
+      "observed": "Gap 0.86s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "audio": "projects\\016-brain-freeze\\audio\\dry.wav",
+  "duration_s": 27.52,
+  "f0_p10_50_90_hz": [
+    92.5,
+    129.0,
+    205.7
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 3.02,
+      "intent": "curious",
+      "median_hz": 123.1,
+      "voiced_end_change_semitones": 1.4,
+      "gap_s": 0.38,
+      "accents": [
+        {
+          "word": "forehead",
+          "start": 2.3,
+          "hz": 120.3,
+          "relative_dB": -0.5
+        }
+      ],
+      "active_dBFS": -15.3
+    },
+    {
+      "start_s": 3.4,
+      "end_s": 7.02,
+      "intent": "curious",
+      "median_hz": 148.1,
+      "voiced_end_change_semitones": 0.6,
+      "gap_s": 0.84,
+      "accents": [
+        {
+          "word": "cold",
+          "start": 3.5,
+          "hz": 225.4,
+          "relative_dB": 5.3
+        }
+      ],
+      "active_dBFS": -14.9
+    },
+    {
+      "start_s": 7.86,
+      "end_s": 9.68,
+      "intent": "curious",
+      "median_hz": 125.5,
+      "voiced_end_change_semitones": -2.4,
+      "gap_s": 0.54,
+      "accents": [
+        {
+          "word": "think",
+          "start": 8.9,
+          "hz": 121.2,
+          "relative_dB": -3.6
+        }
+      ],
+      "active_dBFS": -15.4
+    },
+    {
+      "start_s": 10.22,
+      "end_s": 16.14,
+      "intent": "curious",
+      "median_hz": 128.0,
+      "voiced_end_change_semitones": -3.4,
+      "gap_s": 0.7,
+      "accents": [
+        {
+          "word": "branch",
+          "start": 13.42,
+          "hz": 173.9,
+          "relative_dB": 3.5
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 16.84,
+      "end_s": 19.26,
+      "intent": "curious",
+      "median_hz": 143.5,
+      "voiced_end_change_semitones": -6.4,
+      "gap_s": 0.42,
+      "accents": [
+        {
+          "word": "pain",
+          "start": 18.22,
+          "hz": 166.7,
+          "relative_dB": 0.2
+        }
+      ],
+      "active_dBFS": -13.8
+    },
+    {
+      "start_s": 19.68,
+      "end_s": 21.12,
+      "intent": "curious",
+      "median_hz": 120.3,
+      "voiced_end_change_semitones": -1.9,
+      "gap_s": 0.44,
+      "accents": [
+        {
+          "word": "referred",
+          "start": 20.3,
+          "hz": 115.9,
+          "relative_dB": 0.2
+        }
+      ],
+      "active_dBFS": -16.4
+    },
+    {
+      "start_s": 21.56,
+      "end_s": 24.66,
+      "intent": "curious",
+      "median_hz": 132.2,
+      "voiced_end_change_semitones": 2.0,
+      "gap_s": 0.68,
+      "accents": [
+        {
+          "word": "ache",
+          "start": 23.84,
+          "hz": 141.6,
+          "relative_dB": -3.2
+        }
+      ],
+      "active_dBFS": -15.3
+    },
+    {
+      "start_s": 25.34,
+      "end_s": 27.3,
+      "intent": "curious",
+      "median_hz": 129.0,
+      "voiced_end_change_semitones": -0.7,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "bread",
+          "start": 26.62,
+          "hz": 129.0,
+          "relative_dB": 0.6
+        }
+      ],
+      "active_dBFS": -15.1
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 3.4,
+      "end_s": 7.02,
+      "observed": "Gap 0.84s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 10.22,
+      "end_s": 16.14,
+      "observed": "Gap 0.7s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 16.84,
+      "end_s": 19.26,
+      "observed": "Three or more descending tails",
+      "desired": "Varied phrasing",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Review the previous three passages together"
+    },
+    {
+      "start_s": 19.68,
+      "end_s": 21.12,
+      "observed": "Three or more descending tails",
+      "desired": "Varied phrasing",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Review the previous three passages together"
+    },
+    {
+      "start_s": 21.56,
+      "end_s": 24.66,
+      "observed": "Gap 0.68s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

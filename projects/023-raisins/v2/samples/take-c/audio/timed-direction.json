@@ -1,0 +1,128 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 84,
+    "accents": [
+      {
+        "word": "dancing",
+        "frame": 65
+      }
+    ],
+    "measuredGap": 0.78,
+    "wpm": 171,
+    "action": "fresh raisin splash past ascending raisin"
+  },
+  {
+    "beat": "expected",
+    "startFrame": 107,
+    "endFrame": 157,
+    "accents": [
+      {
+        "word": "sink",
+        "frame": 143
+      }
+    ],
+    "measuredGap": 0.52,
+    "wpm": 146,
+    "action": "raisin drifting slowly to bottom"
+  },
+  {
+    "beat": "turn",
+    "startFrame": 172,
+    "endFrame": 230,
+    "accents": [
+      {
+        "word": "watch",
+        "frame": 186
+      },
+      {
+        "word": "next",
+        "frame": 209
+      }
+    ],
+    "measuredGap": 0.66,
+    "wpm": 158,
+    "action": "macro lens settles on deep raisin creases"
+  },
+  {
+    "beat": "mechanism",
+    "startFrame": 249,
+    "endFrame": 457,
+    "accents": [
+      {
+        "word": "carbon",
+        "frame": 253
+      },
+      {
+        "word": "dioxide",
+        "frame": 265
+      },
+      {
+        "word": "lifting",
+        "frame": 383
+      },
+      {
+        "word": "life",
+        "frame": 430
+      },
+      {
+        "word": "jackets",
+        "frame": 445
+      }
+    ],
+    "measuredGap": 0.64,
+    "wpm": 130,
+    "action": "crevice bubbles swell, wobble, and carry raisin upward"
+  },
+  {
+    "beat": "twist",
+    "startFrame": 476,
+    "endFrame": 596,
+    "accents": [
+      {
+        "word": "escape",
+        "frame": 526
+      },
+      {
+        "word": "sink",
+        "frame": 572
+      }
+    ],
+    "measuredGap": 0.86,
+    "wpm": 165,
+    "action": "surface bubbles detach sequentially and raisin turns"
+  },
+  {
+    "beat": "repeat",
+    "startFrame": 622,
+    "endFrame": 668,
+    "accents": [
+      {
+        "word": "repeats",
+        "frame": 652
+      }
+    ],
+    "measuredGap": 0.74,
+    "wpm": 156,
+    "action": "full glass reveal showing asynchronous cycles"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 690,
+    "endFrame": 824,
+    "accents": [
+      {
+        "word": "underwater",
+        "frame": 787
+      },
+      {
+        "word": "elevator",
+        "frame": 805
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 162,
+    "action": "warm backlit crystal glass circulating smoothly"
+  }
+]

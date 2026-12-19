@@ -1,0 +1,30 @@
+{
+  "project": "031-orange-balloon-proof",
+  "fps": 30,
+  "frames": 144,
+  "scenes": [
+    {
+      "sceneId": "proof-01-peel-spray",
+      "startFrame": 0,
+      "endFrame": 55,
+      "before": "Orange peel flexes at rest spacing 0.495u from stretched cobalt balloon",
+      "after": "Fine golden limonene droplets travel cleanly across air onto upper-left balloon wall",
+      "keys": [
+        { "frame": 14, "event": "Peel squeeze releases first fine mist droplets" },
+        { "frame": 44, "event": "Droplets strike and soften localized balloon cheek" }
+      ]
+    },
+    {
+      "sceneId": "proof-02-burst-retract",
+      "startFrame": 55,
+      "endFrame": 144,
+      "before": "Solvent-weakened taut cobalt membrane under surface tension",
+      "after": "Elastic rubber tears open into fluttering petals & retracted latex scraps settling cleanly on wood",
+      "keys": [
+        { "frame": 56, "event": "Rapid star tear opens on upper-left cheek without fire or flash" },
+        { "frame": 66, "event": "Torn latex petals retract & tumble through air" },
+        { "frame": 120, "event": "Retracted scraps settled quietly on tabletop beside intact touch-free peel" }
+      ]
+    }
+  ]
+}

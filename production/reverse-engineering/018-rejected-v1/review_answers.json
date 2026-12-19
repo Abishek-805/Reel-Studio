@@ -1,0 +1,244 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.90",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 018-rejected-v1 shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: projects/018-spicy-food/board-v2/index.html."
+      ],
+      "description": "Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes.",
+      "narrative": {
+        "role": "hook",
+        "point": "Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 018-rejected-v1: Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes.",
+        "video_prompt": "Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes.",
+        "video_prompt_en": "Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes.",
+        "motion_prompt": "Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes.",
+        "motion_prompt_en": "Pinched disembodied fingertips lift condensation-beaded red chilli off blue ice cubes."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "1.90-4.20",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 018-rejected-v1 shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: projects/018-spicy-food/board-v2/index.html."
+      ],
+      "description": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation.",
+      "narrative": {
+        "role": "context",
+        "point": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 018-rejected-v1: Profile figure opens jaw toward hovering pepper without connected arm/hand articulation.",
+        "video_prompt": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation.",
+        "video_prompt_en": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation.",
+        "motion_prompt": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation.",
+        "motion_prompt_en": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Neutral profile",
+        "intensity": "low",
+        "face": "Profile figure opens jaw toward hovering pepper without connected arm/hand articulation.",
+        "body": "Character visible in scene.",
+        "arc": [],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    },
+    {
+      "id": "shot_003",
+      "time": "4.20-9.80",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 018-rejected-v1 shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: projects/018-spicy-food/board-v2/index.html."
+      ],
+      "description": "Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT.",
+      "narrative": {
+        "role": "info",
+        "point": "Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 018-rejected-v1: Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT.",
+        "video_prompt": "Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT.",
+        "video_prompt_en": "Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT.",
+        "motion_prompt": "Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT.",
+        "motion_prompt_en": "Canvas bilayer diagram renders zig-zag polymer membrane and static yellow text CAPSAICIN / TRPV1 / SAME SENSOR \u00b7 HEAT."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "9.80-13.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 018-rejected-v1 shot_004: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: projects/018-spicy-food/board-v2/index.html."
+      ],
+      "description": "Stylized nerve spline traces glow dot toward tiny schematic brain.",
+      "narrative": {
+        "role": "info",
+        "point": "Stylized nerve spline traces glow dot toward tiny schematic brain."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 018-rejected-v1: Stylized nerve spline traces glow dot toward tiny schematic brain.",
+        "video_prompt": "Stylized nerve spline traces glow dot toward tiny schematic brain.",
+        "video_prompt_en": "Stylized nerve spline traces glow dot toward tiny schematic brain.",
+        "motion_prompt": "Stylized nerve spline traces glow dot toward tiny schematic brain.",
+        "motion_prompt_en": "Stylized nerve spline traces glow dot toward tiny schematic brain."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "13.00-17.20",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 018-rejected-v1 shot_005: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: projects/018-spicy-food/board-v2/index.html."
+      ],
+      "description": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 018-rejected-v1: Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening.",
+        "video_prompt": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening.",
+        "video_prompt_en": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening.",
+        "motion_prompt": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening.",
+        "motion_prompt_en": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Mild mild exclamation",
+        "intensity": "low",
+        "face": "Profile face stares flatly while jagged bitten pepper sits over ice cubes; slight mouth opening.",
+        "body": "Character visible in scene.",
+        "arc": [],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (projects/018-spicy-food/board-v2/index.html)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Rejected early HTML5 Canvas visual study exploring cold chilled chilli bite, TRPV1 binding, and trigeminal signal."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Rejected early HTML5 Canvas visual study exploring cold chilled chilli bite, TRPV1 binding, and trigeminal signal.",
+    "hook": "0.0-1.9s places glossy red chilli atop glass ice cubes on a kitchen table while pinched fingers lift it.",
+    "highlights": [
+      "Rejected benchmark weaknesses captured visually: disembodied finger tips holding jagged bitten pepper, stiff profile face with zero brow/cheek acting, zig-zag bilayer membrane, and flat textbook caps captions."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "Boy / Figure",
+        "kind": "cartoon",
+        "look": "Illustrated character where present.",
+        "role": "Subject",
+        "voice": "Aiden VO",
+        "shots": [
+          2,
+          5
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Dark Canvas 2D kitchen & schematic membrane",
+        "when": "Rejected proof",
+        "look": "540x960 Canvas 2D flat fills with hard angular face profile and zig-zag receptor membrane.",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Jagged bitten pepper & ice cubes",
+        "note": "Held by unattached disembodied thumb/finger ovals in shot 1.",
+        "shots": [
+          1,
+          2,
+          5
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [],
+    "text": [],
+    "missed": []
+  }
+}

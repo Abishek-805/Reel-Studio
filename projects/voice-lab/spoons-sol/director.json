@@ -1,0 +1,44 @@
+{
+  "hooks": [
+    {
+      "line": "Touch a metal spoon, then a wooden one. Why does metal feel colder?",
+      "technique": "hands-on contrast",
+      "accuracy": "Both can be at room temperature.",
+      "firstThreeSeconds": "Two spoon touches and an immediate cold reaction.",
+      "curiosity": "Same room, different feeling.",
+      "delivery": "Curious and quick, with a clear question.",
+      "payoff": "Heat leaves the hand faster through metal."
+    },
+    {
+      "line": "These two spoons are the same temperature. Why does one feel colder?",
+      "technique": "counterintuitive fact",
+      "accuracy": "True after both spoons equilibrate in the same room.",
+      "firstThreeSeconds": "State the shared temperature before the apparent contradiction.",
+      "curiosity": "Feeling seems to disagree with temperature.",
+      "delivery": "Let the contradiction land before the question.",
+      "payoff": "Touch senses the hand cooling, not just spoon temperature."
+    },
+    {
+      "line": "Your hand gives heat to a spoon. Which spoon takes it faster?",
+      "technique": "prediction question",
+      "accuracy": "For a warmer hand, metal transfers heat faster.",
+      "firstThreeSeconds": "Invite a guess about metal versus wood.",
+      "curiosity": "A transfer rate explains the surprise.",
+      "delivery": "Playful challenge.",
+      "payoff": "Metal carries warmth away faster."
+    }
+  ],
+  "selected": 1,
+  "reason": "The touch action is immediate and the question works without images.",
+  "secondaryBeat": "Both spoons may be exactly the same room temperature.",
+  "reveal": "The metal spoon carries heat away from the hand faster, so the skin cools faster.",
+  "listening": {
+    "identity": "",
+    "writing": "",
+    "delivery": "",
+    "pronunciation": "",
+    "ownerDecision": "",
+    "approved": false,
+    "drySHA256": ""
+  }
+}

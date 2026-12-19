@@ -1,0 +1,100 @@
+[
+  {
+    "action": "A fingertip submerges a clear bevelled cube. Ripples climb the nail. Release into a quick upward bounce.",
+    "accentFrame": 76,
+    "accentWord": "go",
+    "alignedFrames": [
+      0,
+      102
+    ],
+    "words": [
+      0,
+      7
+    ],
+    "sound": "soft splash."
+  },
+  {
+    "action": "Hold the waterline across the cube. Move through one refracting corner into the liquid.",
+    "accentFrame": 191,
+    "accentWord": "water",
+    "alignedFrames": [
+      102,
+      221
+    ],
+    "words": [
+      7,
+      16
+    ],
+    "sound": "glassy tick."
+  },
+  {
+    "action": "Track one highlighted molecule in a crowded field. Its neighbours continually trade places.",
+    "accentFrame": 331,
+    "accentWord": "move",
+    "alignedFrames": [
+      221,
+      391
+    ],
+    "words": [
+      16,
+      27
+    ],
+    "sound": "soft shuffle."
+  },
+  {
+    "action": "Advance a freezing front from left to right. The same molecules turn and settle around open rings.",
+    "accentFrame": 552,
+    "accentWord": "space",
+    "alignedFrames": [
+      391,
+      588
+    ],
+    "words": [
+      27,
+      41
+    ],
+    "sound": "three light clicks."
+  },
+  {
+    "action": "Isolate six markers before and after in a schematic. Keep each colour and size fixed. Expand the outline.",
+    "accentFrame": 595,
+    "accentWord": "same",
+    "alignedFrames": [
+      588,
+      697
+    ],
+    "words": [
+      41,
+      51
+    ],
+    "sound": "soft stretch."
+  },
+  {
+    "action": "Pull back from the open structure to the clear submerged cube. Show the water displaced by its full volume.",
+    "accentFrame": 728,
+    "accentWord": "less",
+    "alignedFrames": [
+      697,
+      807
+    ],
+    "words": [
+      51,
+      61
+    ],
+    "sound": "low swell."
+  },
+  {
+    "action": "Replay the release from below the surface. Let the cube bob once and float mostly submerged.",
+    "accentFrame": 940,
+    "accentWord": "top",
+    "alignedFrames": [
+      807,
+      984
+    ],
+    "words": [
+      61,
+      75
+    ],
+    "sound": "return splash."
+  }
+]

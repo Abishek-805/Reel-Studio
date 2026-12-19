@@ -1,0 +1,438 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.53",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Glossy pink stick of gum lands on a dark candy-shop bench.",
+      "narrative": {
+        "role": "hook",
+        "point": "Glossy pink stick of gum lands on a dark candy-shop bench."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Glossy pink stick of gum lands on a dark candy-shop bench.",
+        "video_prompt": "Glossy pink stick of gum lands on a dark candy-shop bench.",
+        "video_prompt_en": "Glossy pink stick of gum lands on a dark candy-shop bench.",
+        "motion_prompt": "Glossy pink stick of gum lands on a dark candy-shop bench.",
+        "motion_prompt_en": "Glossy pink stick of gum lands on a dark candy-shop bench."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "1.53-1.90",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Upper and lower molars clamp onto speckled sugary gum.",
+      "narrative": {
+        "role": "info",
+        "point": "Upper and lower molars clamp onto speckled sugary gum."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Upper and lower molars clamp onto speckled sugary gum.",
+        "video_prompt": "Upper and lower molars clamp onto speckled sugary gum.",
+        "video_prompt_en": "Upper and lower molars clamp onto speckled sugary gum.",
+        "motion_prompt": "Upper and lower molars clamp onto speckled sugary gum.",
+        "motion_prompt_en": "Upper and lower molars clamp onto speckled sugary gum."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "1.90-2.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Molar compression flattens the chewy pink pad.",
+      "narrative": {
+        "role": "info",
+        "point": "Molar compression flattens the chewy pink pad."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Molar compression flattens the chewy pink pad.",
+        "video_prompt": "Molar compression flattens the chewy pink pad.",
+        "video_prompt_en": "Molar compression flattens the chewy pink pad.",
+        "motion_prompt": "Molar compression flattens the chewy pink pad.",
+        "motion_prompt_en": "Molar compression flattens the chewy pink pad."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "2.43-4.07",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_004: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Chewing cycles between molars release golden flavor sparkles.",
+      "narrative": {
+        "role": "info",
+        "point": "Chewing cycles between molars release golden flavor sparkles."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Chewing cycles between molars release golden flavor sparkles.",
+        "video_prompt": "Chewing cycles between molars release golden flavor sparkles.",
+        "video_prompt_en": "Chewing cycles between molars release golden flavor sparkles.",
+        "motion_prompt": "Chewing cycles between molars release golden flavor sparkles.",
+        "motion_prompt_en": "Chewing cycles between molars release golden flavor sparkles."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_005",
+      "time": "4.07-14.03",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_005: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put.",
+      "narrative": {
+        "role": "proof",
+        "point": "Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put.",
+        "video_prompt": "Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put.",
+        "video_prompt_en": "Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put.",
+        "motion_prompt": "Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put.",
+        "motion_prompt_en": "Macro slab exposes golden sugar blocks dissolving outward into teal saliva while wavy polymers stay put."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_006",
+      "time": "14.03-25.80",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_006: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Isolated translucent gum base ribbon stretches laterally and snaps back cleanly.",
+      "narrative": {
+        "role": "info",
+        "point": "Isolated translucent gum base ribbon stretches laterally and snaps back cleanly."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Isolated translucent gum base ribbon stretches laterally and snaps back cleanly.",
+        "video_prompt": "Isolated translucent gum base ribbon stretches laterally and snaps back cleanly.",
+        "video_prompt_en": "Isolated translucent gum base ribbon stretches laterally and snaps back cleanly.",
+        "motion_prompt": "Isolated translucent gum base ribbon stretches laterally and snaps back cleanly.",
+        "motion_prompt_en": "Isolated translucent gum base ribbon stretches laterally and snaps back cleanly."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_007",
+      "time": "25.80-26.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_007: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Chewed polymer pad springs upward inside jaw cavity.",
+      "narrative": {
+        "role": "info",
+        "point": "Chewed polymer pad springs upward inside jaw cavity."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Chewed polymer pad springs upward inside jaw cavity.",
+        "video_prompt": "Chewed polymer pad springs upward inside jaw cavity.",
+        "video_prompt_en": "Chewed polymer pad springs upward inside jaw cavity.",
+        "motion_prompt": "Chewed polymer pad springs upward inside jaw cavity.",
+        "motion_prompt_en": "Chewed polymer pad springs upward inside jaw cavity."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_008",
+      "time": "26.43-27.23",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_008: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Molars compress sugar-free elastic gum cleanly.",
+      "narrative": {
+        "role": "info",
+        "point": "Molars compress sugar-free elastic gum cleanly."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Molars compress sugar-free elastic gum cleanly.",
+        "video_prompt": "Molars compress sugar-free elastic gum cleanly.",
+        "video_prompt_en": "Molars compress sugar-free elastic gum cleanly.",
+        "motion_prompt": "Molars compress sugar-free elastic gum cleanly.",
+        "motion_prompt_en": "Molars compress sugar-free elastic gum cleanly."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_009",
+      "time": "27.23-27.77",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_009: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Gum rebounds elastically between teeth without fragmenting.",
+      "narrative": {
+        "role": "info",
+        "point": "Gum rebounds elastically between teeth without fragmenting."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Gum rebounds elastically between teeth without fragmenting.",
+        "video_prompt": "Gum rebounds elastically between teeth without fragmenting.",
+        "video_prompt_en": "Gum rebounds elastically between teeth without fragmenting.",
+        "motion_prompt": "Gum rebounds elastically between teeth without fragmenting.",
+        "motion_prompt_en": "Gum rebounds elastically between teeth without fragmenting."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_010",
+      "time": "27.77-28.50",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_010: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Final chew squeeze confirms resilient elasticity.",
+      "narrative": {
+        "role": "info",
+        "point": "Final chew squeeze confirms resilient elasticity."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Final chew squeeze confirms resilient elasticity.",
+        "video_prompt": "Final chew squeeze confirms resilient elasticity.",
+        "video_prompt_en": "Final chew squeeze confirms resilient elasticity.",
+        "motion_prompt": "Final chew squeeze confirms resilient elasticity.",
+        "motion_prompt_en": "Final chew squeeze confirms resilient elasticity."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_011",
+      "time": "28.50-30.17",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_011: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Returns chewed gum strip to candy jar shop floor.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Returns chewed gum strip to candy jar shop floor."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Returns chewed gum strip to candy jar shop floor.",
+        "video_prompt": "Returns chewed gum strip to candy jar shop floor.",
+        "video_prompt_en": "Returns chewed gum strip to candy jar shop floor.",
+        "motion_prompt": "Returns chewed gum strip to candy jar shop floor.",
+        "motion_prompt_en": "Returns chewed gum strip to candy jar shop floor."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_012",
+      "time": "30.17-36.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 012-gum shot_012: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/012-gum-v2/Film.tsx."
+      ],
+      "description": "Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA.",
+      "narrative": {
+        "role": "cta",
+        "point": "Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 012-gum: Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA.",
+        "video_prompt": "Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA.",
+        "video_prompt_en": "Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA.",
+        "motion_prompt": "Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA.",
+        "motion_prompt_en": "Teases crisp red apple on wooden table ('Next, why do sliced apples turn brown?') + Subscribe CTA."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/012-gum-v2/Film.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Explains why gum loses flavor while remaining chewy: saliva washes away crystalline sugar while insoluble coiled polymer chains stretch and snap back."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Explains why gum loses flavor while remaining chewy: saliva washes away crystalline sugar while insoluble coiled polymer chains stretch and snap back.",
+    "hook": "0.0-4.1s squeezes a glossy pink stick between animated upper and lower molars inside a mouth cavity.",
+    "highlights": [
+      "Material separation closeup (4.1-25.8s): golden diamond sugar cubes dissolve away as sparkling dust while entangled polymer waves survive and stretch.",
+      "Topic bridge (30.2-36.0s): swaps pink gum neatly for a fresh apple before asking 'Next, why do sliced apples turn brown?'"
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Candy-jar backdrop, molar jaw & polymer micro-view",
+        "when": "Full film",
+        "look": "Teal moody shop shelves transitioning to berry mouth interior and cyan fluid cross-section.",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Sugary pink gum slab & polymer strands",
+        "note": "Deforms non-rigidly with independent waist thinning.",
+        "shots": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": false,
+        "what": "Next-topic apple object inside base scene"
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": false,
+        "what": "Next-topic apple object inside base scene"
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

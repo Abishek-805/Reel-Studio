@@ -1,0 +1,146 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak as a poised, curious science storyteller sharing a surprising kitchen discovery with one thoughtful viewer. State cold calmly, lift gently on So why does it burn, explain capsaicin and heat-sensitive receptors warmly and clearly without textbook stiffness, pause cleanly before The burning is real, contrast doesn't need crisp and grounded, and land heat alarm with warm amazement.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "calm intrigue -> sudden curiosity",
+      "purpose": "Establish the chilled contradiction immediately and raise the central question.",
+      "emphasize": [
+        "cold",
+        "burn"
+      ],
+      "rhythm": "measured understated start, crisp upward lift on the question",
+      "visual_sync": "Chilled glossy red chilli lifted off faceted ice; condensation droplet slides and drops.",
+      "text": "This chilli is cold. So why does it burn?",
+      "pause_after": 0.32,
+      "intent": "Surprise the viewer with a clear sensory paradox inside 3 seconds.",
+      "energy": "intimate then bright",
+      "connection": "Opens directly onto the biting character beat.",
+      "pace": "natural",
+      "pause_note": "Allow one beat after burn for the bite impact.",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "bite-and-molecule",
+      "emotion": "warm discovery",
+      "purpose": "Name capsaicin simply and show where it binds in the mouth.",
+      "emphasize": [
+        "capsaicin",
+        "heat-sensitive",
+        "mouth"
+      ],
+      "rhythm": "conversational, unhurried pronunciation of capsaicin",
+      "visual_sync": "Bite contact on crunchy red pepper -> micro push-in through tongue surface into TRPV1 bilayer.",
+      "text": "A chemical inside it, called capsaicin, activates heat-sensitive receptors in your mouth.",
+      "pause_after": 0.24,
+      "intent": "Introduce the active molecule and receptor lock clearly.",
+      "energy": "engaged explanatory",
+      "connection": "Bridges visible bite reaction into microscopic receptor action.",
+      "pace": "natural",
+      "pause_note": "Natural comma cadence around called capsaicin.",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "dual-trigger-truth",
+      "emotion": "clear realization",
+      "purpose": "Explain why the receptor sends a heat signal: the same sensor reacts to dangerous heat.",
+      "emphasize": [
+        "dangerously",
+        "high"
+      ],
+      "rhythm": "steady connected clause",
+      "visual_sync": "Amber capsaicin ligand docks in lateral pocket; TRPV1 pore dilates and Na+/Ca2+ ions stream through.",
+      "text": "These receptors also respond to dangerously high temperatures.",
+      "pause_after": 0.22,
+      "intent": "Reveal why the signal mimics scalding thermal heat.",
+      "energy": "focused clarity",
+      "connection": "Leads straight to nerve transmission.",
+      "pace": "natural",
+      "pause_note": "Clean breath before nerve signal line.",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "nerve-pathway",
+      "emotion": "mounting urgency",
+      "purpose": "Trace the electrical warning along trigeminal sensory pathways to the brain.",
+      "emphasize": [
+        "warning",
+        "brain"
+      ],
+      "rhythm": "forward momentum matching traveling nerve impulse",
+      "visual_sync": "Bioluminescent impulse sweeps along branched jaw/tongue nerve fibers up toward translucent brain.",
+      "text": "Your nerves send a warning to your brain.",
+      "pause_after": 0.34,
+      "intent": "Connect microscopic ion entry to felt perception.",
+      "energy": "focused upward tension",
+      "connection": "Sets up validation of the pain sensation.",
+      "pace": "natural",
+      "pause_note": "Pause sharply before validating the pain.",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "validation",
+      "emotion": "serious grounded truth",
+      "purpose": "Confirm the sensation is real pain, not imagination.",
+      "emphasize": [
+        "real"
+      ],
+      "rhythm": "short, settled, emphatic statement",
+      "visual_sync": "Character squints and fans air near open mouth while ice still sits unmelted nearby.",
+      "text": "The burning is real.",
+      "pause_after": 0.28,
+      "intent": "Acknowledge viewer experience directly.",
+      "energy": "grounded serious",
+      "connection": "Creates contrast for the temperature reversal.",
+      "pace": "natural",
+      "pause_note": "Hold a beat so real lands with weight.",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "contrast",
+      "emotion": "crisp revelation",
+      "purpose": "Separate chemical receptor triggering from actual thermal heating.",
+      "emphasize": [
+        "doesn't",
+        "need"
+      ],
+      "rhythm": "clear tonal contrast on doesn't need",
+      "visual_sync": "Ice cube and chilled red pepper remain crisp and frost-beaded beside reaction.",
+      "text": "But the chilli doesn't need to heat your mouth.",
+      "pause_after": 0.18,
+      "intent": "Resolve the paradox cleanly.",
+      "energy": "bright explanatory",
+      "connection": "Flows directly into final metaphor.",
+      "pace": "natural",
+      "pause_note": "Tight transition into closing line.",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "payoff",
+      "emotion": "warm amazed closure",
+      "purpose": "Lock the full mechanism into one memorable everyday image.",
+      "emphasize": [
+        "heat",
+        "alarm"
+      ],
+      "rhythm": "warm, resolved finish with open confidence",
+      "visual_sync": "Character expression clears into wide-eyed understanding as pulsing TRPV1 alarm resolves cleanly.",
+      "text": "It sets off your body's heat alarm!",
+      "pause_after": 0.0,
+      "intent": "Deliver satisfying scientific payoff without shouting or fake hype.",
+      "energy": "warm amazement",
+      "connection": "Clean handoff to 78-frame CTA hold.",
+      "pace": "natural",
+      "pause_note": "Leave room for clean decay before follow/subscribe.",
+      "start_s": null,
+      "end_s": null
+    }
+  ]
+}

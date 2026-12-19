@@ -1,5 +1,13 @@
 # UnknownEnergy studio production contract
 
+Prefer 26–30 seconds total per platform, including the locked 78-frame ending (2.6 seconds at 30 fps). Plan 23.4–27.4 seconds before the ending. Explain the cause, show its effect and finish with a plain-language answer to the hook. Let the answer land before the CTA. Keep natural Aiden speed. Never pad a complete explanation or cut the reason to hit a time. Verify both final MP4 durations with ffprobe.
+
+
+For every new Short apply the [V2.0 production workflow](production/academy/V2.md) with three hook alternatives, two drafts, explicit full-take listening selection and existing V1.0 locks. Never publish automatically.
+
+
+The [creative review standard](production/creative-review.md) applies to every new film. Obtain owner approval of the creative package and voice samples before full narration and production. Preserve the V1.0 technical baseline.
+
 **V1.0 approved · Production mode · 13 December 2026**
 
 Release tag `unknownenergy-studio-v1.0`. Owner approved both [complete exports](exports/010-popcorn-v1.0/Review.md), Aiden, audio and master template. The Git release tracks source, the audio recipes, CC0 effects and recording hashes, documentation and export checksums. Finished masters, spoken WAVs, project-local media, model weights and runtimes stay on this workstation. Back them up separately. [Recovery](docs/SETUP_AND_RECOVERY.md).
@@ -16,7 +24,7 @@ A topic alone is enough. For example, “Why do soap bubbles show rainbow colour
 | Hook or supplied script | Show one bubble changing colour as it drains. |
 | Creative direction | Move from a garden reflection into a cutaway of the film. |
 | Must include or avoid | Explain reflected light in plain language. |
-| Platforms, length, mood | Shorts and Reels, about 32 seconds, wonder |
+| Platforms, length, mood | Shorts and Reels, about 28 seconds including ending, wonder |
 | References and rights | Source links and owned artwork, if available |
 
 Retain owner wording unless accuracy or pacing needs a correction. For a topic alone, verify claims, compare two drafts and choose a hook. Show one hidden cause, demonstrate the change and answer the opening question. Finish first-watch review before local speech. Follow [topic to post](production/topic-to-post.md). Keep GPU tasks sequential. Measure two-topic batches before scaling to three. Fix individual defects without reopening template development.

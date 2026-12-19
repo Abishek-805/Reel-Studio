@@ -1,0 +1,72 @@
+{
+  "profile": "a053b69ec53004f983baf8777bf714dd0d73165354f201cd5c2838fc80129b47",
+  "popcorn": "03850f2a0215186b7103af31ce0323739c4bda020fb52bfe0d631010c9c61685",
+  "takes": {
+    "bright": {
+      "path": "projects/voice-lab/spoons-bright",
+      "status": "leading candidate only",
+      "files": {
+        "audio/native.wav": "050c3f2e35c947e55f2c66566ed1e5acf643268de22cb2f134bc904b3e21956e",
+        "audio/dry.wav": "8cf049ceb556585d33849e23d567e3e8903903298407eb2a9170b673a2c8e06d",
+        "script.txt": "79a47b809ca6270014e86bae35f6fe4c9e70e8b1e1ea5fe40eefa5f0db0a9468",
+        "narration-direction.json": "05057241c6d99ee7b25fa224f84ae3f9d4597956830348a434ea11e10d843d3d",
+        "audio/aiden.json": "4c26c43eca1c19fe93349c0bfd3b8cd9dd56c194a624af51c5c3edb2a76d5284"
+      }
+    },
+    "conversational": {
+      "path": "projects/voice-lab/spoons-director",
+      "status": "weaker ending",
+      "files": {
+        "audio/native.wav": "f5983c927d764abe15519e9837bc371d907cdf9ac1d5a376354991d15d337a14",
+        "audio/dry.wav": "b1ae17395b7d8c0c229d36a1ab36310b1e1eb759be7f15184bc14677d5ca7f3a",
+        "script.txt": "79a47b809ca6270014e86bae35f6fe4c9e70e8b1e1ea5fe40eefa5f0db0a9468",
+        "narration-direction.json": "aff5c65b4e683e081318c8bf870e63380689350fa85610ca59e9ace9e8b2925f",
+        "audio/aiden.json": "19ab3c92a50651d81fe1d30f0555f5209c6b58e7c7f72af7f82b3940d30e33e5"
+      }
+    },
+    "legacy": {
+      "path": "projects/voice-lab/spoons-sol",
+      "status": "breathy comparison",
+      "files": {
+        "audio/native.wav": "4df58290b8785946a7e2f0f1b71486db2a9b71ee037defef2991020426ce168c",
+        "audio/dry.wav": "c8411e919f86d75006ef063ad88c24389714454f71499b3f63f4705cb3ac428f",
+        "script.txt": "39ad8fdd358ba530b66e721edcc30de0612d2b5e83ce486db697046e44340d6b",
+        "narration-direction.json": "b7ade5eae96b3706586d04780fe3c556438eb5d84258ca0f560f6ecf360bf43c",
+        "audio/aiden.json": "67d63cd038827ef3cac8e10a9b1eb6ab8ba6d257f6e0f914a7501ac2af97dc7e"
+      }
+    },
+    "orange": {
+      "path": "projects/031-orange-balloon",
+      "status": "owner rejected",
+      "files": {
+        "audio/native.wav": "9f6922bb3fcf0a6408f4f34b388255c746fae78c0cc16dd0b25da68b655bfac1",
+        "audio/dry.wav": "5b454ca415523185d6a57c14497d25a5506f8597fc19b23d4799a9a21946e017",
+        "script.txt": "4f673be3832d64677a78662815a44edcde3c89254f8a727f660ef51450153f65",
+        "narration-direction.json": "1c2b3eda284f2fafc630c7ef47fcb0e36f4814d6b9568086b16b5d076ec729dd",
+        "audio/aiden.json": "a4dced3fcbedd8819736c28844ed45b43fea858ad56b9082183e88d63dc8c73e"
+      }
+    },
+    "orange-d": {
+      "path": "projects/031-orange-balloon/v2",
+      "status": "owner selected",
+      "files": {
+        "audio/native.wav": "c7611c5dc2f53c21f35a957fc3a21b267f71fc4ab7ef2fd34f095a4246a43a8a",
+        "audio/dry.wav": "e0fccb5b08c05d6041c7b8fbe29d2886d688297bda1096fd763b30defebcb6d2",
+        "script.txt": "158ef21e16e4b4dde743c18d5bfe1eba169fa9e72392953d0b202df6253eec36",
+        "narration-direction.json": "9cf5d77106f4a2027bb333bf195b3fe968f41541c43bb8cf6cb028488af1c3e2",
+        "audio/aiden.json": "d1988debd0eb243a7f362094ad035226be46c8470e90c8d3ce2ff3c36e618235"
+      }
+    },
+    "raisins": {
+      "path": "projects/023-raisins/v2/samples/take-a",
+      "status": "reference",
+      "files": {
+        "audio/native.wav": "988864baac94eaedc8858844f134c979ed0e9c042b149a3460c8d80ef8c220c5",
+        "audio/dry.wav": "3ad914c8e1eb2b65d6743729cc9eb783bc550712b8ccbc298d68ff1c61055304",
+        "script.txt": "e2f177716acf2e5bf9a711b7d2ac27d8afde413fd78e33388eced6510bfc4083",
+        "narration-direction.json": "26f248f43b1163f65affcc8d8b4370f8c6386c522e66148bff46b3af14316ad5",
+        "audio/aiden.json": "d7f045002e00ebf825aaf5f8e1f4a0162db41b92bc70ae85760c9ba1736b145c"
+      }
+    }
+  }
+}

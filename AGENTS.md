@@ -1,5 +1,18 @@
 # Viral Reel Studio — Antigravity Animated Shorts Production Agent
 
+Prefer 26–30 seconds total per platform, including the locked 78-frame ending (2.6 seconds at 30 fps). Plan 23.4–27.4 seconds before the ending. Explain the cause, show its effect and finish with a plain-language answer to the hook. Let the answer land before the CTA. Keep natural Aiden speed. Never pad a complete explanation or cut the reason to hit a time. Verify both final MP4 durations with ffprobe.
+
+
+Spoon 032 V2 is approved and unpublished. Preserve it unchanged. Its shorter runtime is a historical exception.
+
+For scripts and voice use [.agents/skills/spoken-short/SKILL.md](.agents/skills/spoken-short/SKILL.md). For an audio-only test use the private audition route there, with no queue, approval, video or publishing changes. Production retains the V2 listening gates.
+
+
+For every new Short apply the [V2.0 production workflow](production/academy/V2.md) with three hook alternatives, two drafts, explicit full-take listening selection and existing V1.0 locks. Never publish automatically.
+
+
+Read [START-HERE.md](START-HERE.md) for the V2.0 production workflow and review gates. V1.0 remains the released baseline.
+
 Production mode. Follow [approved V1.0 contract](STUDIO-PRODUCTION-CONTRACT.md) and [release baseline](production/release-baseline.md). No new development cycle for routine topics. Use StudioMaster for all new films. Complete thumbnail.json and deliver thumbnail-youtube.png, cover-vertical.png and the publishing artwork note for every film. Verify small-size readability and profile crops. See the production contract for optional variants. Run scripts/studio_tools/check_template.py first. Preserve old cuts. Both popcorn exports and V1.0 are owner approved. Execute daily creative packages without changes to shared components. No development or installations without explicit authorization. Never publish automatically.
 
 [Six-stage production workflow](production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
@@ -7,7 +20,7 @@ Production mode. Follow [approved V1.0 contract](STUDIO-PRODUCTION-CONTRACT.md) 
 
 Read [the permanent standard](UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.
 
-Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 26–30 seconds including the ending. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
 Use approved local Aiden from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md. A topic request means finish the entire film and package autonomously, then hold for approval. Project 003 remains unapproved and does not block other productions.
 
@@ -16,7 +29,7 @@ Antigravity operates as the autonomous **science researcher, creative director, 
 
 - **No separate dashboard/app:** Antigravity + Remotion Studio (`npm run dev` inside `video-engine/`) are the production interface.
 - **Channel & Content Niche:** **UnknownEnergy** — **educational entertainment (edutainment)** across animal biology, wildlife, human biology, space & astronomy, physics, chemistry, nature, everyday science, and technology. Built so a **10-year-old understands intuitively** without ever feeling childish to an adult, requiring **zero prior scientific knowledge**.
-- Prefer 25–40 seconds for one question. Allow longer explanations when necessary. Choose an adaptable structure and complete the eight-question brief.
+- Prefer 26–30 seconds including the ending for one question. Allow longer explanations when necessary. Choose an adaptable structure and complete the eight-question brief.
 - **V4 Visual & Audio Philosophy:** Every visual element must explain, compare, demonstrate cause-and-effect, or reward curiosity — **zero animated PowerPoint slides, dashboards, or invented numbers**. Use `video-engine/src/components/` educational primitives (`ComparisonSplit`, `ProcessSequenceBar`, `MagnifierLens`, `CauseEffectArrow`) + clean 2D/2.5D vector rigs + selective ComfyUI environments. Match background music mood (`curiosity`, `playful`, `wonder`, `mystery`, `dramatic`) via `scripts/sound_design.py --mood` rather than forcing one dark soundtrack on every video.
 - **Channel narrator** Approved local Aiden. Require raw speech checks and separate listening review. Permanent narrator changes require approval.
 - **Quality Bar:** Pass **Child/Student/Adult Comprehension Check** + **15-Criterion Creative Review (`>= 4/5` target)** + **Technical QC** before awaiting user approval. Never auto-publish or invent views/analytics.
@@ -25,7 +38,7 @@ Antigravity operates as the autonomous **science researcher, creative director, 
 
 ## Directory Layout
 
-- `.agents/skills/` — Official Remotion skills + consolidated UnknownEnergy studio skills (`unknownenergy-studio` master coordinator, `/create-short`, `draw-better-svg`, `motion-design-craft`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`)
+- `.agents/skills/` — Official Remotion skills + consolidated UnknownEnergy studio skills (`unknownenergy-studio` master coordinator, `/create-short`, `draw-better-svg`, `motion-design-craft`, `narration-direction`, `voice-production`, `scriptwriter`, `science-fact-check`, `viral-research`, `visual-director`, `comfyui-art`, `animation-2d`, `animation-3d`, `captions`, `sound-design`, `video-quality-check`, plus `master-animated-shorts-routing` pointing to git-ignored `references/external/master-animated-shorts/` for project-local 3D/hybrid lighting, camera, and visual-audit techniques under UnknownEnergy precedence)
 - `scripts/studio_tools/` — Offline preflight utilities (`hookscore.py`, `scriptcheck.py`, `audit_studio_project.mjs`; MIT upstream attribution in `UPSTREAM_ATTRIBUTION.md`)
 - `video-engine/` — Remotion workspace (`src/animations/`, `src/components/` shared & V4 educational primitives, `src/projects/<NNN>-<slug>/`, `public/<slug>/`)
 - `compositions/`, `index.html`, `hyperframes.json` — HyperFrames alternative engine

@@ -1,0 +1,169 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-5.17",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 010-popcorn shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/010-popcorn/v11/Film.tsx."
+      ],
+      "description": "Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet.",
+      "narrative": {
+        "role": "hook",
+        "point": "Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 010-popcorn: Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet.",
+        "video_prompt": "Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet.",
+        "video_prompt_en": "Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet.",
+        "motion_prompt": "Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet.",
+        "motion_prompt_en": "Pose the size-and-jump question on the hopping kernel beside a giant popped flake in a skillet."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "5.17-28.67",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 010-popcorn shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/010-popcorn/v11/Film.tsx."
+      ],
+      "description": "Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open.",
+      "narrative": {
+        "role": "proof",
+        "point": "Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 010-popcorn: Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open.",
+        "video_prompt": "Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open.",
+        "video_prompt_en": "Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open.",
+        "motion_prompt": "Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open.",
+        "motion_prompt_en": "Zoom inside the kernel hull to show water droplets heating into high-pressure steam pockets and bursting open."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "28.67-34.60",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 010-popcorn shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/010-popcorn/v11/Film.tsx."
+      ],
+      "description": "Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card.",
+      "narrative": {
+        "role": "cta",
+        "point": "Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 010-popcorn: Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card.",
+        "video_prompt": "Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card.",
+        "video_prompt_en": "Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card.",
+        "motion_prompt": "Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card.",
+        "motion_prompt_en": "Return to a striped bucket full of crisp puffed foam and trigger the Subscribe engagement card."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/010-popcorn/v11/Film.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Explains why popcorn pops: water inside the starchy kernel turns to steam under heat until the hard hull bursts and molten starch puffs into foam."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Explains why popcorn pops: water inside the starchy kernel turns to steam under heat until the hard hull bursts and molten starch puffs into foam.",
+    "hook": "0.0-5.2s poses 'Why does popcorn pop?' on a hopping kernel beside a giant fluffy puff inside a sunlit kitchen pan.",
+    "highlights": [
+      "Scale size puzzle (0-5s): tiny golden kernel juxtaposed with full puffed corn poses an intuitive storage mystery.",
+      "Internal mechanism sequence (5.2-28.7s): liquid blue droplets turn to expanding steam bubbles with force arrows before hull cracks along jagged seams."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Sunlit kitchen stove pan & kernel cross-section",
+        "when": "Full film",
+        "look": "Warm sunlit window behind blue tiled wall, hanging pans, dark navy skillet, golden radial kernel shell.",
+        "shots": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Corn kernel & popped foam cluster",
+        "note": "Seamless morph from intact teardrop grain to burst shell and multi-lobed creamy puff.",
+        "shots": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": false,
+        "what": "Popped corn cluster inside scene (base animation)"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

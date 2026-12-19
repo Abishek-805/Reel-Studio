@@ -1,0 +1,38 @@
+{
+  "project_id": "023",
+  "topic": "Why Are These Raisins Dancing?",
+  "status": "Awaiting approval",
+  "version": "v2",
+  "fps": 30,
+  "duration_s": 29.4,
+  "composition_id": "RaisinV2YouTube",
+  "script_hash": "e2f177716acf2e5bf9a711b7d2ac27d8afde413fd78e33388eced6510bfc4083",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "3ad914c8e1eb2b65d6743729cc9eb783bc550712b8ccbc298d68ff1c61055304",
+  "cache_key": "",
+  "source_ids": [
+    "https://www.nature.com/articles/s41467-024-47672-z",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC11082208/",
+    "https://educational-resources.web.cern.ch/states-of-matter/"
+  ],
+  "artifact_paths": {
+    "mix": "projects/023-raisins/v2/audio/mix.wav",
+    "dry": "projects/023-raisins/v2/audio/dry.wav",
+    "captions": "projects/023-raisins/v2/captions/words.json",
+    "raw": "projects/023-raisins/v2/audio/raw.json",
+    "video": "projects/023-raisins/v2/renders/YouTube.mp4",
+    "cover": "projects/023-raisins/v2/renders/cover-vertical.png",
+    "publishing": "projects/023-raisins/v2/renders/publishing.md"
+  },
+  "stage_status": {
+    "research": "done",
+    "scripting": "done",
+    "voice_gate": "approved",
+    "early_visual_gate": "approved",
+    "production": "done",
+    "quality_review": "done"
+  },
+  "warnings": [
+    "Visual oscillation cycle compressed relative to real-world ~20m–2h CO2 decay for 25–30s Short comprehension."
+  ]
+}

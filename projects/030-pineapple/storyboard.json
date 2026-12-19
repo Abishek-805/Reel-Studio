@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Lift two matching moulds. A coral dome bounces twice on the right. Liquid spreads across the left plate.",
+    "accentFrame": 58,
+    "accentWord": "wobble",
+    "alignedFrames": [
+      0,
+      88
+    ],
+    "words": [
+      0,
+      8
+    ],
+    "sound": "double wobble then splat."
+  },
+  {
+    "action": "Rewind to preparation. Split the view between a fresh wedge on the left and a ring lifted from a can on the right.",
+    "accentFrame": 139,
+    "accentWord": "fresh",
+    "alignedFrames": [
+      88,
+      199
+    ],
+    "words": [
+      8,
+      17
+    ],
+    "sound": "can lid click."
+  },
+  {
+    "action": "Dive into the right dessert. Three flexible strands meet at short junctions. Water dots keep moving inside the network.",
+    "accentFrame": 328,
+    "accentWord": "net",
+    "alignedFrames": [
+      199,
+      382
+    ],
+    "words": [
+      17,
+      32
+    ],
+    "sound": "light interlocking ticks."
+  },
+  {
+    "action": "Track a gold marker from the fresh wedge into the left bowl of cooled liquid gelatin. Focus on one long strand.",
+    "accentFrame": 454,
+    "accentWord": "bromelain",
+    "alignedFrames": [
+      382,
+      490
+    ],
+    "words": [
+      32,
+      39
+    ],
+    "sound": "soft descending note."
+  },
+  {
+    "action": "Animate a small enzyme binding and releasing at successive sites. Separated short lengths drift past one another without spanning the bowl.",
+    "accentFrame": 497,
+    "accentWord": "snips",
+    "alignedFrames": [
+      490,
+      643
+    ],
+    "words": [
+      39,
+      52
+    ],
+    "sound": "two snips."
+  },
+  {
+    "action": "Match the gold shape inside the canning process. Its pocket changes shape under heat. A strand now passes intact.",
+    "accentFrame": 655,
+    "accentWord": "heat",
+    "alignedFrames": [
+      643,
+      728
+    ],
+    "words": [
+      52,
+      61
+    ],
+    "sound": "brief steam release."
+  },
+  {
+    "action": "Return to the same two plates. Nudge the right plate once. The base stops first and the top follows with a diminishing jiggle.",
+    "accentFrame": 822,
+    "accentWord": "wobble",
+    "alignedFrames": [
+      728,
+      845
+    ],
+    "words": [
+      61,
+      71
+    ],
+    "sound": "soft comic wobble."
+  }
+]

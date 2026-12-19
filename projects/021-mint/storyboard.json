@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Macro. A thumb bends a serrated leaf over a sunlit wood counter. A cool reflection runs up the veins.",
+    "accentFrame": 35,
+    "accentWord": "cold",
+    "alignedFrames": [
+      0,
+      79
+    ],
+    "words": [
+      0,
+      6
+    ],
+    "sound": "leaf rustle."
+  },
+  {
+    "action": "Pull out to the mint pot and its shadow. Tilt the sprig back into the light.",
+    "accentFrame": 115,
+    "accentWord": "counter",
+    "alignedFrames": [
+      79,
+      170
+    ],
+    "words": [
+      6,
+      15
+    ],
+    "sound": "quiet room."
+  },
+  {
+    "action": "Cut on the bite. A torn edge separates along a vein. Track one pale green marker into the mouth.",
+    "accentFrame": 259,
+    "accentWord": "menthol",
+    "alignedFrames": [
+      170,
+      306
+    ],
+    "words": [
+      15,
+      26
+    ],
+    "sound": "soft crunch."
+  },
+  {
+    "action": "Dive through a lip cutaway. A cool wash reaches a forked nerve ending. Two blue lobes rotate apart.",
+    "accentFrame": 431,
+    "accentWord": "cooling",
+    "alignedFrames": [
+      306,
+      469
+    ],
+    "words": [
+      26,
+      41
+    ],
+    "sound": "airy sweep."
+  },
+  {
+    "action": "Reset to warm light. Repeat precisely the same opening motion when the marker arrives.",
+    "accentFrame": 577,
+    "accentWord": "too",
+    "alignedFrames": [
+      469,
+      613
+    ],
+    "words": [
+      41,
+      51
+    ],
+    "sound": "small click."
+  },
+  {
+    "action": "Follow one pulse along the nerve to a profile. Let the eyes widen at arrival.",
+    "accentFrame": 689,
+    "accentWord": "chill",
+    "alignedFrames": [
+      613,
+      721
+    ],
+    "words": [
+      51,
+      63
+    ],
+    "sound": "single ping."
+  },
+  {
+    "action": "Match back to the first leaf in warm sunlight. Roll the stem between fingertips and settle.",
+    "accentFrame": 770,
+    "accentWord": "leaf",
+    "alignedFrames": [
+      721,
+      821
+    ],
+    "words": [
+      63,
+      72
+    ],
+    "sound": "rustle."
+  }
+]

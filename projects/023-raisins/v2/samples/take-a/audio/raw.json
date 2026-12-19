@@ -1,0 +1,1164 @@
+{
+  "language": "en",
+  "duration": 26.8,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.68,
+      "text": "Put raisins in soda, and",
+      "words": [
+        {
+          "word": "Put",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.3672
+        },
+        {
+          "word": "raisins",
+          "start": 0.24,
+          "end": 0.66,
+          "probability": 0.9901
+        },
+        {
+          "word": "in",
+          "start": 0.66,
+          "end": 0.84,
+          "probability": 0.9897
+        },
+        {
+          "word": "soda,",
+          "start": 0.84,
+          "end": 1.24,
+          "probability": 0.9966
+        },
+        {
+          "word": "and",
+          "start": 1.58,
+          "end": 1.68,
+          "probability": 0.9912
+        }
+      ]
+    },
+    {
+      "start": 1.68,
+      "end": 3.68,
+      "text": "they start dancing! At first,",
+      "words": [
+        {
+          "word": "they",
+          "start": 1.68,
+          "end": 1.82,
+          "probability": 0.9912
+        },
+        {
+          "word": "start",
+          "start": 1.82,
+          "end": 2.08,
+          "probability": 0.9971
+        },
+        {
+          "word": "dancing!",
+          "start": 2.08,
+          "end": 2.6,
+          "probability": 0.9858
+        },
+        {
+          "word": "At",
+          "start": 3.18,
+          "end": 3.3,
+          "probability": 0.9932
+        },
+        {
+          "word": "first,",
+          "start": 3.3,
+          "end": 3.68,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 6.08,
+      "text": "they sink. But watch what",
+      "words": [
+        {
+          "word": "they",
+          "start": 4.0,
+          "end": 4.24,
+          "probability": 0.9966
+        },
+        {
+          "word": "sink.",
+          "start": 4.24,
+          "end": 4.64,
+          "probability": 0.9648
+        },
+        {
+          "word": "But",
+          "start": 5.34,
+          "end": 5.56,
+          "probability": 0.9937
+        },
+        {
+          "word": "watch",
+          "start": 5.56,
+          "end": 5.88,
+          "probability": 0.9727
+        },
+        {
+          "word": "what",
+          "start": 5.88,
+          "end": 6.08,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 6.08,
+      "end": 9.18,
+      "text": "happens next. Tiny carbon dioxide",
+      "words": [
+        {
+          "word": "happens",
+          "start": 6.08,
+          "end": 6.34,
+          "probability": 0.9985
+        },
+        {
+          "word": "next.",
+          "start": 6.34,
+          "end": 6.92,
+          "probability": 0.9966
+        },
+        {
+          "word": "Tiny",
+          "start": 7.98,
+          "end": 8.16,
+          "probability": 0.9946
+        },
+        {
+          "word": "carbon",
+          "start": 8.16,
+          "end": 8.62,
+          "probability": 0.981
+        },
+        {
+          "word": "dioxide",
+          "start": 8.62,
+          "end": 9.18,
+          "probability": 0.9858
+        }
+      ]
+    },
+    {
+      "start": 9.18,
+      "end": 11.3,
+      "text": "bubbles collect along their wrinkled",
+      "words": [
+        {
+          "word": "bubbles",
+          "start": 9.18,
+          "end": 9.74,
+          "probability": 0.999
+        },
+        {
+          "word": "collect",
+          "start": 9.74,
+          "end": 10.2,
+          "probability": 0.9922
+        },
+        {
+          "word": "along",
+          "start": 10.2,
+          "end": 10.68,
+          "probability": 0.9917
+        },
+        {
+          "word": "their",
+          "start": 10.68,
+          "end": 10.9,
+          "probability": 0.9844
+        },
+        {
+          "word": "wrinkled",
+          "start": 10.9,
+          "end": 11.3,
+          "probability": 0.9995
+        }
+      ]
+    },
+    {
+      "start": 11.3,
+      "end": 13.92,
+      "text": "surfaces, lifting them like microscopic",
+      "words": [
+        {
+          "word": "surfaces,",
+          "start": 11.3,
+          "end": 11.84,
+          "probability": 0.998
+        },
+        {
+          "word": "lifting",
+          "start": 12.4,
+          "end": 12.68,
+          "probability": 0.9961
+        },
+        {
+          "word": "them",
+          "start": 12.68,
+          "end": 12.94,
+          "probability": 0.9976
+        },
+        {
+          "word": "like",
+          "start": 12.94,
+          "end": 13.16,
+          "probability": 0.9956
+        },
+        {
+          "word": "microscopic",
+          "start": 13.16,
+          "end": 13.92,
+          "probability": 0.998
+        }
+      ]
+    },
+    {
+      "start": 13.92,
+      "end": 15.94,
+      "text": "life jackets. At the surface,",
+      "words": [
+        {
+          "word": "life",
+          "start": 13.92,
+          "end": 14.34,
+          "probability": 0.9932
+        },
+        {
+          "word": "jackets.",
+          "start": 14.34,
+          "end": 14.72,
+          "probability": 0.8584
+        },
+        {
+          "word": "At",
+          "start": 15.24,
+          "end": 15.4,
+          "probability": 0.9951
+        },
+        {
+          "word": "the",
+          "start": 15.4,
+          "end": 15.54,
+          "probability": 0.998
+        },
+        {
+          "word": "surface,",
+          "start": 15.54,
+          "end": 15.94,
+          "probability": 0.999
+        }
+      ]
+    },
+    {
+      "start": 16.36,
+      "end": 17.7,
+      "text": "the bubbles escape, and the",
+      "words": [
+        {
+          "word": "the",
+          "start": 16.36,
+          "end": 16.48,
+          "probability": 0.9971
+        },
+        {
+          "word": "bubbles",
+          "start": 16.48,
+          "end": 16.72,
+          "probability": 0.9966
+        },
+        {
+          "word": "escape,",
+          "start": 16.72,
+          "end": 17.12,
+          "probability": 0.999
+        },
+        {
+          "word": "and",
+          "start": 17.48,
+          "end": 17.6,
+          "probability": 0.9971
+        },
+        {
+          "word": "the",
+          "start": 17.6,
+          "end": 17.7,
+          "probability": 0.9976
+        }
+      ]
+    },
+    {
+      "start": 17.7,
+      "end": 20.46,
+      "text": "raisins sink again. Then the",
+      "words": [
+        {
+          "word": "raisins",
+          "start": 17.7,
+          "end": 18.06,
+          "probability": 0.9963
+        },
+        {
+          "word": "sink",
+          "start": 18.06,
+          "end": 18.44,
+          "probability": 0.9917
+        },
+        {
+          "word": "again.",
+          "start": 18.44,
+          "end": 18.92,
+          "probability": 0.9976
+        },
+        {
+          "word": "Then",
+          "start": 19.8,
+          "end": 20.06,
+          "probability": 0.9956
+        },
+        {
+          "word": "the",
+          "start": 20.06,
+          "end": 20.46,
+          "probability": 0.4678
+        }
+      ]
+    },
+    {
+      "start": 20.46,
+      "end": 23.32,
+      "text": "cycle repeats! You've accidentally turned",
+      "words": [
+        {
+          "word": "cycle",
+          "start": 20.46,
+          "end": 20.86,
+          "probability": 0.9995
+        },
+        {
+          "word": "repeats!",
+          "start": 20.86,
+          "end": 21.3,
+          "probability": 0.9995
+        },
+        {
+          "word": "You've",
+          "start": 22.16,
+          "end": 22.42,
+          "probability": 0.9932
+        },
+        {
+          "word": "accidentally",
+          "start": 22.42,
+          "end": 22.86,
+          "probability": 0.9756
+        },
+        {
+          "word": "turned",
+          "start": 22.86,
+          "end": 23.32,
+          "probability": 0.9922
+        }
+      ]
+    },
+    {
+      "start": 23.32,
+      "end": 24.82,
+      "text": "a glass of soda into",
+      "words": [
+        {
+          "word": "a",
+          "start": 23.32,
+          "end": 23.5,
+          "probability": 0.998
+        },
+        {
+          "word": "glass",
+          "start": 23.5,
+          "end": 23.76,
+          "probability": 0.9995
+        },
+        {
+          "word": "of",
+          "start": 23.76,
+          "end": 23.94,
+          "probability": 0.9995
+        },
+        {
+          "word": "soda",
+          "start": 23.94,
+          "end": 24.36,
+          "probability": 0.9985
+        },
+        {
+          "word": "into",
+          "start": 24.36,
+          "end": 24.82,
+          "probability": 0.9932
+        }
+      ]
+    },
+    {
+      "start": 24.82,
+      "end": 26.6,
+      "text": "a tiny underwater elevator.",
+      "words": [
+        {
+          "word": "a",
+          "start": 24.82,
+          "end": 25.06,
+          "probability": 0.9961
+        },
+        {
+          "word": "tiny",
+          "start": 25.06,
+          "end": 25.42,
+          "probability": 0.9995
+        },
+        {
+          "word": "underwater",
+          "start": 25.42,
+          "end": 26.04,
+          "probability": 0.9429
+        },
+        {
+          "word": "elevator.",
+          "start": 26.04,
+          "end": 26.6,
+          "probability": 0.998
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "Put",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.3672
+    },
+    {
+      "word": "raisins",
+      "start": 0.24,
+      "end": 0.66,
+      "probability": 0.9901
+    },
+    {
+      "word": "in",
+      "start": 0.66,
+      "end": 0.84,
+      "probability": 0.9897
+    },
+    {
+      "word": "soda,",
+      "start": 0.84,
+      "end": 1.24,
+      "probability": 0.9966
+    },
+    {
+      "word": "and",
+      "start": 1.58,
+      "end": 1.68,
+      "probability": 0.9912
+    },
+    {
+      "word": "they",
+      "start": 1.68,
+      "end": 1.82,
+      "probability": 0.9912
+    },
+    {
+      "word": "start",
+      "start": 1.82,
+      "end": 2.08,
+      "probability": 0.9971
+    },
+    {
+      "word": "dancing!",
+      "start": 2.08,
+      "end": 2.6,
+      "probability": 0.9858
+    },
+    {
+      "word": "At",
+      "start": 3.18,
+      "end": 3.3,
+      "probability": 0.9932
+    },
+    {
+      "word": "first,",
+      "start": 3.3,
+      "end": 3.68,
+      "probability": 0.999
+    },
+    {
+      "word": "they",
+      "start": 4.0,
+      "end": 4.24,
+      "probability": 0.9966
+    },
+    {
+      "word": "sink.",
+      "start": 4.24,
+      "end": 4.64,
+      "probability": 0.9648
+    },
+    {
+      "word": "But",
+      "start": 5.34,
+      "end": 5.56,
+      "probability": 0.9937
+    },
+    {
+      "word": "watch",
+      "start": 5.56,
+      "end": 5.88,
+      "probability": 0.9727
+    },
+    {
+      "word": "what",
+      "start": 5.88,
+      "end": 6.08,
+      "probability": 0.998
+    },
+    {
+      "word": "happens",
+      "start": 6.08,
+      "end": 6.34,
+      "probability": 0.9985
+    },
+    {
+      "word": "next.",
+      "start": 6.34,
+      "end": 6.92,
+      "probability": 0.9966
+    },
+    {
+      "word": "Tiny",
+      "start": 7.98,
+      "end": 8.16,
+      "probability": 0.9946
+    },
+    {
+      "word": "carbon",
+      "start": 8.16,
+      "end": 8.62,
+      "probability": 0.981
+    },
+    {
+      "word": "dioxide",
+      "start": 8.62,
+      "end": 9.18,
+      "probability": 0.9858
+    },
+    {
+      "word": "bubbles",
+      "start": 9.18,
+      "end": 9.74,
+      "probability": 0.999
+    },
+    {
+      "word": "collect",
+      "start": 9.74,
+      "end": 10.2,
+      "probability": 0.9922
+    },
+    {
+      "word": "along",
+      "start": 10.2,
+      "end": 10.68,
+      "probability": 0.9917
+    },
+    {
+      "word": "their",
+      "start": 10.68,
+      "end": 10.9,
+      "probability": 0.9844
+    },
+    {
+      "word": "wrinkled",
+      "start": 10.9,
+      "end": 11.3,
+      "probability": 0.9995
+    },
+    {
+      "word": "surfaces,",
+      "start": 11.3,
+      "end": 11.84,
+      "probability": 0.998
+    },
+    {
+      "word": "lifting",
+      "start": 12.4,
+      "end": 12.68,
+      "probability": 0.9961
+    },
+    {
+      "word": "them",
+      "start": 12.68,
+      "end": 12.94,
+      "probability": 0.9976
+    },
+    {
+      "word": "like",
+      "start": 12.94,
+      "end": 13.16,
+      "probability": 0.9956
+    },
+    {
+      "word": "microscopic",
+      "start": 13.16,
+      "end": 13.92,
+      "probability": 0.998
+    },
+    {
+      "word": "life",
+      "start": 13.92,
+      "end": 14.34,
+      "probability": 0.9932
+    },
+    {
+      "word": "jackets.",
+      "start": 14.34,
+      "end": 14.72,
+      "probability": 0.8584
+    },
+    {
+      "word": "At",
+      "start": 15.24,
+      "end": 15.4,
+      "probability": 0.9951
+    },
+    {
+      "word": "the",
+      "start": 15.4,
+      "end": 15.54,
+      "probability": 0.998
+    },
+    {
+      "word": "surface,",
+      "start": 15.54,
+      "end": 15.94,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 16.36,
+      "end": 16.48,
+      "probability": 0.9971
+    },
+    {
+      "word": "bubbles",
+      "start": 16.48,
+      "end": 16.72,
+      "probability": 0.9966
+    },
+    {
+      "word": "escape,",
+      "start": 16.72,
+      "end": 17.12,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 17.48,
+      "end": 17.6,
+      "probability": 0.9971
+    },
+    {
+      "word": "the",
+      "start": 17.6,
+      "end": 17.7,
+      "probability": 0.9976
+    },
+    {
+      "word": "raisins",
+      "start": 17.7,
+      "end": 18.06,
+      "probability": 0.9963
+    },
+    {
+      "word": "sink",
+      "start": 18.06,
+      "end": 18.44,
+      "probability": 0.9917
+    },
+    {
+      "word": "again.",
+      "start": 18.44,
+      "end": 18.92,
+      "probability": 0.9976
+    },
+    {
+      "word": "Then",
+      "start": 19.8,
+      "end": 20.06,
+      "probability": 0.9956
+    },
+    {
+      "word": "the",
+      "start": 20.06,
+      "end": 20.46,
+      "probability": 0.4678
+    },
+    {
+      "word": "cycle",
+      "start": 20.46,
+      "end": 20.86,
+      "probability": 0.9995
+    },
+    {
+      "word": "repeats!",
+      "start": 20.86,
+      "end": 21.3,
+      "probability": 0.9995
+    },
+    {
+      "word": "You've",
+      "start": 22.16,
+      "end": 22.42,
+      "probability": 0.9932
+    },
+    {
+      "word": "accidentally",
+      "start": 22.42,
+      "end": 22.86,
+      "probability": 0.9756
+    },
+    {
+      "word": "turned",
+      "start": 22.86,
+      "end": 23.32,
+      "probability": 0.9922
+    },
+    {
+      "word": "a",
+      "start": 23.32,
+      "end": 23.5,
+      "probability": 0.998
+    },
+    {
+      "word": "glass",
+      "start": 23.5,
+      "end": 23.76,
+      "probability": 0.9995
+    },
+    {
+      "word": "of",
+      "start": 23.76,
+      "end": 23.94,
+      "probability": 0.9995
+    },
+    {
+      "word": "soda",
+      "start": 23.94,
+      "end": 24.36,
+      "probability": 0.9985
+    },
+    {
+      "word": "into",
+      "start": 24.36,
+      "end": 24.82,
+      "probability": 0.9932
+    },
+    {
+      "word": "a",
+      "start": 24.82,
+      "end": 25.06,
+      "probability": 0.9961
+    },
+    {
+      "word": "tiny",
+      "start": 25.06,
+      "end": 25.42,
+      "probability": 0.9995
+    },
+    {
+      "word": "underwater",
+      "start": 25.42,
+      "end": 26.04,
+      "probability": 0.9429
+    },
+    {
+      "word": "elevator.",
+      "start": 26.04,
+      "end": 26.6,
+      "probability": 0.998
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "put",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.3672
+    },
+    {
+      "word": "raisins",
+      "start": 0.24,
+      "end": 0.66,
+      "probability": 0.9901
+    },
+    {
+      "word": "in",
+      "start": 0.66,
+      "end": 0.84,
+      "probability": 0.9897
+    },
+    {
+      "word": "soda,",
+      "start": 0.84,
+      "end": 1.24,
+      "probability": 0.9966
+    },
+    {
+      "word": "and",
+      "start": 1.58,
+      "end": 1.68,
+      "probability": 0.9912
+    },
+    {
+      "word": "they",
+      "start": 1.68,
+      "end": 1.82,
+      "probability": 0.9912
+    },
+    {
+      "word": "start",
+      "start": 1.82,
+      "end": 2.08,
+      "probability": 0.9971
+    },
+    {
+      "word": "dancing.",
+      "start": 2.08,
+      "end": 2.6,
+      "probability": 0.9858
+    },
+    {
+      "word": "At",
+      "start": 3.18,
+      "end": 3.3,
+      "probability": 0.9932
+    },
+    {
+      "word": "first,",
+      "start": 3.3,
+      "end": 3.68,
+      "probability": 0.999
+    },
+    {
+      "word": "they",
+      "start": 4.0,
+      "end": 4.24,
+      "probability": 0.9966
+    },
+    {
+      "word": "sink.",
+      "start": 4.24,
+      "end": 4.64,
+      "probability": 0.9648
+    },
+    {
+      "word": "But",
+      "start": 5.34,
+      "end": 5.56,
+      "probability": 0.9937
+    },
+    {
+      "word": "watch",
+      "start": 5.56,
+      "end": 5.88,
+      "probability": 0.9727
+    },
+    {
+      "word": "what",
+      "start": 5.88,
+      "end": 6.08,
+      "probability": 0.998
+    },
+    {
+      "word": "happens",
+      "start": 6.08,
+      "end": 6.34,
+      "probability": 0.9985
+    },
+    {
+      "word": "next.",
+      "start": 6.34,
+      "end": 6.92,
+      "probability": 0.9966
+    },
+    {
+      "word": "Tiny",
+      "start": 7.98,
+      "end": 8.16,
+      "probability": 0.9946
+    },
+    {
+      "word": "carbon",
+      "start": 8.16,
+      "end": 8.62,
+      "probability": 0.981
+    },
+    {
+      "word": "dioxide",
+      "start": 8.62,
+      "end": 9.18,
+      "probability": 0.9858
+    },
+    {
+      "word": "bubbles",
+      "start": 9.18,
+      "end": 9.74,
+      "probability": 0.999
+    },
+    {
+      "word": "collect",
+      "start": 9.74,
+      "end": 10.2,
+      "probability": 0.9922
+    },
+    {
+      "word": "along",
+      "start": 10.2,
+      "end": 10.68,
+      "probability": 0.9917
+    },
+    {
+      "word": "their",
+      "start": 10.68,
+      "end": 10.9,
+      "probability": 0.9844
+    },
+    {
+      "word": "wrinkled",
+      "start": 10.9,
+      "end": 11.3,
+      "probability": 0.9995
+    },
+    {
+      "word": "surfaces,",
+      "start": 11.3,
+      "end": 11.84,
+      "probability": 0.998
+    },
+    {
+      "word": "lifting",
+      "start": 12.4,
+      "end": 12.68,
+      "probability": 0.9961
+    },
+    {
+      "word": "them",
+      "start": 12.68,
+      "end": 12.94,
+      "probability": 0.9976
+    },
+    {
+      "word": "like",
+      "start": 12.94,
+      "end": 13.16,
+      "probability": 0.9956
+    },
+    {
+      "word": "microscopic",
+      "start": 13.16,
+      "end": 13.92,
+      "probability": 0.998
+    },
+    {
+      "word": "life",
+      "start": 13.92,
+      "end": 14.34,
+      "probability": 0.9932
+    },
+    {
+      "word": "jackets.",
+      "start": 14.34,
+      "end": 14.72,
+      "probability": 0.8584
+    },
+    {
+      "word": "At",
+      "start": 15.24,
+      "end": 15.4,
+      "probability": 0.9951
+    },
+    {
+      "word": "the",
+      "start": 15.4,
+      "end": 15.54,
+      "probability": 0.998
+    },
+    {
+      "word": "surface,",
+      "start": 15.54,
+      "end": 15.94,
+      "probability": 0.999
+    },
+    {
+      "word": "the",
+      "start": 16.36,
+      "end": 16.48,
+      "probability": 0.9971
+    },
+    {
+      "word": "bubbles",
+      "start": 16.48,
+      "end": 16.72,
+      "probability": 0.9966
+    },
+    {
+      "word": "escape,",
+      "start": 16.72,
+      "end": 17.12,
+      "probability": 0.999
+    },
+    {
+      "word": "and",
+      "start": 17.48,
+      "end": 17.6,
+      "probability": 0.9971
+    },
+    {
+      "word": "the",
+      "start": 17.6,
+      "end": 17.7,
+      "probability": 0.9976
+    },
+    {
+      "word": "raisins",
+      "start": 17.7,
+      "end": 18.06,
+      "probability": 0.9963
+    },
+    {
+      "word": "sink",
+      "start": 18.06,
+      "end": 18.44,
+      "probability": 0.9917
+    },
+    {
+      "word": "again.",
+      "start": 18.44,
+      "end": 18.92,
+      "probability": 0.9976
+    },
+    {
+      "word": "Then",
+      "start": 19.8,
+      "end": 20.06,
+      "probability": 0.9956
+    },
+    {
+      "word": "the",
+      "start": 20.06,
+      "end": 20.46,
+      "probability": 0.4678
+    },
+    {
+      "word": "cycle",
+      "start": 20.46,
+      "end": 20.86,
+      "probability": 0.9995
+    },
+    {
+      "word": "repeats.",
+      "start": 20.86,
+      "end": 21.3,
+      "probability": 0.9995
+    },
+    {
+      "word": "You've",
+      "start": 22.16,
+      "end": 22.42,
+      "probability": 0.9932
+    },
+    {
+      "word": "accidentally",
+      "start": 22.42,
+      "end": 22.86,
+      "probability": 0.9756
+    },
+    {
+      "word": "turned",
+      "start": 22.86,
+      "end": 23.32,
+      "probability": 0.9922
+    },
+    {
+      "word": "a",
+      "start": 23.32,
+      "end": 23.5,
+      "probability": 0.998
+    },
+    {
+      "word": "glass",
+      "start": 23.5,
+      "end": 23.76,
+      "probability": 0.9995
+    },
+    {
+      "word": "of",
+      "start": 23.76,
+      "end": 23.94,
+      "probability": 0.9995
+    },
+    {
+      "word": "soda",
+      "start": 23.94,
+      "end": 24.36,
+      "probability": 0.9985
+    },
+    {
+      "word": "into",
+      "start": 24.36,
+      "end": 24.82,
+      "probability": 0.9932
+    },
+    {
+      "word": "a",
+      "start": 24.82,
+      "end": 25.06,
+      "probability": 0.9961
+    },
+    {
+      "word": "tiny",
+      "start": 25.06,
+      "end": 25.42,
+      "probability": 0.9995
+    },
+    {
+      "word": "underwater",
+      "start": 25.42,
+      "end": 26.04,
+      "probability": 0.9429
+    },
+    {
+      "word": "elevator.",
+      "start": 26.04,
+      "end": 26.6,
+      "probability": 0.998
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 20.25879040000018,
+  "device": "cuda"
+}

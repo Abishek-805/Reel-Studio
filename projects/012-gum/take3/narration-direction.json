@@ -1,0 +1,108 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "Why doesn't gum dissolve? And where does all that sweetness go?",
+      "beat": "hook",
+      "intent": "hook",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "gum"
+      ],
+      "purpose": "unfold gum",
+      "visual_sync": "unfold gum",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Take a look inside a piece of sugary gum. See those little grains of sugar?",
+      "beat": "inside",
+      "intent": "inside",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "sugar"
+      ],
+      "purpose": "reveal sugar",
+      "visual_sync": "reveal sugar",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "As you chew, your saliva dissolves the sugar. That's what makes it taste sweet.",
+      "beat": "dissolve",
+      "intent": "dissolve",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "sweet"
+      ],
+      "purpose": "release grains",
+      "visual_sync": "release grains",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "But the chewy part is something called gum base. It doesn't dissolve in water.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "base"
+      ],
+      "purpose": "show intact base",
+      "visual_sync": "show intact base",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Inside are long, tangled chains called polymers. They stretch as you pull, and curl back up when you let go.",
+      "beat": "stretch",
+      "intent": "stretch",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "stretch"
+      ],
+      "purpose": "open coils",
+      "visual_sync": "open coils",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "That's why the sweetness disappears, but the gum sticks around.",
+      "beat": "answer",
+      "intent": "answer",
+      "emotion": "satisfied",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "gum"
+      ],
+      "purpose": "repeat fold",
+      "visual_sync": "repeat fold",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

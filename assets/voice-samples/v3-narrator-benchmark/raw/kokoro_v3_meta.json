@@ -1,0 +1,50 @@
+[
+  {
+    "id": "kokoro_am_puck_100",
+    "engine": "Kokoro-82M CPU ONNX",
+    "label": "Kokoro am_puck (speed=1.0)",
+    "license": "Apache-2.0",
+    "gen_s": 56.99,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\kokoro_am_puck_100.wav"
+  },
+  {
+    "id": "kokoro_am_liam_096",
+    "engine": "Kokoro-82M CPU ONNX",
+    "label": "Kokoro am_liam (speed=0.96)",
+    "license": "Apache-2.0",
+    "gen_s": 61.52,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\kokoro_am_liam_096.wav"
+  },
+  {
+    "id": "kokoro_am_echo_096",
+    "engine": "Kokoro-82M CPU ONNX",
+    "label": "Kokoro am_echo (speed=0.96)",
+    "license": "Apache-2.0",
+    "gen_s": 54.35,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\kokoro_am_echo_096.wav"
+  },
+  {
+    "id": "kokoro_am_fenrir_100",
+    "engine": "Kokoro-82M CPU ONNX",
+    "label": "Kokoro am_fenrir (speed=1.0)",
+    "license": "Apache-2.0",
+    "gen_s": 46.02,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\kokoro_am_fenrir_100.wav"
+  },
+  {
+    "id": "kokoro_am_michael_103",
+    "engine": "Kokoro-82M CPU ONNX",
+    "label": "Kokoro am_michael (speed=1.03)",
+    "license": "Apache-2.0",
+    "gen_s": 48.06,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\kokoro_am_michael_103.wav"
+  },
+  {
+    "id": "kokoro_bm_fable_096",
+    "engine": "Kokoro-82M CPU ONNX",
+    "label": "Kokoro bm_fable (speed=0.96)",
+    "license": "Apache-2.0",
+    "gen_s": 44.63,
+    "raw_path": "assets\\voice-samples\\v3-narrator-benchmark\\raw\\kokoro_bm_fable_096.wav"
+  }
+]

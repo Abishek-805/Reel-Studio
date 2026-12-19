@@ -1,0 +1,41 @@
+{
+  "project_id": "015",
+  "episode": "008",
+  "seriesEpisode": "06",
+  "version": "v1",
+  "status": "Awaiting approval",
+  "topic": "Why Does Chocolate Melt in Your Mouth?",
+  "fps": 30,
+  "duration_s": 38,
+  "composition_id": "Chocolate008",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3"
+  ],
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/015-chocolate/storyboard.json",
+      "hash": "0618a074e6f5c99391ae41d2a46e415b082c878291214515f01bdf68a73b58ee"
+    }
+  },
+  "warnings": [],
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "cache_key": "2724494feb35dd877349f3ba8b0002b2a0bf0274a17c85601b1bb3d72c2cfae9",
+  "script_hash": "b1fbffea24c73ef0dedf1306a2361cc93828e86feb93ba9605262f9eb1875777",
+  "voice_hash": "13d9e0b283829d620e186bd80c74bcace9c625d779e6f21ed821e5909c236d0c",
+  "artifact_paths": {
+    "mix": "video-engine/public/chocolate-v1/YouTube.wav",
+    "dry": "projects/015-chocolate/audio/dry.wav",
+    "raw": "projects/015-chocolate/audio/raw.json",
+    "video": "projects/015-chocolate/renders/YouTube.mp4",
+    "captions": "projects/015-chocolate/renders/YouTube.srt",
+    "publishing": "projects/015-chocolate/renders/publishing.md",
+    "follow": "projects/015-chocolate/renders/Follow.mp4",
+    "followCaptions": "projects/015-chocolate/renders/Follow.srt",
+    "thumbnail": "projects/015-chocolate/renders/thumbnail-youtube.png",
+    "cover": "projects/015-chocolate/renders/cover-vertical.png",
+    "instagram_cover": "projects/015-chocolate/renders/cover-instagram-safe.png"
+  }
+}

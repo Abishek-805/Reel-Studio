@@ -1,0 +1,88 @@
+{
+  "video": "c8524fa6d73df52e1a07ed4f095e796c2ce660c22bbd14992827c330679d6483",
+  "board": "c32a02777da7ad0110e73896cd7531c7b73895e0e2d69233dcc9a1256f75ad62",
+  "status": "Owner inspection required",
+  "shots": [
+    {
+      "scene": "proof-1-tilt-and-pour",
+      "states": [
+        "Two clear molds tilting mid-release above empty cream stoneware plates",
+        "Canned dome impacted & oscillating on right plate; Fresh stream actively feeding crimson puddle on left plate"
+      ],
+      "events": [
+        {
+          "frame": 11,
+          "note": "Canned dome plate impact compression and bulge"
+        },
+        {
+          "frame": 28,
+          "note": "Canned shear rebound and Fresh chunks gliding into puddle"
+        }
+      ],
+      "frames": [
+        "frame-0000.jpg",
+        "frame-0011.jpg",
+        "frame-0025.jpg",
+        "frame-0028.jpg",
+        "frame-0050.jpg"
+      ],
+      "change": 4.099,
+      "residualRatio": 1.013,
+      "flags": []
+    },
+    {
+      "scene": "proof-2-runny-close",
+      "states": [
+        "Final pouring liquid trickle pinches cleanly from retreating Fresh glass mold",
+        "Fibrous yellow pineapple chunks resting cleanly inside flat ruby liquid pool"
+      ],
+      "events": [
+        {
+          "frame": 62,
+          "note": "Stream pinch-off completes and Fresh mold clears upper frame"
+        },
+        {
+          "frame": 78,
+          "note": "Close inspection of flat glossy puddle and fruit grain"
+        }
+      ],
+      "frames": [
+        "frame-0051.jpg",
+        "frame-0062.jpg",
+        "frame-0070.jpg",
+        "frame-0078.jpg",
+        "frame-0089.jpg"
+      ],
+      "change": 11.131,
+      "residualRatio": 0.448,
+      "flags": []
+    },
+    {
+      "scene": "proof-3-wobble-payoff",
+      "states": [
+        "Camera tracks over standing fluted Canned gelatin dome",
+        "Secondary tabletop nudge wobbles firm Canned dome cleanly beside flat Fresh plate"
+      ],
+      "events": [
+        {
+          "frame": 106,
+          "note": "Secondary celebratory elastic wobble on Canned gelatin dome"
+        },
+        {
+          "frame": 148,
+          "note": "Symmetrical side-by-side outcome contrast"
+        }
+      ],
+      "frames": [
+        "frame-0090.jpg",
+        "frame-0106.jpg",
+        "frame-0120.jpg",
+        "frame-0148.jpg",
+        "frame-0149.jpg"
+      ],
+      "change": 7.79,
+      "residualRatio": 0.446,
+      "flags": []
+    }
+  ]
+}

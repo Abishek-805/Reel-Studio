@@ -1,0 +1,201 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak like a warm, curious friend demonstrating a surprising kitchen experiment right beside a sunlit window. Open with crisp playful curiosity on Two pineapple jellies, bounce warmly onto jiggles, and spark with bright surprise on The other pours. Shift into fascinated discovery rather than a stiff lecture on Fresh pineapple contains bromelain, articulating bromelain clearly as BROH-muh-layn, punch cuts cleanly, flow smoothly through forming a water-holding network, pivot with a thoughtful turn on But canning uses heat which disables the enzyme, land warm satisfaction on sets, pause briefly after Same fruit, and deliver One crucial difference: heat with confident, memorable wonder at natural conversational pace.",
+  "cues": [
+    {
+      "text": "Two pineapple jellies.",
+      "beat": "hook-setup",
+      "intent": "Introduce two visually identical setups with warm intrigue",
+      "emotion": "curious and inviting",
+      "energy": "warm intrigue",
+      "pace": "natural playful setup",
+      "rhythm": "crisp balanced phrasing",
+      "emphasize": [
+        "two",
+        "jellies"
+      ],
+      "purpose": "Establish the two-mold kitchen comparison immediately on Frame 0.",
+      "visual_sync": "Two clear glass molds tilting toward ceramic plates",
+      "connection": "direct conversational eye contact",
+      "pause_after": 0.14,
+      "pause_note": "short beat before contrasting outcomes"
+    },
+    {
+      "text": "One jiggles.",
+      "beat": "hook-wobble",
+      "intent": "Highlight the successful set gel contrast playfully",
+      "emotion": "playful bounce",
+      "energy": "bright tactile lift",
+      "pace": "snappy",
+      "rhythm": "bounced peak on jiggles",
+      "emphasize": [
+        "jiggles"
+      ],
+      "purpose": "Accentuate the firm jelly dome impacting and wobbling on its plate.",
+      "visual_sync": "Canned ruby gelatin dome lands and oscillates softly",
+      "connection": "tight reaction to visual action",
+      "pause_after": 0.12,
+      "pause_note": "brief spring beat before reveal"
+    },
+    {
+      "text": "The other pours!",
+      "beat": "hook-contradiction",
+      "intent": "Deliver immediate visual shock as the fresh batch fails",
+      "emotion": "clear surprise and increased energy",
+      "energy": "bright surprised peak",
+      "pace": "lively punch",
+      "rhythm": "sharp unexpected drop-and-pop",
+      "emphasize": [
+        "pours"
+      ],
+      "purpose": "Lock viewer curiosity cleanly within three seconds.",
+      "visual_sync": "Fresh gelatin streams flat across the ceramic plate with sliding chunks",
+      "connection": "shared kitchen disbelief",
+      "pause_after": 0.28,
+      "pause_note": "let visual contrast register cleanly"
+    },
+    {
+      "text": "Fresh pineapple contains bromelain,",
+      "beat": "discovery-enzyme",
+      "intent": "Introduce the active agent smoothly as discovery rather than jargon",
+      "emotion": "fascinated discovery",
+      "energy": "focused curiosity",
+      "pace": "natural with crisp articulation on bromelain",
+      "rhythm": "smooth investigative glide",
+      "emphasize": [
+        "fresh",
+        "bromelain"
+      ],
+      "purpose": "Guide attention from fibrous fresh fruit into the microscopic gelatin medium.",
+      "visual_sync": "Camera dives through golden fresh pineapple fibers into red liquid with Bromelain label",
+      "connection": "leaning into the hidden cause",
+      "pause_after": 0.1,
+      "pause_note": "light comma breath before mechanism clause"
+    },
+    {
+      "text": "an enzyme that cuts gelatin's protein chains.",
+      "beat": "mechanism-cleavage",
+      "intent": "Connect bromelain directly to gelatin bond cleavage",
+      "emotion": "clear aha precision",
+      "energy": "decisive clarity",
+      "pace": "clean articulation emphasizing cuts",
+      "rhythm": "purposeful strike on cuts",
+      "emphasize": [
+        "cuts",
+        "protein"
+      ],
+      "purpose": "Synchronize the first representative enzyme cleavage directly with the spoken word cuts.",
+      "visual_sync": "Bromelain enzyme binds a gelatin filament and cleaves it cleanly on cuts",
+      "connection": "explaining the molecular culprit simply",
+      "pause_after": 0.22,
+      "pause_note": "allow cleaved segments to separate visually"
+    },
+    {
+      "text": "These chains need to form a network to hold water in place.",
+      "beat": "network-requirement",
+      "intent": "Clarify why intact protein chains are essential for a firm gel",
+      "emotion": "connected warm clarity",
+      "energy": "steady engaging flow",
+      "pace": "natural explanatory cadence",
+      "rhythm": "flowing connected phrase",
+      "emphasize": [
+        "network",
+        "hold",
+        "water"
+      ],
+      "purpose": "Contrast intact cooled water-holding protein mesh against cleaved floating fragments.",
+      "visual_sync": "Comparison between linked water-trapping mesh and disrupted short fragments",
+      "connection": "everyday intuition of trapping water",
+      "pause_after": 0.26,
+      "pause_note": "short anticipation space before the canning twist"
+    },
+    {
+      "text": "But canning uses heat,",
+      "beat": "twist-heat",
+      "intent": "Create a crisp storytelling turn introducing the rescue factor",
+      "emotion": "thoughtful tonal turn",
+      "energy": "pivoting intrigue",
+      "pace": "controlled emphasis on But and heat",
+      "rhythm": "deliberate upward hinge",
+      "emphasize": [
+        "but",
+        "heat"
+      ],
+      "purpose": "Transition into warm canning steam affecting the canned pineapple batch.",
+      "visual_sync": "Warm sunlit steam bathes canned pineapple before macro view returns",
+      "connection": "resolving the initial puzzle",
+      "pause_after": 0.12,
+      "pause_note": "tight clause pause into effect"
+    },
+    {
+      "text": "which disables the enzyme.",
+      "beat": "twist-inactivation",
+      "intent": "Confirm heat permanently switches bromelain off",
+      "emotion": "confident clarity",
+      "energy": "assured explanation",
+      "pace": "clean steady resolve",
+      "rhythm": "firm landing on enzyme",
+      "emphasize": [
+        "disables"
+      ],
+      "purpose": "Show the enzyme pocket unfolding gently under heat while gelatin strands stay intact.",
+      "visual_sync": "Bromelain cleft relaxes shape and gelatin chains weave into intact gel mesh",
+      "connection": "clean cause-and-effect close",
+      "pause_after": 0.22,
+      "pause_note": "smooth transition back to kitchen plates"
+    },
+    {
+      "text": "That's why the canned pineapple jelly sets.",
+      "beat": "resolution",
+      "intent": "Bring the molecular answer home to the tabletop proof",
+      "emotion": "warm satisfaction",
+      "energy": "grounded satisfied lift",
+      "pace": "natural unhurried confirmation",
+      "rhythm": "settled satisfying resolve on sets",
+      "emphasize": [
+        "canned",
+        "sets"
+      ],
+      "purpose": "Connect molecular survival back to the intact canned gelatin dessert.",
+      "visual_sync": "Camera pulls back cleanly to twin tabletop plates showing runny fresh vs firm canned dome",
+      "connection": "satisfying payoff for the viewer",
+      "pause_after": 0.26,
+      "pause_note": "clear breath before final two-part punchline"
+    },
+    {
+      "text": "Same fruit.",
+      "beat": "payoff-setup",
+      "intent": "Underline the symmetry cleanly before the one-word answer",
+      "emotion": "measured quiet setup",
+      "energy": "poised calm",
+      "pace": "crisp two-word beat",
+      "rhythm": "short deliberate pause",
+      "emphasize": [
+        "same"
+      ],
+      "purpose": "Highlight equal fresh vs canned pineapple portions across both plates.",
+      "visual_sync": "Matching macro hero glaze across both desserts with subtle label clarity",
+      "connection": "framing the crisp takeaway",
+      "pause_after": 0.28,
+      "pause_note": "brief natural beat before final contrast"
+    },
+    {
+      "text": "One crucial difference: heat!",
+      "beat": "payoff-punch",
+      "intent": "Land the unforgettable answer with punchy warmth",
+      "emotion": "memorable confident delight",
+      "energy": "resonant assured emphasis",
+      "pace": "natural warm cadence peaking on heat",
+      "rhythm": "declarative punch on heat",
+      "emphasize": [
+        "crucial",
+        "heat"
+      ],
+      "purpose": "Reward final second with one last satisfying canned-jelly wobble.",
+      "visual_sync": "Canned jelly performs one crisp final wobble beside settled runny fresh batch",
+      "connection": "smiling conclusion feeding smoothly into engagement",
+      "pause_after": 0.0,
+      "pause_note": "natural ring-out into engagement ending"
+    }
+  ]
+}

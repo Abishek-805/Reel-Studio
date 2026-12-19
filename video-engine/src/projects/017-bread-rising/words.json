@@ -1,0 +1,506 @@
+[
+  {
+    "text": " This",
+    "startMs": 0,
+    "endMs": 240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " dough",
+    "startMs": 240,
+    "endMs": 580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " is",
+    "startMs": 580,
+    "endMs": 820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " being",
+    "startMs": 820,
+    "endMs": 1040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " inflated",
+    "startMs": 1040,
+    "endMs": 1560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " by",
+    "startMs": 1560,
+    "endMs": 1820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " something",
+    "startMs": 1820,
+    "endMs": 2180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " alive.",
+    "startMs": 2180,
+    "endMs": 2740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Deep",
+    "startMs": 3300,
+    "endMs": 3500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " inside,",
+    "startMs": 3500,
+    "endMs": 4020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " tiny",
+    "startMs": 4500,
+    "endMs": 4720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " yeast",
+    "startMs": 4720,
+    "endMs": 5060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cells",
+    "startMs": 5060,
+    "endMs": 5480,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " feed",
+    "startMs": 5480,
+    "endMs": 5740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " on",
+    "startMs": 5740,
+    "endMs": 5940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sugars",
+    "startMs": 5940,
+    "endMs": 6340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 6340,
+    "endMs": 6720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " release",
+    "startMs": 6720,
+    "endMs": 7060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " carbon",
+    "startMs": 7060,
+    "endMs": 7440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " dioxide.",
+    "startMs": 7440,
+    "endMs": 8040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " But",
+    "startMs": 8620,
+    "endMs": 8800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 8800,
+    "endMs": 8940,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gas",
+    "startMs": 8940,
+    "endMs": 9280,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " gets",
+    "startMs": 9280,
+    "endMs": 9500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " trapped",
+    "startMs": 9500,
+    "endMs": 9860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " inside",
+    "startMs": 9860,
+    "endMs": 10220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " a",
+    "startMs": 10220,
+    "endMs": 10400,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " stretchy",
+    "startMs": 10400,
+    "endMs": 10980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " network",
+    "startMs": 10980,
+    "endMs": 11260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " called",
+    "startMs": 11260,
+    "endMs": 11640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gluten.",
+    "startMs": 11640,
+    "endMs": 12040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " As",
+    "startMs": 12660,
+    "endMs": 12900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 12900,
+    "endMs": 13080,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bubbles",
+    "startMs": 13080,
+    "endMs": 13360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " grow,",
+    "startMs": 13360,
+    "endMs": 13780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 14220,
+    "endMs": 14300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " dough",
+    "startMs": 14300,
+    "endMs": 14500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " rises.",
+    "startMs": 14500,
+    "endMs": 14900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " In",
+    "startMs": 15680,
+    "endMs": 15860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 15860,
+    "endMs": 16000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " oven,",
+    "startMs": 16000,
+    "endMs": 16240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " that",
+    "startMs": 16660,
+    "endMs": 16820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " airy",
+    "startMs": 16820,
+    "endMs": 17180,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " structure",
+    "startMs": 17180,
+    "endMs": 17500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " sets.",
+    "startMs": 17500,
+    "endMs": 18000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Those",
+    "startMs": 18620,
+    "endMs": 18840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " holes",
+    "startMs": 18840,
+    "endMs": 19120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " in",
+    "startMs": 19120,
+    "endMs": 19320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 19320,
+    "endMs": 19500,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bread?",
+    "startMs": 19500,
+    "endMs": 19860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 20520,
+    "endMs": 20980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 20980,
+    "endMs": 21140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " structure",
+    "startMs": 21140,
+    "endMs": 21520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " those",
+    "startMs": 21520,
+    "endMs": 21840,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bubbles",
+    "startMs": 21840,
+    "endMs": 22240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " left",
+    "startMs": 22240,
+    "endMs": 22560,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " behind.",
+    "startMs": 22560,
+    "endMs": 23060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Next,",
+    "startMs": 23860,
+    "endMs": 24120,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " how",
+    "startMs": 24700,
+    "endMs": 24900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chillies",
+    "startMs": 24900,
+    "endMs": 25380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " trick",
+    "startMs": 25380,
+    "endMs": 25700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 25700,
+    "endMs": 25920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " brain.",
+    "startMs": 25920,
+    "endMs": 26240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

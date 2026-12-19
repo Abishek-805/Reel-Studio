@@ -1,0 +1,216 @@
+{
+  "audio": "projects\\014-soda\\audio\\dry.wav",
+  "duration_s": 32.16,
+  "f0_p10_50_90_hz": [
+    97.6,
+    133.3,
+    202.5
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.06,
+      "intent": "curious",
+      "median_hz": 123.1,
+      "voiced_end_change_semitones": -3.9,
+      "gap_s": 0.38,
+      "accents": [
+        {
+          "word": "fizz",
+          "start": 0.72,
+          "hz": 115.9,
+          "relative_dB": -1.5
+        }
+      ],
+      "active_dBFS": -17.0
+    },
+    {
+      "start_s": 2.44,
+      "end_s": 4.96,
+      "intent": "curious",
+      "median_hz": 140.4,
+      "voiced_end_change_semitones": -7.0,
+      "gap_s": 0.4,
+      "accents": [
+        {
+          "word": "already",
+          "start": 3.98,
+          "hz": 175.8,
+          "relative_dB": 2.0
+        }
+      ],
+      "active_dBFS": -14.8
+    },
+    {
+      "start_s": 5.36,
+      "end_s": 11.92,
+      "intent": "curious",
+      "median_hz": 137.9,
+      "voiced_end_change_semitones": 3.4,
+      "gap_s": 0.66,
+      "accents": [
+        {
+          "word": "pressure",
+          "start": 9.38,
+          "hz": 150.9,
+          "relative_dB": -1.0
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 12.58,
+      "end_s": 14.6,
+      "intent": "curious",
+      "median_hz": 129.0,
+      "voiced_end_change_semitones": 1.3,
+      "gap_s": 0.64,
+      "accents": [
+        {
+          "word": "drops.",
+          "start": 14.28,
+          "hz": 116.8,
+          "relative_dB": -1.4
+        }
+      ],
+      "active_dBFS": -14.9
+    },
+    {
+      "start_s": 15.24,
+      "end_s": 19.02,
+      "intent": "curious",
+      "median_hz": 130.6,
+      "voiced_end_change_semitones": -1.6,
+      "gap_s": 0.58,
+      "accents": [
+        {
+          "word": "pocket",
+          "start": 16.76,
+          "hz": 148.1,
+          "relative_dB": 1.9
+        }
+      ],
+      "active_dBFS": -16.0
+    },
+    {
+      "start_s": 19.6,
+      "end_s": 22.6,
+      "intent": "curious",
+      "median_hz": 136.8,
+      "voiced_end_change_semitones": -1.5,
+      "gap_s": 0.6,
+      "accents": [
+        {
+          "word": "grow.",
+          "start": 22.34,
+          "hz": 148.8,
+          "relative_dB": 0.1
+        }
+      ],
+      "active_dBFS": -13.5
+    },
+    {
+      "start_s": 23.2,
+      "end_s": 29.24,
+      "intent": "curious",
+      "median_hz": 141.6,
+      "voiced_end_change_semitones": 2.0,
+      "gap_s": 0.54,
+      "accents": [
+        {
+          "word": "pops.",
+          "start": 25.66,
+          "hz": 123.1,
+          "relative_dB": 3.4
+        }
+      ],
+      "active_dBFS": -15.1
+    },
+    {
+      "start_s": 29.78,
+      "end_s": 32.04,
+      "intent": "curious",
+      "median_hz": 128.0,
+      "voiced_end_change_semitones": -4.2,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "chocolate",
+          "start": 30.86,
+          "hz": 141.6,
+          "relative_dB": 1.3
+        }
+      ],
+      "active_dBFS": -15.6
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.06,
+      "observed": "Descending question",
+      "desired": "Intentional question contour",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Check if the question reads naturally before rewriting"
+    },
+    {
+      "start_s": 5.36,
+      "end_s": 11.92,
+      "observed": "Gap 0.66s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 12.58,
+      "end_s": 14.6,
+      "observed": "Gap 0.64s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 15.24,
+      "end_s": 19.02,
+      "observed": "Gap 0.58s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 19.6,
+      "end_s": 22.6,
+      "observed": "Gap 0.6s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 29.78,
+      "end_s": 32.04,
+      "observed": "Descending question",
+      "desired": "Intentional question contour",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Check if the question reads naturally before rewriting"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

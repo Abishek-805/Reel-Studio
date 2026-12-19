@@ -1,0 +1,474 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.2666666666666666,
+      "startFrame": 0,
+      "endFrame": 68,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "dough",
+      "action": "inflating",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b0"
+      ],
+      "narration_word_range": [
+        0,
+        8
+      ],
+      "focalSubject": "dough",
+      "before": "low",
+      "after": "inflating",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "dough",
+      "accentFrame": 31,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "low",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 67,
+          "pose": "inflating"
+        }
+      ]
+    },
+    {
+      "startSec": 2.2666666666666666,
+      "endSec": 3.8333333333333335,
+      "startFrame": 68,
+      "endFrame": 115,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "inside",
+      "action": "pore",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b1"
+      ],
+      "narration_word_range": [
+        8,
+        10
+      ],
+      "focalSubject": "inside",
+      "before": "glass",
+      "after": "pore",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "inside",
+      "accentFrame": 99,
+      "keys": [
+        {
+          "frame": 68,
+          "pose": "glass",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 114,
+          "pose": "pore"
+        }
+      ]
+    },
+    {
+      "startSec": 3.8333333333333335,
+      "endSec": 6.333333333333333,
+      "startFrame": 115,
+      "endFrame": 190,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "sugars",
+      "action": "feeding",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b2"
+      ],
+      "narration_word_range": [
+        10,
+        16
+      ],
+      "focalSubject": "sugars",
+      "before": "separate",
+      "after": "feeding",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "sugars",
+      "accentFrame": 178,
+      "keys": [
+        {
+          "frame": 115,
+          "pose": "separate",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 189,
+          "pose": "feeding"
+        }
+      ]
+    },
+    {
+      "startSec": 6.333333333333333,
+      "endSec": 8.633333333333333,
+      "startFrame": 190,
+      "endFrame": 259,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "dioxide",
+      "action": "gas",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b3"
+      ],
+      "narration_word_range": [
+        16,
+        20
+      ],
+      "focalSubject": "dioxide",
+      "before": "yeast",
+      "after": "gas",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "dioxide",
+      "accentFrame": 223,
+      "keys": [
+        {
+          "frame": 190,
+          "pose": "yeast",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 258,
+          "pose": "gas"
+        }
+      ]
+    },
+    {
+      "startSec": 8.633333333333333,
+      "endSec": 12.666666666666666,
+      "startFrame": 259,
+      "endFrame": 380,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "stretchy",
+      "action": "web",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b4"
+      ],
+      "narration_word_range": [
+        20,
+        31
+      ],
+      "focalSubject": "stretchy",
+      "before": "pocket",
+      "after": "web",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "stretchy",
+      "accentFrame": 312,
+      "keys": [
+        {
+          "frame": 259,
+          "pose": "pocket",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 379,
+          "pose": "web"
+        }
+      ]
+    },
+    {
+      "startSec": 12.666666666666666,
+      "endSec": 15.666666666666666,
+      "startFrame": 380,
+      "endFrame": 470,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "rises",
+      "action": "bowl",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b5"
+      ],
+      "narration_word_range": [
+        31,
+        38
+      ],
+      "focalSubject": "rises",
+      "before": "cells",
+      "after": "bowl",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "rises",
+      "accentFrame": 435,
+      "keys": [
+        {
+          "frame": 380,
+          "pose": "cells",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 469,
+          "pose": "bowl"
+        }
+      ]
+    },
+    {
+      "startSec": 15.666666666666666,
+      "endSec": 18.366666666666667,
+      "startFrame": 470,
+      "endFrame": 551,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "sets",
+      "action": "baked",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b6"
+      ],
+      "narration_word_range": [
+        38,
+        45
+      ],
+      "focalSubject": "sets",
+      "before": "pale",
+      "after": "baked",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "sets",
+      "accentFrame": 525,
+      "keys": [
+        {
+          "frame": 470,
+          "pose": "pale",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 550,
+          "pose": "baked"
+        }
+      ]
+    },
+    {
+      "startSec": 18.366666666666667,
+      "endSec": 20.533333333333335,
+      "startFrame": 551,
+      "endFrame": 616,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "holes",
+      "action": "crumb",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b7"
+      ],
+      "narration_word_range": [
+        45,
+        50
+      ],
+      "focalSubject": "holes",
+      "before": "crust",
+      "after": "crumb",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "holes",
+      "accentFrame": 565,
+      "keys": [
+        {
+          "frame": 551,
+          "pose": "crust",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 615,
+          "pose": "crumb"
+        }
+      ]
+    },
+    {
+      "startSec": 20.533333333333335,
+      "endSec": 23.7,
+      "startFrame": 616,
+      "endFrame": 711,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "bubbles",
+      "action": "holes",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b8"
+      ],
+      "narration_word_range": [
+        50,
+        57
+      ],
+      "focalSubject": "bubbles",
+      "before": "crumb",
+      "after": "holes",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "bubbles",
+      "accentFrame": 655,
+      "keys": [
+        {
+          "frame": 616,
+          "pose": "crumb",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 710,
+          "pose": "holes"
+        }
+      ]
+    },
+    {
+      "startSec": 23.7,
+      "endSec": 30.0,
+      "startFrame": 711,
+      "endFrame": 900,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "chillies",
+      "action": "chilli",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b9"
+      ],
+      "narration_word_range": [
+        57,
+        63
+      ],
+      "focalSubject": "chillies",
+      "before": "bread",
+      "after": "chilli",
+      "continuity": "warm amber and matching pores",
+      "accentWord": "chillies",
+      "accentFrame": 747,
+      "keys": [
+        {
+          "frame": 711,
+          "pose": "bread",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 899,
+          "pose": "chilli"
+        }
+      ]
+    }
+  ]
+}

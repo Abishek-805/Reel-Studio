@@ -1,0 +1,158 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the opening questions with genuine interest. Explain clearly in one flowing conversation. Build anticipation on pressure, sound a little surprised when the shell splits, then smile as you land the last line.",
+  "cues": [
+    {
+      "text": "Why does soda fizz the second you open it?",
+      "beat": "cap opens",
+      "intent": "cap opens",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "fizz"
+      ],
+      "purpose": "cap opens",
+      "visual_sync": "cap opens",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 2.06
+    },
+    {
+      "text": "Believe it or not, the gas was already in there.",
+      "beat": "return to sealed drink",
+      "intent": "return to sealed drink",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "already"
+      ],
+      "purpose": "return to sealed drink",
+      "visual_sync": "return to sealed drink",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 2.44,
+      "end_s": 4.96
+    },
+    {
+      "text": "It's called carbon dioxide. Inside the sealed bottle, high pressure keeps lots of it dissolved in the drink.",
+      "beat": "dissolved gas",
+      "intent": "dissolved gas",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "pressure"
+      ],
+      "purpose": "dissolved gas",
+      "visual_sync": "dissolved gas",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 5.36,
+      "end_s": 11.92
+    },
+    {
+      "text": "Twist off the cap, and the pressure drops.",
+      "beat": "vent headspace",
+      "intent": "vent headspace",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "drops"
+      ],
+      "purpose": "vent headspace",
+      "visual_sync": "vent headspace",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 12.58,
+      "end_s": 14.6
+    },
+    {
+      "text": "Now watch this tiny pocket of gas in a scratch on the bottle.",
+      "beat": "wall scratch",
+      "intent": "wall scratch",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "pocket"
+      ],
+      "purpose": "wall scratch",
+      "visual_sync": "wall scratch",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 15.24,
+      "end_s": 19.02
+    },
+    {
+      "text": "Carbon dioxide moves into that pocket, making it grow.",
+      "beat": "bubble swells",
+      "intent": "bubble swells",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "grow"
+      ],
+      "purpose": "bubble swells",
+      "visual_sync": "bubble swells",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 19.6,
+      "end_s": 22.6
+    },
+    {
+      "text": "A bubble breaks free, floats up, and pops. Multiply that by thousands, and there's your fizz.",
+      "beat": "surface burst",
+      "intent": "surface burst",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "pops"
+      ],
+      "purpose": "surface burst",
+      "visual_sync": "surface burst",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 23.2,
+      "end_s": 29.24
+    },
+    {
+      "text": "Next, why does chocolate melt in your mouth?",
+      "beat": "chocolate teaser",
+      "intent": "chocolate teaser",
+      "emotion": "curious",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "chocolate"
+      ],
+      "purpose": "chocolate teaser",
+      "visual_sync": "chocolate teaser",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 29.78,
+      "end_s": 32.04
+    }
+  ]
+}

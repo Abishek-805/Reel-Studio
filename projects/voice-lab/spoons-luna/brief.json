@@ -1,0 +1,69 @@
+{
+  "hooks": [
+    {
+      "line": "Why does a metal spoon feel colder than a wooden spoon in the same room?",
+      "technique": "Immediate everyday question",
+      "accuracy": "The feeling is caused by heat transfer, not different room temperatures.",
+      "firstThreeSeconds": "",
+      "curiosity": "",
+      "delivery": "",
+      "payoff": ""
+    },
+    {
+      "line": "The metal spoon is not secretly colder—the difference is how quickly it steals your warmth.",
+      "technique": "Myth correction",
+      "accuracy": "Metal conducts heat more readily than wood.",
+      "firstThreeSeconds": "",
+      "curiosity": "",
+      "delivery": "",
+      "payoff": ""
+    },
+    {
+      "line": "Touch two spoons in one room, and your hand becomes the thermometer.",
+      "technique": "Concrete analogy",
+      "accuracy": "The hand senses heat leaving skin.",
+      "firstThreeSeconds": "",
+      "curiosity": "",
+      "delivery": "",
+      "payoff": ""
+    }
+  ],
+  "selected": 1,
+  "reason": "The myth correction is immediate and gives Aiden a clear contrast.",
+  "secondaryBeat": "Both spoons can be at nearly the same room temperature, yet one drains warmth faster.",
+  "reveal": "Metal moves heat away from your warmer hand quickly; wood slows that exchange.",
+  "sources": [
+    {
+      "url": "https://www.exploratorium.edu/snacks/metal-and-wood",
+      "claim": "Thermal conductivity changes how quickly heat transfers from skin."
+    }
+  ],
+  "alternate": "Why does metal feel colder than wood when both spoons have been sitting in the same room? They can be at nearly the same temperature. Your hand is warmer, so heat flows out of it. Metal conducts that heat away quickly, cooling the skin at the contact point. Wood is a poor conductor, so the heat moves away slowly and your skin stays warmer. Metal feels colder because it changes your skin temperature faster—not because it started colder.",
+  "decision": "Main draft uses hook 2; alternate retained for comparison.",
+  "answers": {
+    "opening": "Yes: the first sentence names the familiar mystery.",
+    "subject": "Yes: both spoons and the hand are explicit.",
+    "flow": "Yes: sensation leads to heat flow and the conclusion.",
+    "terms": "Yes: unfamiliar terms are avoided or explained immediately.",
+    "time": "Yes: the read is concise with short pauses.",
+    "continuity": "Yes: each cue connects hand warmth to the comparison.",
+    "answer": "Yes: the ending directly answers why metal feels colder."
+  },
+  "instruction": "Tell a curious friend a small kitchen mystery. Open with confident myth correction, then slow slightly as you explain heat leaving the warmer hand. Finish warmly and clearly on the answer.",
+  "cues": [
+    {
+      "beat": "Hook",
+      "emotion": "confident curiosity",
+      "purpose": "Correct the assumption that metal is colder.",
+      "rhythm": "natural, measured",
+      "visual_sync": "Equal spoons; hand reaches toward both.",
+      "text": "The metal spoon is not secretly colder—the difference is how quickly it steals your warmth.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "not secretly colder", "quickly", "your warmth"
+      ]
+    },
+    {"beat":"Mechanism","emotion":"clear explanation","purpose":"Explain heat flow from the warmer hand.","rhythm":"connected","visual_sync":"Warmth arrows leave the hand into the spoon.","text":"Your hand is warmer than both spoons, so heat flows out of it. Metal conducts that heat away quickly, while wood slows the exchange.","pause_after":0.2,"emphasize":["warmer","heat flows out","quickly","wood"]},
+    {"beat":"Payoff","emotion":"warm clarity","purpose":"Land the answer.","rhythm":"space before ending","visual_sync":"Both spoons remain side by side.","text":"So metal feels colder because it changes your skin temperature faster—not because it started colder.","pause_after":0.3,"emphasize":["feels colder","faster","started colder"]}
+  ]
+}

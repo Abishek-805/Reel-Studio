@@ -1,0 +1,14 @@
+[
+  {
+    "id": "b0",
+    "frame": 12,
+    "type": "soft_tap",
+    "volume": 0.09
+  },
+  {
+    "id": "b1",
+    "frame": 88,
+    "type": "whoosh",
+    "volume": 0.08
+  }
+]

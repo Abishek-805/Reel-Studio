@@ -1,0 +1,32 @@
+[
+  {
+    "id": "jump",
+    "type": "field.popcorn",
+    "frame": 25,
+    "offset": 5.48,
+    "length": 0.24,
+    "volume": 0.68
+  },
+  {
+    "id": "lens",
+    "type": "field.sweep",
+    "frame": 135,
+    "offset": 0,
+    "length": 0.45,
+    "volume": 0.09
+  },
+  {
+    "id": "split",
+    "type": "field.popcorn",
+    "frame": 668,
+    "offset": 18.41,
+    "length": 0.28,
+    "volume": 0.8
+  },
+  {
+    "id": "land",
+    "type": "soft_tap",
+    "frame": 935,
+    "volume": 0.14
+  }
+]

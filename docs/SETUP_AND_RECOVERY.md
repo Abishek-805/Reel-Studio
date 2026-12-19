@@ -2,7 +2,7 @@
 
 ## Approved V1.0 recovery
 
-Use [Aiden](AIDEN.md) and the [studio contract](../STUDIO-PRODUCTION-CONTRACT.md). Restore the local .cache/qvoice model and win runtime from trusted backup using the hashes in production/voice-profile.json. Check production/local-audio-sha256.json against the local backup. Preserve the local Aiden audition files, video-engine/public, projects, exports, original field recordings and ComfyUI model directories. Run scripts/studio_tools/check_template.py. The active Python environments are .venv and tools/ComfyUI/.venv. Experimental virtual environments and the retired Hugging Face audition cache are outside production.
+Use [Aiden](AIDEN.md) and the [studio contract](../STUDIO-PRODUCTION-CONTRACT.md). Restore the local .cache/qvoice model and win runtime from trusted backup using the hashes in production/voice-profile.json. Check production/local-audio-sha256.json against the local backup. Preserve the local Aiden audition files, video-engine/public, projects, exports, original field recordings and ComfyUI model directories. Also back up `references/external/master-animated-shorts/` privately offline alongside model/audio archives (verify `verification/sha256.txt`; excluded from Git and subject to `skill/LICENSE.md` non-redistribution terms). Run scripts/studio_tools/check_template.py. The active Python environments are .venv and tools/ComfyUI/.venv. Experimental virtual environments and the retired Hugging Face audition cache are outside production.
 
 ## Historical Ming recovery only
 

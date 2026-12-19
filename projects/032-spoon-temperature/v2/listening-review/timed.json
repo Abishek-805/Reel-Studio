@@ -1,0 +1,127 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell one curious friend a quick, surprising kitchen science riddle in a warm, lively, natural American voice. Ask the opening question with genuine curiosity, brighten on surprisingly, explain clearly how metal pulls heat away quickly while wood moves slowly, land the answer cleanly, then grin with playful surprise on the hot-spoon flip.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "genuine curiosity",
+      "purpose": "Open immediately with the familiar everyday question.",
+      "emphasize": [
+        "metal",
+        "colder",
+        "wooden"
+      ],
+      "rhythm": "light curious upward ask",
+      "visual_sync": "Steel and wood spoons on sunlit kitchen counter",
+      "text": "Why does a metal spoon feel colder than a wooden one?",
+      "pause_after": 0.24,
+      "intent": "ask puzzle",
+      "energy": "medium-high, inviting",
+      "connection": "direct opening",
+      "pace": "natural",
+      "pause_note": "brief beat before surprise",
+      "start_s": 0.0,
+      "end_s": 2.7
+    },
+    {
+      "beat": "setup",
+      "emotion": "gentle surprise",
+      "purpose": "Reveal thermal equilibrium clearly and honestly with 'can be'.",
+      "emphasize": [
+        "Surprisingly",
+        "same"
+      ],
+      "rhythm": "bright playful contrast",
+      "visual_sync": "Probe sweeps wood (22\u00b0C) to steel (22\u00b0C), '=' pops",
+      "text": "Surprisingly, they can be exactly the same temperature.",
+      "pause_after": 0.22,
+      "intent": "contradict intuition",
+      "energy": "bright, warm",
+      "connection": "immediately answers assumption",
+      "pace": "natural",
+      "pause_note": "let match register",
+      "start_s": 3.54,
+      "end_s": 6.06
+    },
+    {
+      "beat": "bridge",
+      "emotion": "clear friendly focus",
+      "purpose": "Establish the temperature difference driving heat flow from hand to spoons.",
+      "emphasize": [
+        "warmer",
+        "both"
+      ],
+      "rhythm": "tight clean setup",
+      "visual_sync": "Refined twin fingertips descend above cutaway surfaces",
+      "text": "Your hand is warmer than both.",
+      "pause_after": 0.2,
+      "intent": "set gradient",
+      "energy": "medium, crisp",
+      "connection": "sets up heat race",
+      "pace": "natural",
+      "pause_note": "short breath into explanation",
+      "start_s": 6.68,
+      "end_s": 8.14
+    },
+    {
+      "beat": "explanation",
+      "emotion": "lively clear contrast",
+      "purpose": "Contrast fast heat withdrawal in metal against slow transfer in wood.",
+      "emphasize": [
+        "quickly",
+        "slowly"
+      ],
+      "rhythm": "nimble first half, relaxed second half",
+      "visual_sync": "Fast heat packets drain steel (skin cools cyan) vs slow trapped warmth in wood",
+      "text": "Metal pulls heat away from your skin quickly, while wood does it slowly.",
+      "pause_after": 0.2,
+      "intent": "show mechanism",
+      "energy": "alive, clear",
+      "connection": "directly explains hand-to-spoon race",
+      "pace": "natural expressive",
+      "pause_note": "clean break before answer",
+      "start_s": 8.86,
+      "end_s": 12.66
+    },
+    {
+      "beat": "answer",
+      "emotion": "satisfied clarity",
+      "purpose": "Deliver the concise direct answer linking rapid skin cooling to cold sensation.",
+      "emphasize": [
+        "colder"
+      ],
+      "rhythm": "grounded clean settle",
+      "visual_sync": "Cold-sensing nerves glow cyan on steel fingertip",
+      "text": "That's why metal feels colder.",
+      "pause_after": 0.26,
+      "intent": "answer hook",
+      "energy": "warm, decisive",
+      "connection": "closes initial question",
+      "pace": "natural",
+      "pause_note": "brief pause before reversal twist",
+      "start_s": 13.4,
+      "end_s": 15.0
+    },
+    {
+      "beat": "payoff",
+      "emotion": "playful delighted surprise",
+      "purpose": "Reverse direction above skin temperature so heat enters metal faster and feels hotter.",
+      "emphasize": [
+        "warm",
+        "suddenly",
+        "hotter"
+      ],
+      "rhythm": "bright pivot into crisp smiling punchline",
+      "visual_sync": "Golden sun-sweep back to counter; heat flows upward into fingers, metal recoils slightly",
+      "text": "But warm both above skin temperature, and suddenly, metal feels hotter!",
+      "pause_after": 0.0,
+      "intent": "memorable reversal",
+      "energy": "high, smiling finish",
+      "connection": "flips the entire premise in one sentence",
+      "pace": "natural with crisp ending",
+      "pause_note": "clean tail into 2.6s ending card",
+      "start_s": 15.58,
+      "end_s": 19.9
+    }
+  ]
+}

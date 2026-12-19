@@ -1,0 +1,477 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 2.4,
+      "startFrame": 0,
+      "endFrame": 72,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "bite",
+      "action": "taste",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b0"
+      ],
+      "narration_word_range": [
+        0,
+        7
+      ],
+      "focalSubject": "bite",
+      "before": "spoon",
+      "after": "taste",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "bite",
+      "accentFrame": 39,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "spoon",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 71,
+          "pose": "taste"
+        }
+      ]
+    },
+    {
+      "startSec": 2.4,
+      "endSec": 4.733333333333333,
+      "startFrame": 72,
+      "endFrame": 142,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "wince",
+      "action": "pain",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b1"
+      ],
+      "narration_word_range": [
+        7,
+        11
+      ],
+      "focalSubject": "wince",
+      "before": "surprise",
+      "after": "pain",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "wince",
+      "accentFrame": 95,
+      "keys": [
+        {
+          "frame": 72,
+          "pose": "surprise",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 141,
+          "pose": "pain"
+        }
+      ]
+    },
+    {
+      "startSec": 4.733333333333333,
+      "endSec": 8.866666666666667,
+      "startFrame": 142,
+      "endFrame": 266,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "comparison",
+      "action": "forehead",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b2"
+      ],
+      "narration_word_range": [
+        11,
+        22
+      ],
+      "focalSubject": "comparison",
+      "before": "ice cream",
+      "after": "forehead",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "comparison",
+      "accentFrame": 193,
+      "keys": [
+        {
+          "frame": 142,
+          "pose": "ice cream",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 265,
+          "pose": "forehead"
+        }
+      ]
+    },
+    {
+      "startSec": 8.866666666666667,
+      "endSec": 12.266666666666667,
+      "startFrame": 266,
+      "endFrame": 368,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "palate",
+      "action": "cold",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b3",
+        "b4"
+      ],
+      "narration_word_range": [
+        22,
+        31
+      ],
+      "focalSubject": "palate",
+      "before": "bite",
+      "after": "cold",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "palate",
+      "accentFrame": 312,
+      "keys": [
+        {
+          "frame": 266,
+          "pose": "bite",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 367,
+          "pose": "cold"
+        }
+      ]
+    },
+    {
+      "startSec": 12.266666666666667,
+      "endSec": 15.7,
+      "startFrame": 368,
+      "endFrame": 471,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "pathways",
+      "action": "branches",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b5"
+      ],
+      "narration_word_range": [
+        31,
+        39
+      ],
+      "focalSubject": "pathways",
+      "before": "face",
+      "after": "branches",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "pathways",
+      "accentFrame": 397,
+      "keys": [
+        {
+          "frame": 368,
+          "pose": "face",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 470,
+          "pose": "branches"
+        }
+      ]
+    },
+    {
+      "startSec": 15.7,
+      "endSec": 18.533333333333335,
+      "startFrame": 471,
+      "endFrame": 556,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "mouth",
+      "action": "shared nerve",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b6"
+      ],
+      "narration_word_range": [
+        39,
+        47
+      ],
+      "focalSubject": "mouth",
+      "before": "palate",
+      "after": "shared nerve",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "mouth",
+      "accentFrame": 503,
+      "keys": [
+        {
+          "frame": 471,
+          "pose": "palate",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 555,
+          "pose": "shared nerve"
+        }
+      ]
+    },
+    {
+      "startSec": 18.533333333333335,
+      "endSec": 21.066666666666666,
+      "startFrame": 556,
+      "endFrame": 632,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "forehead",
+      "action": "shared nerve",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b7"
+      ],
+      "narration_word_range": [
+        47,
+        54
+      ],
+      "focalSubject": "forehead",
+      "before": "brow",
+      "after": "shared nerve",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "forehead",
+      "accentFrame": 595,
+      "keys": [
+        {
+          "frame": 556,
+          "pose": "brow",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 631,
+          "pose": "shared nerve"
+        }
+      ]
+    },
+    {
+      "startSec": 21.066666666666666,
+      "endSec": 26.366666666666667,
+      "startFrame": 632,
+      "endFrame": 791,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "referred",
+      "action": "ache",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b8"
+      ],
+      "narration_word_range": [
+        54,
+        66
+      ],
+      "focalSubject": "referred",
+      "before": "signal",
+      "after": "ache",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "referred",
+      "accentFrame": 680,
+      "keys": [
+        {
+          "frame": 632,
+          "pose": "signal",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 790,
+          "pose": "ache"
+        }
+      ]
+    },
+    {
+      "startSec": 26.366666666666667,
+      "endSec": 31.433333333333334,
+      "startFrame": 791,
+      "endFrame": 943,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "payoff",
+      "action": "wince",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b9",
+        "b10"
+      ],
+      "narration_word_range": [
+        66,
+        77
+      ],
+      "focalSubject": "payoff",
+      "before": "cold",
+      "after": "wince",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "payoff",
+      "accentFrame": 865,
+      "keys": [
+        {
+          "frame": 791,
+          "pose": "cold",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 942,
+          "pose": "wince"
+        }
+      ]
+    },
+    {
+      "startSec": 31.433333333333334,
+      "endSec": 37.0,
+      "startFrame": 943,
+      "endFrame": 1110,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "preview",
+      "action": "rise",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b11",
+        "b12"
+      ],
+      "narration_word_range": [
+        77,
+        82
+      ],
+      "focalSubject": "preview",
+      "before": "dough",
+      "after": "rise",
+      "continuity": "blue palate and amber forehead",
+      "accentWord": "preview",
+      "accentFrame": 989,
+      "keys": [
+        {
+          "frame": 943,
+          "pose": "dough",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 1109,
+          "pose": "rise"
+        }
+      ]
+    }
+  ]
+}

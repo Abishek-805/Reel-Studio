@@ -1,0 +1,207 @@
+{
+  "video": "e5beb746089b531f714fed80ee2636323c69afe842be795fdec47e3b5ef6a218",
+  "board": "184cb8953829884b0feb9b28628ce9fa9f4030acbf5c336aa3808d71c8f7cb87",
+  "status": "Owner inspection required",
+  "shots": [
+    {
+      "scene": "Pepper",
+      "states": [
+        "above ice",
+        "on ice"
+      ],
+      "events": [
+        {
+          "frame": 0,
+          "pose": "above ice",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 34,
+          "pose": "contact",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 46,
+          "pose": "settled",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 149,
+          "pose": "on ice",
+          "easeToNext": "eased"
+        }
+      ],
+      "frames": [
+        "frame-0000.jpg",
+        "frame-0034.jpg",
+        "frame-0046.jpg",
+        "frame-0075.jpg",
+        "frame-0149.jpg"
+      ],
+      "change": 2.115,
+      "residualRatio": 1.088,
+      "flags": []
+    },
+    {
+      "scene": "Actor",
+      "states": [
+        "grip",
+        "wince"
+      ],
+      "events": [
+        {
+          "frame": 150,
+          "pose": "grip",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 184,
+          "pose": "teeth meet",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 192,
+          "pose": "bitten edge",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 231,
+          "pose": "wince",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 299,
+          "pose": "wince",
+          "easeToNext": "eased"
+        }
+      ],
+      "frames": [
+        "frame-0150.jpg",
+        "frame-0184.jpg",
+        "frame-0192.jpg",
+        "frame-0225.jpg",
+        "frame-0231.jpg",
+        "frame-0299.jpg"
+      ],
+      "change": 4.781,
+      "residualRatio": 1.051,
+      "flags": []
+    },
+    {
+      "scene": "Channel",
+      "states": [
+        "closed",
+        "ions cross"
+      ],
+      "events": [
+        {
+          "frame": 300,
+          "pose": "closed",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 326,
+          "pose": "bind",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 349,
+          "pose": "open",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 375,
+          "pose": "influx",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 449,
+          "pose": "ions cross",
+          "easeToNext": "eased"
+        }
+      ],
+      "frames": [
+        "frame-0300.jpg",
+        "frame-0326.jpg",
+        "frame-0349.jpg",
+        "frame-0375.jpg",
+        "frame-0449.jpg"
+      ],
+      "change": 2.812,
+      "residualRatio": 1.164,
+      "flags": []
+    },
+    {
+      "scene": "Signal",
+      "states": [
+        "mouth",
+        "brain"
+      ],
+      "events": [
+        {
+          "frame": 450,
+          "pose": "mouth",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 498,
+          "pose": "relay",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 550,
+          "pose": "brain",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 599,
+          "pose": "brain",
+          "easeToNext": "eased"
+        }
+      ],
+      "frames": [
+        "frame-0450.jpg",
+        "frame-0498.jpg",
+        "frame-0525.jpg",
+        "frame-0550.jpg",
+        "frame-0599.jpg"
+      ],
+      "change": 3.029,
+      "residualRatio": 0.949,
+      "flags": []
+    },
+    {
+      "scene": "payoff",
+      "states": [
+        "wince",
+        "recovery"
+      ],
+      "events": [
+        {
+          "frame": 600,
+          "pose": "wince",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 680,
+          "pose": "eyes reopen",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 749,
+          "pose": "recovery",
+          "easeToNext": "eased"
+        }
+      ],
+      "frames": [
+        "frame-0600.jpg",
+        "frame-0675.jpg",
+        "frame-0680.jpg",
+        "frame-0749.jpg"
+      ],
+      "change": 2.496,
+      "residualRatio": 1.15,
+      "flags": []
+    }
+  ]
+}

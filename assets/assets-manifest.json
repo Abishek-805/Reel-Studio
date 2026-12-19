@@ -300,6 +300,66 @@
       "commercialUse": true,
       "seed": 90421,
       "prompt": "extreme macro microscopic view, huge luminous jewel like water droplets clinging to tiny overlapping translucent green moss leaves, detailed green cellular leaf veins, dramatic botanical gouache illustration, deep saturated dark teal bokeh background, golden light from upper left, elegant botanical art, shadows, shallow depth of field"
+    },
+    {
+      "id": "comfy-kitchen_macro_bg-ccf738ff",
+      "type": "illustration",
+      "path": "video-engine/public/chilli-illusion-v1/kitchen_macro_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51101,
+      "prompt": "contemporary dark charcoal slate kitchen countertop with muted teal ceramic wall tiles, warm golden amber window rim light from upper left, soft bokeh depth of field, cinematic animated film background painting, rich material texture, empty table space, no food, no chilli, no people, no text"
+    },
+    {
+      "id": "comfy-kitchen_portrait_bg-db5dd7dd",
+      "type": "illustration",
+      "path": "video-engine/public/chilli-illusion-v1/kitchen_portrait_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51102,
+      "prompt": "contemporary dimly lit culinary kitchen background in shallow depth of field, warm amber pendant glow upper left, deep charcoal slate and muted teal cabinetry, blurred ceramic vessels and wood shelf bokeh, cinematic Pixar Arcane animated film lighting, moody atmosphere, no people, no characters, no text"
+    },
+    {
+      "id": "comfy-comfy_character_study-af89a098",
+      "type": "illustration",
+      "path": "projects/019-chilli-illusion/visual-dev/comfy_character_study.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51103,
+      "prompt": "three quarter close up portrait of an expressive young adult chef reacting to spicy food holding a red chilli pepper near mouth, stylized 3D animated film character look with sculpted cheekbones, furrowed eyebrows, warm directional rim light and cool teal shadows, contemporary kitchen bokeh, clean cinematic artwork"
+    },
+    {
+      "id": "comfy-kitchen_countertop_bg-e9446d0d",
+      "type": "illustration",
+      "path": "video-engine/public/chilli-illusion-v1/kitchen_countertop_bg.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51105,
+      "prompt": "empty dark grey slate kitchen countertop foreground surface taking bottom 45 percent of frame, soft blurred muted teal kitchen backsplash above, warm amber sunlight falling from upper left window, shallow depth of field bokeh, animated film background art, no objects, no food, no people, no text"
+    },
+    {
+      "id": "comfy-comfy_chilli_study-c6fb6026",
+      "type": "illustration",
+      "path": "projects/019-chilli-illusion/visual-dev/comfy_chilli_study.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors + RealESRGAN_x4plus_anime_6B.pth)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 51106,
+      "prompt": "macro still life painting of one glossy fresh red chili pepper covered in cold water condensation droplets resting on frosted ice cubes on dark slate countertop, warm golden rim light from upper left, moody teal kitchen bokeh background, stylized Pixar 3D animated film still, clean artwork, no hands, no people, no text"
+    },
+    {
+      "id": "comfy-leaf-706fe58b",
+      "type": "illustration",
+      "path": "projects/021-mint/v2/art/leaf.png",
+      "source": "Local ComfyUI (DreamShaper_8_pruned.safetensors)",
+      "license": "CreativeML Open RAIL-M (commercial use permitted per base model license)",
+      "commercialUse": true,
+      "seed": 21016,
+      "prompt": "one single fresh spearmint leaf, prominent serrated edges, delicate pale branching veins, luminous lime green and deep emerald, dimensional editorial vector illustration, smooth rich gradients, light from upper left, centered isolated on plain white background, botanical, full silhouette, small stem"
     }
   ]
 }

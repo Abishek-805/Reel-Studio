@@ -1,5 +1,10 @@
 # Topic to finished Short
 
+For every new Short apply the [V2.0 production workflow](../production/academy/V2.md) with three hook alternatives, two drafts, explicit full-take listening selection and existing V1.0 locks. Never publish automatically.
+
+
+Follow the [creative review standard](creative-review.md) throughout. After first-watch review, generate samples only. Pause for owner approval of samples and storyboard before full narration, major asset work or rendering. Review motion again before final renders.
+
 [Six-stage production workflow](production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 
@@ -19,13 +24,13 @@ $p = "projects/NNN-topic-slug"
 $a = "video-engine/public/topic-slug-v1"
 ~~~
 
-Update queue and dates as stages advance. Verify the central claim, limitations and visual mechanism against credible sources. Complete the brief and hooks. Choose one question small enough to demonstrate. Start around 25–40 seconds and allow clarity to set length. Fill the entire scaffold, removing sample content. Use the same spoken words in script.txt and direction cues. Split at thought boundaries, normally under 22 words. Write exact emphasis words, performance changes, pause and on-screen action per cue. Review child, student and adult comprehension.
+Update queue and dates as stages advance. Verify the central claim, limitations and visual mechanism against credible sources. Complete the brief and hooks. Choose one question small enough to demonstrate. Start around 26–30 seconds including the ending and allow clarity to set length. Fill the entire scaffold, removing sample content. Use the same spoken words in script.txt and direction cues. Split at thought boundaries, normally under 22 words. Write exact emphasis words, performance changes, pause and on-screen action per cue. Review child, student and adult comprehension.
 
 Before artwork, complete visual-bible.md and compare two scripts. Record evidence and limits for every claim ID. Choose practical examples that keep the science. Use 009 as a file contract example, never as a mandatory visual or story template.
 
 ## Lock the performance before the edit
 
-Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 26–30 seconds including the ending. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
 Use approved local Aiden from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 

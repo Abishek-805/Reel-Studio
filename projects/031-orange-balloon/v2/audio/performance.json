@@ -1,0 +1,195 @@
+{
+  "audio": "C:\\Users\\ashek\\Videos\\UnknownEnergy-V2-review\\Orange-D\\audio\\dry.wav",
+  "duration_s": 25.92,
+  "f0_p10_50_90_hz": [
+    97.6,
+    153.8,
+    228.6
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.72,
+      "intent": "intrigued",
+      "median_hz": 144.1,
+      "voiced_end_change_semitones": 0.6,
+      "gap_s": 0.98,
+      "accents": [
+        {
+          "word": "pop",
+          "start": 1.04,
+          "hz": 132.3,
+          "relative_dB": -3.4
+        }
+      ],
+      "active_dBFS": -15.9
+    },
+    {
+      "start_s": 2.7,
+      "end_s": 5.08,
+      "intent": "surprised",
+      "median_hz": 158.4,
+      "voiced_end_change_semitones": null,
+      "gap_s": 0.6,
+      "accents": [
+        {
+          "word": "never",
+          "start": 4.04,
+          "hz": 170.2,
+          "relative_dB": 2.4
+        }
+      ],
+      "active_dBFS": -14.3
+    },
+    {
+      "start_s": 5.68,
+      "end_s": 8.14,
+      "intent": "inviting",
+      "median_hz": 133.3,
+      "voiced_end_change_semitones": 6.7,
+      "gap_s": 0.54,
+      "accents": [
+        {
+          "word": "flies",
+          "start": 6.36,
+          "hz": 130.1,
+          "relative_dB": -1.9
+        }
+      ],
+      "active_dBFS": -15.8
+    },
+    {
+      "start_s": 8.68,
+      "end_s": 13.46,
+      "intent": "clear",
+      "median_hz": 148.1,
+      "voiced_end_change_semitones": -11.3,
+      "gap_s": 0.54,
+      "accents": [
+        {
+          "word": "oil.",
+          "start": 9.82,
+          "hz": 219.2,
+          "relative_dB": 1.2
+        },
+        {
+          "word": "oil",
+          "start": 11.5,
+          "hz": 116.8,
+          "relative_dB": -2.7
+        }
+      ],
+      "active_dBFS": -15.5
+    },
+    {
+      "start_s": 14.0,
+      "end_s": 16.18,
+      "intent": "engaged",
+      "median_hz": 156.9,
+      "voiced_end_change_semitones": 0.5,
+      "gap_s": 0.46,
+      "accents": [
+        {
+          "word": "weaken",
+          "start": 14.3,
+          "hz": 211.9,
+          "relative_dB": -0.1
+        }
+      ],
+      "active_dBFS": -14.3
+    },
+    {
+      "start_s": 16.64,
+      "end_s": 18.68,
+      "intent": "anticipation",
+      "median_hz": 145.5,
+      "voiced_end_change_semitones": 10.3,
+      "gap_s": 0.84,
+      "accents": [
+        {
+          "word": "tight.",
+          "start": 18.24,
+          "hz": 217.8,
+          "relative_dB": 0.2
+        }
+      ],
+      "active_dBFS": -16.8
+    },
+    {
+      "start_s": 19.52,
+      "end_s": 22.12,
+      "intent": "surprised",
+      "median_hz": 177.8,
+      "voiced_end_change_semitones": 1.5,
+      "gap_s": 0.8,
+      "accents": [
+        {
+          "word": "rip",
+          "start": 20.06,
+          "hz": 179.8,
+          "relative_dB": 1.4
+        }
+      ],
+      "active_dBFS": -14.1
+    },
+    {
+      "start_s": 22.92,
+      "end_s": 25.9,
+      "intent": "amused",
+      "median_hz": 156.9,
+      "voiced_end_change_semitones": 0.4,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "oil",
+          "start": 25.12,
+          "hz": 222.2,
+          "relative_dB": 5.4
+        }
+      ],
+      "active_dBFS": -16.1
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.72,
+      "observed": "Gap 0.98s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 16.64,
+      "end_s": 18.68,
+      "observed": "Gap 0.84s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 19.52,
+      "end_s": 22.12,
+      "observed": "Gap 0.8s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

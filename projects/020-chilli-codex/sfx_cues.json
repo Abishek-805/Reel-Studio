@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ch12",
+    "frame": 12,
+    "type": "whoosh",
+    "volume": 0.07
+  },
+  {
+    "id": "ch49",
+    "frame": 49,
+    "type": "ripple_ping",
+    "volume": 0.08
+  },
+  {
+    "id": "ch102",
+    "frame": 102,
+    "type": "soft_tap",
+    "volume": 0.1
+  },
+  {
+    "id": "ch119",
+    "frame": 119,
+    "type": "soft_tap",
+    "volume": 0.065
+  },
+  {
+    "id": "ch202",
+    "frame": 202,
+    "type": "soft_tap",
+    "volume": 0.1
+  },
+  {
+    "id": "ch229",
+    "frame": 229,
+    "type": "ripple_ping",
+    "volume": 0.07
+  },
+  {
+    "id": "ch266",
+    "frame": 266,
+    "type": "whoosh",
+    "volume": 0.09
+  },
+  {
+    "id": "ch324",
+    "frame": 324,
+    "type": "ripple_ping",
+    "volume": 0.065
+  },
+  {
+    "id": "ch393",
+    "frame": 393,
+    "type": "soft_tap",
+    "volume": 0.09
+  },
+  {
+    "id": "ch432",
+    "frame": 432,
+    "type": "whoosh",
+    "volume": 0.085
+  },
+  {
+    "id": "ch487",
+    "frame": 487,
+    "type": "ripple_ping",
+    "volume": 0.09
+  },
+  {
+    "id": "ch544",
+    "frame": 544,
+    "type": "soft_tap",
+    "volume": 0.1
+  },
+  {
+    "id": "ch618",
+    "frame": 618,
+    "type": "whoosh",
+    "volume": 0.065
+  },
+  {
+    "id": "ch669",
+    "frame": 669,
+    "type": "ripple_ping",
+    "volume": 0.08
+  },
+  {
+    "id": "ch775",
+    "frame": 775,
+    "type": "soft_tap",
+    "volume": 0.08
+  }
+]

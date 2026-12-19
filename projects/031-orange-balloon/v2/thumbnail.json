@@ -1,0 +1,52 @@
+{
+  "lines": [
+    "ORANGE VS",
+    "BALLOON"
+  ],
+  "reason": "Connected cobalt balloon tearing open beside misting textured orange peel and halved orange on f56, scaled tight to fill the circular mask cleanly for small mobile thumbnails.",
+  "frame": 56,
+  "focus": [
+    520,
+    855
+  ],
+  "scale": 1.18,
+  "instagram": {
+    "lines": [
+      "ORANGE VS",
+      "BALLOON"
+    ],
+    "frame": 56,
+    "focus": [
+      520,
+      790
+    ],
+    "scale": 1.06
+  },
+  "alternate": {
+    "lines": [
+      "POPPED BY",
+      "AN ORANGE?"
+    ],
+    "frame": 56,
+    "focus": [
+      520,
+      855
+    ],
+    "scale": 1.18
+  },
+  "vertical": {
+    "frame": 56,
+    "focus": [
+      520,
+      800
+    ],
+    "scale": 1.08,
+    "reason": "Tight vertical hero framing keeps halved orange, misting peel, cotton tether, and bursting cobalt balloon bold and centered inside 9:16, 1:1, 4:5, and 3:4 safe crops cleanly above 'ORANGE VS' and below the wordmark."
+  },
+  "alternate_texts": [
+    "ORANGE VS BALLOON",
+    "POPPED BY AN ORANGE?",
+    "NO TOUCH POP?!"
+  ],
+  "crop_note": "Verified 16:9 YouTube browse crop, 9:16 portrait Shorts/Reels cover, and 1:1 / 4:5 / 3:4 centered Instagram profile crops on frame 56 cleanly excluding caption bars below the linear fade mask."
+}

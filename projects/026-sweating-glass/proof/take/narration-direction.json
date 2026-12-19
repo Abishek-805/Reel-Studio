@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Start like you caught something odd. Stress clear, then let air land on its own. Finish with quiet amusement.",
+  "cues": [
+    {
+      "text": "My iced tea is red. So why are these drops clear?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "clear"
+      ],
+      "purpose": "An ice cube tilts in ruby tea. Rack focus to one colourless bead bending a stripe of window light on the outside.",
+      "visual_sync": "An ice cube tilts in ruby tea. Rack focus to one colourless bead bending a stripe of window light on the outside.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Watch what happens when I wipe the glass dry.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "wipe"
+      ],
+      "purpose": "A folded towel drags the beads sideways. Leave a clean crescent beside the lemon slice.",
+      "visual_sync": "A folded towel drags the beads sideways. Leave a clean crescent beside the lemon slice.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

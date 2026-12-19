@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Lower a white diamond-patterned strip until one corner touches blue water. Stop the hand against a fixed rim.",
+    "accentFrame": 16,
+    "accentWord": "tip",
+    "alignedFrames": [
+      0,
+      97
+    ],
+    "words": [
+      0,
+      11
+    ],
+    "sound": "tiny dip."
+  },
+  {
+    "action": "Lock the camera. A jagged blue front advances past the first embossed diamond while the hand stays planted.",
+    "accentFrame": 157,
+    "accentWord": "climbing",
+    "alignedFrames": [
+      97,
+      199
+    ],
+    "words": [
+      11,
+      21
+    ],
+    "sound": "rising pluck."
+  },
+  {
+    "action": "Dive into the leading edge. Unwind the diamond into overlapping cream fibres separated by branching gaps.",
+    "accentFrame": 208,
+    "accentWord": "between",
+    "alignedFrames": [
+      199,
+      250
+    ],
+    "words": [
+      21,
+      25
+    ],
+    "sound": "paper rustle."
+  },
+  {
+    "action": "Curve a blue meniscus up both sides of a narrow gap. Keep neighbouring molecules together behind the leading edge.",
+    "accentFrame": 256,
+    "accentWord": "sticks",
+    "alignedFrames": [
+      250,
+      394
+    ],
+    "words": [
+      25,
+      37
+    ],
+    "sound": "paired glass ticks."
+  },
+  {
+    "action": "Track the front through a fork. One path reaches the next fibre first. Leave the wider space partly dry.",
+    "accentFrame": 488,
+    "accentWord": "upwards",
+    "alignedFrames": [
+      394,
+      571
+    ],
+    "words": [
+      37,
+      50
+    ],
+    "sound": "soft swell."
+  },
+  {
+    "action": "Pull back through the same fork. Let the blue branches reconnect into a recognisable wet edge.",
+    "accentFrame": 590,
+    "accentWord": "capillary",
+    "alignedFrames": [
+      571,
+      637
+    ],
+    "words": [
+      50,
+      54
+    ],
+    "sound": "single warm note."
+  },
+  {
+    "action": "Match the original framing. The stain passes another diamond and slows. Hold on the unmoved fingertips.",
+    "accentFrame": 801,
+    "accentWord": "hand",
+    "alignedFrames": [
+      637,
+      828
+    ],
+    "words": [
+      54,
+      71
+    ],
+    "sound": "music resolves."
+  }
+]

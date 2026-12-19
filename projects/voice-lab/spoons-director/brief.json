@@ -1,0 +1,151 @@
+{
+  "hooks": [
+    {
+      "line": "Which spoon is colder?",
+      "technique": "prediction",
+      "accuracy": "Both have settled at room temperature.",
+      "firstThreeSeconds": "Offer wood and steel side by side",
+      "curiosity": "Touch versus a measured tie",
+      "delivery": "Ask lightly",
+      "payoff": "Both start equal"
+    },
+    {
+      "line": "Your fingers and a thermometer disagree.",
+      "technique": "contradiction",
+      "accuracy": "Perception and measurement differ",
+      "firstThreeSeconds": "Rest a thermometer on two spoons",
+      "curiosity": "Why are they different?",
+      "delivery": "stress fingers",
+      "payoff": "Rate of heat transfer"
+    },
+    {
+      "line": "A metal spoon feels cold. Now imagine it in hot soup.",
+      "technique": "reversal",
+      "accuracy": "Hotter metal transfers heat in reverse",
+      "firstThreeSeconds": "Transition from counter to soup",
+      "curiosity": "Can the effect reverse?",
+      "delivery": "lean into soup",
+      "payoff": "Heat flows toward cooler skin"
+    }
+  ],
+  "cues": [
+    {
+      "text": "Which spoon is colder?",
+      "beat": "1",
+      "emphasize": [
+        "colder"
+      ],
+      "purpose": "ask",
+      "visual_sync": "two spoons",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "curious"
+    },
+    {
+      "text": "The metal one, or the wooden one?",
+      "beat": "2",
+      "emphasize": [
+        "wooden"
+      ],
+      "purpose": "offer choices",
+      "visual_sync": "compare",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "playful"
+    },
+    {
+      "text": "Leave them side by side overnight, and the answer is… neither.",
+      "beat": "3",
+      "emphasize": [
+        "neither"
+      ],
+      "purpose": "resolve tie",
+      "visual_sync": "same temperature",
+      "rhythm": "pause before the answer",
+      "pause_after": 0.25,
+      "emotion": "surprised"
+    },
+    {
+      "text": "So why does the metal still feel cold?",
+      "beat": "4",
+      "emphasize": [
+        "still"
+      ],
+      "purpose": "reopen",
+      "visual_sync": "hand",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "curious"
+    },
+    {
+      "text": "Your fingers are warmer than both spoons.",
+      "beat": "5",
+      "emphasize": [
+        "warmer"
+      ],
+      "purpose": "establish direction",
+      "visual_sync": "warm finger",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "clear"
+    },
+    {
+      "text": "Metal carries heat away from your skin quickly. Wood takes it away much more slowly.",
+      "beat": "6",
+      "emphasize": [
+        "slowly"
+      ],
+      "purpose": "compare rates",
+      "visual_sync": "heat flow",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "assured"
+    },
+    {
+      "text": "Now imagine both spoons sitting in hot soup.",
+      "beat": "7",
+      "emphasize": [
+        "soup"
+      ],
+      "purpose": "reverse direction",
+      "visual_sync": "soup",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "bright"
+    },
+    {
+      "text": "The same metal can feel hotter, for exactly the same reason.",
+      "beat": "8",
+      "emphasize": [
+        "hotter"
+      ],
+      "purpose": "answer",
+      "visual_sync": "reversed heat flow",
+      "rhythm": "connected natural speech",
+      "pause_after": 0.25,
+      "emotion": "satisfied"
+    }
+  ],
+  "selected": 1,
+  "reason": "A listener can guess before the reveal.",
+  "secondaryBeat": "Metal still feels cold despite the tie.",
+  "reveal": "Heat can go either way.",
+  "sources": [
+    {
+      "url": "https://van.physics.illinois.edu/ask/listing/44029",
+      "claim": "Equal-temperature metal can feel hotter or colder than wood depending on heat flow."
+    }
+  ],
+  "alternate": "Why does a metal spoon feel chilly when a wooden spoon beside it feels fine? After a night on the kitchen counter, both are at room temperature. Your fingers are warmer. Metal takes heat from your fingers faster than wood does. The chilly feeling starts in your own skin.",
+  "decision": "Keep the guess and reverse the direction at the end.",
+  "answers": {
+    "opening": "A choice the listener can make.",
+    "subject": "Two kitchen spoons.",
+    "flow": "Prediction, tie, heat, reversal.",
+    "terms": "Use carries heat for conduction.",
+    "time": "Eight short connected thoughts.",
+    "continuity": "Same spoons throughout.",
+    "answer": "Metal carries heat faster either way."
+  },
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Let them guess. Smile on neither. Explain the heat clearly and bring a little surprise to hotter."
+}

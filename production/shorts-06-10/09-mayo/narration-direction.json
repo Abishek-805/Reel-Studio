@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Start with everyday certainty, then sound genuinely puzzled by the spoonful. Say lecithin once, clearly. Land the word separate softly.",
+  "cues": [
+    {
+      "text": "Oil and water split apart. So how does mayonnaise stay creamy?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "creamy"
+      ],
+      "purpose": "Follow gold oil rising in a clear jar. Match the curve of its surface to a spoonful of pale mayonnaise.",
+      "visual_sync": "Follow gold oil rising in a clear jar. Match the curve of its surface to a spoonful of pale mayonnaise.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Start with egg yolk and a squeeze of lemon.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "yolk"
+      ],
+      "purpose": "Top view. Lemon juice ripples into a glossy yolk in a clean ceramic bowl. The whisk folds the two together.",
+      "visual_sync": "Top view. Lemon juice ripples into a glossy yolk in a clean ceramic bowl. The whisk folds the two together.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Now watch the oil as it's whisked in.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "oil"
+      ],
+      "purpose": "A thin gold stream bends around the moving wire. Follow one strand under the surface.",
+      "visual_sync": "A thin gold stream bends around the moving wire. Follow one strand under the surface.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "That golden stream breaks into tiny droplets.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "droplets"
+      ],
+      "purpose": "Stretch the strand into beads. Let the necks pinch off at different times. Track one pear-shaped bead as it rounds.",
+      "visual_sync": "Stretch the strand into beads. Let the necks pinch off at different times. Track one pear-shaped bead as it rounds.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "The yolk contains lecithin, which helps coat each drop.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "lecithin"
+      ],
+      "purpose": "Magnify the boundary. Small amber tails orient into the oil and blue heads face the watery liquid.",
+      "visual_sync": "Magnify the boundary. Small amber tails orient into the oil and blue heads face the watery liquid.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "That coating helps keep the drops from joining back together.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "joining"
+      ],
+      "purpose": "Bring two coated drops close. Flatten their facing edges slightly, keep the liquid film between them, then separate.",
+      "visual_sync": "Bring two coated drops close. Flatten their facing edges slightly, keep the liquid film between them, then separate.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Pack enough of them together, and you get a thick spoonful of mayo. The oil is still in there.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "still"
+      ],
+      "purpose": "Widen from packed drops to the whisk lifting a soft peak. Return to the spoon and let the tip slowly curl.",
+      "visual_sync": "Widen from packed drops to the whisk lifting a soft peak. Return to the spoon and let the tip slowly curl.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

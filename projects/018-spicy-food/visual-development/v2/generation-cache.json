@@ -1,0 +1,200 @@
+{
+  "b486bbfd733243d4": {
+    "path": "projects/018-spicy-food/visual-development/v2/A/holding.png",
+    "params": {
+      "prompt": "one consistent fictional adult woman, age 32, warm medium brown skin, softly square face, dark almond eyes, defined dark eyebrows, shoulder-length natural black curls parted left, one small amber stud in each ear, teal linen collared blouse, identical face hair age earrings and blouse in each character frame. hand-painted cinematic editorial illustration, clearly visible fine oil and gouache brush strokes, painterly soft edges around detailed sculpted forms, sophisticated illustrated science documentary, NOT a photograph, warm cream highlights, burgundy shadows and muted teal, dramatic chiaroscuro, rich painted background, tactile pigment and artistic value grouping. three-quarter bust shot, she holds a whole long red cayenne chilli near her face with one hand, cool melting ice on foreground counter, alert curious eyes focused on pepper, mouth relaxed, believable fingers clearly grip the stem, one obvious subject, dark cinematic kitchen with depth. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo.",
+      "negative": "3d render, glossy CGI,  flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "657e9607fea4f5ed": {
+    "path": "projects/018-spicy-food/visual-development/v2/A/burning.png",
+    "params": {
+      "prompt": "one consistent fictional adult woman, age 32, warm medium brown skin, softly square face, dark almond eyes, defined dark eyebrows, shoulder-length natural black curls parted left, one small amber stud in each ear, teal linen collared blouse, identical face hair age earrings and blouse in each character frame. hand-painted cinematic editorial illustration, clearly visible fine oil and gouache brush strokes, painterly soft edges around detailed sculpted forms, sophisticated illustrated science documentary, NOT a photograph, warm cream highlights, burgundy shadows and muted teal, dramatic chiaroscuro, rich painted background, tactile pigment and artistic value grouping. same three-quarter camera and same woman, after a small bite from the red cayenne chilli, one small irregular bite visibly missing from pepper in hand, believable bite contact residue, delayed spicy discomfort turns to recognition, eyes widen and glance sideways, brows rise unevenly, cheeks tense, jaw closes in a chew, shoulder draws back subtly, hand reacts with pepper, restrained acting, same kitchen wardrobe and key-light direction. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo.",
+      "negative": "3d render, glossy CGI,  flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "69982d60d48e659e": {
+    "path": "projects/018-spicy-food/visual-development/v2/A/receptor.png",
+    "params": {
+      "prompt": "No person. No portrait. No character. . hand-painted cinematic editorial illustration, clearly visible fine oil and gouache brush strokes, painterly soft edges around detailed sculpted forms, sophisticated illustrated science documentary, NOT a photograph, warm cream highlights, burgundy shadows and muted teal, dramatic chiaroscuro, rich painted background, tactile pigment and artistic value grouping. full-frame immersive scientific macro with no person or face, organic layered oral mucosal tissue seen at a shallow oblique angle, a plausible tetrameric TRPV1 ion channel embedded within a curved lipid membrane, channel protein forms one central gated pore and four softly twisted protein lobes, capsaicin molecule is a small amber molecular structure approaching one side pocket, several tiny calcium and sodium ions are clearly distinct, depth of field and burgundy tissue receding to teal darkness, plausible molecular diagram rendered as dimensional biological art, no labels. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo.",
+      "negative": "3d render, glossy CGI,  flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots human face, woman, person, portrait, eyes, lips",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "a40af8a66980554c": {
+    "path": "projects/018-spicy-food/visual-development/v2/B/holding.png",
+    "params": {
+      "prompt": "one consistent fictional adult woman, age 32, warm medium brown skin, softly square face, dark almond eyes, defined dark eyebrows, shoulder-length natural black curls parted left, one small amber stud in each ear, teal linen collared blouse, identical face hair age earrings and blouse in each character frame. stylized high-end 3D animated feature film frame, visibly computer sculpted character with appealing mature proportions, physically based skin cloth and pepper materials, fine skin shading and subsurface scattering, individual sculpted curls, polished cinematic 3D render, shallow depth of field, strong three-dimensional key and bounce light, burgundy teal cream color grade. three-quarter bust shot, she holds a whole long red cayenne chilli near her face with one hand, cool melting ice on foreground counter, alert curious eyes focused on pepper, mouth relaxed, believable fingers clearly grip the stem, one obvious subject, dark cinematic kitchen with depth. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo. Explicitly a 3D CGI render, not an illustration or photograph.",
+      "negative": "oil painting, gouache, watercolor, flat illustration,  flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "82921f53fdb66a56": {
+    "path": "projects/018-spicy-food/visual-development/v2/B/burning.png",
+    "params": {
+      "prompt": "one consistent fictional adult woman, age 32, warm medium brown skin, softly square face, dark almond eyes, defined dark eyebrows, shoulder-length natural black curls parted left, one small amber stud in each ear, teal linen collared blouse, identical face hair age earrings and blouse in each character frame. stylized high-end 3D animated feature film frame, visibly computer sculpted character with appealing mature proportions, physically based skin cloth and pepper materials, fine skin shading and subsurface scattering, individual sculpted curls, polished cinematic 3D render, shallow depth of field, strong three-dimensional key and bounce light, burgundy teal cream color grade. same three-quarter camera and same woman, after a small bite from the red cayenne chilli, one small irregular bite visibly missing from pepper in hand, believable bite contact residue, delayed spicy discomfort turns to recognition, eyes widen and glance sideways, brows rise unevenly, cheeks tense, jaw closes in a chew, shoulder draws back subtly, hand reacts with pepper, restrained acting, same kitchen wardrobe and key-light direction. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo. Explicitly a 3D CGI render, not an illustration or photograph.",
+      "negative": "oil painting, gouache, watercolor, flat illustration,  flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "2673aa0c2c89294d": {
+    "path": "projects/018-spicy-food/visual-development/v2/B/receptor.png",
+    "params": {
+      "prompt": "No person. No portrait. No character. . stylized high-end 3D animated feature film frame, visibly computer sculpted character with appealing mature proportions, physically based skin cloth and pepper materials, fine skin shading and subsurface scattering, individual sculpted curls, polished cinematic 3D render, shallow depth of field, strong three-dimensional key and bounce light, burgundy teal cream color grade. full-frame immersive scientific macro with no person or face, organic layered oral mucosal tissue seen at a shallow oblique angle, a plausible tetrameric TRPV1 ion channel embedded within a curved lipid membrane, channel protein forms one central gated pore and four softly twisted protein lobes, capsaicin molecule is a small amber molecular structure approaching one side pocket, several tiny calcium and sodium ions are clearly distinct, depth of field and burgundy tissue receding to teal darkness, plausible molecular diagram rendered as dimensional biological art, no labels. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo. Explicitly a 3D CGI render, not an illustration or photograph.",
+      "negative": "oil painting, gouache, watercolor, flat illustration,  flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots human face, woman, person, portrait, eyes, lips",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "84edda3dc2504372": {
+    "path": "projects/018-spicy-food/visual-development/v2/C/holding.png",
+    "params": {
+      "prompt": "one consistent fictional adult woman, age 32, warm medium brown skin, softly square face, dark almond eyes, defined dark eyebrows, shoulder-length natural black curls parted left, one small amber stud in each ear, teal linen collared blouse, identical face hair age earrings and blouse in each character frame. cinematic 2.5D hybrid frame, highly detailed painted character and kitchen backdrop as separate layered artwork, dimensional sculpted foreground objects with real thickness, a genuinely volumetric translucent scientific protein mechanism, shallow atmospheric depth, museum-quality science documentary illustration, brush-grained surfaces, teal rim light and warm cream key, burgundy tissue. three-quarter bust shot, she holds a whole long red cayenne chilli near her face with one hand, cool melting ice on foreground counter, alert curious eyes focused on pepper, mouth relaxed, believable fingers clearly grip the stem, one obvious subject, dark cinematic kitchen with depth. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo.",
+      "negative": "photograph, photorealistic photograph, flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "1564b5b00a1539ff": {
+    "path": "projects/018-spicy-food/visual-development/v2/C/burning.png",
+    "params": {
+      "prompt": "one consistent fictional adult woman, age 32, warm medium brown skin, softly square face, dark almond eyes, defined dark eyebrows, shoulder-length natural black curls parted left, one small amber stud in each ear, teal linen collared blouse, identical face hair age earrings and blouse in each character frame. cinematic 2.5D hybrid frame, highly detailed painted character and kitchen backdrop as separate layered artwork, dimensional sculpted foreground objects with real thickness, a genuinely volumetric translucent scientific protein mechanism, shallow atmospheric depth, museum-quality science documentary illustration, brush-grained surfaces, teal rim light and warm cream key, burgundy tissue. same three-quarter camera and same woman, after a small bite from the red cayenne chilli, one small irregular bite visibly missing from pepper in hand, believable bite contact residue, delayed spicy discomfort turns to recognition, eyes widen and glance sideways, brows rise unevenly, cheeks tense, jaw closes in a chew, shoulder draws back subtly, hand reacts with pepper, restrained acting, same kitchen wardrobe and key-light direction. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo.",
+      "negative": "photograph, photorealistic photograph, flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  },
+  "0cf9d64cedbe6468": {
+    "path": "projects/018-spicy-food/visual-development/v2/C/receptor.png",
+    "params": {
+      "prompt": "No person. No portrait. No character. . cinematic 2.5D hybrid frame, highly detailed painted character and kitchen backdrop as separate layered artwork, dimensional sculpted foreground objects with real thickness, a genuinely volumetric translucent scientific protein mechanism, shallow atmospheric depth, museum-quality science documentary illustration, brush-grained surfaces, teal rim light and warm cream key, burgundy tissue. full-frame immersive scientific macro with no person or face, organic layered oral mucosal tissue seen at a shallow oblique angle, a plausible tetrameric TRPV1 ion channel embedded within a curved lipid membrane, channel protein forms one central gated pore and four softly twisted protein lobes, capsaicin molecule is a small amber molecular structure approaching one side pocket, several tiny calcium and sodium ions are clearly distinct, depth of field and burgundy tissue receding to teal darkness, plausible molecular diagram rendered as dimensional biological art, no labels. Original visual development frame, serious adult audience, accurate materials, deliberate cinematic composition, no text or logo.",
+      "negative": "photograph, photorealistic photograph, flat icon, infographic, poster, vector diagram, children's book, chibi, anime, duplicated person, collage, multiple panels, watermark, text, logo, deformed anatomy, extra digits, malformed fingers, melted fingers, fused lips, blank eyes, expressionless, stiff mannequin, incorrect bite, flames, sparks, electricity, malformed receptor, flat parallel bars, random floating dots human face, woman, person, portrait, eyes, lips",
+      "width": 512,
+      "height": 768,
+      "seed": 184203,
+      "steps": 24,
+      "cfg": 7,
+      "checkpoint": "DreamShaper_8_pruned.safetensors",
+      "lora": null,
+      "lora_strength": null,
+      "controlnet": null,
+      "control_hash": null,
+      "control_strength": null,
+      "upscaler": null,
+      "target_width": null,
+      "target_height": null,
+      "remove_bg": false
+    }
+  }
+}

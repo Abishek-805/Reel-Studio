@@ -1,0 +1,181 @@
+{
+  "scenes": [
+    {
+      "sceneId": "Pepper",
+      "startSec": 0,
+      "endSec": 5,
+      "startFrame": 0,
+      "endFrame": 150,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "This chilli is cold. So why does it burn?",
+      "claim_ids": [
+        "C1"
+      ],
+      "benchmark": "017",
+      "component": "components/Illustration.tsx#Pepper",
+      "focalSubject": "cold chilli",
+      "material": "gloss",
+      "environment": "kitchen",
+      "lighting": "warm window",
+      "before": "above ice",
+      "after": "on ice",
+      "action": "settle",
+      "animationType": "articulated SVG",
+      "camera": "fixed",
+      "shot_size": "medium",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "on ice",
+      "continuity": "pepper to perception",
+      "accentWord": "burn?",
+      "accentFrame": 60,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "above ice",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 149,
+          "pose": "on ice"
+        }
+      ]
+    },
+    {
+      "sceneId": "Actor",
+      "startSec": 5,
+      "endSec": 10,
+      "startFrame": 150,
+      "endFrame": 300,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "This chilli is cold. So why does it burn?",
+      "claim_ids": [
+        "C1"
+      ],
+      "benchmark": "016",
+      "component": "components/Illustration.tsx#Actor",
+      "focalSubject": "taster",
+      "material": "skin",
+      "environment": "kitchen",
+      "lighting": "warm window",
+      "before": "grip",
+      "after": "wince",
+      "action": "bite and recoil",
+      "animationType": "articulated SVG",
+      "camera": "fixed",
+      "shot_size": "close",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "wince",
+      "continuity": "pepper to perception",
+      "accentWord": "burn?",
+      "accentFrame": 210,
+      "keys": [
+        {
+          "frame": 150,
+          "pose": "grip",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 299,
+          "pose": "wince"
+        }
+      ]
+    },
+    {
+      "sceneId": "Channel",
+      "startSec": 10,
+      "endSec": 15,
+      "startFrame": 300,
+      "endFrame": 450,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "A chemical inside it, called capsaicin, activates heat-sensitive receptors in your mouth.",
+      "claim_ids": [
+        "C3"
+      ],
+      "benchmark": "014",
+      "component": "components/Illustration.tsx#Channel",
+      "focalSubject": "TRPV1",
+      "material": "protein",
+      "environment": "sensory pathway",
+      "lighting": "cool rim",
+      "before": "closed",
+      "after": "ions cross",
+      "action": "bind and open",
+      "animationType": "articulated SVG",
+      "camera": "fixed",
+      "shot_size": "macro",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "ions cross",
+      "continuity": "pepper to perception",
+      "accentWord": "mouth.",
+      "accentFrame": 360,
+      "keys": [
+        {
+          "frame": 300,
+          "pose": "closed",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 449,
+          "pose": "ions cross"
+        }
+      ]
+    },
+    {
+      "sceneId": "Signal",
+      "startSec": 15,
+      "endSec": 20,
+      "startFrame": 450,
+      "endFrame": 600,
+      "estimateSec": 5,
+      "alignedFrames": null,
+      "narration": "Your nerves send a warning to your brain.",
+      "claim_ids": [
+        "C4"
+      ],
+      "benchmark": "016",
+      "component": "components/Illustration.tsx#Signal",
+      "focalSubject": "nerve",
+      "material": "tissue",
+      "environment": "sensory pathway",
+      "lighting": "cool rim",
+      "before": "mouth",
+      "after": "brain",
+      "action": "trace relay",
+      "animationType": "articulated SVG",
+      "camera": "fixed",
+      "shot_size": "cutaway",
+      "transition": "cut",
+      "label": "none",
+      "sound": "silent proof",
+      "safeRegion": "centre above captions",
+      "expected": "brain",
+      "continuity": "pepper to perception",
+      "accentWord": "brain.",
+      "accentFrame": 510,
+      "keys": [
+        {
+          "frame": 450,
+          "pose": "mouth",
+          "easeToNext": "eased"
+        },
+        {
+          "frame": 599,
+          "pose": "brain"
+        }
+      ]
+    }
+  ],
+  "fps": 30
+}

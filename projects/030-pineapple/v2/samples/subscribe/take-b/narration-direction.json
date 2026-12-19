@@ -1,0 +1,41 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak with bright enthusiasm, fresh curiosity, and lively forward energy right after revealing a cool kitchen discovery. Spark upward on Stay curious and carry upbeat momentum straight through Subscribe for more without leaving an awkward gap.",
+  "cues": [
+    {
+      "text": "Stay curious.",
+      "beat": "close-curiosity",
+      "intent": "Leave the viewer inspired by science curiosity",
+      "emotion": "warm curious invitation",
+      "energy": "inviting",
+      "pace": "natural",
+      "rhythm": "light upward smile",
+      "emphasize": [
+        "curious"
+      ],
+      "purpose": "Open closing card smoothly without sounding like an ad.",
+      "visual_sync": "UnknownEnergy card appears cleanly",
+      "connection": "conversational friend sign-off",
+      "pause_after": 0.15,
+      "pause_note": "brief natural comma breath"
+    },
+    {
+      "text": "Subscribe for more.",
+      "beat": "close-invite",
+      "intent": "Invite genuine science fans to join the next experiment",
+      "emotion": "inviting natural close",
+      "energy": "focused warm close",
+      "pace": "natural unhurried",
+      "rhythm": "confident landing on more",
+      "emphasize": [
+        "subscribe",
+        "more"
+      ],
+      "purpose": "Synchronize with Subscribe pill tap within 78-frame window.",
+      "visual_sync": "Subscribe button fill and bell pulse",
+      "connection": "direct invitation for next strange combo",
+      "pause_after": 0.0,
+      "pause_note": "clean ring-out"
+    }
+  ]
+}

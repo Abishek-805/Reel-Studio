@@ -1,0 +1,10 @@
+{
+  "entries": [
+    {
+      "path": "references/external/master-animated-shorts",
+      "include_only": [
+        "skill"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Stress same and water. Give the two jars equal time. Let the final line sound like a discovery.",
+  "cues": [
+    {
+      "text": "This egg sinks here, but floats over here.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "floats"
+      ],
+      "purpose": "Two quick matched shots. Release a freckled egg below the surface in identical glasses. First it sinks, then it rises.",
+      "visual_sync": "Two quick matched shots. Release a freckled egg below the surface in identical glasses. First it sinks, then it rises.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Same egg. Same shell. What changed?",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "Same"
+      ],
+      "purpose": "Track the same three freckles as a spoon transfers the egg. Hold just before the reveal.",
+      "visual_sync": "Track the same three freckles as a spoon transfers the egg. Hold just before the reveal.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

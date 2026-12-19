@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Straight overhead. A soapy fingertip touches the centre of speckled water. The pepper races to the rim.",
+    "accentFrame": 46,
+    "accentWord": "bolts",
+    "alignedFrames": [
+      0,
+      77
+    ],
+    "words": [
+      0,
+      6
+    ],
+    "sound": "quick swish."
+  },
+  {
+    "action": "Rewind just the opening. Cut to a fresh identical saucer. A clean finger makes a small local ripple.",
+    "accentFrame": 135,
+    "accentWord": "clean",
+    "alignedFrames": [
+      77,
+      208
+    ],
+    "words": [
+      6,
+      14
+    ],
+    "sound": "reverse tick."
+  },
+  {
+    "action": "Macro side view. A clear golden film spreads across the pad. Return to another fresh pepper dish.",
+    "accentFrame": 239,
+    "accentWord": "soap",
+    "alignedFrames": [
+      208,
+      290
+    ],
+    "words": [
+      14,
+      23
+    ],
+    "sound": "wet tap."
+  },
+  {
+    "action": "Track a tiny amber patch spreading at the contact point. Shorten the inward pull marks on that side only.",
+    "accentFrame": 357,
+    "accentWord": "weakens",
+    "alignedFrames": [
+      290,
+      446
+    ],
+    "words": [
+      23,
+      36
+    ],
+    "sound": "low pluck."
+  },
+  {
+    "action": "Tilt to a shallow angle. Show a single floating grain next to a pair of opposing arrows along the surface.",
+    "accentFrame": 488,
+    "accentWord": "tension",
+    "alignedFrames": [
+      446,
+      524
+    ],
+    "words": [
+      36,
+      42
+    ],
+    "sound": "quiet hold."
+  },
+  {
+    "action": "Lengthen the outer arrow. Send pale reflections and the tracked grain together toward the rim. Ease off as the film spreads.",
+    "accentFrame": 582,
+    "accentWord": "stronger",
+    "alignedFrames": [
+      524,
+      702
+    ],
+    "words": [
+      42,
+      54
+    ],
+    "sound": "brief sweep."
+  },
+  {
+    "action": "Replay the opening with one grain outlined. Fade the outline as it settles among its neighbours.",
+    "accentFrame": 814,
+    "accentWord": "ride",
+    "alignedFrames": [
+      702,
+      837
+    ],
+    "words": [
+      54,
+      67
+    ],
+    "sound": "one rim tick."
+  }
+]

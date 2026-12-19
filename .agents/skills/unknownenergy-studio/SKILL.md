@@ -5,12 +5,15 @@ description: Master studio coordinator for UnknownEnergy animated science Shorts
 
 # UnknownEnergy Studio — Master Coordinator
 
+For every new Short apply the [V2.0 production workflow](../../../production/academy/V2.md) with three hook alternatives, two drafts, explicit full-take listening selection and existing V1.0 locks. Never publish automatically.
+
+
 [Six-stage pilot and activation rule](../../../production/production-workflow.md#2-six-stages-for-everyday-science). Official voice: `projects/010-popcorn/qwen-audition/aiden.wav` at natural speed. Compare generated speech directly with this recording. Identity and expression require listening. The reference hash alone cannot approve a take.
 
 
 Read [the permanent standard](../../../UNKNOWNENERGY-PRODUCTION-STANDARD.md) in full before production. Apply it to every topic and revision. Follow [the operating sequence](../../../production/topic-to-post.md). Current user choice keeps all speech and review local. Treat performance as unverified without actual listening. Use the approved local Aiden profile. Complete the first-watch review before synthesis.
 
-Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 65–100 words in 25–40 seconds. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
+Simple narration. Detailed visuals. Meaningful science. The agent writes two drafts around one question for a first-time viewer. Prefer 26–30 seconds including the ending. Grade 4–6 is advisory. Connect one concrete idea at a time, explain useful terms immediately and end with the answer. Keep essential qualifications. Cut filler and optional numbers before changing runtime. Show the mechanism with articulated movement, detailed environments, cutaways and motivated comparisons.
 
 Use approved local Aiden from production/voice-profile.json with topic-specific direction. Keep GPU tasks sequential. Never auto-adjust speech speed or switch narrators. Before synthesis complete first-watch.json as described in production/topic-to-post.md.
 
@@ -22,10 +25,10 @@ This master skill coordinates all specialist skills inside Viral Reel Studio wit
 | :--- | :--- | :--- |
 | **1. Studio Direction & Workflow** | `unknownenergy-studio` + `create-short` | Adapts `Agentic Video Foundry` end-to-end evidence-gated flow locally |
 | **2. Research & Fact Verification** | `science-fact-check` + `viral-research` | Peer-reviewed/university/museum sources + `research.md` + `claim-verification.md` |
-| **3. Short-Form Storytelling & Scripts** | `scriptwriter` + `scripts/studio_tools/hookscore.py` & `scriptcheck.py` | V4 `25–120s` story-led edutainment (`8-question brief`, 6 structures `A`–`F`, explain useful terminology) |
+| **3. Short-Form Storytelling & Scripts** | `scriptwriter` + `scripts/studio_tools/hookscore.py` & `scriptcheck.py` | V4 `26–30s including ending` story-led edutainment (`8-question brief`, 6 structures `A`–`F`, explain useful terminology) |
 | **4. Vector Artwork & Palette Craft** | `draw-better-svg` + `visual-director` + `comfyui-art` | 4-pass construction (solids -> cross-contours -> warm light / cool shadow), `audit_svg.py` / `path_audit.py` |
 | **5. Character Animation & Rigging** | `animation-2d` + `SvgCharacterRig.tsx` (+ `animation-3d` selective) | Adapted from `svg-character-animator`: `Idle×Morph` blend (`0.1` over `40%` sine), `50% 100%` pivots, face-group sync, joint arcs |
-| **6. Video Production & Compositing** | `remotion-best-practices` (`remotion-markup`, `remotion-render`) & HyperFrames | Audio is clock; cue timestamps drive React visuals inside `video-engine/` (`--concurrency=2`) |
+| **6. Video Production & Compositing** | `remotion-best-practices` (`remotion-markup`, `remotion-render`) & `master-animated-shorts-routing` & HyperFrames | Audio is clock; cue timestamps drive React/Three visuals inside `video-engine/` (`--concurrency=2`). External 3D/LightKit reference lives git-ignored in `references/external/master-animated-shorts/` under UnknownEnergy precedence |
 | **7. Expressive Local Narration** | `narration-direction` + `voice-production` (`scripts/voice_pipeline.py`) | Run approved Aiden locally on GPU. Raw completeness before reconciliation; separate listening review |
 | **8. Editing Rhythm & Sound Design** | `motion-design-craft` + `sound-design` (`scripts/sound_design.py --mood`) + `captions` | Cut on action, exits ~70% faster than entrances, anti-AI-slop rules, `-16 LUFS` voice + mood-matched ducked BGM |
 | **9. Quality Control & Security Gate** | `video-quality-check` + `scripts/studio_tools/audit_studio_project.mjs` | Child/Student/Adult comprehension + 15-criterion scorecard + zero `Math.random()` + `ffprobe` + PNG frame inspection |

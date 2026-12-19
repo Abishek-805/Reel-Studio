@@ -1,0 +1,139 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Open close and conspiratorial. Leave a pocket of air for the first pop. Land the final clause gently.",
+  "cues": [
+    {
+      "text": "Listen. This candy can pop before you even chew.",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "pop"
+      ],
+      "purpose": "Macro on a glistening tongue. A red crystal jolts. Hold the jaw still and let a tiny chip rotate away.",
+      "visual_sync": "Macro on a glistening tongue. A red crystal jolts. Hold the jaw still and let a tiny chip rotate away.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 3.16
+    },
+    {
+      "text": "Break a piece open, and you'd find tiny pockets of gas trapped inside.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "pockets"
+      ],
+      "purpose": "Move into a faceted shard. Peel away the front facet as an illustrative cutaway to reveal three unequal pockets.",
+      "visual_sync": "Move into a faceted shard. Peel away the front facet as an illustrative cutaway to reveal three unequal pockets.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 3.64,
+      "end_s": 7.62
+    },
+    {
+      "text": "That's carbon dioxide, squeezed in under pressure.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "pressure"
+      ],
+      "purpose": "Close on the middle pocket. Show confined dots bouncing within its amber rim.",
+      "visual_sync": "Close on the middle pocket. Show confined dots bouncing within its amber rim.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 8.56,
+      "end_s": 11.88
+    },
+    {
+      "text": "As the candy sits on your tongue, your saliva dissolves the sugar around those pockets.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "dissolves"
+      ],
+      "purpose": "A wet edge creeps inward. Shrink the sugar wall continuously and leave the pockets in place.",
+      "visual_sync": "A wet edge creeps inward. Shrink the sugar wall continuously and leave the pockets in place.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 12.14,
+      "end_s": 17.58
+    },
+    {
+      "text": "When a wall gets thin enough, the gas bursts out.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "bursts"
+      ],
+      "purpose": "Stretch the thinnest wall, split it and release particles through the opening. Kick the shard back.",
+      "visual_sync": "Stretch the thinnest wall, split it and release particles through the opening. Kick the shard back.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 18.54,
+      "end_s": 21.74
+    },
+    {
+      "text": "One pocket pops. Then another.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "another"
+      ],
+      "purpose": "Widen. Rupture the remaining two pockets at separate times. Give the second a smaller recoil.",
+      "visual_sync": "Widen. Rupture the remaining two pockets at separate times. Give the second a smaller recoil.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 22.42,
+      "end_s": 24.34
+    },
+    {
+      "text": "That crackling sound is trapped gas making its escape.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "escape"
+      ],
+      "purpose": "Return to the tongue. Let the last tiny shard rock to rest as the sound dies away.",
+      "visual_sync": "Return to the tongue. Let the last tiny shard rock to rest as the sound dies away.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 25.04,
+      "end_s": 28.76
+    }
+  ]
+}

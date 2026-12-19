@@ -1,0 +1,114 @@
+[
+  {
+    "beat": "hook",
+    "startFrame": 0,
+    "endFrame": 81,
+    "accents": [
+      {
+        "word": "metal",
+        "frame": 19
+      },
+      {
+        "word": "colder",
+        "frame": 45
+      },
+      {
+        "word": "wooden",
+        "frame": 67
+      }
+    ],
+    "measuredGap": 0.84,
+    "wpm": 244,
+    "action": "Steel and wood spoons on sunlit kitchen counter"
+  },
+  {
+    "beat": "setup",
+    "startFrame": 106,
+    "endFrame": 182,
+    "accents": [
+      {
+        "word": "surprisingly",
+        "frame": 106
+      },
+      {
+        "word": "same",
+        "frame": 165
+      }
+    ],
+    "measuredGap": 0.62,
+    "wpm": 190,
+    "action": "Probe sweeps wood (22°C) to steel (22°C), '=' pops"
+  },
+  {
+    "beat": "bridge",
+    "startFrame": 200,
+    "endFrame": 245,
+    "accents": [
+      {
+        "word": "warmer",
+        "frame": 218
+      },
+      {
+        "word": "both",
+        "frame": 235
+      }
+    ],
+    "measuredGap": 0.72,
+    "wpm": 247,
+    "action": "Refined twin fingertips descend above cutaway surfaces"
+  },
+  {
+    "beat": "explanation",
+    "startFrame": 266,
+    "endFrame": 380,
+    "accents": [
+      {
+        "word": "quickly",
+        "frame": 319
+      },
+      {
+        "word": "slowly",
+        "frame": 370
+      }
+    ],
+    "measuredGap": 0.74,
+    "wpm": 205,
+    "action": "Fast heat packets drain steel (skin cools cyan) vs slow trapped warmth in wood"
+  },
+  {
+    "beat": "answer",
+    "startFrame": 402,
+    "endFrame": 450,
+    "accents": [
+      {
+        "word": "colder",
+        "frame": 433
+      }
+    ],
+    "measuredGap": 0.58,
+    "wpm": 188,
+    "action": "Cold-sensing nerves glow cyan on steel fingertip"
+  },
+  {
+    "beat": "payoff",
+    "startFrame": 467,
+    "endFrame": 597,
+    "accents": [
+      {
+        "word": "warm",
+        "frame": 471
+      },
+      {
+        "word": "suddenly",
+        "frame": 541
+      },
+      {
+        "word": "hotter",
+        "frame": 586
+      }
+    ],
+    "measuredGap": null,
+    "wpm": 153,
+    "action": "Golden sun-sweep back to counter; heat flows upward into fingers, metal recoils slightly"
+  }
+]

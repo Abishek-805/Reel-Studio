@@ -1,0 +1,146 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Sound fascinated and conversational. Spark genuine surprise onto dancing, settle calmly for At first, they sink, lean close with quiet intrigue on But watch what happens next, clearly articulate carbon dioxide lifting like microscopic life jackets, clarify At the surface, the bubbles escape, and the raisins sink again, burst warmly into Then the cycle repeats, and land tiny underwater elevator with a bright knowing smile. Use connected phrasing and short natural pauses.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "curiosity",
+      "purpose": "Open mid-mystery with instant kitchen delight",
+      "emphasize": [
+        "dancing"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "fresh raisin splash past ascending raisin",
+      "text": "Put raisins in soda, and they start dancing!",
+      "pause_after": 0.0,
+      "intent": "energetic surprise",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 2.8
+    },
+    {
+      "beat": "expected",
+      "emotion": "calm observation",
+      "purpose": "Confirm intuitive gravity sink",
+      "emphasize": [
+        "sink"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "raisin drifting slowly to bottom",
+      "text": "At first, they sink.",
+      "pause_after": 0.0,
+      "intent": "calm expectation",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural breath",
+      "start_s": 3.567,
+      "end_s": 5.233
+    },
+    {
+      "beat": "turn",
+      "emotion": "anticipation",
+      "purpose": "Invite close focus before reveal",
+      "emphasize": [
+        "watch",
+        "next"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "macro lens settles on deep raisin creases",
+      "text": "But watch what happens next.",
+      "pause_after": 0.0,
+      "intent": "quiet intrigue",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural breath",
+      "start_s": 5.733,
+      "end_s": 7.667
+    },
+    {
+      "beat": "mechanism",
+      "emotion": "wonder",
+      "purpose": "Connect crevice gas collection to life-jacket buoyancy",
+      "emphasize": [
+        "carbon",
+        "dioxide",
+        "lifting",
+        "life",
+        "jackets"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "crevice bubbles swell, wobble, and carry raisin upward",
+      "text": "Tiny carbon dioxide bubbles collect along their wrinkled surfaces, lifting them like microscopic life jackets.",
+      "pause_after": 0.0,
+      "intent": "curious discovery",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural breath",
+      "start_s": 8.3,
+      "end_s": 15.233
+    },
+    {
+      "beat": "twist",
+      "emotion": "clarity",
+      "purpose": "Show top bubble escape dropping buoyancy",
+      "emphasize": [
+        "escape",
+        "sink"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "surface bubbles detach sequentially and raisin turns",
+      "text": "At the surface, the bubbles escape, and the raisins sink again.",
+      "pause_after": 0.0,
+      "intent": "explanatory turn",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural breath",
+      "start_s": 15.867,
+      "end_s": 19.867
+    },
+    {
+      "beat": "repeat",
+      "emotion": "surprise",
+      "purpose": "Punctuate continuous self-sustaining oscillation",
+      "emphasize": [
+        "repeats"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "full glass reveal showing asynchronous cycles",
+      "text": "Then the cycle repeats!",
+      "pause_after": 0.0,
+      "intent": "renewed burst of surprise",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural breath",
+      "start_s": 20.733,
+      "end_s": 22.267
+    },
+    {
+      "beat": "payoff",
+      "emotion": "warm awe",
+      "purpose": "Memorable kitchen glass closing analogy",
+      "emphasize": [
+        "underwater",
+        "elevator"
+      ],
+      "rhythm": "flowing",
+      "visual_sync": "warm backlit crystal glass circulating smoothly",
+      "text": "You've accidentally turned a glass of soda into a tiny underwater elevator.",
+      "pause_after": 0.0,
+      "intent": "warm revelation",
+      "energy": "conversational",
+      "connection": "one continuous thought",
+      "pace": "natural",
+      "pause_note": "natural close",
+      "start_s": 23.0,
+      "end_s": 27.467
+    }
+  ]
+}

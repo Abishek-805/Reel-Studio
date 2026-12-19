@@ -1,0 +1,17 @@
+{
+  "technicalPass": true,
+  "rawDifferences": [],
+  "flags": [],
+  "loudness": "-15.38",
+  "peak": "-3.13",
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "creativeReview": "pending",
+  "listening": "pending",
+  "rights": "pending",
+  "video_sha256": "3f3b832b93352d254dcdc5910a64c58a5c490e61e29279d90d0882e14770b840"
+}

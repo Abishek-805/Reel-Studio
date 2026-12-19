@@ -1,0 +1,24 @@
+{
+  "lines": [
+    "WHAT'S",
+    "POPPING?"
+  ],
+  "reason": "The exposed pockets in the shard hint at the source of the sound.",
+  "frame": 229,
+  "focus": [
+    498,
+    790
+  ],
+  "scale": 0.94,
+  "vertical": {
+    "scale": 0.9,
+    "reason": "Hero above the headline with centre crop room."
+  },
+  "instagram": {
+    "scale": 0.83
+  },
+  "alternate_texts": [
+    "HOW IT WORKS"
+  ],
+  "crop_note": "Keep the centre on square and portrait crops. Use the indicated frame for Shorts."
+}

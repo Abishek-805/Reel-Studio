@@ -1,8 +1,26 @@
 project_id,slug,version,platform,title,url,published_date,export_file,status,published_at_with_zone,duration_s,hashtag_strategy,teaser_used,playlist,related_video
-001,crocodile-hidden-abilities,v2,pending_manual_upload,3 Hidden Abilities That Make Crocodiles Unstoppable,,pending,exports/001-crocodile-hidden-abilities-v2.mp4,Approved,,,,,,
-012,gum,v2,YouTube,Why doesn't chewing gum dissolve?,,,,Review pending,,36,Food week plus topic,yes,The Secret Science of Food,Apple once public
+001,crocodile-hidden-abilities,v2,YouTube,3 Hidden Abilities That Make Crocodiles Unstoppable,https://www.youtube.com/shorts/v6lhjaMr6Eo,,exports/001-crocodile-hidden-abilities-v2.mp4,Published,,,,,Interesting Facts,
+012,gum,v2,YouTube,Why doesn't chewing gum dissolve?,https://www.youtube.com/shorts/9xhuDuVvt_g,,,Published,,36,Food week plus topic,yes,Interesting Facts,Apple once public
 012,gum,v2,Instagram,Why doesn't chewing gum dissolve?,,,,Review pending,,36,Food week plus topic,yes,The Secret Science of Food,Apple once public
 012,gum,v2,TikTok,Why doesn't chewing gum dissolve?,,,,Review pending,,36,Food week plus topic,yes,The Secret Science of Food,Apple once public
-013,apple,v1,YouTube,Why do apples turn brown?,,,,Review pending,,34,Food week plus topic,yes,The Secret Science of Food,Soda once public
+013,apple,v1,YouTube,Why do apples turn brown?,https://www.youtube.com/shorts/wcCMgvsXfWU,,,Published,,34,Food week plus topic,yes,Interesting Facts,Soda once public
 013,apple,v1,Instagram,Why do apples turn brown?,,,,Review pending,,34,Food week plus topic,yes,The Secret Science of Food,Soda once public
 013,apple,v1,TikTok,Why do apples turn brown?,,,,Review pending,,34,Food week plus topic,yes,The Secret Science of Food,Soda once public
+014,soda,v1,YouTube,Why Does Soda Fizz?,https://www.youtube.com/shorts/ODfkB1Pad9U,,,Published,,35,Food week plus topic,yes,Interesting Facts,Chocolate once public
+014,soda,v1,Instagram,Why Does Soda Fizz?,,,,Review pending,,35,Food week plus topic,yes,The Secret Science of Food,Chocolate once public
+014,soda,v1,TikTok,Why Does Soda Fizz?,,,,Review pending,,35,Food week plus topic,yes,The Secret Science of Food,Chocolate once public
+015,chocolate,v1,YouTube,Why Does Chocolate Melt in Your Mouth?,https://www.youtube.com/shorts/og5Et6B0tTo,,,Published,,38,Food week plus topic,yes,Interesting Facts,Brain freeze once public
+015,chocolate,v1,Instagram,Why Does Chocolate Melt in Your Mouth?,,,,Review pending,,38,Food week plus topic,yes,The Secret Science of Food,Brain freeze once public
+015,chocolate,v1,TikTok,Why Does Chocolate Melt in Your Mouth?,,,,Review pending,,38,Food week plus topic,yes,The Secret Science of Food,Brain freeze once public
+016,brain-freeze,v1,YouTube,Why Does Ice Cream Give You Brain Freeze?,,,,Review pending,,31,Food week plus topic,yes,The Secret Science of Food,Bread once public
+016,brain-freeze,v1,Instagram,Why Does Ice Cream Give You Brain Freeze?,,,,Review pending,,31,Food week plus topic,yes,The Secret Science of Food,Bread once public
+016,brain-freeze,v1,TikTok,Why Does Ice Cream Give You Brain Freeze?,,,,Review pending,,31,Food week plus topic,yes,The Secret Science of Food,Bread once public
+016,brain-freeze,v2,YouTube,Why Does Ice Cream Give You Brain Freeze?,https://www.youtube.com/shorts/cczG3K2r8F4,,,Published,,37,Food week plus topic,yes,Interesting Facts,Bread once public
+016,brain-freeze,v2,Instagram,Why Does Ice Cream Give You Brain Freeze?,,,,Review pending,,37,Food week plus topic,yes,The Secret Science of Food,Bread once public
+016,brain-freeze,v2,TikTok,Why Does Ice Cream Give You Brain Freeze?,,,,Review pending,,37,Food week plus topic,yes,The Secret Science of Food,Bread once public
+017,bread-rising,v1,YouTube,Why Does Bread Dough Rise? The Living Secret,https://www.youtube.com/shorts/9RDWOrKd2Ec,,,Published,,30,Food science,yes,Interesting Facts,Popcorn if public
+017,bread-rising,v1,Instagram,Why Does Bread Dough Rise? The Living Secret,,,,Review pending,,30,Food science,yes,The Secret Science of Food,Popcorn if public
+017,bread-rising,v1,TikTok,Why Does Bread Dough Rise? The Living Secret,,,,Review pending,,30,Food science,yes,The Secret Science of Food,Popcorn if public
+011,onion-tears,v3,YouTube,Why Do Onions Make You Cry?,https://www.youtube.com/shorts/24aHse2fhuA,,,Published,,,,,Interesting Facts,
+010,popcorn,v11,YouTube,Why does popcorn pop?,https://www.youtube.com/shorts/Z6QoZizv0LA,,,Published,,,,,Interesting Facts,
+002,octopus-three-hearts,v3,YouTube,This Animal Has Three Heartsâ€”and One Stops When It Swims,https://www.youtube.com/shorts/6ra6HhPyIEg,,,Published,,,,,Interesting Facts,

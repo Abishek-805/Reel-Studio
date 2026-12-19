@@ -1,0 +1,730 @@
+[
+  {
+    "text": " How",
+    "startMs": 0,
+    "endMs": 220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " can",
+    "startMs": 220,
+    "endMs": 440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chocolate",
+    "startMs": 440,
+    "endMs": 800,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " snap",
+    "startMs": 800,
+    "endMs": 1160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " in",
+    "startMs": 1160,
+    "endMs": 1360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 1360,
+    "endMs": 1520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " hand,",
+    "startMs": 1520,
+    "endMs": 1880,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " then",
+    "startMs": 2220,
+    "endMs": 2340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " melt",
+    "startMs": 2340,
+    "endMs": 2700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " on",
+    "startMs": 2700,
+    "endMs": 2900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 2900,
+    "endMs": 3060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " tongue?",
+    "startMs": 3060,
+    "endMs": 3340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " The",
+    "startMs": 3920,
+    "endMs": 4100,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " secret",
+    "startMs": 4100,
+    "endMs": 4440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " is",
+    "startMs": 4440,
+    "endMs": 4780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " cocoa",
+    "startMs": 4780,
+    "endMs": 4980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " butter.",
+    "startMs": 4980,
+    "endMs": 5360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 5780,
+    "endMs": 6160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 6160,
+    "endMs": 6300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " fat",
+    "startMs": 6300,
+    "endMs": 6660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " in",
+    "startMs": 6660,
+    "endMs": 6920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cocoa",
+    "startMs": 6920,
+    "endMs": 7240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " beans.",
+    "startMs": 7240,
+    "endMs": 7720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " When",
+    "startMs": 8440,
+    "endMs": 8640,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chocolate",
+    "startMs": 8640,
+    "endMs": 9000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cools,",
+    "startMs": 9000,
+    "endMs": 9620,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " that",
+    "startMs": 9860,
+    "endMs": 10100,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " fat",
+    "startMs": 10100,
+    "endMs": 10440,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " can",
+    "startMs": 10440,
+    "endMs": 10660,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " form",
+    "startMs": 10660,
+    "endMs": 10980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " several",
+    "startMs": 10980,
+    "endMs": 11520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " different",
+    "startMs": 11520,
+    "endMs": 11880,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " kinds",
+    "startMs": 11880,
+    "endMs": 12140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " of",
+    "startMs": 12140,
+    "endMs": 12380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " crystals.",
+    "startMs": 12380,
+    "endMs": 12740,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Chocolate",
+    "startMs": 13700,
+    "endMs": 13860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " makers",
+    "startMs": 13860,
+    "endMs": 14260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " carefully",
+    "startMs": 14260,
+    "endMs": 14820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " heat",
+    "startMs": 14820,
+    "endMs": 15200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 15200,
+    "endMs": 15420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cool",
+    "startMs": 15420,
+    "endMs": 15680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " it",
+    "startMs": 15680,
+    "endMs": 15860,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " to",
+    "startMs": 15860,
+    "endMs": 16200,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " get",
+    "startMs": 16200,
+    "endMs": 16340,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " just",
+    "startMs": 16340,
+    "endMs": 16700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 16700,
+    "endMs": 16880,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " right",
+    "startMs": 16880,
+    "endMs": 17040,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " kind.",
+    "startMs": 17040,
+    "endMs": 17420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Those",
+    "startMs": 18200,
+    "endMs": 18460,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " crystals",
+    "startMs": 18460,
+    "endMs": 18920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " stay",
+    "startMs": 18920,
+    "endMs": 19460,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " solid",
+    "startMs": 19460,
+    "endMs": 19900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " at",
+    "startMs": 19900,
+    "endMs": 20060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " room",
+    "startMs": 20060,
+    "endMs": 20320,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " temperature.",
+    "startMs": 20320,
+    "endMs": 20820,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " That's",
+    "startMs": 21460,
+    "endMs": 22020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " what",
+    "startMs": 22020,
+    "endMs": 22160,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " gives",
+    "startMs": 22160,
+    "endMs": 22360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " the",
+    "startMs": 22360,
+    "endMs": 22580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " bar",
+    "startMs": 22580,
+    "endMs": 22760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " that",
+    "startMs": 22760,
+    "endMs": 23000,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " snap.",
+    "startMs": 23000,
+    "endMs": 23380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " But",
+    "startMs": 24040,
+    "endMs": 24220,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " your",
+    "startMs": 24220,
+    "endMs": 24360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " mouth",
+    "startMs": 24360,
+    "endMs": 24600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " is",
+    "startMs": 24600,
+    "endMs": 24780,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " warm",
+    "startMs": 24780,
+    "endMs": 25060,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " enough",
+    "startMs": 25060,
+    "endMs": 25300,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " to",
+    "startMs": 25300,
+    "endMs": 25520,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " melt",
+    "startMs": 25520,
+    "endMs": 25700,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " them.",
+    "startMs": 25700,
+    "endMs": 25980,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Now",
+    "startMs": 26660,
+    "endMs": 26920,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 26920,
+    "endMs": 27140,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " fat",
+    "startMs": 27140,
+    "endMs": 27380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " can",
+    "startMs": 27380,
+    "endMs": 27580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " flow,",
+    "startMs": 27580,
+    "endMs": 27900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " and",
+    "startMs": 28520,
+    "endMs": 28600,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " the",
+    "startMs": 28600,
+    "endMs": 28720,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " chocolate",
+    "startMs": 28720,
+    "endMs": 29020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " feels",
+    "startMs": 29020,
+    "endMs": 29360,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " silky",
+    "startMs": 29360,
+    "endMs": 29900,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " smooth.",
+    "startMs": 29900,
+    "endMs": 30260,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " Next,",
+    "startMs": 31060,
+    "endMs": 31580,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " why",
+    "startMs": 32260,
+    "endMs": 32380,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " does",
+    "startMs": 32380,
+    "endMs": 32540,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " ice",
+    "startMs": 32540,
+    "endMs": 32760,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " cream",
+    "startMs": 32760,
+    "endMs": 33020,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  },
+  {
+    "text": " give",
+    "startMs": 33020,
+    "endMs": 33240,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " you",
+    "startMs": 33240,
+    "endMs": 33420,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " brain",
+    "startMs": 33420,
+    "endMs": 33680,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": false
+  },
+  {
+    "text": " freeze?",
+    "startMs": 33680,
+    "endMs": 33960,
+    "timestampMs": null,
+    "confidence": null,
+    "pageBreakAfter": true
+  }
+]

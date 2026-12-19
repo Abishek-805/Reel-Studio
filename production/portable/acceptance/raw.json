@@ -1,0 +1,406 @@
+{
+  "language": "en",
+  "duration": 8.48,
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.52,
+      "text": "This dough is being inflated",
+      "words": [
+        {
+          "word": "This",
+          "start": 0.0,
+          "end": 0.24,
+          "probability": 0.8847
+        },
+        {
+          "word": "dough",
+          "start": 0.24,
+          "end": 0.5,
+          "probability": 0.9904
+        },
+        {
+          "word": "is",
+          "start": 0.5,
+          "end": 0.74,
+          "probability": 0.8557
+        },
+        {
+          "word": "being",
+          "start": 0.74,
+          "end": 0.96,
+          "probability": 0.9955
+        },
+        {
+          "word": "inflated",
+          "start": 0.96,
+          "end": 1.52,
+          "probability": 0.9936
+        }
+      ]
+    },
+    {
+      "start": 1.52,
+      "end": 4.04,
+      "text": "by something alive. Deep inside,",
+      "words": [
+        {
+          "word": "by",
+          "start": 1.52,
+          "end": 1.82,
+          "probability": 0.9967
+        },
+        {
+          "word": "something",
+          "start": 1.82,
+          "end": 2.24,
+          "probability": 0.9954
+        },
+        {
+          "word": "alive.",
+          "start": 2.24,
+          "end": 2.8,
+          "probability": 0.9838
+        },
+        {
+          "word": "Deep",
+          "start": 3.34,
+          "end": 3.48,
+          "probability": 0.9884
+        },
+        {
+          "word": "inside,",
+          "start": 3.48,
+          "end": 4.04,
+          "probability": 0.9955
+        }
+      ]
+    },
+    {
+      "start": 4.58,
+      "end": 6.06,
+      "text": "tiny yeast cells feed on",
+      "words": [
+        {
+          "word": "tiny",
+          "start": 4.58,
+          "end": 4.76,
+          "probability": 0.9852
+        },
+        {
+          "word": "yeast",
+          "start": 4.76,
+          "end": 5.14,
+          "probability": 0.9697
+        },
+        {
+          "word": "cells",
+          "start": 5.14,
+          "end": 5.52,
+          "probability": 0.9226
+        },
+        {
+          "word": "feed",
+          "start": 5.52,
+          "end": 5.86,
+          "probability": 0.9952
+        },
+        {
+          "word": "on",
+          "start": 5.86,
+          "end": 6.06,
+          "probability": 0.9978
+        }
+      ]
+    },
+    {
+      "start": 6.06,
+      "end": 8.24,
+      "text": "sugars and release carbon dioxide.",
+      "words": [
+        {
+          "word": "sugars",
+          "start": 6.06,
+          "end": 6.5,
+          "probability": 0.9981
+        },
+        {
+          "word": "and",
+          "start": 6.5,
+          "end": 6.98,
+          "probability": 0.9402
+        },
+        {
+          "word": "release",
+          "start": 6.98,
+          "end": 7.26,
+          "probability": 0.9963
+        },
+        {
+          "word": "carbon",
+          "start": 7.26,
+          "end": 7.62,
+          "probability": 0.9771
+        },
+        {
+          "word": "dioxide.",
+          "start": 7.62,
+          "end": 8.24,
+          "probability": 0.9956
+        }
+      ]
+    }
+  ],
+  "words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.8847
+    },
+    {
+      "word": "dough",
+      "start": 0.24,
+      "end": 0.5,
+      "probability": 0.9904
+    },
+    {
+      "word": "is",
+      "start": 0.5,
+      "end": 0.74,
+      "probability": 0.8557
+    },
+    {
+      "word": "being",
+      "start": 0.74,
+      "end": 0.96,
+      "probability": 0.9955
+    },
+    {
+      "word": "inflated",
+      "start": 0.96,
+      "end": 1.52,
+      "probability": 0.9936
+    },
+    {
+      "word": "by",
+      "start": 1.52,
+      "end": 1.82,
+      "probability": 0.9967
+    },
+    {
+      "word": "something",
+      "start": 1.82,
+      "end": 2.24,
+      "probability": 0.9954
+    },
+    {
+      "word": "alive.",
+      "start": 2.24,
+      "end": 2.8,
+      "probability": 0.9838
+    },
+    {
+      "word": "Deep",
+      "start": 3.34,
+      "end": 3.48,
+      "probability": 0.9884
+    },
+    {
+      "word": "inside,",
+      "start": 3.48,
+      "end": 4.04,
+      "probability": 0.9955
+    },
+    {
+      "word": "tiny",
+      "start": 4.58,
+      "end": 4.76,
+      "probability": 0.9852
+    },
+    {
+      "word": "yeast",
+      "start": 4.76,
+      "end": 5.14,
+      "probability": 0.9697
+    },
+    {
+      "word": "cells",
+      "start": 5.14,
+      "end": 5.52,
+      "probability": 0.9226
+    },
+    {
+      "word": "feed",
+      "start": 5.52,
+      "end": 5.86,
+      "probability": 0.9952
+    },
+    {
+      "word": "on",
+      "start": 5.86,
+      "end": 6.06,
+      "probability": 0.9978
+    },
+    {
+      "word": "sugars",
+      "start": 6.06,
+      "end": 6.5,
+      "probability": 0.9981
+    },
+    {
+      "word": "and",
+      "start": 6.5,
+      "end": 6.98,
+      "probability": 0.9402
+    },
+    {
+      "word": "release",
+      "start": 6.98,
+      "end": 7.26,
+      "probability": 0.9963
+    },
+    {
+      "word": "carbon",
+      "start": 7.26,
+      "end": 7.62,
+      "probability": 0.9771
+    },
+    {
+      "word": "dioxide.",
+      "start": 7.62,
+      "end": 8.24,
+      "probability": 0.9956
+    }
+  ],
+  "raw_words": [
+    {
+      "word": "This",
+      "start": 0.0,
+      "end": 0.24,
+      "probability": 0.8847
+    },
+    {
+      "word": "dough",
+      "start": 0.24,
+      "end": 0.5,
+      "probability": 0.9904
+    },
+    {
+      "word": "is",
+      "start": 0.5,
+      "end": 0.74,
+      "probability": 0.8557
+    },
+    {
+      "word": "being",
+      "start": 0.74,
+      "end": 0.96,
+      "probability": 0.9955
+    },
+    {
+      "word": "inflated",
+      "start": 0.96,
+      "end": 1.52,
+      "probability": 0.9936
+    },
+    {
+      "word": "by",
+      "start": 1.52,
+      "end": 1.82,
+      "probability": 0.9967
+    },
+    {
+      "word": "something",
+      "start": 1.82,
+      "end": 2.24,
+      "probability": 0.9954
+    },
+    {
+      "word": "alive.",
+      "start": 2.24,
+      "end": 2.8,
+      "probability": 0.9838
+    },
+    {
+      "word": "Deep",
+      "start": 3.34,
+      "end": 3.48,
+      "probability": 0.9884
+    },
+    {
+      "word": "inside,",
+      "start": 3.48,
+      "end": 4.04,
+      "probability": 0.9955
+    },
+    {
+      "word": "tiny",
+      "start": 4.58,
+      "end": 4.76,
+      "probability": 0.9852
+    },
+    {
+      "word": "yeast",
+      "start": 4.76,
+      "end": 5.14,
+      "probability": 0.9697
+    },
+    {
+      "word": "cells",
+      "start": 5.14,
+      "end": 5.52,
+      "probability": 0.9226
+    },
+    {
+      "word": "feed",
+      "start": 5.52,
+      "end": 5.86,
+      "probability": 0.9952
+    },
+    {
+      "word": "on",
+      "start": 5.86,
+      "end": 6.06,
+      "probability": 0.9978
+    },
+    {
+      "word": "sugars",
+      "start": 6.06,
+      "end": 6.5,
+      "probability": 0.9981
+    },
+    {
+      "word": "and",
+      "start": 6.5,
+      "end": 6.98,
+      "probability": 0.9402
+    },
+    {
+      "word": "release",
+      "start": 6.98,
+      "end": 7.26,
+      "probability": 0.9963
+    },
+    {
+      "word": "carbon",
+      "start": 7.26,
+      "end": 7.62,
+      "probability": 0.9771
+    },
+    {
+      "word": "dioxide.",
+      "start": 7.62,
+      "end": 8.24,
+      "probability": 0.9956
+    }
+  ],
+  "completeness": {
+    "coverage": 1.0,
+    "missing_runs": [],
+    "max_missing_run": 0,
+    "repeated_words": []
+  },
+  "wall_seconds": 5.2769601999998486,
+  "device": "cpu"
+}

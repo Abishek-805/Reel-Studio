@@ -1,0 +1,14 @@
+{
+  "script_hash": "2d1f9d038778bc6330498ec8afb71a3ec20518601a11f58df4ecfac7ce4f8b6a",
+  "alternate": "Why does a cold chilli sting? Some nerve endings in your mouth respond to painful heat. A chemical in chillies called capsaicin can activate them too. They signal your brain. You can feel a burn even when the pepper is cold.",
+  "decision": "The ice cream gives the cold a visible shape and an ending that returns to the opening bite.",
+  "answers": {
+    "opening": "How can a spoonful of ice cream burn your tongue?",
+    "subject": "Chilli ice cream",
+    "terms": "Capsaicin is named as the chemical in chillies",
+    "flow": "Bite, heat sensor, chemical trigger, nerve message",
+    "time": "Two beats demonstrate the same sensor",
+    "continuity": "Follow one red fleck from the spoon",
+    "answer": "That's how one scoop can feel freezing cold and fiery hot at the same time."
+  }
+}

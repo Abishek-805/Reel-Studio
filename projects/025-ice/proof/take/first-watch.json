@@ -1,0 +1,14 @@
+{
+  "script_hash": "7834b63378b371ff3d2516078dceca537abe792b980d90299efa791eb90fda78",
+  "alternate": "Why does ice float? When water freezes, its molecules settle into an open pattern. The same amount of water now occupies more space. That makes ice less dense than liquid water, so it floats with a small part above the surface.",
+  "decision": "Pressing the cube down gives the ending a motion to repeat.",
+  "answers": {
+    "opening": "Push an ice cube underwater. Let go.",
+    "subject": "Why Does Ice Float in Water?",
+    "flow": "Why does ice float? When water freezes, its molecules settle into an open pattern. The same amount of water now occupies more space. That makes ice less dense than liquid water, so it floats with a small part above the surface.",
+    "terms": "As the water freezes, those molecules settle into a pattern with more open space. Ordinary ice at everyday pressure has an open network. Keep the molecule count and size constant. No trapped air explanation.",
+    "time": "Allow about 27.1 seconds before the card. Hold the mechanism through the next clause.",
+    "continuity": "Replay the release from below the surface. Let the cube bob once and float mostly submerged.",
+    "answer": "So when you let go, the cube rises until just the top sticks out."
+  }
+}

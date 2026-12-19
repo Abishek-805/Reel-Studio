@@ -1,0 +1,177 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Sound fascinated and conversational. Lift the opening question, smile on chilli, explain the sensors clearly and land freezing cold and fiery hot with playful contrast. Use connected phrasing and short natural pauses.",
+  "cues": [
+    {
+      "text": "How can a spoonful of ice cream burn your tongue?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "burn"
+      ],
+      "purpose": "curiosity",
+      "visual_sync": "spoon",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 2.38
+    },
+    {
+      "text": "Just add a little chilli.",
+      "beat": "surprise",
+      "intent": "surprise",
+      "emotion": "surprise",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "chilli"
+      ],
+      "purpose": "surprise",
+      "visual_sync": "pepper",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 2.96,
+      "end_s": 4.06
+    },
+    {
+      "text": "Even straight from the freezer, that first bite can sting.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "sting"
+      ],
+      "purpose": "contrast",
+      "visual_sync": "bite",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 4.66,
+      "end_s": 8.06
+    },
+    {
+      "text": "Here's why.",
+      "beat": "invitation",
+      "intent": "invitation",
+      "emotion": "invitation",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "why"
+      ],
+      "purpose": "invitation",
+      "visual_sync": "zoom",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 8.7,
+      "end_s": 9.24
+    },
+    {
+      "text": "Your mouth has tiny sensors that warn you when something's hot enough to hurt.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "hot"
+      ],
+      "purpose": "explanation",
+      "visual_sync": "heat opens pore",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 9.76,
+      "end_s": 13.64
+    },
+    {
+      "text": "Chillies contain a chemical called capsaicin.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "capsaicin"
+      ],
+      "purpose": "discovery",
+      "visual_sync": "molecule",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 14.5,
+      "end_s": 17.22
+    },
+    {
+      "text": "It can switch on those very same sensors.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "same"
+      ],
+      "purpose": "recognition",
+      "visual_sync": "gate opens",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 17.68,
+      "end_s": 19.8
+    },
+    {
+      "text": "So your nerves send a warning to your brain.",
+      "beat": "urgency",
+      "intent": "urgency",
+      "emotion": "urgency",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "warning"
+      ],
+      "purpose": "urgency",
+      "visual_sync": "signal",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 20.36,
+      "end_s": 22.52
+    },
+    {
+      "text": "That's how one scoop can feel freezing cold and fiery hot at the same time.",
+      "beat": "delight",
+      "intent": "delight",
+      "emotion": "delight",
+      "energy": "conversational",
+      "pace": "natural",
+      "rhythm": "flowing",
+      "emphasize": [
+        "fiery"
+      ],
+      "purpose": "delight",
+      "visual_sync": "return to scoop",
+      "connection": "one continuous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 23.02,
+      "end_s": 27.44
+    }
+  ]
+}

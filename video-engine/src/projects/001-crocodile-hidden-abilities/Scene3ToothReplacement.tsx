@@ -59,6 +59,7 @@ export const Scene3ToothReplacement: React.FC = () => {
         <Img
           src={staticFile("crocodile-hidden-abilities/underwater_abyss_bg.png")}
           style={{ width: 1080, height: 1920, objectFit: "cover" }}
+          from={1}
         />
       </AbsoluteFill>
 

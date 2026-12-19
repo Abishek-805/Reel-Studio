@@ -1,0 +1,118 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Ask the question with real surprise. Invite them to look closer. Keep a clear, conversational rhythm. Build anticipation on stretched tight, then smile at the last contrast.",
+  "cues": [
+    {
+      "beat": "0",
+      "emotion": "intrigued",
+      "purpose": "show both objects and burst",
+      "rhythm": "quick question",
+      "visual_sync": "show both objects and burst",
+      "text": "How did this orange peel pop a balloon?",
+      "pause_after": 0.2,
+      "emphasize": [
+        "pop"
+      ],
+      "start_s": 0.0,
+      "end_s": 1.72
+    },
+    {
+      "beat": "1",
+      "emotion": "surprised",
+      "purpose": "replay with visible air gap",
+      "rhythm": "let the observation land",
+      "visual_sync": "replay with visible air gap",
+      "text": "Look again. The peel never touched it.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "never"
+      ],
+      "start_s": 2.7,
+      "end_s": 5.08
+    },
+    {
+      "beat": "2",
+      "emotion": "inviting",
+      "purpose": "macro bend and fine spray",
+      "rhythm": "lean into the clue",
+      "visual_sync": "macro bend and fine spray",
+      "text": "But watch what flies out when you bend the peel.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "flies"
+      ],
+      "start_s": 5.68,
+      "end_s": 8.14
+    },
+    {
+      "beat": "3",
+      "emotion": "clear",
+      "purpose": "track one drop to the surface",
+      "rhythm": "steady conversational",
+      "visual_sync": "track one drop to the surface",
+      "text": "Those tiny drops are oil. Inside that oil is a chemical called limonene.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "oil"
+      ],
+      "start_s": 8.68,
+      "end_s": 13.46
+    },
+    {
+      "beat": "4",
+      "emotion": "engaged",
+      "purpose": "isolate one wet spot",
+      "rhythm": "slow slightly",
+      "visual_sync": "isolate one wet spot",
+      "text": "It can weaken the rubber in a latex balloon.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "weaken"
+      ],
+      "start_s": 14.0,
+      "end_s": 16.18
+    },
+    {
+      "beat": "5",
+      "emotion": "anticipation",
+      "purpose": "tension around the wet spot",
+      "rhythm": "build",
+      "visual_sync": "tension around the wet spot",
+      "text": "And the rubber is already stretched tight.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "tight"
+      ],
+      "start_s": 16.64,
+      "end_s": 18.68
+    },
+    {
+      "beat": "6",
+      "emotion": "surprised",
+      "purpose": "rupture and recoil",
+      "rhythm": "short release",
+      "visual_sync": "rupture and recoil",
+      "text": "One little rip, and the whole balloon bursts.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "rip"
+      ],
+      "start_s": 19.52,
+      "end_s": 22.12
+    },
+    {
+      "beat": "7",
+      "emotion": "amused",
+      "purpose": "show the contact again",
+      "rhythm": "smile and finish",
+      "visual_sync": "show the contact again",
+      "text": "So the peel missed the balloon. The oil didn\u2019t.",
+      "pause_after": 0.2,
+      "emphasize": [
+        "oil"
+      ],
+      "start_s": 22.92,
+      "end_s": 25.9
+    }
+  ]
+}

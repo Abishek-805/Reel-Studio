@@ -67,3 +67,8 @@ projects/**/v*/audio/aligned.json
 /assets/audio/studio/subscribe/audio/raw.json
 /production/approval/
 /projects/010-popcorn/v11/delivery/
+
+# External restricted animation reference package (never commit or push)
+/references/external/
+/references/external/**
+/video-engine/src/projects/**/external-vendor/

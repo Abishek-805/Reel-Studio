@@ -1,0 +1,214 @@
+{
+  "audio": "projects\\030-pineapple\\v2\\audio\\mix.wav",
+  "duration_s": 27.4,
+  "f0_p10_50_90_hz": [
+    65.8,
+    127.0,
+    213.3
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.74,
+      "intent": "natural curious observation",
+      "median_hz": 134.5,
+      "voiced_end_change_semitones": -5.3,
+      "gap_s": 0.86,
+      "accents": [
+        {
+          "word": "Both",
+          "start": 0.0,
+          "hz": 266.7,
+          "relative_dB": 3.2
+        },
+        {
+          "word": "pineapple.",
+          "start": 1.22,
+          "hz": 139.1,
+          "relative_dB": -0.1
+        }
+      ],
+      "active_dBFS": -12.5
+    },
+    {
+      "start_s": 2.6,
+      "end_s": 4.12,
+      "intent": "playful questioning curiosity",
+      "median_hz": 156.9,
+      "voiced_end_change_semitones": 2.2,
+      "gap_s": 0.56,
+      "accents": [
+        {
+          "word": "only",
+          "start": 3.18,
+          "hz": 160.8,
+          "relative_dB": -0.4
+        },
+        {
+          "word": "jiggle?",
+          "start": 3.82,
+          "hz": 116.0,
+          "relative_dB": -4.8
+        }
+      ],
+      "active_dBFS": -11.8
+    },
+    {
+      "start_s": 4.68,
+      "end_s": 7.22,
+      "intent": "hidden-discovery intrigue",
+      "median_hz": 118.5,
+      "voiced_end_change_semitones": -10.1,
+      "gap_s": 0.46,
+      "accents": [
+        {
+          "word": "hides",
+          "start": 5.24,
+          "hz": 120.3,
+          "relative_dB": -0.7
+        },
+        {
+          "word": "bromelain.",
+          "start": 6.6,
+          "hz": 99.4,
+          "relative_dB": 3.2
+        }
+      ],
+      "active_dBFS": -13.9
+    },
+    {
+      "start_s": 7.68,
+      "end_s": 12.64,
+      "intent": "connected explanatory calm",
+      "median_hz": 153.1,
+      "voiced_end_change_semitones": 0.1,
+      "gap_s": 0.44,
+      "accents": [
+        {
+          "word": "network",
+          "start": 11.4,
+          "hz": 126.0,
+          "relative_dB": -1.5
+        },
+        {
+          "word": "traps",
+          "start": 11.98,
+          "hz": 133.9,
+          "relative_dB": -2.7
+        },
+        {
+          "word": "water,",
+          "start": 12.3,
+          "hz": 127.0,
+          "relative_dB": -0.4
+        }
+      ],
+      "active_dBFS": -12.7
+    },
+    {
+      "start_s": 13.08,
+      "end_s": 16.98,
+      "intent": "meaningful conversational turn and recognition",
+      "median_hz": 152.4,
+      "voiced_end_change_semitones": -0.7,
+      "gap_s": 0.42,
+      "accents": [
+        {
+          "word": "but",
+          "start": 13.08,
+          "hz": 66.7,
+          "relative_dB": -2.6
+        },
+        {
+          "word": "cuts",
+          "start": 14.02,
+          "hz": 132.2,
+          "relative_dB": -4.3
+        },
+        {
+          "word": "runny.",
+          "start": 16.54,
+          "hz": 127.0,
+          "relative_dB": -0.0
+        }
+      ],
+      "active_dBFS": -11.9
+    },
+    {
+      "start_s": 17.4,
+      "end_s": 19.74,
+      "intent": "confident straightforward explanation",
+      "median_hz": 129.0,
+      "voiced_end_change_semitones": -2.3,
+      "gap_s": 0.4,
+      "accents": [
+        {
+          "word": "canning,",
+          "start": 17.62,
+          "hz": 125.0,
+          "relative_dB": 0.6
+        },
+        {
+          "word": "disables",
+          "start": 18.62,
+          "hz": 155.4,
+          "relative_dB": 0.4
+        }
+      ],
+      "active_dBFS": -12.0
+    },
+    {
+      "start_s": 20.14,
+      "end_s": 24.18,
+      "intent": "warm, slightly playful satisfaction",
+      "median_hz": 126.5,
+      "voiced_end_change_semitones": 9.3,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "canned",
+          "start": 20.84,
+          "hz": 123.1,
+          "relative_dB": -3.5
+        },
+        {
+          "word": "wobbly",
+          "start": 22.3,
+          "hz": 131.7,
+          "relative_dB": 0.4
+        },
+        {
+          "word": "puddle.",
+          "start": 23.94,
+          "hz": 166.7,
+          "relative_dB": 0.4
+        }
+      ],
+      "active_dBFS": -12.2
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 1.74,
+      "observed": "Gap 0.86s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell one curious friend a surprising kitchen puzzle in a warm, natural American voice. Open confidently on the myth-busting claim, pause gently to let them check it, lean in with interest on how skin nerves sense your own skin warming or cooling, keep the flow smooth between metal pulling heat away and wood slowing it down, and land the warm-spoon reversal with a playful smile.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "confident curiosity",
+      "purpose": "Contradict the everyday assumption in eight crisp words.",
+      "emphasize": [
+        "isn't",
+        "colder"
+      ],
+      "rhythm": "crisp conversational opening lift",
+      "visual_sync": "Steel and wood spoons on sunlit kitchen counter; thermometer enters",
+      "text": "That metal spoon isn't actually colder than wood.",
+      "pause_after": 0.24,
+      "intent": "challenge belief",
+      "energy": "medium-high, alert",
+      "connection": "direct opening to viewer",
+      "pace": "natural brisk",
+      "pause_note": "brief beat so contradiction lands",
+      "start_s": 0.0,
+      "end_s": 3.16
+    },
+    {
+      "beat": "setup",
+      "emotion": "calm reassuring clarity",
+      "purpose": "Establish thermal equilibrium honestly with the same-room condition.",
+      "emphasize": [
+        "same",
+        "temperature"
+      ],
+      "rhythm": "steady connected sweep",
+      "visual_sync": "Probe thermometer sweeps wood (22\u00b0C) to steel (22\u00b0C)",
+      "text": "Leave both in the same room, and they reach the same temperature.",
+      "pause_after": 0.24,
+      "intent": "prove premise",
+      "energy": "medium, grounded",
+      "connection": "backs up hook immediately",
+      "pace": "natural steady",
+      "pause_note": "short hold on matching readings",
+      "start_s": 3.72,
+      "end_s": 7.42
+    },
+    {
+      "beat": "pivot",
+      "emotion": "intrigued lean-in",
+      "purpose": "Shift viewer focus cleanly from spoons to skin.",
+      "emphasize": [
+        "fingertips"
+      ],
+      "rhythm": "tight playful pivot",
+      "visual_sync": "Camera pushes smoothly onto human fingertip above spoon",
+      "text": "The trick happens in your fingertips.",
+      "pause_after": 0.18,
+      "intent": "refocus curiosity",
+      "energy": "warm focus",
+      "connection": "moves cause from object to sensor",
+      "pace": "natural",
+      "pause_note": "brief anticipation beat",
+      "start_s": 7.82,
+      "end_s": 9.5
+    },
+    {
+      "beat": "mechanism-sense",
+      "emotion": "clear illuminating teaching",
+      "purpose": "State accurately that skin nerves sense local skin temperature changes, not the spoon directly.",
+      "emphasize": [
+        "warm",
+        "cool",
+        "skin"
+      ],
+      "rhythm": "warm connected phrasing without stalling",
+      "visual_sync": "Refined fingertip cutaway showing tissue layers and thermoreceptors sensing skin temperature",
+      "text": "Your nerves sense how warm or cool your skin gets, not the spoon.",
+      "pause_after": 0.24,
+      "intent": "explain accurate sensor rule",
+      "energy": "focused, friendly",
+      "connection": "answers why fingertips are tricked",
+      "pace": "natural unrushed",
+      "pause_note": "let sensory rule register",
+      "start_s": 10.04,
+      "end_s": 14.72
+    },
+    {
+      "beat": "gradient",
+      "emotion": "flowing explanation",
+      "purpose": "Connect hand temperature vs room temperature to outward heat flow.",
+      "emphasize": [
+        "warmer",
+        "both"
+      ],
+      "rhythm": "smooth cause-and-effect bridge",
+      "visual_sync": "Twin fingers press gently with skin deformation; amber heat exits into both surfaces",
+      "text": "Since your hand is warmer than the room, heat flows out into both spoons.",
+      "pause_after": 0.22,
+      "intent": "set up race",
+      "energy": "medium steady",
+      "connection": "applies rule to opening spoons",
+      "pace": "natural",
+      "pause_note": "clean handoff into comparison",
+      "start_s": 15.38,
+      "end_s": 19.92
+    },
+    {
+      "beat": "contrast-metal",
+      "emotion": "crisp lively contrast",
+      "purpose": "Link fast heat conduction directly to skin cooling quickly and feeling cold.",
+      "emphasize": [
+        "fast",
+        "cools",
+        "cold"
+      ],
+      "rhythm": "nimble forward momentum",
+      "visual_sync": "Steel lattice carries heat pulses rapidly down handle; skin cools cyan and nerves fire",
+      "text": "Metal carries heat away fast, so your skin cools quickly and feels cold.",
+      "pause_after": 0.2,
+      "intent": "show conductor",
+      "energy": "bright, moving",
+      "connection": "first half of material comparison",
+      "pace": "natural brisk",
+      "pause_note": "contrast beat before wood",
+      "start_s": 20.36,
+      "end_s": 25.34
+    },
+    {
+      "beat": "contrast-wood",
+      "emotion": "warm settled contrast",
+      "purpose": "Show wood slowing heat near the surface so skin stays warmer.",
+      "emphasize": [
+        "slows",
+        "warmer"
+      ],
+      "rhythm": "relaxed cosy contrast",
+      "visual_sync": "Wood fibers hold heat pulses clustered near contact surface; fingertip stays warm",
+      "text": "Wood slows heat down near the surface, so your skin stays warmer.",
+      "pause_after": 0.26,
+      "intent": "show insulator",
+      "energy": "warm, calm",
+      "connection": "second half of material comparison",
+      "pace": "natural",
+      "pause_note": "clean breath before reversal",
+      "start_s": 25.34,
+      "end_s": 30.36
+    },
+    {
+      "beat": "payoff",
+      "emotion": "playful satisfied wonder",
+      "purpose": "Reverse the gradient above skin temperature to prove heat transfer rate drives sensation.",
+      "emphasize": [
+        "Warm",
+        "in",
+        "hotter"
+      ],
+      "rhythm": "bright pivot, warm smiling land",
+      "visual_sync": "Golden sunlit warmth transition back to kitchen counter; heat flows upward into fingers, metal feels hotter",
+      "text": "Warm both above skin temperature, and heat flows in instead, making the metal feel hotter.",
+      "pause_after": 0.0,
+      "intent": "memorable proof",
+      "energy": "confident, smiling finish",
+      "connection": "circles directly back to metal-vs-wood hook",
+      "pace": "natural with clean final syllable",
+      "pause_note": "clean tail into 2.6s ending card",
+      "start_s": 31.08,
+      "end_s": 37.26
+    }
+  ]
+}

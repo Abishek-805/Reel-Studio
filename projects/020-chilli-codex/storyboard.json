@@ -1,0 +1,47 @@
+[
+  {
+    "startFrame": 0,
+    "action": "Chilled spoon rises",
+    "line": "How can a spoonful of ice cream burn your tongue?"
+  },
+  {
+    "startFrame": 89,
+    "action": "Crushed pepper scatters",
+    "line": "Just add a little chilli."
+  },
+  {
+    "startFrame": 140,
+    "action": "Bite then wince",
+    "line": "Even straight from the freezer, that first bite can sting."
+  },
+  {
+    "startFrame": 261,
+    "action": "Zoom to lip",
+    "line": "Here's why."
+  },
+  {
+    "startFrame": 293,
+    "action": "Sensory ending and heat gate",
+    "line": "Your mouth has tiny sensors that warn you when something's hot enough to hurt."
+  },
+  {
+    "startFrame": 435,
+    "action": "Cut pepper releases chemical",
+    "line": "Chillies contain a chemical called capsaicin."
+  },
+  {
+    "startFrame": 530,
+    "action": "Same gate opens again",
+    "line": "It can switch on those very same sensors."
+  },
+  {
+    "startFrame": 611,
+    "action": "Signal travels to brain",
+    "line": "So your nerves send a warning to your brain."
+  },
+  {
+    "startFrame": 691,
+    "action": "Return to the same scoop",
+    "line": "That's how one scoop can feel freezing cold and fiery hot at the same time."
+  }
+]

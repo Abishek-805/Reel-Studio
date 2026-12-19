@@ -1,0 +1,41 @@
+{
+  "hero": {
+    "path": "video-engine/src/projects/030-pineapple-v2/PineappleAssets.tsx",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural Three.js diamond-rind pineapple, golden slices, fibrous wedges, and ceramic/fluted molds",
+    "revision": "v2"
+  },
+  "molecular": {
+    "path": "video-engine/src/projects/030-pineapple-v2/MolecularWorld.tsx",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural Three.js bromelain bilobed enzyme, gelatin protein helices, water pockets, and canning bath",
+    "revision": "v2"
+  },
+  "environment": {
+    "path": "video-engine/src/projects/030-pineapple-v2/world.tsx",
+    "license": "Original UnknownEnergy workspace code (commercial)",
+    "source": "Procedural Three.js warm sunlit morning window, dark teal wall, oak table, and contact shadows",
+    "revision": "v2"
+  },
+  "voice": {
+    "path": "projects/030-pineapple/v2/audio/dry.wav",
+    "license": "Apache-2.0 / local Qwen3-TTS-1.7B-Aiden (owner-approved voice profile)",
+    "source": "Local speech.cpp synthesis at natural speed (seed 1895)",
+    "profile": "Qwen3-TTS-1.7B-Aiden"
+  },
+  "ending_voice": {
+    "path": "assets/audio/studio/youtube.wav",
+    "license": "Owner-approved UnknownEnergy studio closing audio",
+    "source": "Shared approved studio stem (unmodified)"
+  },
+  "sfx_splash": {
+    "path": "assets/sound-effects/field/splash.mp3",
+    "license": "CC0",
+    "source": "https://freesound.org/people/audiosmedia/sounds/243519"
+  },
+  "sfx_wind": {
+    "path": "assets/sound-effects/field/wind.mp3",
+    "license": "CC0",
+    "source": "https://freesound.org/people/crashoverride6/sounds/146932"
+  }
+}

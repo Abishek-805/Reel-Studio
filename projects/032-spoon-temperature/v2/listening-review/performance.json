@@ -1,0 +1,188 @@
+{
+  "audio": "C:\\Users\\ashek\\Videos\\Viral Reel Studio\\projects\\032-spoon-temperature\\v2\\audio\\dry.wav",
+  "duration_s": 20.08,
+  "f0_p10_50_90_hz": [
+    108.8,
+    149.5,
+    222.2
+  ],
+  "beats": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.7,
+      "intent": "genuine curiosity",
+      "median_hz": 141.0,
+      "voiced_end_change_semitones": -8.0,
+      "gap_s": 0.84,
+      "accents": [
+        {
+          "word": "metal",
+          "start": 0.64,
+          "hz": 154.6,
+          "relative_dB": -0.1
+        },
+        {
+          "word": "colder",
+          "start": 1.5,
+          "hz": 200.0,
+          "relative_dB": -1.5
+        },
+        {
+          "word": "wooden",
+          "start": 2.22,
+          "hz": 136.2,
+          "relative_dB": -1.3
+        }
+      ],
+      "active_dBFS": -15.4
+    },
+    {
+      "start_s": 3.54,
+      "end_s": 6.06,
+      "intent": "gentle surprise",
+      "median_hz": 175.8,
+      "voiced_end_change_semitones": 3.1,
+      "gap_s": 0.62,
+      "accents": [
+        {
+          "word": "Surprisingly,",
+          "start": 3.54,
+          "hz": 275.9,
+          "relative_dB": 1.8
+        },
+        {
+          "word": "same",
+          "start": 5.5,
+          "hz": 166.7,
+          "relative_dB": -0.0
+        }
+      ],
+      "active_dBFS": -16.2
+    },
+    {
+      "start_s": 6.68,
+      "end_s": 8.14,
+      "intent": "clear friendly focus",
+      "median_hz": 201.3,
+      "voiced_end_change_semitones": 5.9,
+      "gap_s": 0.72,
+      "accents": [
+        {
+          "word": "warmer",
+          "start": 7.28,
+          "hz": 175.0,
+          "relative_dB": -1.3
+        },
+        {
+          "word": "both.",
+          "start": 7.84,
+          "hz": 197.5,
+          "relative_dB": 1.8
+        }
+      ],
+      "active_dBFS": -12.9
+    },
+    {
+      "start_s": 8.86,
+      "end_s": 12.66,
+      "intent": "lively clear contrast",
+      "median_hz": 139.1,
+      "voiced_end_change_semitones": -0.6,
+      "gap_s": 0.74,
+      "accents": [
+        {
+          "word": "quickly,",
+          "start": 10.64,
+          "hz": 122.1,
+          "relative_dB": -3.2
+        },
+        {
+          "word": "slowly.",
+          "start": 12.32,
+          "hz": 141.0,
+          "relative_dB": 2.3
+        }
+      ],
+      "active_dBFS": -16.3
+    },
+    {
+      "start_s": 13.4,
+      "end_s": 15.0,
+      "intent": "satisfied clarity",
+      "median_hz": 123.1,
+      "voiced_end_change_semitones": 3.4,
+      "gap_s": 0.58,
+      "accents": [
+        {
+          "word": "colder.",
+          "start": 14.44,
+          "hz": 134.5,
+          "relative_dB": -2.0
+        }
+      ],
+      "active_dBFS": -18.4
+    },
+    {
+      "start_s": 15.58,
+      "end_s": 19.9,
+      "intent": "playful delighted surprise",
+      "median_hz": 161.6,
+      "voiced_end_change_semitones": -2.0,
+      "gap_s": null,
+      "accents": [
+        {
+          "word": "warm",
+          "start": 15.7,
+          "hz": 210.6,
+          "relative_dB": 5.4
+        },
+        {
+          "word": "suddenly,",
+          "start": 18.02,
+          "hz": 163.3,
+          "relative_dB": -2.4
+        },
+        {
+          "word": "hotter.",
+          "start": 19.54,
+          "hz": 173.9,
+          "relative_dB": 0.7
+        }
+      ],
+      "active_dBFS": -14.5
+    }
+  ],
+  "observations": [
+    {
+      "start_s": 0.0,
+      "end_s": 2.7,
+      "observed": "Gap 0.84s",
+      "desired": "Connected delivery",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Inspect join and shorten added silence if audible"
+    },
+    {
+      "start_s": 0.0,
+      "end_s": 2.7,
+      "observed": "Descending question",
+      "desired": "Intentional question contour",
+      "severity": "review",
+      "confidence": "acoustic proxy",
+      "fix": "Check if the question reads naturally before rewriting"
+    }
+  ],
+  "acoustics": "pass",
+  "listening": "unverified",
+  "pending": [
+    "curiosity",
+    "confidence",
+    "surprise",
+    "emotion match",
+    "natural transitions",
+    "pronunciation",
+    "identity consistency",
+    "acting",
+    "mix balance"
+  ]
+}

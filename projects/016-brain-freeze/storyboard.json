@@ -1,0 +1,474 @@
+{
+  "scenes": [
+    {
+      "startSec": 0.0,
+      "endSec": 1.5666666666666667,
+      "startFrame": 0,
+      "endFrame": 47,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "bite",
+      "action": "taste",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b0"
+      ],
+      "narration_word_range": [
+        0,
+        5
+      ],
+      "focalSubject": "bite",
+      "before": "cone",
+      "after": "taste",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "bite",
+      "accentFrame": 18,
+      "keys": [
+        {
+          "frame": 0,
+          "pose": "cone",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 46,
+          "pose": "taste"
+        }
+      ]
+    },
+    {
+      "startSec": 1.5666666666666667,
+      "endSec": 3.4,
+      "startFrame": 47,
+      "endFrame": 102,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "pain",
+      "action": "wince",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b1",
+        "b2"
+      ],
+      "narration_word_range": [
+        5,
+        11
+      ],
+      "focalSubject": "pain",
+      "before": "open eye",
+      "after": "wince",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "pain",
+      "accentFrame": 69,
+      "keys": [
+        {
+          "frame": 47,
+          "pose": "open eye",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 101,
+          "pose": "wince"
+        }
+      ]
+    },
+    {
+      "startSec": 3.4,
+      "endSec": 7.866666666666666,
+      "startFrame": 102,
+      "endFrame": 236,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "palate",
+      "action": "cold contact",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C1"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b3",
+        "b4"
+      ],
+      "narration_word_range": [
+        11,
+        24
+      ],
+      "focalSubject": "palate",
+      "before": "scoop",
+      "after": "cold contact",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "palate",
+      "accentFrame": 127,
+      "keys": [
+        {
+          "frame": 102,
+          "pose": "scoop",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 235,
+          "pose": "cold contact"
+        }
+      ]
+    },
+    {
+      "startSec": 7.866666666666666,
+      "endSec": 10.233333333333333,
+      "startFrame": 236,
+      "endFrame": 307,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "head",
+      "action": "cutaway",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        24,
+        31
+      ],
+      "focalSubject": "head",
+      "before": "profile",
+      "after": "cutaway",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "head",
+      "accentFrame": 267,
+      "keys": [
+        {
+          "frame": 236,
+          "pose": "profile",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 306,
+          "pose": "cutaway"
+        }
+      ]
+    },
+    {
+      "startSec": 10.233333333333333,
+      "endSec": 13.166666666666666,
+      "startFrame": 307,
+      "endFrame": 395,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "nerve",
+      "action": "junction",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b5"
+      ],
+      "narration_word_range": [
+        31,
+        41
+      ],
+      "focalSubject": "nerve",
+      "before": "mouth",
+      "after": "junction",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "nerve",
+      "accentFrame": 335,
+      "keys": [
+        {
+          "frame": 307,
+          "pose": "mouth",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 394,
+          "pose": "junction"
+        }
+      ]
+    },
+    {
+      "startSec": 13.166666666666666,
+      "endSec": 16.833333333333332,
+      "startFrame": 395,
+      "endFrame": 505,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "branch",
+      "action": "junction",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b6"
+      ],
+      "narration_word_range": [
+        41,
+        50
+      ],
+      "focalSubject": "branch",
+      "before": "forehead",
+      "after": "junction",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "branch",
+      "accentFrame": 445,
+      "keys": [
+        {
+          "frame": 395,
+          "pose": "forehead",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 504,
+          "pose": "junction"
+        }
+      ]
+    },
+    {
+      "startSec": 16.833333333333332,
+      "endSec": 19.666666666666668,
+      "startFrame": 505,
+      "endFrame": 590,
+      "shot_size": "close",
+      "camera": "follow focal point",
+      "subject": "signal",
+      "action": "perceived pain",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C2"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b7"
+      ],
+      "narration_word_range": [
+        50,
+        61
+      ],
+      "focalSubject": "signal",
+      "before": "junction",
+      "after": "perceived pain",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "signal",
+      "accentFrame": 548,
+      "keys": [
+        {
+          "frame": 505,
+          "pose": "junction",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 589,
+          "pose": "perceived pain"
+        }
+      ]
+    },
+    {
+      "startSec": 19.666666666666668,
+      "endSec": 21.566666666666666,
+      "startFrame": 590,
+      "endFrame": 647,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "referred",
+      "action": "pain",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [],
+      "narration_word_range": [
+        61,
+        65
+      ],
+      "focalSubject": "referred",
+      "before": "two areas",
+      "after": "pain",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "referred",
+      "accentFrame": 609,
+      "keys": [
+        {
+          "frame": 590,
+          "pose": "two areas",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 646,
+          "pose": "pain"
+        }
+      ]
+    },
+    {
+      "startSec": 21.566666666666666,
+      "endSec": 25.333333333333332,
+      "startFrame": 647,
+      "endFrame": 760,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "contrast",
+      "action": "ache",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b8",
+        "b9"
+      ],
+      "narration_word_range": [
+        65,
+        78
+      ],
+      "focalSubject": "contrast",
+      "before": "cold",
+      "after": "ache",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "contrast",
+      "accentFrame": 716,
+      "keys": [
+        {
+          "frame": 647,
+          "pose": "cold",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 759,
+          "pose": "ache"
+        }
+      ]
+    },
+    {
+      "startSec": 25.333333333333332,
+      "endSec": 31.0,
+      "startFrame": 760,
+      "endFrame": 930,
+      "shot_size": "macro",
+      "camera": "follow focal point",
+      "subject": "bread",
+      "action": "rise",
+      "transition": "match cut",
+      "caption_zone": [
+        110,
+        1270,
+        890,
+        1480
+      ],
+      "claim_ids": [
+        "C3"
+      ],
+      "asset_ids": [
+        "film"
+      ],
+      "sfx_ids": [
+        "b10",
+        "b11"
+      ],
+      "narration_word_range": [
+        78,
+        83
+      ],
+      "focalSubject": "bread",
+      "before": "dough",
+      "after": "rise",
+      "continuity": "blue cold and amber pain",
+      "accentWord": "bread",
+      "accentFrame": 810,
+      "keys": [
+        {
+          "frame": 760,
+          "pose": "dough",
+          "easeToNext": "bezier"
+        },
+        {
+          "frame": 929,
+          "pose": "rise"
+        }
+      ]
+    }
+  ]
+}

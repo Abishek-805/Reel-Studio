@@ -1,0 +1,14 @@
+{
+  "script_hash": "9ef83158caea7393f962c222fd1a81c7c4c8ba92c6584fbfdc08b166a0e1d8b1",
+  "alternate": "Why does ice cream hurt so far from your mouth? A cold bite chills your palate. One nerve serves both your mouth and your forehead. Your brain may misplace the source of the ache.",
+  "decision": "Start on a bite. Qualify the proposed mechanism and explain referred pain.",
+  "answers": {
+    "opening": "You bite into ice cream. So why does your forehead hurt?",
+    "subject": "Ice cream and face",
+    "terms": "Explain displacement before naming referred pain",
+    "flow": "Bite, palate, branches, forehead",
+    "time": "Follow two branches separately",
+    "continuity": "Blue cold and amber pain",
+    "answer": "Different trigger and perceived locations"
+  }
+}

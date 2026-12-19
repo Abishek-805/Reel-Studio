@@ -1,0 +1,653 @@
+[
+  {
+    "text": "That",
+    "startMs": 0,
+    "endMs": 260,
+    "timestampMs": 130,
+    "confidence": 0.5503
+  },
+  {
+    "text": " metal",
+    "startMs": 260,
+    "endMs": 620,
+    "timestampMs": 440,
+    "confidence": 0.9761
+  },
+  {
+    "text": " spoon",
+    "startMs": 620,
+    "endMs": 1060,
+    "timestampMs": 840,
+    "confidence": 0.981
+  },
+  {
+    "text": " isn't",
+    "startMs": 1060,
+    "endMs": 1680,
+    "timestampMs": 1370,
+    "confidence": 0.97
+  },
+  {
+    "text": " actually",
+    "startMs": 1680,
+    "endMs": 2160,
+    "timestampMs": 1920,
+    "confidence": 0.9946
+  },
+  {
+    "text": " colder",
+    "startMs": 2160,
+    "endMs": 2540,
+    "timestampMs": 2350,
+    "confidence": 0.9971
+  },
+  {
+    "text": " than",
+    "startMs": 2540,
+    "endMs": 2900,
+    "timestampMs": 2720,
+    "confidence": 0.9902
+  },
+  {
+    "text": " wood.",
+    "startMs": 2900,
+    "endMs": 3160,
+    "timestampMs": 3030,
+    "confidence": 0.9858
+  },
+  {
+    "text": " Leave",
+    "startMs": 3720,
+    "endMs": 4060,
+    "timestampMs": 3890,
+    "confidence": 0.979
+  },
+  {
+    "text": " both",
+    "startMs": 4060,
+    "endMs": 4360,
+    "timestampMs": 4210,
+    "confidence": 0.9946
+  },
+  {
+    "text": " in",
+    "startMs": 4360,
+    "endMs": 4540,
+    "timestampMs": 4450,
+    "confidence": 0.9966
+  },
+  {
+    "text": " the",
+    "startMs": 4540,
+    "endMs": 4700,
+    "timestampMs": 4620,
+    "confidence": 0.9976
+  },
+  {
+    "text": " same",
+    "startMs": 4700,
+    "endMs": 4960,
+    "timestampMs": 4830,
+    "confidence": 0.9961
+  },
+  {
+    "text": " room,",
+    "startMs": 4960,
+    "endMs": 5300,
+    "timestampMs": 5130,
+    "confidence": 0.999
+  },
+  {
+    "text": " and",
+    "startMs": 5620,
+    "endMs": 5740,
+    "timestampMs": 5680,
+    "confidence": 0.9893
+  },
+  {
+    "text": " they",
+    "startMs": 5740,
+    "endMs": 5940,
+    "timestampMs": 5840,
+    "confidence": 0.9932
+  },
+  {
+    "text": " reach",
+    "startMs": 5940,
+    "endMs": 6240,
+    "timestampMs": 6090,
+    "confidence": 0.9927
+  },
+  {
+    "text": " the",
+    "startMs": 6240,
+    "endMs": 6500,
+    "timestampMs": 6370,
+    "confidence": 0.9956
+  },
+  {
+    "text": " same",
+    "startMs": 6500,
+    "endMs": 6880,
+    "timestampMs": 6690,
+    "confidence": 0.9946
+  },
+  {
+    "text": " temperature.",
+    "startMs": 6880,
+    "endMs": 7420,
+    "timestampMs": 7150,
+    "confidence": 0.9976
+  },
+  {
+    "text": " The",
+    "startMs": 7820,
+    "endMs": 7960,
+    "timestampMs": 7890,
+    "confidence": 0.9727
+  },
+  {
+    "text": " trick",
+    "startMs": 7960,
+    "endMs": 8220,
+    "timestampMs": 8090,
+    "confidence": 0.9976
+  },
+  {
+    "text": " happens",
+    "startMs": 8220,
+    "endMs": 8600,
+    "timestampMs": 8410,
+    "confidence": 0.9946
+  },
+  {
+    "text": " in",
+    "startMs": 8600,
+    "endMs": 8820,
+    "timestampMs": 8710,
+    "confidence": 0.9937
+  },
+  {
+    "text": " your",
+    "startMs": 8820,
+    "endMs": 9000,
+    "timestampMs": 8910,
+    "confidence": 0.9966
+  },
+  {
+    "text": " fingertips.",
+    "startMs": 9000,
+    "endMs": 9500,
+    "timestampMs": 9250,
+    "confidence": 0.9287
+  },
+  {
+    "text": " Your",
+    "startMs": 10040,
+    "endMs": 10180,
+    "timestampMs": 10110,
+    "confidence": 0.9858
+  },
+  {
+    "text": " nerves",
+    "startMs": 10180,
+    "endMs": 10700,
+    "timestampMs": 10440,
+    "confidence": 0.8335
+  },
+  {
+    "text": " sense",
+    "startMs": 10700,
+    "endMs": 11040,
+    "timestampMs": 10870,
+    "confidence": 0.9961
+  },
+  {
+    "text": " how",
+    "startMs": 11040,
+    "endMs": 11320,
+    "timestampMs": 11180,
+    "confidence": 0.9971
+  },
+  {
+    "text": " warm",
+    "startMs": 11320,
+    "endMs": 11660,
+    "timestampMs": 11490,
+    "confidence": 0.9941
+  },
+  {
+    "text": " or",
+    "startMs": 11660,
+    "endMs": 12120,
+    "timestampMs": 11890,
+    "confidence": 0.9253
+  },
+  {
+    "text": " cool",
+    "startMs": 12120,
+    "endMs": 12520,
+    "timestampMs": 12320,
+    "confidence": 0.9912
+  },
+  {
+    "text": " your",
+    "startMs": 12520,
+    "endMs": 12800,
+    "timestampMs": 12660,
+    "confidence": 0.9941
+  },
+  {
+    "text": " skin",
+    "startMs": 12800,
+    "endMs": 13100,
+    "timestampMs": 12950,
+    "confidence": 0.999
+  },
+  {
+    "text": " gets,",
+    "startMs": 13100,
+    "endMs": 13540,
+    "timestampMs": 13320,
+    "confidence": 0.9917
+  },
+  {
+    "text": " not",
+    "startMs": 13920,
+    "endMs": 14260,
+    "timestampMs": 14090,
+    "confidence": 0.9893
+  },
+  {
+    "text": " the",
+    "startMs": 14260,
+    "endMs": 14400,
+    "timestampMs": 14330,
+    "confidence": 0.9966
+  },
+  {
+    "text": " spoon.",
+    "startMs": 14400,
+    "endMs": 14720,
+    "timestampMs": 14560,
+    "confidence": 0.9971
+  },
+  {
+    "text": " Since",
+    "startMs": 15380,
+    "endMs": 15620,
+    "timestampMs": 15500,
+    "confidence": 0.9927
+  },
+  {
+    "text": " your",
+    "startMs": 15620,
+    "endMs": 15880,
+    "timestampMs": 15750,
+    "confidence": 0.9902
+  },
+  {
+    "text": " hand",
+    "startMs": 15880,
+    "endMs": 16320,
+    "timestampMs": 16100,
+    "confidence": 0.9951
+  },
+  {
+    "text": " is",
+    "startMs": 16320,
+    "endMs": 16520,
+    "timestampMs": 16420,
+    "confidence": 0.998
+  },
+  {
+    "text": " warmer",
+    "startMs": 16520,
+    "endMs": 16800,
+    "timestampMs": 16660,
+    "confidence": 0.9985
+  },
+  {
+    "text": " than",
+    "startMs": 16800,
+    "endMs": 17040,
+    "timestampMs": 16920,
+    "confidence": 0.9956
+  },
+  {
+    "text": " the",
+    "startMs": 17040,
+    "endMs": 17180,
+    "timestampMs": 17110,
+    "confidence": 0.9932
+  },
+  {
+    "text": " room,",
+    "startMs": 17180,
+    "endMs": 17460,
+    "timestampMs": 17320,
+    "confidence": 0.9961
+  },
+  {
+    "text": " heat",
+    "startMs": 18000,
+    "endMs": 18180,
+    "timestampMs": 18090,
+    "confidence": 0.9912
+  },
+  {
+    "text": " flows",
+    "startMs": 18180,
+    "endMs": 18560,
+    "timestampMs": 18370,
+    "confidence": 0.9951
+  },
+  {
+    "text": " out",
+    "startMs": 18560,
+    "endMs": 18860,
+    "timestampMs": 18710,
+    "confidence": 0.9941
+  },
+  {
+    "text": " into",
+    "startMs": 18860,
+    "endMs": 19100,
+    "timestampMs": 18980,
+    "confidence": 0.9883
+  },
+  {
+    "text": " both",
+    "startMs": 19100,
+    "endMs": 19340,
+    "timestampMs": 19220,
+    "confidence": 0.9971
+  },
+  {
+    "text": " spoons.",
+    "startMs": 19340,
+    "endMs": 19920,
+    "timestampMs": 19630,
+    "confidence": 0.9934
+  },
+  {
+    "text": " Metal",
+    "startMs": 20360,
+    "endMs": 20620,
+    "timestampMs": 20490,
+    "confidence": 0.9702
+  },
+  {
+    "text": " carries",
+    "startMs": 20620,
+    "endMs": 21100,
+    "timestampMs": 20860,
+    "confidence": 0.9927
+  },
+  {
+    "text": " heat",
+    "startMs": 21100,
+    "endMs": 21340,
+    "timestampMs": 21220,
+    "confidence": 0.998
+  },
+  {
+    "text": " away",
+    "startMs": 21340,
+    "endMs": 21600,
+    "timestampMs": 21470,
+    "confidence": 0.998
+  },
+  {
+    "text": " fast,",
+    "startMs": 21600,
+    "endMs": 22140,
+    "timestampMs": 21870,
+    "confidence": 0.9937
+  },
+  {
+    "text": " so",
+    "startMs": 22600,
+    "endMs": 22780,
+    "timestampMs": 22690,
+    "confidence": 0.9946
+  },
+  {
+    "text": " your",
+    "startMs": 22780,
+    "endMs": 22980,
+    "timestampMs": 22880,
+    "confidence": 0.9858
+  },
+  {
+    "text": " skin",
+    "startMs": 22980,
+    "endMs": 23320,
+    "timestampMs": 23150,
+    "confidence": 0.999
+  },
+  {
+    "text": " cools",
+    "startMs": 23320,
+    "endMs": 24080,
+    "timestampMs": 23700,
+    "confidence": 0.9927
+  },
+  {
+    "text": " quickly",
+    "startMs": 24080,
+    "endMs": 24240,
+    "timestampMs": 24160,
+    "confidence": 0.9971
+  },
+  {
+    "text": " and",
+    "startMs": 24240,
+    "endMs": 24600,
+    "timestampMs": 24420,
+    "confidence": 0.9888
+  },
+  {
+    "text": " feels",
+    "startMs": 24600,
+    "endMs": 24840,
+    "timestampMs": 24720,
+    "confidence": 0.9971
+  },
+  {
+    "text": " cold.",
+    "startMs": 24840,
+    "endMs": 25340,
+    "timestampMs": 25090,
+    "confidence": 0.998
+  },
+  {
+    "text": " Wood",
+    "startMs": 25340,
+    "endMs": 25860,
+    "timestampMs": 25600,
+    "confidence": 0.3123
+  },
+  {
+    "text": " slows",
+    "startMs": 25860,
+    "endMs": 26320,
+    "timestampMs": 26090,
+    "confidence": 0.9922
+  },
+  {
+    "text": " heat",
+    "startMs": 26320,
+    "endMs": 26640,
+    "timestampMs": 26480,
+    "confidence": 0.9873
+  },
+  {
+    "text": " down",
+    "startMs": 26640,
+    "endMs": 26960,
+    "timestampMs": 26800,
+    "confidence": 0.9985
+  },
+  {
+    "text": " near",
+    "startMs": 26960,
+    "endMs": 27180,
+    "timestampMs": 27070,
+    "confidence": 0.9922
+  },
+  {
+    "text": " the",
+    "startMs": 27180,
+    "endMs": 27380,
+    "timestampMs": 27280,
+    "confidence": 0.9961
+  },
+  {
+    "text": " surface,",
+    "startMs": 27380,
+    "endMs": 27740,
+    "timestampMs": 27560,
+    "confidence": 0.998
+  },
+  {
+    "text": " so",
+    "startMs": 28460,
+    "endMs": 28720,
+    "timestampMs": 28590,
+    "confidence": 0.979
+  },
+  {
+    "text": " your",
+    "startMs": 28720,
+    "endMs": 28880,
+    "timestampMs": 28800,
+    "confidence": 0.9766
+  },
+  {
+    "text": " skin",
+    "startMs": 28880,
+    "endMs": 29280,
+    "timestampMs": 29080,
+    "confidence": 0.9985
+  },
+  {
+    "text": " stays",
+    "startMs": 29280,
+    "endMs": 29840,
+    "timestampMs": 29560,
+    "confidence": 0.9971
+  },
+  {
+    "text": " warmer.",
+    "startMs": 29840,
+    "endMs": 30360,
+    "timestampMs": 30100,
+    "confidence": 0.9976
+  },
+  {
+    "text": " Warm",
+    "startMs": 31080,
+    "endMs": 31420,
+    "timestampMs": 31250,
+    "confidence": 0.9912
+  },
+  {
+    "text": " both",
+    "startMs": 31420,
+    "endMs": 31700,
+    "timestampMs": 31560,
+    "confidence": 0.9961
+  },
+  {
+    "text": " above",
+    "startMs": 31700,
+    "endMs": 31980,
+    "timestampMs": 31840,
+    "confidence": 0.9917
+  },
+  {
+    "text": " skin",
+    "startMs": 31980,
+    "endMs": 32340,
+    "timestampMs": 32160,
+    "confidence": 0.9854
+  },
+  {
+    "text": " temperature,",
+    "startMs": 32340,
+    "endMs": 32800,
+    "timestampMs": 32570,
+    "confidence": 0.9946
+  },
+  {
+    "text": " and",
+    "startMs": 33340,
+    "endMs": 33540,
+    "timestampMs": 33440,
+    "confidence": 0.9946
+  },
+  {
+    "text": " heat",
+    "startMs": 33540,
+    "endMs": 33860,
+    "timestampMs": 33700,
+    "confidence": 0.9951
+  },
+  {
+    "text": " flows",
+    "startMs": 33860,
+    "endMs": 34320,
+    "timestampMs": 34090,
+    "confidence": 0.9946
+  },
+  {
+    "text": " in",
+    "startMs": 34320,
+    "endMs": 34560,
+    "timestampMs": 34440,
+    "confidence": 0.9932
+  },
+  {
+    "text": " instead,",
+    "startMs": 34560,
+    "endMs": 35040,
+    "timestampMs": 34800,
+    "confidence": 0.9961
+  },
+  {
+    "text": " making",
+    "startMs": 35780,
+    "endMs": 35980,
+    "timestampMs": 35880,
+    "confidence": 0.9927
+  },
+  {
+    "text": " the",
+    "startMs": 35980,
+    "endMs": 36240,
+    "timestampMs": 36110,
+    "confidence": 0.9971
+  },
+  {
+    "text": " metal",
+    "startMs": 36240,
+    "endMs": 36560,
+    "timestampMs": 36400,
+    "confidence": 0.9976
+  },
+  {
+    "text": " feel",
+    "startMs": 36560,
+    "endMs": 36940,
+    "timestampMs": 36750,
+    "confidence": 0.9941
+  },
+  {
+    "text": " hotter.",
+    "startMs": 36940,
+    "endMs": 37260,
+    "timestampMs": 37100,
+    "confidence": 0.998
+  }
+]

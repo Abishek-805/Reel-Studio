@@ -1,0 +1,49 @@
+{
+  "hooks": [
+    {
+      "line": "Why does a metal spoon feel colder than a wooden one?",
+      "technique": "Cat 06 direct relatable question",
+      "accuracy": "Completely accurate everyday observation with no hyperbole.",
+      "firstThreeSeconds": "Warm sunlit kitchen counter with brushed stainless steel and carved beechwood spoons side by side; hand hovers curiously above the steel spoon.",
+      "curiosity": "Instant universal kitchen puzzle that opens a crisp 25-28 second loop.",
+      "delivery": "Eleven crisp conversational words — natural curious upward lift suits Aiden's warm voice cleanly at normal speed.",
+      "payoff": "Answers clearly by ~18 s, then flips the rule in reverse with the hot-spoon payoff by ~25 s."
+    },
+    {
+      "line": "That metal spoon isn't actually colder than wood.",
+      "technique": "Cat 08 negation / myth buster",
+      "accuracy": "Accurate when both spoons have reached thermal equilibrium in the same room.",
+      "firstThreeSeconds": "Digital probe thermometer enters and sweeps from wood (22°C) to metal (22°C) proving equal temperature.",
+      "curiosity": "Sharp contradiction used in preserved v1 (37.44 s cut).",
+      "delivery": "Punchy 8-word declarative opening.",
+      "payoff": "Replaced in v2 per owner's tighter 54-word, 20-30 s target script."
+    },
+    {
+      "line": "Touch both spoons right now, and your fingers will lie to you.",
+      "technique": "Cat 01 curiosity gap / prediction challenge",
+      "accuracy": "Figurative ('lie') frames sensory illusion cleanly, slightly less literal than Hook 1.",
+      "firstThreeSeconds": "Spoons slide onto counter; fingertip taps wood calmly then recoils off metal before showing matching 22°C readout.",
+      "curiosity": "Playful second-person test inviting viewers to try it at home.",
+      "delivery": "Twelve words; slightly slower to introduce the temperature question.",
+      "payoff": "Connects well to fingertip nerves but superseded by owner-selected Hook 1 for v2."
+    }
+  ],
+  "selected": 1,
+  "reason": "Owner selected the crisp, universally relatable question hook ('Why does a metal spoon feel colder than a wooden one?') for the tighter 54-word v2 cut targeting 20-30 seconds total including the 2.6 s locked ending card.",
+  "secondaryBeat": "Surprisingly, they can be exactly the same temperature — your hand is warmer than both.",
+  "reveal": "Metal pulls heat away from your skin quickly while wood does it slowly — and if you warm both above skin temperature, suddenly metal feels hotter!",
+  "listening": {
+    "identity": "Consistent Aiden voice throughout.",
+    "writing": "A clear comparison with a reversal when both spoons are warm.",
+    "delivery": "Brisk and intelligible with a strong final emphasis.",
+    "pronunciation": "Clear spoon comparison and skin temperature phrasing.",
+    "ownerDecision": "v2 voice is good i approve it.",
+    "approved": true,
+    "drySHA256": "c17415ed8a708a15e3fab97f3e5398aa164734abc65d4ed8b300aa83f399ac2b",
+    "nativeSHA256": "68eadfbe7e8ff925968b6dd3d697ed35e136c13fe84f7f676d6029e655c75692",
+    "rawComparison": "Native and dry retain the same cadence. Closer to Popcorn and Raisins than the breathy rejected Orange opening.",
+    "opening": "Quick question with a clear pause before Surprisingly.",
+    "explanation": "Softer in the middle, still clear on heat moving away.",
+    "payoff": "Energy returns on metal feels hotter."
+  }
+}

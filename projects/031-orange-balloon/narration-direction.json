@@ -1,0 +1,132 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Speak naturally like a warm, curious friend beside a sunlit kitchen window matching the conversational storyteller tone of Raisins take-a without shouting. Deliver This orange peel can pop a balloon without even touching it with crisp expressive disbelief emphasizing orange peel, pop, and without even touching it naturally without shouting. Drop smoothly into a slightly quieter, curious tone for The secret is hidden inside those tiny droplets. Articulate limonene clearly as LIM-uh-neen inside They contain an oil called limonene, which weakens the balloon's rubber. Keep an engaging connected rhythm and build gentle anticipation on stretched tight across And because the rubber is already stretched tight, even a tiny tear can make it burst. Land The peel never touched the balloon cleanly, then deliver Its oil did all the work with warm playful satisfaction without exaggerating the final word.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "expressive disbelief and curiosity",
+      "purpose": "Present the impossible contact-free balloon pop right away.",
+      "emphasize": [
+        "orange",
+        "peel",
+        "pop",
+        "without",
+        "touching"
+      ],
+      "rhythm": "lifted curious opening without shouting",
+      "visual_sync": "Orange peel flexes, sprays golden oil pearls, and blue balloon bursts mid-air across open gap.",
+      "text": "This orange peel can pop a balloon without even touching it!",
+      "pause_after": 0.28,
+      "intent": "Hook the viewer visually and vocally inside 3.5 seconds",
+      "energy": "bright expressive disbelief",
+      "connection": "direct friendly marvel",
+      "pace": "natural conversational flow",
+      "pause_note": "brief intrigued beat after pop",
+      "start_s": 0.0,
+      "end_s": 4.64
+    },
+    {
+      "beat": "discovery-clue",
+      "emotion": "quieter curious storytelling",
+      "purpose": "Pivot viewer eye straight onto orange peel glands and airborne mist.",
+      "emphasize": [
+        "secret",
+        "droplets"
+      ],
+      "rhythm": "intimate leaning-in macro cue",
+      "visual_sync": "Macro transition onto pitted orange skin ejecting glistening oil beads.",
+      "text": "The secret is hidden inside those tiny droplets.",
+      "pause_after": 0.24,
+      "intent": "Focus attention softly on hidden chemistry",
+      "energy": "restrained quiet curiosity",
+      "connection": "sharing a hidden clue",
+      "pace": "unhurried clear observation",
+      "pause_note": "clean breath before naming compound",
+      "start_s": 5.2,
+      "end_s": 8.52
+    },
+    {
+      "beat": "mechanism-solvent",
+      "emotion": "clear conversational revelation",
+      "purpose": "Name limonene clearly and show localized softening of stretched rubber.",
+      "emphasize": [
+        "limonene",
+        "weakens",
+        "rubber"
+      ],
+      "rhythm": "articulate clear explanation",
+      "visual_sync": "Droplet settles on simplified blue rubber surface, labeled Limonene softening one spot.",
+      "text": "They contain an oil called limonene, which weakens the balloon's rubber.",
+      "pause_after": 0.26,
+      "intent": "Explain solvent weakening plainly",
+      "energy": "warm assured clarity",
+      "connection": "clear science explainer",
+      "pace": "crisp pronunciation of LIM-uh-neen",
+      "pause_note": "pause briefly before tension build",
+      "start_s": 9.56,
+      "end_s": 14.58
+    },
+    {
+      "beat": "mechanism-burst",
+      "emotion": "rising anticipation leading into crisp release",
+      "purpose": "Connect elastic balloon tension with propagating tear and snap burst.",
+      "emphasize": [
+        "stretched",
+        "tight",
+        "tear",
+        "burst"
+      ],
+      "rhythm": "connected build on stretched tight followed by quick tear accent",
+      "visual_sync": "Local weakened slit stretches and snaps outward into peeling rubber flaps.",
+      "text": "And because the rubber is already stretched tight, even a tiny tear can make it burst.",
+      "pause_after": 0.26,
+      "intent": "Show tension driving failure",
+      "energy": "focused steady tension release",
+      "connection": "intuitive cause and effect",
+      "pace": "connected unhurried build",
+      "pause_note": "natural hinge back to tabletop",
+      "start_s": 15.24,
+      "end_s": 20.18
+    },
+    {
+      "beat": "payoff-setup",
+      "emotion": "clean matter-of-fact proof",
+      "purpose": "Confirm physical distance between peel and bursted balloon.",
+      "emphasize": [
+        "never",
+        "touched"
+      ],
+      "rhythm": "clear grounded confirmation",
+      "visual_sync": "Return to kitchen table framing empty gap between peel and burst balloon scraps.",
+      "text": "The peel never touched the balloon.",
+      "pause_after": 0.14,
+      "intent": "Highlight separation before punchline",
+      "energy": "calm assured contrast",
+      "connection": "knowing wink",
+      "pace": "crisp clean cadence",
+      "pause_note": "tiny beat before punchline",
+      "start_s": 21.06,
+      "end_s": 22.82
+    },
+    {
+      "beat": "payoff-punchline",
+      "emotion": "playful warm satisfaction",
+      "purpose": "Deliver memorable payoff smoothly into engagement ending.",
+      "emphasize": [
+        "oil",
+        "work"
+      ],
+      "rhythm": "warm conversational finish without shouting final word",
+      "visual_sync": "Golden droplet sheen catches morning sunlight beside popped cobalt balloon scraps.",
+      "text": "Its oil did all the work!",
+      "pause_after": 0.0,
+      "intent": "Satisfying closing realization",
+      "energy": "playful genuine delight",
+      "connection": "smiling transition toward Subscribe",
+      "pace": "smooth connected ending",
+      "pause_note": "room breath before retained studio card",
+      "start_s": 23.38,
+      "end_s": 24.9
+    }
+  ]
+}

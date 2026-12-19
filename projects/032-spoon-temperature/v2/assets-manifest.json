@@ -1,0 +1,22 @@
+{
+  "svg-spoon-v2-scenes": {
+    "path": "video-engine/src/projects/032-spoon-temperature-v2/Scenes.tsx",
+    "license": "Original UnknownEnergy studio vector artwork (all rights owned by channel)"
+  },
+  "narration-aiden-v2": {
+    "path": "projects/032-spoon-temperature/v2/audio/dry.wav",
+    "license": "Local offline Qwen3-TTS-1.7B-CustomVoice (Apache-2.0) / speech.cpp (MIT), seed 1895"
+  },
+  "mix-youtube-v2": {
+    "path": "video-engine/public/spoon-temperature-v2/master_audio.wav",
+    "license": "Original UnknownEnergy curiosity synth bed + procedural SFX + locked CC0 StudioMaster closing audio"
+  },
+  "mix-follow-v2": {
+    "path": "video-engine/public/spoon-temperature-v2/follow.wav",
+    "license": "Original UnknownEnergy curiosity synth bed + procedural SFX + locked Follow ending"
+  },
+  "closing-vo-locked": {
+    "path": "assets/audio/studio/subscribe/audio/dry.wav",
+    "license": "Locked UnknownEnergy V1.0 studio closing recording (Apache-2.0 / MIT)"
+  }
+}

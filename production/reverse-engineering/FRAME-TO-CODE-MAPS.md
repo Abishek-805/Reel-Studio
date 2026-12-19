@@ -1,0 +1,105 @@
+# UnknownEnergy Frame-to-Code Reference Maps (010–017 & 020)
+
+All paths, line numbers, SVG path primitives, gradients, animation curves, narration timestamps, and SFX cues below were extracted directly from workspace source files and inspected rendered frames.
+
+## 1. Core Shared Primitive: Motion Curve (`video-engine/src/components/filmMotion.ts`)
+
+| Function | Implementation (`L1-L5`) | Purpose |
+|---|---|---|
+| `move(frame, start, end)` | `Easing.bezier(.32,.02,.18,1)(clamp01((frame-start)/(end-start)))` | Universal crisp ease-out curve used for every pose, camera zoom, dock, and reveal across `010`–`020`. Zero rubbery bounce overshoot. |
+| `settle(frame, fps=30)` | `spring({frame, fps, config:{damping:13, stiffness:160, mass:.72}, durationInFrames:24})` | Pop-out bloom (`Puff` lobes in `010-popcorn`). |
+| `lift(progress, height)` | `4 * height * progress * (1 - progress)` | Parabolic vertical jump/hop height curve (`010` kernel pan hops). |
+
+---
+
+## 2. Priority Film #1: `020-chilli-codex` (30.60 s / 918 frames @ 30 fps)
+
+- **Rendered Master:** [YouTube.mp4](../../projects/020-chilli-codex/renders/YouTube.mp4)
+- **Source TSX:** [Film.tsx](../../video-engine/src/projects/020-chilli-codex/Film.tsx)
+- **Visual Strip:** [priority-keyframes-row1.jpg](evidence/priority-keyframes-row1.jpg) · [020 VIDEO.md](020-chilli-codex/VIDEO.md)
+- **Audio & Mix:** `-15.5 LUFS` integrated, `2.9 LU` LRA, `-2.7 dBFS` true peak (`ebur128`); `78.3 BPM`, ~`141 WPM` net across voice spans, with a **~4.0 s speech/action silence + beat** (`5.68–9.24 s` word cadence & paused anticipation) and music bed dip during `13.5–18.0 s`.
+
+| Shot / Time | Master Frames | Component & Lines | Exact Geometry, Transforms & Gradients | Animation Functions & Physics | Narration & SFX Landmark (`words.json` + `sfx_cues.json`) |
+|---|---|---|---|---|---|
+| `#1` `0.00–5.30s` | `0–158` | `Dessert` (`L73–91`), `Frost` (`L71–72`), `Pepper` (`L64–70`) | `rect fill="url(#deep)"`, `Frost` 10 procedural 6-prong snowflakes, scaled `scale(2.58)` spoon (`#metal` linear gradient), cream scoop (`#pink`) w/ 31 rotated pepper flecks (`translate(70*sin.., -84+49*cos..)`), wavy heat lines (`stroke="#ffb653" strokeWidth="12"`), foreground `Pepper` (`url(#ruby)`, `url(#leaf)`). | `arrive=move(t,-6,23)` slides spoon in; `drop=move(t,82,110)` drops chili onto scoop; `hot=move(t,43,62)-move(t,73,96)` pulses heat halo briefly then yields to cold crystal sprinkle settle (`u=move(t,91..108)`). | `How can a spoonful of ice cream burn your tongue? Just add a little chilli.` (`0.00–4.06s`); `ch12` whoosh (`0.40s`), `ch49` ripple_ping (`1.63s`), `ch102` soft_tap (`3.40s`, chilli landing), `ch119` soft_tap (`3.97s`, flecks). |
+| `#2` `5.30–9.77s` | `159–292` | `Shop` (`L11–19`), `Kid` (`L32–60`), `Spoon` (`L26–31`), `Scoop` (`L20–25`), `<g z>` (`L138`) | Bust origin `translate(508, 785)`; striped red/cream parlor canopy (`M0 0H120V345a60 60 0 0 1 -120 0Z`), pendant lamps `#pain`, 8 pastel cones; `Kid` head contour `~610 px` wide (`M-308 -131 Q-321 -348 4 -357...` w/ thin `stroke="#853343" strokeWidth="6"`), 6 hair puff ellipses (`rx="109" ry="100"`), almond eye whites (`scale(1, 1-0.99*blink)`), thick brows (`strokeWidth="28"`), lower-face `#pain` radial halo (`ellipse cy="162" rx="231" ry="119"`), glossy cyan tear (`translate(242, -30+hurt*136)`). | `t=(f-159)*0.91`; `bite=m(6,28)` moves spoon `(-273,-14)->(-14,196)` while eyes track; `empty=m(25,34)` empties scoop inside open mouth; `away=m(32,52)` pulls empty spoon left; calm hold `t=39..51`; `wince=m(52,67)` snaps brows down, clamps lids (`blink=1`), pops halo & tear (`hurt`), `jerk=sin(PI*m(51,79))` bounces head `-47 px`; outer mouth zoom `z=1+3.5*move(f,257,292)` anchored `(508,945)`. | `...from the freezer,` (`f159`, spoon near lip), calm beat, `that first bite can sting.` (`6.50–8.06s`, pain onset hits right on `bite` at `f216`!), `Here's why.` (`8.70–9.24s` during zoom); `ch202` soft_tap (`6.73s`), `ch229` ripple_ping (`7.63s` climax), `ch266` whoosh (`8.87s` mouth zoom). |
+| `#3` `9.77–14.50s` | `293–434` | `Sensor` (`L94–111` w/ `chem=false`), `Night` (`L92`) | Curved coral phospholipid bilayer (`path` `M-1650 -22...` + 30 pairs of radial-gold heads `#rim` `r="21"` per half), symmetrical `#gate` teal pore halves (`C68 -118 0 -246 108 -244...`), 11 `+` ions (`r="24" fill="url(#rim)"`), 3 heat wave squiggles (`stroke="#ff9854"`), neural branches (`stroke="#ffcc8b"` fading via `1-zoom`). | `zoom=move(f,309,352)` pushes `scale(0.44 -> 1.0)` onto membrane; `move(f,353,383)` fades heat waves; `open=move(f,381,399)` separates pore halves (`translate(±51*open)` + `rotate(±5*open)`) so `+` ions rush downward (`a*716-142`) into pulsing bottom `#pain` glow. | `Your mouth has tiny sensors that warn you when something's hot enough to hurt.` (`9.76–13.64s`); `ch324` ripple_ping (`10.80s`), `ch393` soft_tap (`13.10s`, pore opens). |
+| `#4` `14.50–16.73s` | `435–501` | `Chemical` (`L112–120`), `Pepper` (`L64–70`), `Molecule` (`L93`) | Glossy `Pepper` scaled `1.39` fills center; sliced cross-section (`#95122a` stroke `#ff8251`) exposes pale cream pith `#ffd58a` + 14 golden oval seeds (`ellipse rx="12" ry="8"`); 6-member ring + tail `Molecule` (`#ruby` carbon nodes) + clean single title `<text>Capsaicin</text>`. | `x=move(f,432,467)` lowers & exposes seed pith interior cleanly (`opacity={x}`); `u=move(f,460,499)` floats `Molecule` upward (`y=892->577`) while scaling `0->1.37` and rotating `90°`. | `Chillies contain a chemical called capsaicin.` (`14.50–17.22s`); `ch432` whoosh (`14.40s`), `ch487` ripple_ping (`16.23s`). |
+| `#5` `16.73–20.37s` | `502–610` | `Sensor` (`L94–111` w/ `chem=true`), `Molecule` (`L93`) | Reuses **identical** membrane and `#gate` coordinates from `#3`, swapping heat waves for docked `Molecule` on upper-left subunit cradle (`translate(-560+383*dock-52*open, -462+319*dock)`). | `dock=move(f,502,540)` binds molecule onto channel shoulder; `open=move(f,537,553)` spreads subunits outward so `+` ions flood pore despite absence of heat. | `It can switch on those very same sensors.` (`17.68–19.86s`); `ch544` soft_tap (`18.13s`, molecule dock & pore open). |
+| `#6` `20.37–23.03s` | `611–690` | `Signal` (`L121–133`) | Side head profile (`M618 1250 L616 1092... fill="#12314b" stroke="#75c9d6" strokeWidth="9"`), salmon folded brain (`url(#cell)` w/ 5 gyrus waves), glowing mouth lip (`#ff817d`), quadratic-bezier nerve trunk (`d="M297 953 C475 965 476 1011 603 862 S622 630 561 560"`). | `u=move(f,622,683)` sweeps bright yellow dash stroke (`strokeDasharray="${u} 2"`) + flying white spark pulse (`strokeDashoffset={-u}`) into cortex, blooming `#pain` radial warning orb (`r=185*move(f,653,682)`). | `So your nerves send a warning to your brain.` (`20.40–22.58s`); `ch618` whoosh (`20.60s`), `ch669` ripple_ping (`22.30s` starburst arrival). |
+| `#7` `23.03–30.60s` | `691–917` | `Dessert` (`L73–91` w/ `end=true`) + `StudioMaster` `Engagement` (`L50`) | Identical `#1` spoon & pepper-flecked ice cream scoop (`y=851`) + resting red chilli (`y=426`) now displaying **both** surrounding cold `Frost` snowflakes AND active orange `#pain` halo + rising orange heat waves simultaneously (`hot=move(t,78,93)`). | Subtle sinusoidal vertical hover + subtle gentle spoon rock (`rotate(-4+3*sin(t*.045))`); locked `StudioMaster` bottom pill lift & 78f `Engagement` Subscribe/Like/Bell CTA card (`f=840..917`). | `That's how one scoop can feel freezing cold and fiery hot at the same time.` (`23.04–27.18s`); `ch775` soft_tap (`25.83s`), Subscribe bell tap (`f870+`). |
+
+---
+
+## 3. Priority Film #2: `016-brain-freeze` (`v2`, 37.01 s / 1110 frames)
+
+- **Rendered Master:** [YouTube.mp4](../../projects/016-brain-freeze/v2/delivery/YouTube.mp4)
+- **Source TSX:** [Film.tsx](../../video-engine/src/projects/016-brain-freeze-v2/Film.tsx)
+- **Visual Strip:** [priority-keyframes-row2.jpg](evidence/priority-keyframes-row2.jpg) · [016 VIDEO.md](016-brain-freeze/VIDEO.md)
+- **Audio & Mix:** `-15.4 LUFS` integrated, `3.0 LU` LRA, `-2.8 dBFS` Peak; `121.6 BPM`, ~`133 WPM` (`82 words`), `13` SFX cues (`b0..b12`), dramatic speech pauses (`3.5–4.7s` wince hold & `12.5–16.5s` nerve travel).
+
+| Shot / Frames | Component & Lines | Key Geometric & Animation Mechanics |
+|---|---|---|
+| `#1` `f0–141` (`0.0–4.73s`) | `Shop` (`L11–19`), `Kid` (`L35–63`), `Spoon` (`L26–31`), `Ache` (`L32`) | Parent source of `020` `Kid` (`translate(508, 760)`). `t=f*.74`: spoon feeds strawberry scoop (`b0` `f39` `soft_tap`), brief chew hold `t=32..52`, forehead strike `Ache` (`L32` + jagged amber lightning bolts above left brow) + pain wince `wince=m(52,67)` + `b1` `spark_pop` (`f84`) + `b2` `whoosh` (`f144`). |
+| `#2` `f142–265` (`4.73–8.87s`) | `Kid(ending=true)` + external `Spoon` (`L126`) | Boy shifts rightward (`translate(68-42*move(f,142,260))`) while full spoon (`empty={0}`, `scale(1.42)`) rests visibly at lower-left (`x=188, y=1046`) proving ice cream stayed below forehead (`But the ice cream never touched your forehead`). |
+| `#3` `f266–367` (`8.87–12.27s`) | `Palate` (`L64–80`) | Macro mouth cutaway (`translate(495 779)`): outer skin `rx=619 ry=675`, palate ribs (`5` curved strokes `#a73757`), 12 arched tooth crowns (`rx=30`), tongue + scoop rises to hard palate (`ice=move(t,0,30)`), shrinks via `melt=move(t,40,102)` while `3` concentric cyan cold rings expand (`#8affff`, `b4` `f310` `ripple_ping`). |
+| `#4` `f368–790` (`12.27–26.37s`) | `Nerves` (`L81–108`) | Dual trigeminal branch relay diagram on radial grid (`cold` gradient): `mouthFocus`, `browFocus`, and `pulse` camera pans/zooms translate focus cleanly from cyan mouth branch (`#74faff`) through shared junction node `(629, 776)` up amber forehead branch (`#ffc052`) flashing temple glow + radiating `Ache` lightning rings (`b6` `f503`, `b7` `f591`, `b8` `f681`). |
+| `#5` `f791–942` (`26.37–31.43s`) | `Kid(ending=true)` (`L126`) | Direct parlor return (`t=(f-791)*.86`) flashing one quick eyebrow-squeeze forehead bolt on *"forehead gets the blame"* (`b9` `f825`, `b10` `f873`) before recovering into friendly open smile. |
+| `#6` `f943–1110` (`31.43–37.00s`) | `Dough` (`L109–120`) + `Shop` + `Engagement` | Replaces boy cleanly right atop the exact parlor counter with clear cyan mixing bowl (`Bowl` precursor) swelling pale raw bread dough upward (`Next, what makes bread rise?`, `b11` `f943`, `b12` `f991`). |
+
+---
+
+## 4. Priority Film #3: `017-bread-rising` (30.02 s / 900 frames)
+
+- **Rendered Master:** [YouTube.mp4](../../projects/017-bread-rising/renders/YouTube.mp4)
+- **Source TSX:** [Film.tsx](../../video-engine/src/projects/017-bread-rising/Film.tsx)
+- **Visual Strip:** [priority-keyframes-row3.jpg](evidence/priority-keyframes-row3.jpg) · [017 VIDEO.md](017-bread-rising/VIDEO.md)
+- **Audio & Mix:** `-15.4 LUFS` integrated, `2.5 LU` LRA, `-2.7 dBFS` Peak; `101.3 BPM`, ~`126 WPM` (`63 words`), `10` SFX cues (`b0..b9`), explicit music drop gap (`9.0–11.0 s`) + silent oven pause (`12.0–16.2 s`).
+
+| Shot / Frames | Component & Lines | Key Geometric & Animation Mechanics |
+|---|---|---|
+| `#1` `f0–114` (`0.0–3.83s`) | `Kitchen` (`L17–33`), `Bowl` (`L41–52`), `Pores` (`L34–40`) | Warm sunlit kitchen window + wood counter (`opacity` bokeh panes); dough swells `scale(.79+.25*t, .5+.75*t)` inside translucent cyan bowl (`#glass fillOpacity=.42`), then zooms sharply into internal `<clipPath id="loaf">` crumb `Pores` grid (`77` deterministic cells) right at `f88` (`b1` `whoosh`). |
+| `#2` `f115–400` (`3.83–13.37s`) | `Micro` (`L53–76`) | Layered microscopic dough chamber: 14 undulating gluten strands (`#eda354`), 5 budding golden oval `yeast` cells emitting hexagonal `sugar` blocks consumed into 24 triatomic CO2 particles (`#513233` + `#b2ece3`), streaming right into 7 expanding aerated gluten pockets (`L68–73`, scaling `0.46 -> 1.07`, tension filaments tightening around bubble walls). |
+| `#3` `f401–469` (`13.37–15.67s`) | `Bowl` pullback (`L113`) | Reverse zoom cleanly pulls out from porous internal bread dome back onto tabletop clear glass mixing bowl (`b5` `f407` `whoosh`), closing internal pore cutaway smoothly into smooth dome crust. |
+| `#4` `f470–550` (`15.67–18.37s`) | `Oven` (`L78–87`), `Slashes` (`L77`) | Perspective oven wire rack (`13` slats) + 8 radiant upper heating tubes; scored pale dough cross-fades `url(#raw)` -> `url(#crust)` (`opacity=u`) while rising (`scaleY: 0.58->1.12`) with 5 vertical heat shimmers (`b6` `f480` `soft_tap`). |
+| `#5` `f551–710` (`18.37–23.70s`) | `Tear` (`L88–101`) | Foreground stylized fingers (`#skin`, mirror `scale(±1, 1)`) pull two `<clipPath id="right">` loaf halves outward (`translate(±pull*91)` + `rotate(±pull*11)`), revealing mirrored spongy `Pores` honeycomb faces (`scale(0.02+split*0.88)`), 15 snapping cream gluten threads (`L99`), and 17 falling crumbs (`L100`) on `b7` `claw_snap` (`f573`). |
+| `#6` `f711–900` (`23.70–30.00s`) | `Chilli` (`L102–109`) + `Kitchen` + `Engagement` | Clears counter and slides `Chilli` prop (`760*(1-u)`) cleanly onto tabletop (`b9` `f712` `whoosh`), introducing the crimson pepper contour reused as `Pepper` inside `020-chilli-codex`. |
+
+---
+
+## 5. Priority Film #4: `014-soda` (35.01 s / 1050 frames)
+
+- **Rendered Master:** [YouTube.mp4](../../projects/014-soda/renders/YouTube.mp4)
+- **Source TSX:** [Film.tsx](../../video-engine/src/projects/014-soda/Film.tsx)
+- **Visual Strip:** [priority-keyframes-row4.jpg](evidence/priority-keyframes-row4.jpg) · [014 VIDEO.md](014-soda/VIDEO.md)
+- **Audio & Mix:** `-15.5 LUFS` integrated, `2.2 LU` LRA, `-2.6 dBFS` Peak; `94.0 BPM`, ~`156 WPM` (`91 words`), `14` SFX cues (`s0..s13`), clean reaction gaps (`4.0–7.0s`).
+
+| Shot / Frames | Component & Lines | Key Geometric & Animation Mechanics |
+|---|---|---|
+| `#1` `f0–72` (`0.0–2.43s`) | `Bottle` (`L22–47`, `intro=true`), `Room` (`L18–21`) | Tilted (`-9°`) bottle path `glass` (`M365 648H615...`) clipped via `<clipPath id="b">`; `pop=move(t,4,20)` pops corrugated gold cap up+right (`+202, -233`, `rotate(51°)`) as 92 rising interior bubbles + 32 neck spray bubbles erupt (`s0` `f13` `spark_pop`, `s1` `f25` `ripple_ping`). |
+| `#2` `f73–456` (`2.43–15.23s`) | `Bottle` (`intro=false`), `Gas` (`L16–17`), `Bubble` (`L12–15`) | Bottle straightens and scales `1.0 -> 1.55` (`zoom`, `f88..165`) while 46 linear triatomic CO2 symbols (`Gas`) fade in (`detail`) oscillating inside liquid; scales back down (`f322..376`) and pops cap (`f377..401`) on `s4` `spark_pop` (`f393`) + `s5` `whoosh` (`f401`). |
+| `#3` `f457–715` (`15.23–23.87s`) | `Macro` (`L48–66`) | Left cyan glass wall (`M0 0H282V824 L158 902...`) with triangular scratch notch holding growing translucent `Bubble` (`r=94+139*grow`), fed by 19 converging CO2 triatomic symbols (`f570+i*4`); elastic neck bridge `M270 842Q${x} 887...` thins until pinch. |
+| `#4` `f716–801` (`23.87–26.73s`) | `Macro` (`lift` & `burst`) | Wall slides left (`-398*lift`), bubble pinches free (`s8` `f709` `soft_tap`), floats upward `-307*lift` toward undulating navy meniscus surface (`M0 0H1080...`), and bursts into 18 golden droplets (`burst=move(f,769,782)`, `s9` `f770` `spark_pop`). |
+| `#5` `f802–892` (`26.73–29.77s`) | `Bottle` (`finish=true`) | Scales back to upright open bottle pouring dense rising columns (`#4` mechanism scaled `x1000` visually). |
+| `#6` `f893–1050` (`29.77–35.00s`) | `Chocolate` (`L67–79`) + `Engagement` | Swaps cleanly to rotated `-17°` 6-square cocoa bar whose rounded base lobes elongate downward over expanding puddle (`m=move(f,911,966)`, `s13` `f895` `whoosh`), bridging directly to episode `015`. |
+
+---
+
+## 6. Foundational Series Maps (`010`, `011`, `012`, `013`, `015`)
+
+| Film (`Source`) | Key Shots & Frame Windows | Core Transferable Implementation Pattern | Narration / SFX Notes |
+|---|---|---|---|
+| **`010-popcorn`** ([Film.tsx](../../video-engine/src/projects/010-popcorn/v11/Film.tsx), 123L) | `#1` `f0–154` `Picture(intro)` hops grain; `#2` `f155–859` `<clipPath id="slice">` cutaway reveals 168 phyllotaxis starch cells (`i*2.39996`, `19*sqrt(i)`) + 24 steam orbs + `half[-1,1]` hull burst + `Puff` bloom; `#3` `f860–1038` striped `<clipPath id="bowl">` bucket payoff. | **Canonical scientific cutaway + phyllotaxis packing:** wipe a `<clipPath>` horizontally across an intact shell (`m(159,204)`), fade steam/heat indicators symmetrically, then burst along jagged `<clipPath id="half...">` geometry. | `-15.6 LUFS`, `130.8 BPM`, `4` real-field SFX cues (`field.popcorn` `f25, f668`, `field.sweep` `f135`, `soft_tap` `f935`). |
+| **`011-onion`** ([Film.tsx](../../video-engine/src/projects/011-onion-v3/Film.tsx), 132L) | `#1,3` `f0–42, 151–222` `Board` knife slices onion; `#2` `f43–150` `Eye` (`clipPath="url(#eye)"` + 70 iris rays `137.508°`); `#4` `f223–520` `Micro` 35 brick cells splitting cell wall so cyan pac-men + pink dots form gold `Mote`; `#5–7` `f521–1050` halved onion + tear rinse payoff. | **Biological tear duct + brick tissue rupture:** animate eyelid upper curve directly (`upper = -324 + close*538`), clip eyeball sclera cleanly, and flood rising translucent teal tear meniscus (`#55d7ee`) before releasing bead along squared gravity path (`drop*drop*358`). | `-15.5 LUFS`, `92.3 BPM`, `11` SFX cues (`fx0..fx10`, `claw_snap` `f316` at cell rupture). |
+| **`012-gum`** ([Film.tsx](../../video-engine/src/projects/012-gum-v2/Film.tsx), 131L) | `#1–4` `f0–121` `Shop` unwrap + `Mouth` molars (`chew(f)` cyclic compression + **non-uniform squash `scale(1+0.41*k, h/144)`** preserving rubber mass); `#5–6` `f122–773` `Inside` sugar diamond dissolve + isolated `Elastic` polymer chain pull (`f654..773`); `#7–12` `f774–1080` `Mouth(sugar=false)` + Apple teaser. | **Organic mass-conserving stretch/compress (`PRACTICE.md` Exercise #2):** deform Bezier middle waist inward/thinner during stretch (`Elastic`: ends remain rounded knobs while middle waist narrows!) rather than linear uniform `scale(x,y)`. | `-15.5 LUFS`, `141.6 BPM`, `13` SFX cues (`fx0..fx12`) anchored to chew impacts and sugar pops. |
+| **`013-apple`** ([Film.tsx](../../video-engine/src/projects/013-apple/Film.tsx), 55L; [Apple.tsx](../../video-engine/src/projects/013-apple/Apple.tsx), 28L) | `#1` `f0–102` `Apple` splits open (`cut=move(t,2,19)`); `#2` `f103–736` `Cells` zooms `-8°` grid, blade fractures central brick cell (`f136..194`), 5 enzymes meet substrate hexagons + 16 O2 bubbles (`f498..579`), turning brown melanin droplets (`f651..699`); `#3–4` `f737–1020` `Apple(brown)` -> `Soda` bottle bridge. | **Compact 55-line modular split:** isolates reusable `<Apple/>` prop (`28` lines!) with internal `<clipPath id="flesh">` revealing seeds & procedurally spreading brown blobs (`95` ellipses + `300` grain specks). | `-15.6 LUFS`, `166.7 BPM`, `8` SFX cues (`0..7`, `claw_snap` `f151` cell split, `spark_pop` `f266`). |
+| **`015-chocolate`** ([Film.tsx](../../video-engine/src/projects/015-chocolate/Film.tsx), 110L) | `#1` `f0–64` `Bar` bends & snaps (`f24` `claw_snap`); `#2` `f65–117` `Mouth` melts square smoothly (`w=155+156*m, h=157-135*m`); `#3–5` `f118–719` split cocoa bean -> `Crystals` tray disorders (`d=1-fixed+hot`) then orders `35` facet crystals under thermometer heat -> `Bar` re-snaps (`f690`); `#6–8` `f720–1140` melt + `Pour` spoon + strawberry cone bridge (`016`). | **Multi-beat visual crystallization & flow:** represent tempering simply by animating a single lattice disorder scalar `d` over 35 clean faceted polyhedra instead of writing text definitions over crystals. | `-15.2 LUFS`, `121.6 BPM`, `14` SFX cues (`c0..c13`, twin `claw_snap` snaps at `f24` and `f690`). |
+
+---
+
+## 7. Cross-Series Audio Synchronization & Mix Architecture
+
+1. **Consistent Loudness Envelope:** All nine measured `YouTube.mp4` masters sit tightly within **-15.6 to -15.2 LUFS**, **2.1–3.0 LU** LRA, and **-2.8 to -2.5 dBFS** true peak (`BASELINE.md` contract compliance).
+2. **Purposeful Speech Pauses (`audio.png` & `words.json`):** Every character/physical peak leaves deliberate vocal breathing room (`020`: `6.08–6.50s` before `"that"`, `8.06–8.70s` before `"Here's why"`, `9.24–9.76s` before `"Your mouth"`; `016`: `3.5–4.7s` hairline bolt hold & `12.5–16.5s` nerve travel; `017`: `9.0–11.0s` music bed gap + `12.0–16.2s` silent oven stretch).
+3. **Minimal 4-Sound SFX Grammar:** Across `011`–`020`, Codex uses a clean procedural micro-SFX set (`soft_tap`, `whoosh`, `ripple_ping`, `spark_pop`, plus `claw_snap` strictly on mechanical breaks in `011, 013, 015, 017`) at light `0.04–0.33` relative volumes (or field recordings like `field.popcorn` in `010`) so speech consonants stay unmasked.
+4. **Epistemic Boundary on Audio:** As text/vision inspection lacks human ear playback hardware, vocal identity timbre and subjective acting nuances reported in project files are **not subjectively re-auditioned here**; all acoustic timing, pitch (`f0_p10_50_90_hz`), word onset (`words.json`), LUFS (`ffmpeg ebur128`), stem presence (`vocals.wav`/`music.wav`), and cue frame alignments (`sfx_cues.json`) are **directly measured / verified in files**.

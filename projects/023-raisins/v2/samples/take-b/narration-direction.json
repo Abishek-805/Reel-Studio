@@ -1,0 +1,149 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Warm, vivid science narrator inspired by effortless table-top demonstrations: crisp upbeat sparkle right on Put raisins in soda, and they start dancing, calm quiet drop on At first, they sink, quiet close intrigue on But watch what happens next, articulate crisp focus on carbon dioxide followed by growing awe on lifting them like microscopic life jackets, smooth clean rhythm on At the surface, the bubbles escape, and the raisins sink again, bright punch on Then the cycle repeats, and rich warm revelation resting calmly on tiny underwater elevator. Keep Aiden's relaxed masculine timbre natural without pushing volume or racing words.",
+  "cues": [
+    {
+      "beat": "hook",
+      "emotion": "sparkling amazed delight",
+      "purpose": "Trigger instant visual intrigue.",
+      "emphasize": [
+        "raisins",
+        "dancing"
+      ],
+      "rhythm": "punchy inviting lift",
+      "visual_sync": "opening upward/downward raisins crossing paths",
+      "text": "Put raisins in soda, and they start dancing!",
+      "pause_after": 0.24,
+      "intent": "Grab curiosity inside the first 2.5 seconds",
+      "energy": "upbeat curious lift",
+      "connection": "direct animated engagement",
+      "pace": "nimble and natural",
+      "pause_note": "short breath",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "expected",
+      "emotion": "steady understated observation",
+      "purpose": "Anchor normal gravity expectation.",
+      "emphasize": [
+        "first",
+        "sink"
+      ],
+      "rhythm": "calm downward cadence",
+      "visual_sync": "slow drag descent toward floor",
+      "text": "At first, they sink.",
+      "pause_after": 0.28,
+      "intent": "Set baseline weight",
+      "energy": "calm low-key",
+      "connection": "quiet narrator grounding",
+      "pace": "steady",
+      "pause_note": "settle pause",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "turn",
+      "emotion": "intimate hushed intrigue",
+      "purpose": "Focus eyes tightly on wrinkle folds.",
+      "emphasize": [
+        "watch"
+      ],
+      "rhythm": "quiet poised pause",
+      "visual_sync": "macro lens settles on brown crease",
+      "text": "But watch what happens next.",
+      "pause_after": 0.34,
+      "intent": "Lower vocal intensity right before gas nucleation",
+      "energy": "softly focused",
+      "connection": "whisper-close science buddy",
+      "pace": "unhurried anticipation",
+      "pause_note": "hold briefly as micro-bubbles appear",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "mechanism",
+      "emotion": "clear fascination blossoming upward",
+      "purpose": "Teach nucleation + buoyant displacement.",
+      "emphasize": [
+        "carbon",
+        "dioxide",
+        "lifting",
+        "life",
+        "jackets"
+      ],
+      "rhythm": "sculpted upward crescendo of wonder",
+      "visual_sync": "bubbles cling and hoist raisin skyward",
+      "text": "Tiny carbon dioxide bubbles collect along their wrinkled surfaces, lifting them like microscopic life jackets.",
+      "pause_after": 0.26,
+      "intent": "Enunciate carbon dioxide clearly while lifting warmth onto life jackets",
+      "energy": "rising quiet wonder",
+      "connection": "storyteller painting a mental picture",
+      "pace": "clean and expressive",
+      "pause_note": "smooth transition to meniscus",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "twist",
+      "emotion": "crisp explanatory cadence",
+      "purpose": "Explain reversal cleanly.",
+      "emphasize": [
+        "bubbles",
+        "escape",
+        "again"
+      ],
+      "rhythm": "tidy release and drop",
+      "visual_sync": "popping top bubbles and downward turn",
+      "text": "At the surface, the bubbles escape, and the raisins sink again.",
+      "pause_after": 0.24,
+      "intent": "Explain surface cleaning smoothly",
+      "energy": "balanced natural clarity",
+      "connection": "steady guide",
+      "pace": "smooth everyday flow",
+      "pause_note": "beat before cycle callout",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "repeat",
+      "emotion": "joyful discovery pop",
+      "purpose": "Punctuate looping mechanism.",
+      "emphasize": [
+        "cycle",
+        "repeats"
+      ],
+      "rhythm": "crisp celebratory hit",
+      "visual_sync": "camera widens to multi-raisin dance",
+      "text": "Then the cycle repeats!",
+      "pause_after": 0.24,
+      "intent": "Spark enthusiasm right before final reveal",
+      "energy": "fresh upward energy",
+      "connection": "gleeful aha reaction",
+      "pace": "snappy clear",
+      "pause_note": "short breath into payoff",
+      "start_s": null,
+      "end_s": null
+    },
+    {
+      "beat": "payoff",
+      "emotion": "warm confident amazement",
+      "purpose": "Memorable concluding analogy.",
+      "emphasize": [
+        "underwater",
+        "elevator"
+      ],
+      "rhythm": "warm settled landing",
+      "visual_sync": "continuous backlit soda dance",
+      "text": "You've accidentally turned a glass of soda into a tiny underwater elevator.",
+      "pause_after": 0.0,
+      "intent": "Finish warm, confident, and unforgettable",
+      "energy": "warm assured contentment",
+      "connection": "smiling sign-off",
+      "pace": "measured warm close",
+      "pause_note": "clean end",
+      "start_s": null,
+      "end_s": null
+    }
+  ]
+}

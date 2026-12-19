@@ -1,0 +1,86 @@
+[
+  {
+    "id": "c0",
+    "frame": 24,
+    "type": "claw_snap",
+    "volume": 0.31
+  },
+  {
+    "id": "c1",
+    "frame": 65,
+    "type": "whoosh",
+    "volume": 0.07
+  },
+  {
+    "id": "c2",
+    "frame": 118,
+    "type": "soft_tap",
+    "volume": 0.12
+  },
+  {
+    "id": "c3",
+    "frame": 192,
+    "type": "ripple_ping",
+    "volume": 0.08
+  },
+  {
+    "id": "c4",
+    "frame": 252,
+    "type": "whoosh",
+    "volume": 0.06
+  },
+  {
+    "id": "c5",
+    "frame": 358,
+    "type": "spark_pop",
+    "volume": 0.08
+  },
+  {
+    "id": "c6",
+    "frame": 449,
+    "type": "whoosh",
+    "volume": 0.04
+  },
+  {
+    "id": "c7",
+    "frame": 503,
+    "type": "spark_pop",
+    "volume": 0.1
+  },
+  {
+    "id": "c8",
+    "frame": 643,
+    "type": "soft_tap",
+    "volume": 0.09
+  },
+  {
+    "id": "c9",
+    "frame": 690,
+    "type": "claw_snap",
+    "volume": 0.33
+  },
+  {
+    "id": "c10",
+    "frame": 764,
+    "type": "ripple_ping",
+    "volume": 0.08
+  },
+  {
+    "id": "c11",
+    "frame": 814,
+    "type": "whoosh",
+    "volume": 0.05
+  },
+  {
+    "id": "c12",
+    "frame": 940,
+    "type": "soft_tap",
+    "volume": 0.12
+  },
+  {
+    "id": "c13",
+    "frame": 1005,
+    "type": "spark_pop",
+    "volume": 0.09
+  }
+]

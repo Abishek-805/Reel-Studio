@@ -1,0 +1,148 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-1.90",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v4 shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v4/ProofEntry.tsx."
+      ],
+      "description": "Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts.",
+      "narrative": {
+        "role": "hook",
+        "point": "Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v4: Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts.",
+        "video_prompt": "Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts.",
+        "video_prompt_en": "Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts.",
+        "motion_prompt": "Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts.",
+        "motion_prompt_en": "Red chilli rests on three ice cubes under pointer callout 'Chilled pepper' as thin forearm pinches stem and lifts."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "1.90-5.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 019-rejected-v4 shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/019-chilli-illusion/v4/ProofEntry.tsx."
+      ],
+      "description": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion).",
+      "narrative": {
+        "role": "context",
+        "point": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion)."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 019-rejected-v4: Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion).",
+        "video_prompt": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion).",
+        "video_prompt_en": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion).",
+        "motion_prompt": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion).",
+        "motion_prompt_en": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion)."
+      },
+      "performance": {
+        "who": "A",
+        "emotion": "Mild squeeze",
+        "intensity": "low",
+        "face": "Full-torso puppet boy in polo shirt & navy pants stands rigidly centered with hands akimbo, moving small right arm to touch tiny pepper to mouth with minimal facial displacement (classified 75% still_motion).",
+        "body": "Character visible in scene.",
+        "arc": [],
+        "voice": "",
+        "key": true,
+        "move": "",
+        "movers": 0,
+        "full_body": null,
+        "backdrop": ""
+      }
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/019-chilli-illusion/v4/ProofEntry.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Rejected Antigravity V4 targeted bite motion study featuring tabletop ice pick-up and full-torso 2-link IK puppet boy."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Rejected Antigravity V4 targeted bite motion study featuring tabletop ice pick-up and full-torso 2-link IK puppet boy.",
+    "hook": "0.0-1.9s holds chilled chilli on ice dish with floating leader label 'Chilled pepper' while thin IK arm reaches in.",
+    "highlights": [
+      "Severe regression from house style (rea-video flagged bite shot as 75% still_motion!): small high-perched circle head, stiff geometric 2-link paper-cutout elbows akimbo on pants-to-shirt body, undersized eyes, and textbook callout label clutter."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [
+      {
+        "id": "A",
+        "name": "Boy / Figure",
+        "kind": "cartoon",
+        "look": "Illustrated character where present.",
+        "role": "Subject",
+        "voice": "Aiden VO",
+        "shots": [
+          2
+        ]
+      }
+    ],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Teal kitchen wall & counter",
+        "when": "Rejected V4 study",
+        "look": "Clean teal tiles with rigid full-torso BoyV4 puppet and white text pointer label.",
+        "shots": [
+          1,
+          2
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Tiny 0.44x Red Chilli",
+        "note": "Tiny red prop moved between 2-link IK puppet hand and small mouth.",
+        "shots": [
+          1,
+          2
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "Static text leader callout label ('Chilled pepper')"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

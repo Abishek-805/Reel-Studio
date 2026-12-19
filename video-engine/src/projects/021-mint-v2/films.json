@@ -1,0 +1,595 @@
+[
+  {
+    "folder": "021-mint",
+    "n": 821,
+    "starts": [
+      0,
+      79,
+      170,
+      306,
+      469,
+      613,
+      721,
+      821
+    ],
+    "words": [
+      {
+        "text": " Why",
+        "startMs": 0,
+        "endMs": 260,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " does",
+        "startMs": 260,
+        "endMs": 440,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " this",
+        "startMs": 440,
+        "endMs": 640,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " mint",
+        "startMs": 640,
+        "endMs": 880,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " feel",
+        "startMs": 880,
+        "endMs": 1180,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " cold?",
+        "startMs": 1180,
+        "endMs": 1540,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " It's",
+        "startMs": 2620,
+        "endMs": 2800,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " been",
+        "startMs": 2800,
+        "endMs": 2980,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " sitting",
+        "startMs": 2980,
+        "endMs": 3200,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " on",
+        "startMs": 3200,
+        "endMs": 3440,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 3440,
+        "endMs": 3580,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " kitchen",
+        "startMs": 3580,
+        "endMs": 3840,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " counter",
+        "startMs": 3840,
+        "endMs": 4280,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " all",
+        "startMs": 4280,
+        "endMs": 4620,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " morning.",
+        "startMs": 4620,
+        "endMs": 5060,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Take",
+        "startMs": 5680,
+        "endMs": 5840,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " a",
+        "startMs": 5840,
+        "endMs": 5980,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " bite,",
+        "startMs": 5980,
+        "endMs": 6180,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " and",
+        "startMs": 6640,
+        "endMs": 6800,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 6800,
+        "endMs": 6940,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " leaves",
+        "startMs": 6940,
+        "endMs": 7200,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " release",
+        "startMs": 7200,
+        "endMs": 7540,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " a",
+        "startMs": 7540,
+        "endMs": 7760,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " chemical",
+        "startMs": 7760,
+        "endMs": 8020,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " called",
+        "startMs": 8020,
+        "endMs": 8620,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " menthol.",
+        "startMs": 8620,
+        "endMs": 9240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Now,",
+        "startMs": 10200,
+        "endMs": 10320,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " some",
+        "startMs": 10680,
+        "endMs": 11000,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " of",
+        "startMs": 11000,
+        "endMs": 11120,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 11120,
+        "endMs": 11240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " nerves",
+        "startMs": 11240,
+        "endMs": 11560,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " in",
+        "startMs": 11560,
+        "endMs": 11780,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " your",
+        "startMs": 11780,
+        "endMs": 11920,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " mouth",
+        "startMs": 11920,
+        "endMs": 12140,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " have",
+        "startMs": 12140,
+        "endMs": 12400,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " tiny",
+        "startMs": 12400,
+        "endMs": 12860,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " sensors",
+        "startMs": 12860,
+        "endMs": 13340,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " that",
+        "startMs": 13340,
+        "endMs": 13660,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " respond",
+        "startMs": 13660,
+        "endMs": 14100,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " to",
+        "startMs": 14100,
+        "endMs": 14380,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " cooling.",
+        "startMs": 14380,
+        "endMs": 14680,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Here's",
+        "startMs": 15640,
+        "endMs": 15860,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " the",
+        "startMs": 15860,
+        "endMs": 16000,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " trick.",
+        "startMs": 16000,
+        "endMs": 16240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " Menthol",
+        "startMs": 17280,
+        "endMs": 17560,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " can",
+        "startMs": 17560,
+        "endMs": 17880,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " switch",
+        "startMs": 17880,
+        "endMs": 18240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " those",
+        "startMs": 18240,
+        "endMs": 18540,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " sensors",
+        "startMs": 18540,
+        "endMs": 18960,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " on,",
+        "startMs": 18960,
+        "endMs": 19240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " too.",
+        "startMs": 19240,
+        "endMs": 19540,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " They",
+        "startMs": 20420,
+        "endMs": 20640,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " send",
+        "startMs": 20640,
+        "endMs": 20800,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " a",
+        "startMs": 20800,
+        "endMs": 20980,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " signal",
+        "startMs": 20980,
+        "endMs": 21200,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " to",
+        "startMs": 21200,
+        "endMs": 21460,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " your",
+        "startMs": 21460,
+        "endMs": 21600,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " brain,",
+        "startMs": 21600,
+        "endMs": 21940,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " and",
+        "startMs": 22220,
+        "endMs": 22440,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " you",
+        "startMs": 22440,
+        "endMs": 22600,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " feel",
+        "startMs": 22600,
+        "endMs": 22800,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " a",
+        "startMs": 22800,
+        "endMs": 22980,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " chill.",
+        "startMs": 22980,
+        "endMs": 23240,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " All",
+        "startMs": 24040,
+        "endMs": 24280,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " that",
+        "startMs": 24280,
+        "endMs": 24500,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " coolness,",
+        "startMs": 24500,
+        "endMs": 25080,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " from",
+        "startMs": 25080,
+        "endMs": 25540,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " a",
+        "startMs": 25540,
+        "endMs": 25680,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " leaf",
+        "startMs": 25680,
+        "endMs": 25940,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " at",
+        "startMs": 25940,
+        "endMs": 26160,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      },
+      {
+        "text": " room",
+        "startMs": 26160,
+        "endMs": 26400,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": false
+      },
+      {
+        "text": " temperature.",
+        "startMs": 26400,
+        "endMs": 26780,
+        "timestampMs": null,
+        "confidence": null,
+        "pageBreakAfter": true
+      }
+    ],
+    "cover": 36
+  }
+]

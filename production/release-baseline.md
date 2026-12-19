@@ -29,7 +29,7 @@ Release unknownenergy-studio-v1.0 is approved. Use the [production contract](../
 
 ### Reuse on the next topic
 
-Write two openings for one familiar question. Pick the one with the clearest action on frame zero. Explain a hidden cause through successive visible changes and give the answer before the closing invitation. Aim for 25–40 seconds with a meaningful development every 2–4 seconds where useful. Follow actual speech. Keep the subject, camera, rig, setting, colours, science, poses, timing and foley specific to the topic.
+Write two openings for one familiar question. Pick the one with the clearest action on frame zero. Explain a hidden cause through successive visible changes and give the answer before the closing invitation. Aim for 26–30 seconds including the ending with a meaningful development every 2–4 seconds where useful. Follow actual speech. Keep the subject, camera, rig, setting, colours, science, poses, timing and foley specific to the topic.
 
 Use video-engine/src/components/StudioMaster.tsx. The V11 example lives at video-engine/src/projects/010-popcorn/v11/Film.tsx. Register with the shared vertical dimensions and the real frame count. Pass the scene as children, optional background, aligned Caption words, Label elements in labels and a mastered mix in audio. The alternative voice, music and effects stems must already be gain staged. Keep the camera inside the scene. Reveal supports cut, match, push, mask, directional and transform. For match align outgoing and incoming silhouettes at the cut. For transform use the progress callback to deform the actual subject. Cover accepts a topic still and a short title, with the same fixed Wordmark.
 

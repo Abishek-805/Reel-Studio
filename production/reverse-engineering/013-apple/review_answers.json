@@ -1,0 +1,197 @@
+{
+  "by": "antigravity",
+  "shots": [
+    {
+      "id": "shot_001",
+      "time": "0.00-3.43",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 013-apple shot_001: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/013-apple/Film.tsx."
+      ],
+      "description": "Introduce crisp whole red apple resting under warm window glow on wooden counter.",
+      "narrative": {
+        "role": "hook",
+        "point": "Introduce crisp whole red apple resting under warm window glow on wooden counter."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 013-apple: Introduce crisp whole red apple resting under warm window glow on wooden counter.",
+        "video_prompt": "Introduce crisp whole red apple resting under warm window glow on wooden counter.",
+        "video_prompt_en": "Introduce crisp whole red apple resting under warm window glow on wooden counter.",
+        "motion_prompt": "Introduce crisp whole red apple resting under warm window glow on wooden counter.",
+        "motion_prompt_en": "Introduce crisp whole red apple resting under warm window glow on wooden counter."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_002",
+      "time": "3.43-24.57",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 013-apple shot_002: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/013-apple/Film.tsx."
+      ],
+      "description": "Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments.",
+      "narrative": {
+        "role": "proof",
+        "point": "Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 013-apple: Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments.",
+        "video_prompt": "Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments.",
+        "video_prompt_en": "Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments.",
+        "motion_prompt": "Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments.",
+        "motion_prompt_en": "Blade breaks cell barrier so cyan enzymes combine hexagons and incoming airborne O2 into brown pigments."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_003",
+      "time": "24.57-27.97",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 013-apple shot_003: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/013-apple/Film.tsx."
+      ],
+      "description": "Split open apple cross-section turns warm tan-brown across exposed cut flesh.",
+      "narrative": {
+        "role": "payoff",
+        "point": "Split open apple cross-section turns warm tan-brown across exposed cut flesh."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 013-apple: Split open apple cross-section turns warm tan-brown across exposed cut flesh.",
+        "video_prompt": "Split open apple cross-section turns warm tan-brown across exposed cut flesh.",
+        "video_prompt_en": "Split open apple cross-section turns warm tan-brown across exposed cut flesh.",
+        "motion_prompt": "Split open apple cross-section turns warm tan-brown across exposed cut flesh.",
+        "motion_prompt_en": "Split open apple cross-section turns warm tan-brown across exposed cut flesh."
+      },
+      "performance": null
+    },
+    {
+      "id": "shot_004",
+      "time": "27.97-34.00",
+      "label_probs": {
+        "code_render": 1.0
+      },
+      "image_source": "graphic",
+      "evidence": [
+        "Inspected storyboard.jpg / shot sheet for 013-apple shot_004: deterministic 2D SVG/Canvas programmatic vector art.",
+        "Confirmed directly in workspace source: video-engine/src/projects/013-apple/Film.tsx."
+      ],
+      "description": "Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card.",
+      "narrative": {
+        "role": "cta",
+        "point": "Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card."
+      },
+      "embedded_assets": [],
+      "ai_edits": [],
+      "same_clip_as": null,
+      "replication": {
+        "image_prompt": "Procedural 2D vector frame from UnknownEnergy 013-apple: Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card.",
+        "video_prompt": "Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card.",
+        "video_prompt_en": "Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card.",
+        "motion_prompt": "Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card.",
+        "motion_prompt_en": "Transition cleanly to glass soda bottle bubbling ('Next, why does soda fizz?') + Subscribe card."
+      },
+      "performance": null
+    }
+  ],
+  "aspects": {
+    "camera": {
+      "setups": "Virtual 2D procedural canvas (1080x1920; 540x960 for 018 Canvas study).",
+      "gear_guess": "Remotion / Canvas source (video-engine/src/projects/013-apple/Film.tsx)"
+    },
+    "lighting": {
+      "lighting_overall": "Procedural multi-stop radial and linear vector lighting."
+    },
+    "grade": {
+      "grade_overall": "Stylized UnknownEnergy palette."
+    },
+    "editing": {
+      "editing": "Explains enzymatic browning: slicing breaks apple cells, letting internal enzymes react with stored polyphenols and airborne oxygen to build brown melanin pigments."
+    },
+    "format": {
+      "format": "Vertical 9:16 30fps vector study/Short."
+    }
+  },
+  "story": {
+    "summary": "Explains enzymatic browning: slicing breaks apple cells, letting internal enzymes react with stored polyphenols and airborne oxygen to build brown melanin pigments.",
+    "hook": "0.0-3.4s poses 'Why does a freshly sliced apple turn brown?' over a glossy red apple on a sunlit wood table.",
+    "highlights": [
+      "Clean progression inside single ruptured cell (3.4-24.6s): knife crack removes vacuole barrier, letting cyan enzymes join phenolic hexagons with entering O2 bubbles.",
+      "Direct macro payoff + next-topic bridge (24.6-34.0s): returns to split cream-to-tan apple slice before bringing in sealed amber soda bottle."
+    ]
+  },
+  "cast": {
+    "style": "Procedural 2D SVG/Canvas illustration.",
+    "characters": [],
+    "scenes": [
+      {
+        "id": "S1",
+        "where": "Sunlit kitchen table & brick cell cross-section",
+        "when": "Full film",
+        "look": "Teal-and-wood tabletop cut cleanly into warm amber cellular brick interior.",
+        "shots": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "props": [
+      {
+        "name": "Red apple & brown halved fruit",
+        "note": "Clean radial-shaded fruit splitting open.",
+        "shots": [
+          1,
+          3
+        ]
+      }
+    ]
+  },
+  "packaging": {
+    "stickers": [
+      {
+        "id": "sticker_01",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_02",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_03",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      },
+      {
+        "id": "sticker_04",
+        "is_overlay": true,
+        "what": "KineticCaptions dark pill or Engagement card"
+      }
+    ],
+    "text": [],
+    "missed": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "hero": {
+    "path": "",
+    "license": "",
+    "source": "",
+    "revision": ""
+  },
+  "environment": {
+    "path": "",
+    "license": "",
+    "source": "",
+    "seed": null
+  },
+  "voice": {
+    "path": "",
+    "license": "",
+    "profile": "Qwen3-TTS-1.7B-Aiden"
+  }
+}

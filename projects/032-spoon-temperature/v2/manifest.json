@@ -1,0 +1,54 @@
+{
+  "project_id": "032",
+  "topic": "Why Does a Metal Spoon Feel Colder Than a Wooden Spoon?",
+  "status": "Rendering",
+  "version": "v2",
+  "fps": 30,
+  "duration_s": 22.8,
+  "composition_id": "SpoonV2YouTube",
+  "source_dir": "032-spoon-temperature-v2",
+  "script_hash": "3950dec674ccc1df81cb464b5b6e1a50ff89203da51f1c44b960e1d69f344b04",
+  "voice_profile_id": "Qwen3-TTS-1.7B-Aiden",
+  "voice_hash": "c17415ed8a708a15e3fab97f3e5398aa164734abc65d4ed8b300aa83f399ac2b",
+  "cache_key": "ff72e76cdca71317c1ecb1407217d651c9ccb200b651f94b9d906f2e452f622d",
+  "source_ids": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "artifact_paths": {
+    "mix": "video-engine/public/spoon-temperature-v2/master_audio.wav",
+    "dry": "projects/032-spoon-temperature/v2/audio/dry.wav",
+    "captions": "projects/032-spoon-temperature/v2/captions/YouTube.srt",
+    "raw": "projects/032-spoon-temperature/v2/audio/raw.json",
+    "video": "projects/032-spoon-temperature/v2/renders/YouTube.mp4",
+    "cover": "projects/032-spoon-temperature/v2/renders/cover-vertical.png",
+    "publishing": "projects/032-spoon-temperature/v2/renders/publishing.md",
+    "thumbnail": "projects/032-spoon-temperature/v2/renders/thumbnail-youtube.png",
+    "instagram_cover": "projects/032-spoon-temperature/v2/renders/cover-instagram-safe.png",
+    "alternate_thumbnail": "projects/032-spoon-temperature/v2/renders/thumbnail-alt.png"
+  },
+  "stage_status": {
+    "preflight": {
+      "status": "pass",
+      "path": "projects/032-spoon-temperature/v2/storyboard.json",
+      "hash": "7bce61a073dcaf98e3a378a87e9d9c57e7802baf4fa495da293ba201410e1343"
+    },
+    "render": {
+      "status": "pass",
+      "path": "projects/032-spoon-temperature/v2/renders/YouTube.mp4",
+      "hash": "d93f7909e212921b361bd381fde3ef5cbf673eaac3a95e575c798fb5a4630732"
+    },
+    "artwork": {
+      "status": "pass",
+      "path": "C:/Users/ashek/Videos/Viral Reel Studio/projects/032-spoon-temperature/v2/renders/thumbnail-youtube.png",
+      "hash": "ca6ee9797eb75151a4847a3679a92514c7fb4fbf4c153ecebd8ba734defa8350"
+    }
+  },
+  "warnings": [],
+  "portable": true,
+  "studioWorkflow": "v2-candidate",
+  "render_inputs": "a78f2915c40fb7790694df7acc49e17d8d896fc82841528e7f8bc47e22c7e01f"
+}

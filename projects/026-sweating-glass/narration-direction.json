@@ -1,0 +1,139 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Start like you caught something odd. Stress clear, then let air land on its own. Finish with quiet amusement.",
+  "cues": [
+    {
+      "text": "My iced tea is red. So why are these drops clear?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "clear"
+      ],
+      "purpose": "An ice cube tilts in ruby tea. Rack focus to one colourless bead bending a stripe of window light on the outside.",
+      "visual_sync": "An ice cube tilts in ruby tea. Rack focus to one colourless bead bending a stripe of window light on the outside.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 0.0,
+      "end_s": 3.22
+    },
+    {
+      "text": "Watch what happens when I wipe the glass dry.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "wipe"
+      ],
+      "purpose": "A folded towel drags the beads sideways. Leave a clean crescent beside the lemon slice.",
+      "visual_sync": "A folded towel drags the beads sideways. Leave a clean crescent beside the lemon slice.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 3.86,
+      "end_s": 5.56
+    },
+    {
+      "text": "Give it a minute. They're back.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "back"
+      ],
+      "purpose": "Time lapse. A moving window shadow marks elapsed time as pinpricks grow in that same crescent.",
+      "visual_sync": "Time lapse. A moving window shadow marks elapsed time as pinpricks grow in that same crescent.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 6.28,
+      "end_s": 7.6
+    },
+    {
+      "text": "The water came from the air.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "air"
+      ],
+      "purpose": "Orbit to a side view. Keep the glass edge continuous and follow three gold markers from the room side.",
+      "visual_sync": "Orbit to a side view. Keep the glass edge continuous and follow three gold markers from the room side.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 8.3,
+      "end_s": 9.36
+    },
+    {
+      "text": "There's invisible water vapour all around us.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "invisible"
+      ],
+      "purpose": "Push toward one marker until the outside wall fills the left of frame. The remaining markers drift freely on the right.",
+      "visual_sync": "Push toward one marker until the outside wall fills the left of frame. The remaining markers drift freely on the right.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 9.92,
+      "end_s": 12.68
+    },
+    {
+      "text": "Right next to that chilly glass, the air cools enough for some of that vapour to turn into liquid.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "liquid"
+      ],
+      "purpose": "The markers bunch against the outer wall and resolve into a rounded droplet. Pull back to restore the red drink behind it.",
+      "visual_sync": "The markers bunch against the outer wall and resolve into a rounded droplet. Pull back to restore the red drink behind it.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 13.08,
+      "end_s": 17.82
+    },
+    {
+      "text": "That's condensation. And there goes water from my kitchen air, running down the glass.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "condensation"
+      ],
+      "purpose": "Two drops touch, snap into one, stretch under gravity and slide past the lemon to the coaster.",
+      "visual_sync": "Two drops touch, snap into one, stretch under gravity and slide past the lemon to the coaster.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath",
+      "start_s": 18.44,
+      "end_s": 23.22
+    }
+  ]
+}

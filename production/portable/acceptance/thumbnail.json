@@ -1,0 +1,39 @@
+{
+  "lines": [
+    "HIDDEN",
+    "LIFE"
+  ],
+  "reason": "The cutaway hints at what is alive inside the rising dough.",
+  "frame": 69,
+  "focus": [
+    494,
+    851
+  ],
+  "scale": 0.91,
+  "vertical": {
+    "frame": 74,
+    "focus": [
+      492,
+      855
+    ],
+    "scale": 0.86,
+    "reason": "Bring the pores closer while keeping the glass rim visible."
+  },
+  "alternate_texts": [
+    "WHY IT RISES"
+  ],
+  "alternate": {
+    "lines": [
+      "WHY IT",
+      "RISES"
+    ]
+  },
+  "crop_note": "Keep the exposed crumb and headline centered in square, 4:5 and 3:4 crops.",
+  "instagram": {
+    "scale": 0.82,
+    "focus": [
+      492,
+      855
+    ]
+  }
+}

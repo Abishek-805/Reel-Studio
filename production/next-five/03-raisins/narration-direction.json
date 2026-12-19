@@ -1,0 +1,125 @@
+{
+  "voice": "Qwen3-TTS-1.7B-Aiden",
+  "instruction": "Tell a curious friend a kitchen science story in a warm, mature, confident American voice. Use connected phrasing and natural pauses. Ask with amused disbelief. Follow the upward motion with a small pitch rise. Drop the voice on sinks.",
+  "cues": [
+    {
+      "text": "This raisin just sank. So why is it coming back up?",
+      "beat": "curiosity",
+      "intent": "curiosity",
+      "emotion": "curiosity",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "up"
+      ],
+      "purpose": "Side view. Follow a dark raisin down past a lemon reflection. It rolls, gathers bubbles and lifts off.",
+      "visual_sync": "Side view. Follow a dark raisin down past a lemon reflection. It rolls, gathers bubbles and lifts off.",
+      "connection": "cold open",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Watch the wrinkles.",
+      "beat": "contrast",
+      "intent": "contrast",
+      "emotion": "contrast",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "wrinkles"
+      ],
+      "purpose": "Match a bright crease to a magnified furrow. Keep a chipped ridge on the left as a landmark.",
+      "visual_sync": "Match a bright crease to a magnified furrow. Keep a chipped ridge on the left as a landmark.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "In fizzy water, little bubbles of carbon dioxide cling to the raisin.",
+      "beat": "discovery",
+      "intent": "discovery",
+      "emotion": "discovery",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "cling"
+      ],
+      "purpose": "Grow transparent bubbles on ridges. Let unattached ones drift past independently.",
+      "visual_sync": "Grow transparent bubbles on ridges. Let unattached ones drift past independently.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Those bubbles add hardly any weight, but they help the raisin push aside more water.",
+      "beat": "explanation",
+      "intent": "explanation",
+      "emotion": "explanation",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "water"
+      ],
+      "purpose": "Trace the combined silhouette in pale gold. Compare its outline to the raisin alone in the same position.",
+      "visual_sync": "Trace the combined silhouette in pale gold. Compare its outline to the raisin alone in the same position.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "Soon there's enough upward push to lift the whole thing.",
+      "beat": "recognition",
+      "intent": "recognition",
+      "emotion": "recognition",
+      "energy": "bright",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "lift"
+      ],
+      "purpose": "Pull wide as the cluster tips and accelerates up. Keep the bubbles visibly attached.",
+      "visual_sync": "Pull wide as the cluster tips and accelerates up. Keep the bubbles visibly attached.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "At the surface, bubbles break away, and the raisin sinks again.",
+      "beat": "consequence",
+      "intent": "consequence",
+      "emotion": "consequence",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "sinks"
+      ],
+      "purpose": "Distort the reflection on contact. Pop the top cluster, roll the raisin sideways and let it fall.",
+      "visual_sync": "Distort the reflection on contact. Pop the top cluster, roll the raisin sideways and let it fall.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    },
+    {
+      "text": "A fresh coat of bubbles can send it right back up.",
+      "beat": "payoff",
+      "intent": "payoff",
+      "emotion": "payoff",
+      "energy": "warm",
+      "pace": "natural",
+      "rhythm": "connected",
+      "emphasize": [
+        "back"
+      ],
+      "purpose": "Repeat the original lift with a new bubble pattern and the same chipped ridge.",
+      "visual_sync": "Repeat the original lift with a new bubble pattern and the same chipped ridge.",
+      "connection": "continue the previous thought",
+      "pause_after": 0,
+      "pause_note": "natural breath"
+    }
+  ]
+}

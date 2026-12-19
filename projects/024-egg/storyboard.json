@@ -1,0 +1,100 @@
+[
+  {
+    "action": "Two quick matched shots. Release a freckled egg below the surface in identical glasses. First it sinks, then it rises.",
+    "accentFrame": 53,
+    "accentWord": "floats",
+    "alignedFrames": [
+      0,
+      105
+    ],
+    "words": [
+      0,
+      8
+    ],
+    "sound": "paired water taps."
+  },
+  {
+    "action": "Track the same three freckles as a spoon transfers the egg. Hold just before the reveal.",
+    "accentFrame": 105,
+    "accentWord": "same",
+    "alignedFrames": [
+      105,
+      206
+    ],
+    "words": [
+      8,
+      14
+    ],
+    "sound": "spoon clink."
+  },
+  {
+    "action": "Replay preparation with the egg absent. Salt crystals tumble in, swirl and disappear.",
+    "accentFrame": 251,
+    "accentWord": "salt",
+    "alignedFrames": [
+      206,
+      318
+    ],
+    "words": [
+      14,
+      23
+    ],
+    "sound": "grain pour."
+  },
+  {
+    "action": "Two identical cups at equal fill lines lower onto a balance. Tip toward the salty side.",
+    "accentFrame": 392,
+    "accentWord": "more",
+    "alignedFrames": [
+      318,
+      478
+    ],
+    "words": [
+      23,
+      38
+    ],
+    "sound": "wooden tick."
+  },
+  {
+    "action": "Match to the submerged egg. Tint the liquid volume displaced by the shell, then let it flow around.",
+    "accentFrame": 520,
+    "accentWord": "pushes",
+    "alignedFrames": [
+      478,
+      582
+    ],
+    "words": [
+      38,
+      50
+    ],
+    "sound": "water sweep."
+  },
+  {
+    "action": "Match the submerged position in each glass. Extend one upward arrow in the salty glass. Keep the downward arrow unchanged.",
+    "accentFrame": 662,
+    "accentWord": "push",
+    "alignedFrames": [
+      582,
+      689
+    ],
+    "words": [
+      50,
+      60
+    ],
+    "sound": "soft lift."
+  },
+  {
+    "action": "Release the egg. Shorten the up arrow as the shell emerges until the forces balance. Bob once and settle.",
+    "accentFrame": 774,
+    "accentWord": "surface",
+    "alignedFrames": [
+      689,
+      799
+    ],
+    "words": [
+      60,
+      72
+    ],
+    "sound": "quiet ripple."
+  }
+]

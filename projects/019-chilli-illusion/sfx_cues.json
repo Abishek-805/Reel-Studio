@@ -1,0 +1,83 @@
+[
+  {
+    "id": "drop_splash",
+    "frame": 48,
+    "type": "field.drop",
+    "offset": 0.25,
+    "length": 0.45,
+    "volume": 0.34,
+    "event": "Condensation droplet lands on frosted stoneware plate"
+  },
+  {
+    "id": "stem_pinch",
+    "frame": 62,
+    "type": "soft_tap",
+    "volume": 0.22,
+    "event": "Articulated fingers pinch chilled chilli stem before lift"
+  },
+  {
+    "id": "chilli_bite",
+    "frame": 164,
+    "type": "field.popcorn",
+    "offset": 0.35,
+    "length": 0.18,
+    "volume": 0.36,
+    "event": "Crisp teeth bite contact on chilled pepper tip"
+  },
+  {
+    "id": "burning_jolt",
+    "frame": 204,
+    "type": "heartbeat",
+    "volume": 0.30,
+    "event": "Delayed shock jolt as burning sensation hits (paired with brief music dip)"
+  },
+  {
+    "id": "micro_dive",
+    "frame": 255,
+    "type": "whoosh",
+    "volume": 0.28,
+    "event": "Transition into tongue cellular TRPV1 membrane cutaway"
+  },
+  {
+    "id": "trpv1_open",
+    "frame": 328,
+    "type": "valve_pop",
+    "volume": 0.32,
+    "event": "Capsaicin docks into TRPV1 pocket and channel gate dilates"
+  },
+  {
+    "id": "ion_rush",
+    "frame": 356,
+    "type": "ripple_ping",
+    "volume": 0.22,
+    "event": "Positive ions stream through opened TRPV1 pore"
+  },
+  {
+    "id": "heat_open",
+    "frame": 472,
+    "type": "valve_pop",
+    "volume": 0.26,
+    "event": "Thermal heat (>43C) opens matched TRPV1 channel in split comparison"
+  },
+  {
+    "id": "nerve_relay",
+    "frame": 560,
+    "type": "heartbeat",
+    "volume": 0.24,
+    "event": "Sensory impulse passes trigeminal ganglion relay toward cortex"
+  },
+  {
+    "id": "cortex_ping",
+    "frame": 598,
+    "type": "ripple_ping",
+    "volume": 0.26,
+    "event": "Warning signal arrives at sensory cortex"
+  },
+  {
+    "id": "heat_alarm_aha",
+    "frame": 714,
+    "type": "spark_pop",
+    "volume": 0.30,
+    "event": "Payoff discovery smile and amber heat-alarm realization"
+  }
+]
